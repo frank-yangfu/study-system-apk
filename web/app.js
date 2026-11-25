@@ -1,0 +1,2125 @@
+/* 全学段 AI 语音学习系统 · 前端（原生 JS，无构建、无 CDN） */
+(function () {
+  "use strict";
+
+  /* ---------------- 基础工具 ---------------- */
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var esc = function (s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  };
+  var STATUS_CN = { mastered: "已掌握", consolidating: "待巩固", weak: "薄弱", untested: "未测" };
+  var STATUS_DOT = { mastered: "🟢", consolidating: "🟡", weak: "🔴", untested: "⚪" };
+  var ERR_CN = {
+    concept_confusion: "概念混淆", calculation_slip: "计算失误", careless_reading: "审题遗漏",
+    strategy_error: "策略错误", knowledge_gap: "知识缺口",
+  };
+  var ATTR_CN = {
+    main_not_mastered: "主知识点未掌握", prerequisite_broken: "先修知识点断裂",
+    secondary_interference: "副知识点干扰",
+  };
+  var PHASE_CN = {
+    opening: "开场", probe: "提问", hint: "提示", step: "分步讲解",
+    prereq_recall: "先修回溯", summary: "总结", done: "结束",
+  };
+
+  var FOCUS_PIN = "2468";   // 家长 PIN：专注模式退出用（首版固定，可改这里）
+
+  var state = {
+    view: "overview",
+    overview: null,
+    graph: null,
+    graphLayout: "chapter",
+    kpId: null,
+    kpCache: {},
+    kps: [],
+    paper: null,
+    paperIndex: 0,
+    paperAnswers: {},
+    paperResult: null,
+    tutor: null,
+    voiceOn: true,
+    mistakesOpen: {},
+  };
+
+  function toast(msg, kind) {
+    var t = $("#toast");
+    t.textContent = msg;
+    t.className = "toast show" + (kind ? " " + kind : "");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { t.className = "toast"; }, 2600);
+  }
+
+  async function api(path, opts) {
+    opts = opts || {};
+    var init = { method: opts.method || "GET", headers: {} };
+    if (opts.body !== undefined) {
+      init.headers["Content-Type"] = "application/json";
+      init.body = JSON.stringify(opts.body);
+    }
+    var res = await fetch(path, init);
+    var data;
+    try { data = await res.json(); } catch (e) {
+      throw new Error("服务返回了非 JSON 内容（HTTP " + res.status + "）");
+    }
+    if (!res.ok || data.ok === false) {
+      var m = (data && data.error && data.error.message) || ("请求失败 HTTP " + res.status);
+      throw new Error(m);
+    }
+    return data;
+  }
+
+  /* 浏览器语音挑选：只认大陆普通话。
+     必须在 lang 和 name 上同时排除粤语（zh-HK / yue / 粤 / Hong Kong）、
+     台湾（zh-TW）、英文，否则 Windows 上会挑到 "Chinese (Hong Kong)" 的粤语音。 */
+  var NON_MANDARIN = /yue|cantonese|粤|粵|hong\s*kong|zh[-_]?(hk|tw|mo)|chinese\s*\(?(hong|taiwan)/i;
+  function pickBrowserVoice() {
+    if (!("speechSynthesis" in window)) return null;
+    var all = window.speechSynthesis.getVoices() || [];
+    var ok = all.filter(function (v) {
+      var tag = (v.lang + " " + v.name);
+      if (NON_MANDARIN.test(tag)) return false;
+      if (/English|en[-_]/i.test(tag)) return false;
+      return /zh[-_]?CN|zh[-_]?Hans|普通话|Mandarin|Chinese\s*\(?(Simplified|PRC|China)/i.test(tag)
+        || /Chinese/i.test(v.name);
+    });
+    if (!ok.length) return null;
+    // 优先：非 SAPI 拼接音 > 大陆 zh-CN > 其余
+    var score = function (v) {
+      var s = 0;
+      if (!SAPI_VOICE_HINT.test(v.name)) s += 10;
+      if (/^zh[-_]CN/i.test(v.lang)) s += 5;
+      if (/Xiaoxiao|Yunxi|Yunyang|Neural/i.test(v.name)) s += 8;
+      if (/Huihui|Yaoyao|Kangkang/.test(v.name)) s += 2;
+      return s;
+    };
+    ok.sort(function (a, b) { return score(b) - score(a); });
+    return ok[0];
+  }
+
+  /* ---------------- 语音（分步朗读） ----------------
+     优先走服务端神经语音（/api/tts 返回 mp3，用 <audio> 播），
+     服务端不可用时自动回落到浏览器 Web Speech，功能不中断。 */
+  var SAPI_VOICE_HINT = /Huihui|Kangkang|Yaoyao|Desktop/i;   // 系统拼接音，音质生硬
+  var Voice = {
+    supported: typeof window !== "undefined" && "speechSynthesis" in window,
+    queue: [], idx: -1, playing: false, paused: false, rate: 0.95,
+    neural: null,          // null=未探测 / true=可用 / false=回落浏览器
+    voice: localStorage.getItem("tts_voice") || "zh-CN-XiaoxiaoNeural",
+    speechRate: localStorage.getItem("tts_rate") || "-8%",
+    audio: null,
+    _gen: 0,               // 播放代际：pause/stop/切句都会 ++，异步回调据此丢弃过期结果
+    setQueue: function (sentences, doneCb) {
+      this.stop();
+      this.queue = (sentences || []).filter(Boolean);
+      this.idx = -1;
+      this.doneCb = doneCb || null;
+      $("#voiceBar").classList.remove("hidden");
+      this.render();
+      if (this.neural !== false && this.queue.length) this.warm(this.queue);
+    },
+
+    /* 后台预合成整段，避免逐句播放时的等待 */
+    warm: function (texts) {
+      try {
+        fetch("/api/tts/warm", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ texts: texts.slice(0, 40), voice: this.voice, rate: this.speechRate }),
+        }).catch(function () { /* 预合成失败不影响播放 */ });
+      } catch (e) { /* ignore */ }
+    },
+    render: function () {
+      var t = this.queue[this.idx] || this.queue[0] || "";
+      $("#voiceText").textContent = t ? t : "（没有可朗读内容）";
+      $("#voicePlay").textContent = this.paused ? "▶ 继续" : (this.playing ? "⏸ 暂停" : "▶ 朗读");
+    },
+    speakCurrent: function () {
+      var self = this;
+      if (this.idx < 0) this.idx = 0;
+      if (this.idx >= this.queue.length) return this.finish();
+      var text = this.queue[this.idx];
+      var gen = ++this._gen;          // 本次播放的代际
+      this.playing = true; this.paused = false;
+      this.render();
+      // 先试神经语音；这一句失败只回落这一句，不永久关掉神经语音
+      // （播放失败可能只是自动播放策略拦截，不代表服务端不可用）
+      if (this.neural === false) return this.speakWithBrowser(text, gen);
+      this.playNeural(text, function (ok) {
+        if (ok) return;
+        // 用户已经暂停/停止/切句：丢弃这次过期回退，别把状态"复活"
+        if (gen !== self._gen || self.paused) return;
+        self.neuralFails = (self.neuralFails || 0) + 1;
+        if (self.neuralFails >= 3 && self.audioErrors === self.neuralFails) self.neural = false;
+        self.speakWithBrowser(text, gen);
+      });
+    },
+
+    /* 服务端神经语音：拿 mp3 用 Audio 播，音质接近真人 */
+    playNeural: function (text, done) {
+      var self = this;
+      var url = "/api/tts?text=" + encodeURIComponent(text) +
+        "&voice=" + encodeURIComponent(this.voice) +
+        "&rate=" + encodeURIComponent(this.speechRate);
+      var audio = new Audio();
+      this.audio = audio;
+      var settled = false;
+      var finishOnce = function (ok) {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        done(ok);
+      };
+      // 服务端合成约 1–3 秒，超时未开始播放则回落
+      var timer = setTimeout(function () { if (audio.readyState < 2) { try { audio.pause(); } catch (e) {} finishOnce(false); } }, 9000);
+      audio.oncanplay = function () { clearTimeout(timer); };
+      audio.onerror = function () {
+        // 服务端明确说不可用（返回 JSON 而非音频）时，才认定为引擎不可用
+        fetch(url, { method: "HEAD" }).then(function (r) {
+          var ct = r.headers.get("Content-Type") || "";
+          if (ct.indexOf("json") >= 0) self.neural = false;
+        }).catch(function () { /* 网络问题，不下结论 */ });
+        finishOnce(false);
+      };
+      audio.onended = function () {
+        if (!self.playing || self.paused) return;
+        self.idx += 1;
+        if (self.idx >= self.queue.length) { self.finish(); return; }
+        self.render();
+        self.speakCurrent();
+      };
+      audio.onloadedmetadata = function () { finishOnce(true); };
+      audio.src = url;
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { finishOnce(false); });
+      }
+    },
+
+    speakWithBrowser: function (text, gen) {
+      var self = this;
+      // 过期调用直接丢弃（用户已暂停/停止）
+      if (gen != null && (gen !== this._gen || this.paused)) return;
+      if (!this.supported) {
+        toast("语音不可用：服务端合成失败且浏览器不支持语音。请检查网络或换 Edge/Chrome", "err");
+        this.playing = false; this.render();
+        return;
+      }
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = "zh-CN";
+      u.rate = 0.95;
+      u.pitch = 1.0;
+      var chosen = pickBrowserVoice();
+      if (chosen) u.voice = chosen;
+      u.onend = function () {
+        if (!self.playing) return;
+        self.idx += 1;
+        if (self.idx >= self.queue.length) { self.finish(); return; }
+        self.render();
+        self.speakCurrent();
+      };
+      u.onerror = function () { self.playing = false; self.render(); };
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(u);
+      this.playing = true; this.paused = false;
+      this.render();
+    },
+    pause: function () {
+      if (this.paused) { this.paused = false; this.speakCurrent(); return; }
+      this.paused = true; this.playing = false;
+      this._gen += 1;                      // 让在途的异步合成/回退失效
+      if (this.audio) { try { this.audio.pause(); } catch (e) {} }
+      if (this.supported) window.speechSynthesis.cancel();
+      this.render();
+    },
+    next: function () { this.idx = Math.min(this.idx + 1, this.queue.length - 1); this.paused = false; this.speakCurrent(); },
+    prev: function () { this.idx = Math.max(this.idx - 1, 0); this.paused = false; this.speakCurrent(); },
+    stop: function () {
+      this.playing = false; this.paused = false; this.idx = -1;
+      this._gen += 1;                      // 让在途的异步合成失效
+      this.queue = [];
+      if (this.audio) { try { this.audio.pause(); this.audio.currentTime = 0; } catch (e) {} this.audio = null; }
+      if (this.supported) window.speechSynthesis.cancel();
+      $("#voiceBar").classList.add("hidden");
+      clearTimeout(this.hideTimer);
+    },
+    finish: function () {
+      this.playing = false; this.paused = false;
+      this.render();
+      var self = this;
+      clearTimeout(this.hideTimer);
+      this.hideTimer = setTimeout(function () { if (!self.playing) self.hideBar(); }, 2200);
+      if (this.doneCb) { var f = this.doneCb; this.doneCb = null; f(); }
+    },
+    hideBar: function () {
+      if (this.playing) return;
+      $("#voiceBar").classList.add("hidden");
+    },
+  };
+
+  function speak(text) {
+    if (!state.voiceOn) return;
+    if (!Voice.supported) { toast("该浏览器不支持语音合成", "err"); return; }
+    Voice.setQueue([text]);
+    Voice.speakCurrent();
+  }
+
+  /* ---------------- 视图切换 ---------------- */
+  function switchView(name) {
+    state.view = name;
+    $$(".view").forEach(function (v) { v.classList.remove("active"); });
+    var el = $("#view-" + name);
+    if (el) el.classList.add("active");
+    $$(".nav-item").forEach(function (b) { b.classList.toggle("active", b.dataset.view === name); });
+    $("#main").scrollTop = 0;
+    var loaders = {
+      overview: loadOverview, graph: loadGraph, card: loadKpSelectors,
+      practice: loadPracticeSetup, tutor: loadKpSelectors, al: loadAlSetup,
+      mistakes: loadMistakes, plan: loadPlan, export: loadExports,
+    };
+    if (loaders[name]) loaders[name]();
+    // 学科全景卡片由 loadOverview 异步渲染；这里兜底立即渲染一次，
+    // 避免 boot 早退分支里 loadOverview 尚未跑完时网格是空的。
+    if (name === "overview") {
+      renderSubjectGrid();
+      // loadOverview 是 async 的，等它完成后再渲染一次，确保卡片出现
+      Promise.resolve(loadOverview()).then(function () { renderSubjectGrid(); });
+    }
+  }
+
+  /* ---------------- 总览 ---------------- */
+  function renderSubjectGrid() {
+    var grid = $("#subjectGrid");
+    if (!grid) return;
+    // subjects 还没加载：先加载再渲染（boot 早期切换视图时会走到这里）
+    if (!scope.subjects.length) {
+      loadSubjects().then(function () { renderSubjectGrid(); }).catch(function () { /* 忽略 */ });
+      return;
+    }
+    var icons = { "数学": "📐", "语文": "📖", "英语": "🔤", "物理": "⚛️", "化学": "🧪",
+                  "生物": "🧬", "历史": "🏛️", "地理": "🌏", "道德与法治": "⚖️" };
+    grid.innerHTML = scope.subjects.map(function (s) {
+      var active = s.subject === scope.subject ? " active" : "";
+      var stages = s.stages.map(function (st) { return st.stage + " " + st.books.length + " 册"; }).join(" · ");
+      return '<div class="subject-card' + active + '" data-subject="' + esc(s.subject) + '">' +
+        '<div class="sc-icon">' + (icons[s.subject] || "📚") + "</div>" +
+        '<div class="sc-body"><div class="sc-name">' + esc(s.subject) + "</div>" +
+        '<div class="sc-meta">' + (s.kp_total ? s.kp_total + " 个知识点 · " + stages : "即将上线") + "</div></div></div>";
+    }).join("");
+    $$(".subject-card", grid).forEach(function (c) {
+      c.addEventListener("click", function () {
+        var subj = c.dataset.subject;
+        if (subj === scope.subject) return;
+        if (!c.classList.contains("active")) {
+          var found = scope.subjects.filter(function (x) { return x.subject === subj; })[0];
+          if (found && found.kp_total === 0) return toast(subj + " 的内容还在生成中，稍后再来");
+        }
+        scope.subject = subj;
+        scope.stage = null;
+        scope.book = null;
+        renderScopeSelectors();
+        applyScope();
+      });
+    });
+  }
+
+  async function loadOverview() {
+    try {
+      var d = await api("/api/overview");
+      state.overview = d;
+      var s = d.stats || {};
+      var stats = [
+        { k: "知识点", v: s.kp_total, u: "个" },
+        { k: "已掌握", v: s.mastered, u: "个", c: "var(--green)" },
+        { k: "待巩固", v: s.consolidating, u: "个", c: "var(--yellow)" },
+        { k: "薄弱", v: s.weak, u: "个", c: "var(--red)" },
+        { k: "累计作答", v: s.attempts, u: "题" },
+        { k: "总正确率", v: Math.round((s.accuracy || 0) * 100), u: "%", c: "var(--accent)" },
+      ];
+      $("#statRow").innerHTML = stats.map(function (x) {
+        return '<div class="stat"><div class="k">' + x.k + '</div><div class="v" style="' +
+          (x.c ? "color:" + x.c : "") + '">' + (x.v == null ? "—" : x.v) + '<small>' + (x.u || "") + "</small></div></div>";
+      }).join("");
+
+      var weak = d.weak_top || [];
+      $("#weakTop").innerHTML = weak.length ? weak.map(function (w, i) {
+        return '<div class="row" data-kp="' + esc(w.kp_id) + '">' +
+          '<span class="rank r' + (i + 1) + '">' + (i + 1) + "</span>" +
+          '<div class="grow"><div class="t">' + esc(w.name) + "</div>" +
+          '<div class="s">' + STATUS_DOT[w.status] + " 掌握度 " + Math.round(w.mastery * 100) + "% · " +
+          (w.recommend === "fix_prerequisite" ? "先补地基" : "直接补当前") + " · " + esc(w.reason || "") + "</div></div>" +
+          '<button class="btn mini">去学</button></div>';
+      }).join("") : '<div class="empty">还没有薄弱点记录，先做一次练习吧。</div>';
+
+      var chs = d.by_chapter || [];
+      $("#chapterBars").innerHTML = chs.map(function (c) {
+        // 未测知识点在掌握度里是 0.35 占位，直接平均会失真：优先展示「只算已测」的平均分
+        var testedVal = (c.avg_tested_mastery == null) ? null : c.avg_tested_mastery;
+        var pct = Math.round((testedVal == null ? (c.avg_mastery || 0) : testedVal) * 100);
+        var cls = pct >= 80 ? "good" : pct >= 55 ? "warn" : "bad";
+        var tip = testedVal == null
+          ? "本章尚未测试（" + c.kp_total + " 个知识点），先做一轮章测"
+          : "已测 " + (c.tested || 0) + " / " + c.kp_total + " 个";
+        var width = testedVal == null ? 0 : pct;   // 未测章不画进度条，避免误读成 35%
+        return '<div class="bar-row" title="' + esc(tip) + '"><span class="muted">' + esc(c.chapter) + "</span>" +
+          '<div class="bar"><i class="' + cls + '" style="width:' + width + '%"></i></div>' +
+          "<span>" + (testedVal == null ? '<span class="tiny">未测</span>' : pct + "%") + "</span></div>";
+      }).join("") || '<div class="empty">暂无数据</div>';
+
+      var today = (d.today && d.today.actions) || [];
+      $("#todayActions").innerHTML = today.length ? today.map(function (a, i) {
+        return '<div class="row" data-kp="' + esc(a.kp_id) + '"><span class="rank">' + (i + 1) + "</span>" +
+          '<div class="grow"><div class="t">' + esc(a.title) + "</div><div class=\"s\">" + esc(a.kind_cn || "") + "</div></div>" +
+          '<button class="btn mini primary">开始</button></div>';
+      }).join("") : '<div class="empty">今天还没有任务，点右上角「开始今日学习」。</div>';
+
+      var recent = d.recent || [];
+      $("#recentList").innerHTML = recent.length ? recent.map(function (r) {
+        return '<div class="row" data-kp="' + esc(r.kp_id) + '"><span>' + (r.correct ? "✅" : "❌") + "</span>" +
+          '<div class="grow"><div class="t">' + esc(r.name) + '</div><div class="s">' + fmtTime(r.at) + "</div></div></div>";
+      }).join("") : '<div class="empty">还没有作答记录。</div>';
+
+      $("#footStats").textContent = s.kp_total + " 知识点 · 正确率 " + Math.round((s.accuracy || 0) * 100) + "%";
+      if (!scope.subjects.length) await loadSubjects();
+      renderSubjectGrid();
+    } catch (e) { toast("总览加载失败：" + e.message, "err"); }
+  }
+
+  function fmtTime(iso) {
+    if (!iso) return "";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return iso;
+    var p = function (n) { return n < 10 ? "0" + n : "" + n; };
+    return (d.getMonth() + 1) + "-" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes());
+  }
+
+  /* ---------------- 知识图谱 ---------------- */
+  async function loadGraph() {
+    try {
+      var d = await api("/api/graph");
+      state.graph = d;
+      renderGraph();
+    } catch (e) { toast("图谱加载失败：" + e.message, "err"); }
+  }
+
+  function renderGraph() {
+    var svg = $("#graphSvg");
+    var box = svg.getBoundingClientRect();
+    var W = Math.max(box.width, 600), H = Math.max(box.height, 420);
+    var nodes = (state.graph.nodes || []).slice();
+    var edges = (state.graph.edges || []).slice();
+    if (!nodes.length) { svg.innerHTML = ""; return; }
+
+    var pos = {};
+    if (state.graphLayout === "chapter") {
+      var byCh = {};
+      nodes.forEach(function (n) { (byCh[n.chapter_no] = byCh[n.chapter_no] || []).push(n); });
+      var chs = Object.keys(byCh).sort(function (a, b) { return a - b; });
+      var colW = (W - 80) / chs.length;
+      chs.forEach(function (ch, ci) {
+        var arr = byCh[ch];
+        arr.forEach(function (n, i) {
+          pos[n.id] = {
+            x: 40 + colW * ci + colW / 2,
+            y: 70 + (H - 130) * (arr.length === 1 ? 0.5 : i / (arr.length - 1)),
+          };
+        });
+      });
+    } else {
+      var depth = {}, indeg = {};
+      nodes.forEach(function (n) { indeg[n.id] = 0; depth[n.id] = 0; });
+      edges.forEach(function (e) { if (indeg[e.to] != null) indeg[e.to] += 1; });
+      var layers = {};
+      var visited = {};
+      function walk(id, d) {
+        if (visited[id] && visited[id] >= d) return;
+        visited[id] = d;
+        depth[id] = Math.max(depth[id] || 0, d);
+        edges.filter(function (e) { return e.from === id; }).forEach(function (e) { walk(e.to, d + 1); });
+      }
+      nodes.forEach(function (n) { if (!indeg[n.id]) walk(n.id, 0); });
+      nodes.forEach(function (n) { if (visited[n.id] == null) walk(n.id, 0); });
+      var maxD = 0;
+      Object.keys(depth).forEach(function (k) { maxD = Math.max(maxD, depth[k]); });
+      Object.keys(depth).forEach(function (k) { (layers[depth[k]] = layers[depth[k]] || []).push(k); });
+      var idxBy = {};
+      Object.keys(layers).forEach(function (lv) {
+        layers[lv].forEach(function (id, i) { idxBy[id] = i; });
+      });
+      var rowH = (H - 120) / Math.max(maxD + 1, 1);
+      Object.keys(layers).forEach(function (lv) {
+        var arr = layers[lv];
+        var colH = (H - 120) / Math.max(arr.length, 1);
+        arr.forEach(function (id, i) {
+          pos[id] = { x: 70 + ((W - 140) / Math.max(maxD, 1)) * Number(lv), y: 60 + colH * (i + 0.5) };
+        });
+      });
+    }
+
+    var colors = { mastered: "#35c98a", consolidating: "#f5b843", weak: "#f2607a", untested: "#5b6b86" };
+    var html = "";
+    edges.forEach(function (e) {
+      var a = pos[e.from], b = pos[e.to];
+      if (!a || !b) return;
+      var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - 18;
+      html += '<path class="gedge ' + (e.type === "hard" ? "hard" : "soft") + '" d="M' + a.x + "," + a.y +
+        " Q" + mx + "," + my + " " + b.x + "," + b.y + '"/>';
+    });
+    nodes.forEach(function (n) {
+      var p = pos[n.id];
+      if (!p) return;
+      var r = n.exam === "high" ? 17 : 14;
+      html += '<g class="gnode" data-kp="' + esc(n.id) + '">' +
+        '<circle cx="' + p.x + '" cy="' + p.y + '" r="' + r + '" fill="' + (colors[n.status] || colors.untested) + '" fill-opacity="0.85"/>' +
+        '<text x="' + p.x + '" y="' + (p.y + r + 13) + '">' + esc(n.name) + "</text></g>";
+    });
+    // 章节标题
+    if (state.graphLayout === "chapter") {
+      var chMap = {};
+      nodes.forEach(function (n) { chMap[n.chapter_no] = n.chapter; });
+      var chs2 = Object.keys(chMap).sort(function (a, b) { return a - b; });
+      var colW2 = (W - 80) / chs2.length;
+      chs2.forEach(function (ch, ci) {
+        html = '<text x="' + (40 + colW2 * ci + colW2 / 2) + '" y="34" fill="#7286a3" font-size="12.5" text-anchor="middle">' +
+          esc(chMap[ch]) + "</text>" + html;
+      });
+    }
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    svg.innerHTML = html;
+  }
+
+  /* ---------------- 知识点下拉 ---------------- */
+  async function loadKpSelectors() {
+    try {
+      if (!state.kps.length) {
+        var d = await api("/api/graph");
+        state.graph = d;
+        state.kps = d.nodes.slice();
+      }
+      var opts = state.kps.map(function (k) {
+        return '<option value="' + esc(k.id) + '">' + esc(k.chapter) + " · " + esc(k.name) + "</option>";
+      }).join("");
+      ["#kpSelect", "#tutorKpSelect", "#alKpSelect"].forEach(function (sel) {
+        var el = $(sel);
+        if (!el) return;
+        var cur = state.kpId || (state.kps[0] && state.kps[0].id);
+        el.innerHTML = opts;
+        if (cur) el.value = cur;
+      });
+      if (state.kpId && $("#kpSelect")) $("#kpSelect").value = state.kpId;
+      if (state.kpId) loadKp(state.kpId);
+    } catch (e) { toast("知识点列表加载失败：" + e.message, "err"); }
+  }
+
+  /* ---------------- 知识点卡 ---------------- */
+  async function loadKp(kpId) {
+    if (!kpId) return;
+    state.kpId = kpId;
+    var body = $("#cardBody");
+    body.dataset.loaded = "1";
+    try {
+      var d = await api("/api/kp/" + encodeURIComponent(kpId));
+      state.kpCache[kpId] = d;
+      renderKp(d);
+    } catch (e) {
+      body.innerHTML = '<div class="empty">加载失败：' + esc(e.message) + "</div>";
+    }
+  }
+
+  function renderKp(d) {
+    var kp = d.kp || {};
+    var st = kp.status || "untested";
+    // 考情文案按学段区分：高中是高考、初中是中考、小学是小学考情
+    var examWord = kp.stage === "高中" ? "高考" : (kp.stage === "小学" ? "小学" : "中考");
+    var examCn = {
+      high: "西宁" + examWord + "高频",
+      mid: examWord + "中频考点",
+      low: examWord + "低频考点",
+    };
+    var prereq = kp.prerequisites || [];
+    var succ = kp.successors || [];
+    var html = '<div class="card">';
+    html += "<h2>" + esc(kp.name) + " " + STATUS_DOT[st] + "</h2>";
+    // 语音讲解工具条
+    html += '<div class="lecture-bar">' +
+      '<button class="btn primary" id="btnLecturePlay" data-kp="' + esc(kp.id || "") + '">▶ 语音讲解</button>' +
+      '<button class="btn" id="btnLecturePause" disabled>⏸ 暂停</button>' +
+      '<button class="btn ghost" id="btnLectureStop" disabled>⏹ 停止</button>' +
+      '<span class="lecture-progress muted small" id="lectureProgress"></span>' +
+      "</div>";
+    html += '<div class="card-meta">' +
+      (kp.subject ? '<span class="tag">' + esc(kp.subject) + "</span>" : "") +
+      (kp.grade ? '<span class="tag">' + esc(kp.grade) + "</span>" : "") +
+      '<span class="tag">' + esc(kp.chapter || "") + "</span>" +
+      '<span class="tag">' + esc(kp.section || "") + "</span>" +
+      '<span class="tag ' + (kp.xining_exam_frequency || "low") + '">' + (examCn[kp.xining_exam_frequency] || "考点") + "</span>" +
+      (kp.xining_tag ? '<span class="tag">' + esc(kp.xining_tag) + "</span>" : "") +
+      '<span class="tag">' + (st === "untested"
+        ? "掌握度 未测（先做一轮诊断）"
+        : "掌握度 " + Math.round((kp.mastery || 0) * 100) + "%（" + STATUS_CN[st] + "）") + "</span>" +
+      '<span class="tag">作答 ' + (kp.attempts || 0) + " 次 / 正确 " + (kp.correct || 0) + " 次</span>" +
+      "</div>";
+
+    var secs = [
+      ["必须掌握（核心）", kp.must_know, "🎯", "must_know"],
+      ["易混点（诊断重点）", kp.confusions, "⚠️", "confusions"],
+      ["典型题型", kp.typical_types, "🧩", "typical_types"],
+      ["掌握标志（可验证）", kp.mastery_signs, "✅", "mastery_signs"],
+    ];
+    secs.forEach(function (s) {
+      if (!s[1] || !s[1].length) return;
+      html += '<div class="card-sec">' + s[2] + " " + s[0] +
+        '<button class="speak-btn sec-speak" data-sec="' + s[3] + '" title="朗读本节">🔊 朗读本节</button></div><ul>' +
+        s[1].map(function (x, i) {
+          return '<li><span class="li-text">' + esc(x) + "</span>" +
+            '<button class="speak-btn li-speak" data-say="' + esc(x) + '" title="朗读这一条">🔊</button></li>';
+        }).join("") + "</ul>";
+    });
+
+    html += '<div class="card-sec">⬅️ 先修知识点（先补地基）</div>';
+    html += prereq.length ? '<div class="links">' + prereq.map(function (p) {
+      return '<span class="chip" data-kp="' + esc(p.id) + '">' + esc(p.name) +
+        ' <span class="m">' + (p.type === "hard" ? "必备" : "相关") + " · " + Math.round((p.mastery || 0) * 100) + "%</span></span>";
+    }).join("") + "</div>" : '<div class="muted small">无（本册起点）</div>';
+
+    html += '<div class="card-sec">➡️ 后继知识点</div>';
+    html += succ.length ? '<div class="links">' + succ.map(function (p) {
+      return '<span class="chip" data-kp="' + esc(p.id) + '">' + esc(p.name) +
+        ' <span class="m">' + (p.type === "hard" ? "必备" : "相关") + "</span></span>";
+    }).join("") + "</div>" : '<div class="muted small">无</div>';
+
+    var qs = d.questions || [];
+    html += '<div class="card-sec">📝 题目（' + qs.length + " 道）</div>";
+    html += '<div class="list">' + qs.map(function (q) {
+      return '<div class="row" data-q="' + esc(q.id) + '"><div class="grow"><div class="t">' + esc(q.stem) + "</div>" +
+        '<div class="s">' + (q.type === "single" ? "单选" : q.type === "judge" ? "判断" : "填空") +
+        " · 难度 " + q.difficulty + (q.is_diagnostic ? ' · <span class="tag diag">诊断题</span>' : "") + "</div></div>" +
+        '<button class="btn mini primary" data-practice-q="' + esc(q.id) + '">做这题</button>' +
+        '<button class="btn mini" data-tutor-q="' + esc(q.id) + '">讲这题</button></div>';
+    }).join("") + "</div>";
+
+    var ms = (d.mistakes && d.mistakes[0] && d.mistakes[0].items) || [];
+    if (ms.length) {
+      html += '<div class="card-sec">🔁 本知识点错题（' + ms.length + " 道）</div>";
+      html += '<div class="list small">' + ms.slice(0, 5).map(function (m) {
+        return '<div class="row"><div class="grow"><div class="t">' + esc(m.stem) + "</div>" +
+          '<div class="s">你的答案 ' + esc((m.your_answer || []).join(" / ")) + " · " +
+          esc(ERR_CN[m.error_type] || m.error_type || "") + "</div></div></div>";
+      }).join("") + "</div>";
+    }
+    html += "</div>";
+    $("#cardBody").innerHTML = html;
+    // 注意：不要用 dataset.kp（会生成 data-kp 属性），否则全局点击委托会把
+    // 卡片内任何点击（包括「讲这题」按钮）都当成「跳转知识点卡」，页面被拉回顶部。
+    $("#cardBody").setAttribute("data-current-kp", kp.id || "");
+    // 语音讲解交互
+    var lec = d.lecture || {};
+    state.lecture = lec;
+    bindLectureControls(lec);
+    $$("#cardBody .sec-speak").forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        var sec = (lec.sections || []).filter(function (s) { return s.key === b.dataset.sec; })[0];
+        if (!sec) return toast("这一节没有可朗读的内容");
+        Voice.setQueue(sec.sentences);
+        Voice.speakCurrent();
+      });
+    });
+    $$("#cardBody .li-speak").forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        speak(b.dataset.say);
+      });
+    });
+    $$('#cardBody [data-tutor-q]').forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        startTutorByQuestion(b.dataset.tutorQ);
+      });
+    });
+    $$('#cardBody [data-practice-q]').forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        startPracticeWithQuestion(b.dataset.practiceQ);
+      });
+    });
+  }
+
+  function openKp(kpId, view) {
+    state.kpId = kpId;
+    var sel = $("#kpSelect");
+    if (sel) sel.value = kpId;
+    switchView(view || "card");
+    loadKp(kpId);
+  }
+
+  /* ---------------- 练习 ---------------- */
+  async function loadPracticeSetup() {
+    await loadKpSelectors();
+    refreshPracticeTargets();
+  }
+
+  function refreshPracticeTargets() {
+    var mode = $("#practiceMode").value;
+    var el = $("#practiceTarget");
+    if (mode === "kp") {
+      el.innerHTML = state.kps.map(function (k) {
+        return '<option value="' + esc(k.id) + '">' + esc(k.chapter) + " · " + esc(k.name) + "</option>";
+      }).join("");
+      if (state.kpId) el.value = state.kpId;
+    } else if (mode === "chapter") {
+      var seen = {};
+      var opts = "";
+      state.kps.forEach(function (k) {
+        if (seen[k.chapter_no]) return;
+        seen[k.chapter_no] = 1;
+        opts += '<option value="' + k.chapter_no + '">' + esc(k.chapter) + "</option>";
+      });
+      el.innerHTML = opts;
+      var top = (state.overview && state.overview.weak_top && state.overview.weak_top[0]) || null;
+      if (top) {
+        var kp = state.kps.filter(function (x) { return x.id === top.kp_id; })[0];
+        if (kp) el.value = kp.chapter_no;
+      }
+    } else {
+      // 没有可枚举的章节时，用当前册次本身作为「全书」选项（原来硬编码 7a，切学科后会导出错册）
+      var cur = currentBook();
+      el.innerHTML = '<option value="' + esc(scope.book || "") + '">' +
+        esc(cur ? cur.name : (scope.book || "当前册次")) + "（全书）</option>";
+    }
+  }
+
+  async function startPractice() {
+    var mode = $("#practiceMode").value;
+    var target = $("#practiceTarget").value;
+    var q = { mode: mode };
+    if (mode === "kp") q.kp_id = target;
+    if (mode === "chapter") q.chapter_no = target;
+    if (mode === "book" || mode === "diagnose") q.book_id = target;
+    // 带上当前学科，避免同名章节跨学科串题
+    if (scope.subject) q.subject = scope.subject;
+    q.count = mode === "kp" ? 5 : 0;
+    var qs = Object.keys(q).map(function (k) { return k + "=" + encodeURIComponent(q[k]); }).join("&");
+    try {
+      var d = await api("/api/practice?" + qs);
+      state.paper = d;
+      state.paperIndex = 0;
+      state.paperAnswers = {};
+      state.paperResult = null;
+      renderQuestion();
+    } catch (e) { toast("组卷失败：" + e.message, "err"); }
+  }
+
+  function renderQuestion() {
+    var p = state.paper;
+    if (!p) return;
+    var list = p.questions || [];
+    var i = state.paperIndex;
+    if (i >= list.length) return renderPaperDone();
+    var q = list[i];
+    var pct = Math.round((i / list.length) * 100);
+    var html = '<div class="qbar"><span>' + esc(p.title || "练习") + " · 第 " + (i + 1) + " / " + list.length + " 题</span>" +
+      '<span>' + (q.kp_name ? esc(q.kp_name) + " · " : "") +
+      (q.type === "single" ? "单选" : q.type === "judge" ? "判断" : "填空") +
+      " · 难度 " + q.difficulty + (q.is_diagnostic ? ' · <span class="tag diag">诊断题</span>' : "") + "</span></div>";
+    html += '<div class="progress-line"><i style="width:' + pct + '%"></i></div>';
+    html += '<div class="q-stem">' + esc(q.stem) + "</div>";
+
+    if (q.type === "fill") {
+      html += '<input class="fill-input" id="fillInput" placeholder="在这里输入答案（可写分数或小数）" autocomplete="off"/>';
+    } else {
+      html += '<div class="options" id="optionList">' + (q.options || []).map(function (o, oi) {
+        var key = q.type === "judge" ? o : "ABCD"[oi];
+        return '<div class="opt" data-opt="' + esc(o) + '"><span class="k">' + esc(key) + "</span><span>" + esc(o) + "</span></div>";
+      }).join("") + "</div>";
+    }
+    html += '<div style="display:flex;gap:10px;align-items:center;margin-top:8px">' +
+      '<button class="btn primary" id="btnSubmit">提交答案</button>' +
+      '<button class="btn ghost" id="btnSkip">跳过</button>' +
+      '<button class="btn ghost" id="btnSpeakQ">🔊 读题</button></div>';
+    html += '<div id="feedback"></div>';
+    $("#practiceBody").innerHTML = html;
+
+    $$("#optionList .opt").forEach(function (el) {
+      el.addEventListener("click", function () {
+        if (state.paperResult) return;
+        $$("#optionList .opt").forEach(function (x) { x.classList.remove("sel"); });
+        el.classList.add("sel");
+      });
+    });
+    $("#btnSubmit").addEventListener("click", submitAnswer);
+    $("#btnSkip").addEventListener("click", function () { state.paperIndex += 1; state.paperResult = null; renderQuestion(); });
+    $("#btnSpeakQ").addEventListener("click", function () { speak(q.stem); });
+    var fi = $("#fillInput");
+    if (fi) fi.addEventListener("keydown", function (ev) { if (ev.key === "Enter") submitAnswer(); });
+  }
+
+  async function submitAnswer() {
+    var p = state.paper;
+    var q = p.questions[state.paperIndex];
+    var ans = [];
+    if (q.type === "fill") {
+      var v = ($("#fillInput") || {}).value || "";
+      if (!v.trim()) return toast("先写出你的答案");
+      ans = [v.trim()];
+    } else {
+      var sel = $("#optionList .opt.sel");
+      if (!sel) return toast("先选一个答案");
+      ans = [sel.dataset.opt];
+    }
+    var started = Date.now();
+    try {
+      var r = await api("/api/attempt", {
+        method: "POST",
+        body: {
+          question_id: q.id, answer: ans,
+          seconds: Math.max(1, Math.round((Date.now() - started) / 1000)),
+          paper_id: p.paper_id,
+          scratch_png: scratchDataUrl("scratchCanvasPractice"),
+        },
+      });
+      state.paperResult = r;
+      renderFeedback(q, r, ans);
+      state.paperAnswers[q.id] = { answer: ans, correct: r.correct };
+    } catch (e) { toast("提交失败：" + e.message, "err"); }
+  }
+
+  function renderFeedback(q, r, ans) {
+    if (q.type !== "fill") {
+      $$("#optionList .opt").forEach(function (el) {
+        el.classList.remove("sel");
+        if (el.dataset.opt === r.expected[0]) el.classList.add("right");
+        else if (ans.indexOf(el.dataset.opt) >= 0 && !r.correct) el.classList.add("wrong");
+      });
+    } else {
+      var fi = $("#fillInput");
+      if (fi) fi.disabled = true;
+    }
+    var kp = r.kp || {};
+    var html = '<div class="verdict ' + (r.correct ? "ok" : "no") + '">' +
+      '<span class="vi">' + (r.correct ? "✅" : "❌") + "</span><div class=\"vt\">" +
+      "<strong>" + (r.correct ? "答对了" : "答错了，正确答案：" + esc((r.expected || []).join(" / "))) + "</strong>" +
+      (r.correct ? "" :
+        '<div class="small muted">错因：' + esc(ERR_CN[r.error_type] || "—") +
+        " · 归因：" + esc(ATTR_CN[r.attribution] || "—") + "</div>") +
+      '<div class="small" style="margin-top:6px">【' + esc(kp.name || "") + "】掌握度 " +
+      Math.round((kp.mastery_before || 0) * 100) + "% → <b>" + Math.round((kp.mastery_after || 0) * 100) + "%</b>（" +
+      (STATUS_CN[kp.status] || "") + "）</div></div></div>";
+
+    if (r.suggestion && r.suggestion.text) {
+      html += '<div class="small" style="margin:10px 0;padding:10px 12px;border-radius:10px;background:var(--panel2);color:var(--txt2)">💡 ' +
+        esc(r.suggestion.text) + "</div>";
+    }
+    if (r.prereq_check && r.prereq_check.length) {
+      html += '<div class="small muted" style="margin:8px 0">疑似前置断裂：<b>' +
+        r.prereq_check.map(function (p) { return esc(p.name) + "（" + Math.round(p.mastery * 100) + "%）"; }).join("、") +
+        '</b>，建议先补这些知识点。</div>';
+    }
+    var steps = (r.explanation || []).map(function (s, i) {
+      return '<li><span class="n">' + (i + 1) + "</span><span>" + esc(s) + "</span>" +
+        '<button class="speak-btn" data-say="' + esc(s) + '">🔊</button></li>';
+    }).join("");
+    html += '<div class="card-sec">解析（分步朗读）</div><ul class="steps">' + steps + "</ul>";
+    html += '<div style="display:flex;gap:10px;margin-top:14px">' +
+      '<button class="btn primary" id="btnNextQ">' + (state.paperIndex + 1 >= state.paper.questions.length ? "查看结果" : "下一题") + "</button>" +
+      '<button class="btn" id="btnGoTutor">看不懂，让 AI 讲这题</button>' +
+      '<button class="btn ghost" id="btnReadAll">🔊 朗读解析</button></div>';
+    $("#feedback").innerHTML = html;
+    bindSpeakButtons($("#feedback"));
+    $("#btnNextQ").addEventListener("click", function () {
+      state.paperIndex += 1;
+      state.paperResult = null;
+      renderQuestion();
+    });
+    $("#btnGoTutor").addEventListener("click", function () { startTutorByQuestion(q.id); });
+    $("#btnReadAll").addEventListener("click", function () { Voice.setQueue(r.explanation || []); Voice.speakCurrent(); });
+    if (state.voiceOn && !r.correct) speak(r.suggestion && r.suggestion.text ? r.suggestion.text : "答错了，看解析。");
+  }
+
+  function bindSpeakButtons(root) {
+    $$(".speak-btn", root || document).forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        speak(b.dataset.say);
+      });
+    });
+  }
+
+  function renderPaperDone() {
+    var p = state.paper;
+    var answered = Object.keys(state.paperAnswers).map(function (k) { return state.paperAnswers[k]; });
+    var right = answered.filter(function (a) { return a.correct; }).length;
+    var acc = answered.length ? Math.round((right / answered.length) * 100) : 0;
+    var html = '<div class="empty" style="padding:12px 0">' +
+      "<div style=\"font-size:34px;margin-bottom:10px\">" + (acc >= 80 ? "🎉" : acc >= 50 ? "💪" : "🌱") + "</div>" +
+      "<div style=\"font-size:18px;color:var(--txt);margin-bottom:8px\">本轮完成：" + right + " / " + answered.length + " 题正确（" + acc + "%）</div>" +
+      '<div class="small muted">掌握度与错题本已更新，去「学习计划」看看下一步。</div></div>';
+    html += '<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px">' +
+      '<button class="btn primary" id="btnAgain">再练一轮</button>' +
+      '<button class="btn" id="btnToPlan">看学习计划</button>' +
+      '<button class="btn" id="btnToMistakes">看错题本</button></div>';
+    $("#practiceBody").innerHTML = html;
+    $("#btnAgain").addEventListener("click", startPractice);
+    $("#btnToPlan").addEventListener("click", function () { switchView("plan"); });
+    $("#btnToMistakes").addEventListener("click", function () { switchView("mistakes"); });
+    if (acc < 60) speak("这一轮正确率百分之" + acc + "，先补先修知识点，再回来刷题会更省力。");
+  }
+
+  /* 单题练习：用指定题目开一轮（1 题），提交后给判分与解析 */
+  async function startPracticeWithQuestion(qid) {
+    switchView("practice");
+    try {
+      var d = await api("/api/practice?mode=single&question_id=" + encodeURIComponent(qid));
+      state.paper = d;
+      state.paperIndex = 0;
+      state.paperAnswers = {};
+      state.paperResult = null;
+      renderQuestion();
+    } catch (e) { toast("加载题目失败：" + e.message, "err"); }
+  }
+
+  /* ---------------- 引导讲题 ---------------- */
+  function startTutorByQuestion(qid) {
+    switchView("tutor");
+    startTutor({ question_id: qid });
+  }
+
+  async function startTutor(payload) {
+    var body = payload || {};
+    // 下拉框为空时会传空字符串，必须兜底到当前知识点，否则后端拿不到 kp_id
+    if (!body.kp_id) body.kp_id = $("#tutorKpSelect").value || state.kpId;
+    if (!body.kp_id) return toast("先选一个知识点再开始讲题");
+    try {
+      var d = await api("/api/tutor/start", { method: "POST", body: body });
+      state.tutor = d;
+      renderTutor(d, true);
+    } catch (e) { toast("讲题启动失败：" + e.message, "err"); }
+  }
+
+  /* 讲题中的答题卡：先答题、再讲题 */
+  function renderAnswerCard(step, stage) {
+    var q = step.question || {};
+    var wrap = document.createElement("div");
+    wrap.className = "panel answer-card";
+    wrap.id = "tutorAnswerCard";
+    var html = '<div class="qbar"><span>先做一遍这道题</span>';
+    html += "<span>" + (q.type === "single" ? "单选" : q.type === "judge" ? "判断" : "填空") +
+      " · 难度 " + (q.difficulty || 2) + "</span></div>";
+    html += '<div class="q-stem">' + esc(q.stem || "") + "</div>";
+    if (q.type === "fill") {
+      html += '<input class="fill-input" id="tutorFill" placeholder="写出你的答案（分数可直接写，如 -7/4）" autocomplete="off"/>';
+    } else {
+      html += '<div class="options" id="tutorOptions">' + (q.options || []).map(function (o, i) {
+        var key = q.type === "judge" ? o : "ABCD"[i];
+        return '<div class="opt" data-opt="' + esc(o) + '"><span class="k">' + esc(key) + "</span><span>" + esc(o) + "</span></div>";
+      }).join("") + "</div>";
+    }
+    html += '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px">' +
+      '<button class="btn primary" id="tutorSubmit">提交答案</button>' +
+      '<button class="btn" id="tutorRevealFirst">先看解析，不听讲</button>' +
+      '<button class="btn ghost" id="tutorReadStem">🔊 读题</button></div>';
+    html += '<div id="tutorGrade"></div>';
+    wrap.innerHTML = html;
+    stage.appendChild(wrap);
+
+    $$("#tutorOptions .opt", wrap).forEach(function (el) {
+      el.addEventListener("click", function () {
+        $$("#tutorOptions .opt", wrap).forEach(function (x) { x.classList.remove("sel"); });
+        el.classList.add("sel");
+      });
+    });
+    var fi = $("#tutorFill", wrap);
+    if (fi) fi.addEventListener("keydown", function (ev) { if (ev.key === "Enter") submitTutorAnswer(); });
+    $("#tutorSubmit", wrap).addEventListener("click", submitTutorAnswer);
+    $("#tutorRevealFirst", wrap).addEventListener("click", function () { tutorReply({ action: "reveal" }); });
+    $("#tutorReadStem", wrap).addEventListener("click", function () { speak(q.stem || ""); });
+  }
+
+  async function submitTutorAnswer() {
+    if (!state.tutor) return;
+    var card = $("#tutorAnswerCard");
+    if (!card) return;
+    var q = (state.tutor.step && state.tutor.step.question) || {};
+    var ans = [];
+    if (q.type === "fill") {
+      var v = ($("#tutorFill") || {}).value || "";
+      if (!v.trim()) return toast("先写出你的答案");
+      ans = [v.trim()];
+    } else {
+      var sel = $("#tutorOptions .opt.sel");
+      if (!sel) return toast("先选一个答案");
+      ans = [sel.dataset.opt];
+    }
+    try {
+      var d = await api("/api/tutor/answer", {
+        method: "POST",
+        body: { session_id: state.tutor.session_id, answer: ans },
+      });
+      state.tutor = d;
+      renderGrade(d.graded || {}, card, q);
+      // 隐藏答题按钮，避免重复提交
+      var sb = $("#tutorSubmit", card);
+      if (sb) sb.disabled = true;
+      var rb = $("#tutorRevealFirst", card);
+      if (rb) rb.disabled = true;
+      // 把 AI 的开场回应接上
+      var stage = $("#tutorStage");
+      var mine = document.createElement("div");
+      mine.className = "mine";
+      mine.textContent = "我的答案：" + ans.join(" / ");
+      stage.appendChild(mine);
+      renderTutor(d, false);
+      loadOverview();
+    } catch (e) {
+      toast("提交失败：" + e.message, "err");
+    }
+  }
+
+  function renderGrade(g, card, q) {
+    var box = $("#tutorGrade", card);
+    if (!box) return;
+    var correct = !!g.correct;
+    var html = '<div class="verdict ' + (correct ? "ok" : "no") + '">' +
+      '<span class="vi">' + (correct ? "✅" : "❌") + "</span><div class=\"vt\">" +
+      "<strong>" + (correct ? "答对了" : "答错了，正确答案：") + (correct ? "" : esc((g.expected || []).join(" / "))) + "</strong>" +
+      (correct ? "" : '<div class="small muted">错因：' + esc(g.error_type_cn || "—") + "</div>") +
+      "</div></div>";
+    box.innerHTML = html;
+    if (q.type !== "fill") {
+      $$("#tutorOptions .opt", card).forEach(function (el) {
+        el.classList.remove("sel");
+        if ((g.expected || []).indexOf(el.dataset.opt) >= 0) el.classList.add("right");
+        else if ((g.your_answer || []).indexOf(el.dataset.opt) >= 0) el.classList.add("wrong");
+      });
+    } else {
+      var fi = $("#tutorFill", card);
+      if (fi) fi.disabled = true;
+    }
+  }
+
+  function renderTutor(d, reset) {
+    var body = $("#tutorBody");
+    if (reset) body.innerHTML = '<div class="tutor-stage" id="tutorStage"></div>';
+    var stage = $("#tutorStage");
+    if (!stage) { body.innerHTML = '<div class="tutor-stage" id="tutorStage"></div>'; stage = $("#tutorStage"); }
+    var step = d.step || {};
+    // answer 阶段：先渲染答题卡，不显示对话气泡的四个选项
+    if (step.phase === "answer") {
+      if (!$("#tutorAnswerCard")) renderAnswerCard(step, stage);
+      if (state.voiceOn && step.say) { Voice.setQueue(splitSentences(step.say)); Voice.speakCurrent(); }
+      return;
+    }
+    var prog = d.progress || {};
+    var el = document.createElement("div");
+    el.className = "bubble";
+    el.innerHTML = '<span class="avatar">🧑‍🏫</span><div class="body">' +
+      '<div class="phase">' + esc(PHASE_CN[step.phase] || step.phase || "") +
+      (prog.total ? " · 第 " + prog.index + " / " + prog.total + " 步" : "") + "</div>" +
+      '<div class="say">' + esc(step.say || "") + "</div>" +
+      (step.show ? '<div class="small muted" style="margin-top:8px;font-size:15px">' + esc(step.show) + "</div>" : "") +
+      '<div class="choices" id="tutorChoices"></div></div>';
+    stage.appendChild(el);
+    var ch = $("#tutorChoices", el);
+    (step.choices || []).forEach(function (c) {
+      var b = document.createElement("button");
+      b.className = "choice" + (c.key === "thought" ? " primary" : "");
+      b.textContent = c.label;
+      b.addEventListener("click", function () { tutorReply({ choice: c.key }); });
+      ch.appendChild(b);
+    });
+    if (step.can_reveal) {
+      var rb = document.createElement("button");
+      rb.className = "choice";
+      rb.textContent = "看完整解析";
+      rb.addEventListener("click", function () { tutorReply({ action: "reveal" }); });
+      ch.appendChild(rb);
+    }
+    if (step.phase === "summary" || step.phase === "done") {
+      var fb = document.createElement("button");
+      fb.className = "choice primary";
+      fb.textContent = "结束讲题，记录错因";
+      fb.addEventListener("click", finishTutor);
+      ch.appendChild(fb);
+    }
+    stage.appendChild(buildTutorFoot(prog));
+    if (step.phase !== "summary" && step.phase !== "done") {
+      var mb = document.createElement("button");
+      mb.className = "choice ghost";
+      mb.id = "btnVoiceAnswer";
+      mb.textContent = "🎤 语音回答";
+      mb.addEventListener("click", startVoiceAnswer);
+      $("#tutorChoices", el).appendChild(mb);
+    }
+    if (state.voiceOn && step.say) {
+      Voice.setQueue(splitSentences(step.say));
+      Voice.speakCurrent();
+      // 顺手把「下一步可能的回应」也预合成，点按钮后立刻出声
+      if (step.phase === "opening" || step.phase === "probe") {
+        var pre = ["第一问，你先想清楚这一步要做什么。", "我给你一个提示。", "这就是这道题的关键一步。"];
+        Voice.warm(pre);
+      }
+    }
+  }
+
+  /* 语音回答：用浏览器语音识别（Edge/Chrome 支持），识别后映射成四类回应。
+     不支持时明确提示，不静默失败。 */
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  function startVoiceAnswer() {
+    if (!SR) {
+      toast("当前浏览器不支持语音识别，请点按钮回答（Edge / Chrome 可用）", "err");
+      return;
+    }
+    var btn = $("#btnVoiceAnswer");
+    var rec = new SR();
+    rec.lang = "zh-CN";
+    rec.interimResults = false;
+    rec.maxAlternatives = 3;
+    if (btn) btn.textContent = "🎤 正在听…";
+    Voice.stop();
+    rec.onresult = function (ev) {
+      var texts = [];
+      for (var i = 0; i < ev.results.length; i++) {
+        for (var j = 0; j < ev.results[i].length; j++) texts.push(ev.results[i][j].transcript || "");
+      }
+      var said = texts.join(" ");
+      toast("听到：" + said);
+      var key = mapVoiceToChoice(said);
+      tutorReply({ choice: key, text: said });
+    };
+    rec.onerror = function () {
+      toast("语音识别失败，请直接用按钮回答", "err");
+      if (btn) btn.textContent = "🎤 语音回答";
+    };
+    rec.onend = function () { if (btn) btn.textContent = "🎤 语音回答"; };
+    try { rec.start(); } catch (e) { toast("无法启动语音识别：" + e.message, "err"); }
+  }
+
+  function mapVoiceToChoice(text) {
+    var t = String(text || "");
+    if (/不知道|不会|没思路|不懂/.test(t)) return "unknown";
+    if (/卡住|卡了|想不|难/.test(t)) return "stuck";
+    if (/错|不对|算错/.test(t)) return "wrong";
+    return "thought";
+  }
+
+  function buildTutorFoot(prog) {
+    var f = document.createElement("div");
+    f.className = "tutor-foot";
+    f.innerHTML = "<span>进度 " + (prog.index || 1) + " / " + (prog.total || "?") + "</span>" +
+      '<span><button type="button" class="btn mini ghost btn-replay">🔊 重听这一步</button></span>';
+    // 直接绑在刚创建的按钮上，用事件对象定位，不依赖 :last-child
+    var btn = f.querySelector(".btn-replay");
+    if (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        replayStep(btn, f);
+      });
+    }
+    return f;
+  }
+
+  /* 重听当前这一步：从被点击的底栏往前找最近的说话气泡 */
+  function replayStep(btn, foot) {
+    var bubble = null;
+    var node = foot ? foot.previousElementSibling : null;
+    while (node) {
+      if (node.classList && node.classList.contains("bubble")) { bubble = node; break; }
+      node = node.previousElementSibling;
+    }
+    if (!bubble) {
+      var all = $$("#tutorStage .bubble");
+      bubble = all.length ? all[all.length - 1] : null;
+    }
+    var sayEl = bubble ? bubble.querySelector(".say") : null;
+    var text = sayEl ? sayEl.textContent : "";
+    if (!text.trim()) {
+      toast("这一步没有可朗读的内容", "err");
+      return;
+    }
+    if (!state.voiceOn) {
+      state.voiceOn = true;
+      $("#btnVoice").textContent = "🔊 朗读：开";
+    }
+    Voice.setQueue(splitSentences(text));
+    Voice.speakCurrent();
+    if (btn) {
+      var old = btn.textContent;
+      btn.textContent = "⏳ 正在朗读…";
+      setTimeout(function () { btn.textContent = old; }, 1200);
+    }
+  }
+
+  function splitSentences(text) {
+    return String(text || "").split(/(?<=[。！？；])/).map(function (s) { return s.trim(); }).filter(Boolean);
+  }
+
+  async function tutorReply(payload) {
+    if (!state.tutor) return;
+    try {
+      var d = await api("/api/tutor/reply", {
+        method: "POST",
+        body: Object.assign({ session_id: state.tutor.session_id }, payload),
+      });
+      var stage = $("#tutorStage");
+      var mine = document.createElement("div");
+      mine.className = "mine";
+      mine.textContent = payload.choice ? ({ thought: "我想到了", stuck: "我卡住了", unknown: "我不知道", wrong: "我答错了" }[payload.choice] || payload.choice) : "看完整解析";
+      stage.appendChild(mine);
+      var steps = (d.revealed || []).map(function (s, i) {
+        return '<li><span class="n">' + (i + 1) + "</span><span>" + esc(s) + "</span>" +
+          '<button class="speak-btn" data-say="' + esc(s) + '">🔊</button></li>';
+      }).join("");
+      if (steps) {
+        var rv = document.createElement("ul");
+        rv.className = "steps";
+        rv.innerHTML = steps;
+        stage.appendChild(rv);
+        bindSpeakButtons(rv);
+      }
+      state.tutor = d;
+      renderTutor(d, false);
+      if (d.finished) toast("讲题结束，已记录学习数据", "ok");
+    } catch (e) { toast("推进失败：" + e.message, "err"); }
+  }
+
+  async function finishTutor() {
+    if (!state.tutor) return;
+    try {
+      var d = await api("/api/tutor/finish", { method: "POST", body: { session_id: state.tutor.session_id } });
+      toast(d.summary || "已结束", "ok");
+      state.tutor = null;
+      $("#tutorBody").innerHTML = '<div class="empty"><div style="font-size:30px;margin-bottom:10px">✅</div>' +
+        esc(d.summary || "讲题结束") + '</div><div style="text-align:center;margin-top:12px">' +
+        '<button class="btn primary" id="btnTutorAgain">再讲一题</button></div>';
+      $("#btnTutorAgain").addEventListener("click", function () { startTutor(); });
+      loadOverview();
+    } catch (e) { toast("结束失败：" + e.message, "err"); }
+  }
+
+  async function loadAlSetup() {
+    await loadKpSelectors();
+    var sel = $("#alKpSelect");
+    if (sel && !sel.options.length) {
+      sel.innerHTML = state.kps.map(function (k) {
+        return '<option value="' + esc(k.id) + '">' + esc(k.chapter) + " · " + esc(k.name) + "</option>";
+      }).join("");
+      if (state.kpId) sel.value = state.kpId;
+    }
+    if (!alState.session) {
+      $("#alChat").innerHTML = '<div class="empty">点右上角「开始对话」，AL 会问你今天想聊哪道题。<br/><br/>' +
+        "你可以问：<b>这题怎么做</b> · <b>给我提示</b> · <b>讲讲为什么</b> · <b>换一题</b>，<br/>" +
+        "也可以直接把算出来的答案说给它听，它会帮你判对错。</div>";
+    }
+  }
+
+  /* ---------------- 错题本 ---------------- */
+  async function loadMistakes() {
+    try {
+      var d = await api("/api/mistakes");
+      var groups = d.groups || [];
+      if (!groups.length) {
+        $("#mistakesBody").innerHTML = '<div class="panel"><div class="empty">还没有错题。去做几道练习吧。</div></div>';
+        return;
+      }
+      $("#mistakesBody").innerHTML = groups.map(function (g) {
+        var open = state.mistakesOpen[g.kp_id] ? " open" : "";
+        return '<div class="mgroup' + open + '" data-g="' + esc(g.kp_id) + '">' +
+          '<div class="mgroup-head" data-toggle="' + esc(g.kp_id) + '">' +
+          "<span>" + STATUS_DOT[statusOf(g.mastery)] + "</span>" +
+          '<div class="grow"><div class="t">' + esc(g.kp_name) + "</div>" +
+          '<div class="s muted small">错题 ' + g.items.length + " 道 · 掌握度 " + Math.round((g.mastery || 0) * 100) + "%（" +
+            (STATUS_CN[g.status] || statusOf(g.mastery)) + "）</div></div>" +
+          '<span class="muted">' + (open ? "▾" : "▸") + "</span></div>" +
+          '<div class="mgroup-body"' + (open ? "" : ' style="display:none"') + ">" +
+          g.items.map(function (m) {
+            return '<div class="mitem"><div class="stem">' + esc(m.stem) + "</div>" +
+              '<div class="ans"><span class="mine-a">你的答案：' + esc((m.your_answer || []).join(" / ")) + "</span>" +
+              '<span class="right-a">正确答案：' + esc((m.expected || []).join(" / ")) + "</span></div>" +
+              '<div class="meta"><span class="tag">' + esc(ERR_CN[m.error_type] || m.error_type || "") + "</span>" +
+              '<span class="tag">' + esc(ATTR_CN[m.attribution] || m.attribution || "") + "</span>" +
+              (m.is_diagnostic ? '<span class="tag diag">诊断题</span>' : "") +
+              '<span class="tag">' + fmtTime(m.at) + "</span></div>" +
+              '<ul class="steps">' + (m.explanation || []).map(function (s, i) {
+                return '<li><span class="n">' + (i + 1) + "</span><span>" + esc(s) + "</span>" +
+                  '<button class="speak-btn" data-say="' + esc(s) + '">🔊</button></li>';
+              }).join("") + "</ul>" +
+              ((m.prereq && m.prereq.length) ? '<div class="small muted" style="margin-top:8px">关联先修：' +
+                m.prereq.map(function (p) { return esc(p.name) + "（" + Math.round(p.mastery * 100) + "%）"; }).join("、") + "</div>" : "") +
+              '<div style="margin-top:8px;display:flex;gap:8px"><button class="btn mini" data-redo="' + esc(g.kp_id) + '">重做这个知识点</button>' +
+              '<button class="btn mini ghost" data-tutor-q="' + esc(m.question_id) + '">AI 讲这题</button></div></div>';
+          }).join("") + "</div></div>";
+      }).join("");
+      bindSpeakButtons($("#mistakesBody"));
+      $$("#mistakesBody [data-toggle]").forEach(function (h) {
+        h.addEventListener("click", function () {
+          var id = h.dataset.toggle;
+          state.mistakesOpen[id] = !state.mistakesOpen[id];
+          loadMistakes();
+        });
+      });
+      $$("#mistakesBody [data-redo]").forEach(function (b) {
+        b.addEventListener("click", function (ev) {
+          ev.stopPropagation();
+          state.kpId = b.dataset.redo;
+          switchView("practice");
+          $("#practiceMode").value = "kp";
+          refreshPracticeTargets();
+          $("#practiceTarget").value = b.dataset.redo;
+          startPractice();
+        });
+      });
+      $$("#mistakesBody [data-tutor-q]").forEach(function (b) {
+        b.addEventListener("click", function (ev) { ev.stopPropagation(); startTutorByQuestion(b.dataset.tutorQ); });
+      });
+    } catch (e) { toast("错题本加载失败：" + e.message, "err"); }
+  }
+
+  function statusOf(m) {
+    if (m == null) return "untested";
+    if (m >= 0.8) return "mastered";
+    if (m >= 0.55) return "consolidating";
+    return "weak";
+  }
+
+  /* ---------------- 学习计划 ---------------- */
+  async function loadPlan() {
+    try {
+      var d = await api("/api/plan");
+      var html = "";
+      var today = d.today || [];
+      html += '<div class="panel"><h3>今日（' + esc(d.date || "") + "）· 预计 " +
+        today.reduce(function (s, x) { return s + (x.minutes || 0); }, 0) + " 分钟</h3>";
+      html += today.length ? today.map(function (a) {
+        return '<div class="plan-card"><h3><span class="rank r' + (a.order <= 3 ? a.order : "") + '">' + a.order + "</span> " +
+          esc(a.kp_name) + ' <span class="tag">' + (a.kind === "fix_prerequisite" ? "先补地基" : "攻当前") + "</span></h3>" +
+          '<div class="small muted">' + esc(a.reason || "") + "</div>" +
+          '<ul class="plan-actions">' + (a.actions || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
+          '<div class="metrics"><span>目标正确率 <b>' + Math.round((a.target_accuracy || 0) * 100) + "%</b></span>" +
+          "<span>预期掌握度 <b>" + Math.round((a.expected_mastery || 0) * 100) + "%</b></span>" +
+          "<span>预计用时 <b>" + (a.minutes || 0) + " 分钟</b></span></div>" +
+          '<div style="margin-top:10px;display:flex;gap:8px">' +
+          '<button class="btn mini primary" data-learn="' + esc(a.kp_id) + '">看知识点卡</button>' +
+          '<button class="btn mini" data-practice="' + esc(a.kp_id) + '">开始练习</button>' +
+          '<button class="btn mini ghost" data-tutor="' + esc(a.kp_id) + '">AI 讲题</button></div></div>';
+      }).join("") : '<div class="empty">暂无任务，先做一次练习或章测。</div>';
+      html += "</div>";
+
+      var week = d.week || [];
+      html += '<div class="panel"><h3>本周安排 <span class="muted small">每天 1 个主线 + 必要时 1 个先修补位</span></h3><div class="week-grid">' +
+        week.map(function (w) {
+          var kindCn = { learn: "初学", fix_prerequisite: "补先修", fix_current: "攻当前", review: "复盘" }[w.kind] || "学习";
+          return '<div class="wday" title="' + esc(w.date || "") + '"><b>' + esc(w.day) + ' <span class="tag" style="font-size:10px">' +
+            kindCn + "</span></b>" + esc(w.focus || "—") +
+            (w.kp_names || []).map(function (n, i) {
+              return "<span>· " + esc(n) + "</span>";
+            }).join("") + "</div>";
+        }).join("") + "</div></div>";
+      if (d.note) html += '<div class="small muted" style="text-align:center">' + esc(d.note) + "</div>";
+      $("#planBody").innerHTML = html;
+      $$("#planBody [data-learn]").forEach(function (b) {
+        b.addEventListener("click", function () { openKp(b.dataset.learn, "card"); });
+      });
+      $$("#planBody [data-practice]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          state.kpId = b.dataset.practice;
+          switchView("practice");
+          $("#practiceMode").value = "kp";
+          refreshPracticeTargets();
+          $("#practiceTarget").value = b.dataset.practice;
+          startPractice();
+        });
+      });
+      $$("#planBody [data-tutor]").forEach(function (b) {
+        b.addEventListener("click", function () { switchView("tutor"); startTutor({ kp_id: b.dataset.tutor }); });
+      });
+    } catch (e) { toast("计划加载失败：" + e.message, "err"); }
+  }
+
+  /* ---------------- 导出 ---------------- */
+  async function loadExports() {
+    try {
+      var d = await api("/api/exports");
+      var list = d.exports || [];
+      $("#exportsList").innerHTML = list.length ? list.map(function (x) {
+        return '<div class="row" data-dir="' + esc(x.dir) + '"><div class="grow"><div class="t">' + esc(x.dir) + "</div>" +
+          '<div class="s">' + (x.files || []).length + " 个文件 · " + fmtTime(x.created_at) + "</div></div>" +
+          '<button class="btn mini">打开</button></div>';
+      }).join("") : '<div class="empty">还没有导出记录。</div>';
+      $$("#exportsList .row").forEach(function (r) {
+        r.addEventListener("click", function () { showExportDir(r.dataset.dir, list); });
+      });
+    } catch (e) { toast("导出记录加载失败：" + e.message, "err"); }
+  }
+
+  function showExportDir(dir, list) {
+    var item = (list || []).filter(function (x) { return x.dir === dir; })[0];
+    if (!item) return;
+    var html = (item.files || []).map(function (f) {
+      return '<div class="row" data-file="' + esc(f.path) + '"><div class="grow"><div class="t">' + esc(f.path) + "</div>" +
+        '<div class="s">' + (f.size || 0) + " 字节</div></div></div>";
+    }).join("");
+    openModal(dir, html, true);
+    $$("#modalBody .row[data-file]").forEach(function (r) {
+      r.addEventListener("click", async function () {
+        try {
+          var d = await api("/api/export/file?path=" + encodeURIComponent(r.dataset.file));
+          openModal(r.dataset.file, d.content);
+        } catch (e) { toast("读取失败：" + e.message, "err"); }
+      });
+    });
+  }
+
+  async function doExport() {
+    var types = $$("#exportTypes input:checked").map(function (i) { return i.value; });
+    if (!types.length) return toast("至少选一项");
+    var btn = $("#btnExport");
+    btn.disabled = true; btn.textContent = "导出中…";
+    try {
+      var d = await api("/api/export", { method: "POST", body: { types: types, book_id: scope.book, subject: scope.subject } });
+      toast("已导出 " + (d.files || []).length + " 个文件到 " + d.dir, "ok");
+      var html = (d.files || []).map(function (f) {
+        return '<div class="row" data-file="' + esc(f.path) + '"><div class="grow"><div class="t">' + esc(f.path) + "</div>" +
+          '<div class="s">' + (f.size || 0) + " 字节</div></div><button class=\"btn mini\">预览</button></div>";
+      }).join("");
+      openModal("导出完成：" + d.dir, html, true);
+      $$("#modalBody .row[data-file]").forEach(function (r) {
+        r.addEventListener("click", async function () {
+          try {
+            var f = await api("/api/export/file?path=" + encodeURIComponent(r.dataset.file));
+            openModal(r.dataset.file, f.content);
+          } catch (e) { toast("读取失败：" + e.message, "err"); }
+        });
+      });
+      loadExports();
+    } catch (e) { toast("导出失败：" + e.message, "err"); }
+    btn.disabled = false; btn.textContent = "立即导出";
+  }
+
+  /* ---------------- 学科 / 学段 / 册次 选择器 ---------------- */
+  var scope = { subjects: [], subject: null, stage: null, book: null };
+
+  async function loadSubjects() {
+    try {
+      var d = await api("/api/subjects");
+      scope.subjects = d.subjects || [];
+      if (!scope.subjects.length) return;
+      // 默认选有知识点最多的学科，避免一片空白
+      var best = scope.subjects.slice().sort(function (a, b) { return (b.kp_total || 0) - (a.kp_total || 0); })[0];
+      scope.subject = scope.subject || best.subject;
+      renderScopeSelectors();
+      return d;
+    } catch (e) {
+      toast("学科目录加载失败：" + e.message, "err");
+      return null;
+    }
+  }
+
+  function currentSubject() {
+    return scope.subjects.filter(function (s) { return s.subject === scope.subject; })[0] || null;
+  }
+
+  function currentStage() {
+    var subj = currentSubject();
+    if (!subj) return null;
+    return subj.stages.filter(function (s) { return s.stage === scope.stage; })[0] || subj.stages[0] || null;
+  }
+
+  function currentBook() {
+    var st = currentStage();
+    if (!st) return null;
+    return st.books.filter(function (b) { return b.id === scope.book; })[0] || st.books[0] || null;
+  }
+
+  function renderScopeSelectors() {
+    var subj = currentSubject();
+    if (!subj) return;
+    // 学段
+    if (!subj.stages.some(function (s) { return s.stage === scope.stage; })) {
+      scope.stage = (subj.stages[0] || {}).stage;
+    }
+    var st = currentStage();
+    if (!st) return;
+    if (!st.books.some(function (b) { return b.id === scope.book; })) {
+      scope.book = (st.books[0] || {}).id;
+    }
+    var selS = $("#selSubject"), selG = $("#selStage"), selB = $("#selBook");
+    selS.innerHTML = scope.subjects.map(function (s) {
+      return '<option value="' + esc(s.subject) + '"' + (s.subject === scope.subject ? " selected" : "") + ">" +
+        esc(s.subject) + "（" + s.kp_total + " 点）</option>";
+    }).join("");
+    selG.innerHTML = subj.stages.map(function (s) {
+      return '<option value="' + esc(s.stage) + '"' + (s.stage === scope.stage ? " selected" : "") + ">" +
+        esc(s.stage) + "（" + s.books.length + " 册）</option>";
+    }).join("");
+    selB.innerHTML = st.books.map(function (b) {
+      return '<option value="' + esc(b.id) + '"' + (b.id === scope.book ? " selected" : "") + ">" +
+        esc(b.name) + " · " + b.kp_count + " 点</option>";
+    }).join("");
+    updateBrandSub();
+  }
+
+  function updateBrandSub() {
+    var subj = currentSubject(), st = currentStage(), bk = currentBook();
+    var parts = [];
+    if (subj) parts.push(subj.subject);
+    if (st) parts.push(st.stage);
+    if (bk) parts.push(bk.name);
+    $("#brandSub").textContent = parts.join(" · ");
+  }
+
+  /* 切换到某册：重载知识点列表、刷新当前视图 */
+  async function applyScope() {
+    updateBrandSub();
+    stopAllVoice();
+    state.kps = [];
+    state.kpId = null;
+    state.kpCache = {};
+    state.graph = null;
+    try {
+      var d = await api("/api/graph?book_id=" + encodeURIComponent(scope.book) +
+                        "&subject=" + encodeURIComponent(scope.subject));
+      state.graph = d;
+      state.kps = d.nodes || [];
+      if (state.kps.length) {
+        state.kpId = state.kps[0].id;
+      } else {
+        toast("这一册的内容还在生成中，换个册次看看", "err");
+      }
+    } catch (e) {
+      toast("这一册暂时没有内容：" + e.message, "err");
+    }
+    await loadKpSelectors();
+    if (state.kpId) await loadKp(state.kpId);
+    renderSubjectGrid();          // 学科全景高亮要跟着变
+    var rerender = {
+      overview: loadOverview, graph: function () { if (state.graph) renderGraph(); },
+      practice: loadPracticeSetup, tutor: loadKpSelectors, al: loadAlSetup,
+      card: function () {}, mistakes: loadMistakes, plan: loadPlan, export: loadExports,
+    }[state.view];
+    if (rerender) rerender();
+  }
+
+  function stopAllVoice() {
+    try { Voice.stop(); } catch (e) {}
+  }
+
+  function bindScopeEvents() {
+    $("#selSubject").addEventListener("change", function () {
+      scope.subject = this.value;
+      scope.stage = null;
+      scope.book = null;
+      renderScopeSelectors();
+      applyScope();
+    });
+    $("#selStage").addEventListener("change", function () {
+      scope.stage = this.value;
+      scope.book = null;
+      renderScopeSelectors();
+      applyScope();
+    });
+    $("#selBook").addEventListener("change", function () {
+      scope.book = this.value;
+      applyScope();
+    });
+  }
+
+  /* ---------------- AL 语音对话 ---------------- */
+  var AL_SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var alState = { session: null, listening: false, rec: null };
+
+  async function alStart(payload) {
+    try {
+      var body = payload || { kp_id: ($("#alKpSelect") || {}).value || state.kpId };
+      var d = await api("/api/al/start", { method: "POST", body: body });
+      alState.session = d;
+      renderAlTopic(d);
+      $("#alChat").innerHTML = "";
+      renderAlMessages(d);
+      renderAlQuick(d.quick_actions || []);
+      var last = (d.messages || [])[d.messages.length - 1];
+      if (last && state.voiceOn) { Voice.setQueue(splitSentences(last.text)); Voice.speakCurrent(); }
+      $("#alHint").textContent = "提示：可以问我「这题怎么做」「给我提示」，也可以直接把答案说给我听。";
+    } catch (e) { toast("AL 启动失败：" + e.message, "err"); }
+  }
+
+  function renderAlTopic(d) {
+    var q = d.question || {};
+    if (!q.id) { $("#alTopic").innerHTML = ""; return; }
+    var typeCn = q.type === "single" ? "单选" : q.type === "judge" ? "判断" : "填空";
+    $("#alTopic").innerHTML =
+      '<div class="al-topic-head"><span class="tag">' + esc(d.kp_name || "") + "</span>" +
+      '<span class="tag">' + typeCn + " · 难度 " + (q.difficulty || 2) + "</span>" +
+      '<span class="tag">掌握度 ' + Math.round((d.mastery || 0) * 100) + "%（" + esc(d.status_cn || "") + "）</span>" +
+      '<button class="btn mini ghost" id="btnAlReadStem">🔊 读题</button></div>' +
+      '<div class="al-stem">' + esc(q.stem || "") + "</div>" +
+      ((q.options || []).length ? '<div class="al-opts">' + q.options.map(function (o, i) {
+        return '<span class="al-opt">' + esc(q.type === "judge" ? o : "ABCD"[i]) + ". " + esc(o) + "</span>";
+      }).join("") + "</div>" : "");
+    var rb = $("#btnAlReadStem");
+    if (rb) rb.addEventListener("click", function () { speak(q.stem || ""); });
+  }
+
+  function renderAlMessages(d) {
+    var box = $("#alChat");
+    if (!box) return;
+    box.innerHTML = "";
+    (d.messages || []).forEach(function (m) {
+      var el = document.createElement("div");
+      el.className = "al-msg " + (m.role === "student" ? "mine" : "al");
+      if (m.role === "student") {
+        el.innerHTML = '<div class="al-bubble">' + esc(m.text) + "</div>";
+      } else {
+        el.innerHTML = '<span class="avatar">AL</span><div class="al-bubble">' + esc(m.text) +
+          '<button class="speak-btn" data-say="' + esc(m.text) + '">🔊</button></div>';
+      }
+      box.appendChild(el);
+    });
+    box.scrollTop = box.scrollHeight;
+    bindSpeakButtons(box);
+    // 语音预合成：让下一句回复来得更快
+    var lastAl = (d.messages || []).slice(-1)[0];
+    if (lastAl && lastAl.role === "al") Voice.warm(splitSentences(lastAl.text));
+  }
+
+  function renderAlQuick(actions) {
+    var box = $("#alQuick");
+    if (!box) return;
+    box.innerHTML = (actions || []).map(function (a) {
+      return '<button class="chip al-quick-btn" data-intent="' + esc(a.intent) + '">' + esc(a.label) + "</button>";
+    }).join("");
+    $$(".al-quick-btn", box).forEach(function (b) {
+      b.addEventListener("click", function () {
+        alSay({ choice: b.dataset.intent === "ask_hint" ? "hint"
+          : b.dataset.intent === "ask_explain" ? "explain"
+          : b.dataset.intent === "express_stuck" ? "stuck"
+          : b.dataset.intent === "ask_answer" ? "answer" : "next" });
+      });
+    });
+  }
+
+  async function alSay(payload) {
+    if (!alState.session) return toast("先点「开始对话」");
+    var body = Object.assign({ session_id: alState.session.session_id }, payload);
+    if (payload && payload.text) {
+      $("#alInput").value = "";
+      appendAlBubble("student", payload.text, null);
+    }
+    // 思考中提示
+    var thinking = document.createElement("div");
+    thinking.className = "al-msg al";
+    thinking.id = "alThinking";
+    thinking.innerHTML = '<span class="avatar">AL</span><div class="al-bubble thinking">AL 正在想…</div>';
+    $("#alChat").appendChild(thinking);
+    $("#alChat").scrollTop = $("#alChat").scrollHeight;
+    try {
+      var d = await api("/api/al/say", { method: "POST", body: body });
+      var t = $("#alThinking");
+      if (t) t.remove();
+      alState.session = d;
+      appendAlBubble("al", d.reply, d.intent);
+      if (d.question && d.question.id) renderAlTopic(d);
+      if (state.voiceOn && d.reply) { Voice.setQueue(splitSentences(d.reply)); Voice.speakCurrent(); }
+      if (d.graded) loadOverview();
+    } catch (e) {
+      var t2 = $("#alThinking");
+      if (t2) t2.remove();
+      toast("AL 回复失败：" + e.message, "err");
+    }
+  }
+
+  function appendAlBubble(role, text, intent) {
+    var box = $("#alChat");
+    var el = document.createElement("div");
+    el.className = "al-msg " + (role === "student" ? "mine" : "al");
+    if (role === "student") {
+      el.innerHTML = '<div class="al-bubble">' + esc(text) + "</div>";
+    } else {
+      el.innerHTML = '<span class="avatar">AL</span><div class="al-bubble">' + esc(text) +
+        '<button class="speak-btn" data-say="' + esc(text) + '">🔊</button></div>';
+    }
+    box.appendChild(el);
+    box.scrollTop = box.scrollHeight;
+    bindSpeakButtons(el);
+  }
+
+  /* 语音输入：把学生说的话作为一句话发给 AL */
+  function startAlMic() {
+    if (!AL_SR) {
+      toast("当前浏览器不支持语音识别，请用打字（Edge / Chrome 可用语音）", "err");
+      return;
+    }
+    if (alState.listening) { try { alState.rec.stop(); } catch (e) {} return; }
+    var rec = new AL_SR();
+    alState.rec = rec;
+    rec.lang = "zh-CN";
+    rec.interimResults = true;
+    rec.continuous = false;
+    Voice.stop();
+    var btn = $("#btnAlMic");
+    btn.classList.add("listening");
+    btn.textContent = "🔴";
+    $("#alHint").textContent = "正在听你说…再次点击可停止";
+    var finalText = "";
+    rec.onresult = function (ev) {
+      var interim = "";
+      for (var i = ev.resultIndex; i < ev.results.length; i++) {
+        var r = ev.results[i];
+        if (r.isFinal) finalText += r[0].transcript;
+        else interim += r[0].transcript;
+      }
+      $("#alInput").value = (finalText + interim).trim();
+    };
+    rec.onerror = function () {
+      alState.listening = false;
+      btn.classList.remove("listening");
+      btn.textContent = "🎤";
+      toast("没听清，再试一次或用打字", "err");
+    };
+    rec.onend = function () {
+      alState.listening = false;
+      btn.classList.remove("listening");
+      btn.textContent = "🎤";
+      var t = (finalText || $("#alInput").value || "").trim();
+      $("#alHint").textContent = "提示：可以问我「这题怎么做」「给我提示」，也可以直接把答案说给我听。";
+      if (t) alSay({ text: t });
+    };
+    alState.listening = true;
+    try { rec.start(); } catch (e) { toast("无法启动语音识别：" + e.message, "err"); }
+  }
+
+  function bindAlEvents() {
+    $("#btnAlStart").addEventListener("click", function () { alStart(); });
+    $("#btnAlReset").addEventListener("click", async function () {
+      if (!alState.session) return toast("还没有对话");
+      try {
+        var d = await api("/api/al/reset", { method: "POST", body: { session_id: alState.session.session_id } });
+        alState.session = d;
+        $("#alChat").innerHTML = "";
+        renderAlMessages(d);
+        renderAlQuick(d.quick_actions || []);
+        toast("对话已重来");
+      } catch (e) { toast("重置失败：" + e.message, "err"); }
+    });
+    $("#btnAlSend").addEventListener("click", function () {
+      var t = ($("#alInput").value || "").trim();
+      if (!t) return toast("说点什么吧");
+      alSay({ text: t });
+    });
+    $("#alInput").addEventListener("keydown", function (ev) {
+      if (ev.key === "Enter") {
+        var t = ($("#alInput").value || "").trim();
+        if (t) alSay({ text: t });
+      }
+    });
+    $("#btnAlMic").addEventListener("click", startAlMic);
+  }
+
+  /* ---------------- 知识点语音讲解 ---------------- */
+  function bindLectureControls(lec) {
+    var play = $("#btnLecturePlay");
+    var pause = $("#btnLecturePause");
+    var stop = $("#btnLectureStop");
+    var prog = $("#lectureProgress");
+    if (!play) return;
+
+    var total = (lec.sentences_count || (lec.sections || []).reduce(function (s, x) {
+      return s + (x.sentences || []).length;
+    }, 0)) || 0;
+    prog.textContent = total ? total + " 句 · 约 " + Math.max(1, Math.round(total * 4 / 60)) + " 分钟" : "";
+    if (!total) {
+      play.disabled = true;
+      play.textContent = "暂无讲解稿";
+      return;
+    }
+
+    play.addEventListener("click", function () {
+      var all = [];
+      (lec.sections || []).forEach(function (s) { all = all.concat(s.sentences || []); });
+      if (!all.length) return toast("没有可朗读内容");
+      if (!state.voiceOn) {
+        state.voiceOn = true;
+        $("#btnVoice").textContent = "🔊 朗读：开";
+      }
+      Voice.setQueue(all, function () { setLectureBtns(false); });
+      Voice.speakCurrent();
+      setLectureBtns(true);
+      toast("开始语音讲解（点「暂停」可停下来思考）");
+    });
+
+    pause.addEventListener("click", function () {
+      Voice.pause();
+      this.textContent = Voice.paused ? "▶ 继续" : "⏸ 暂停";
+      if (Voice.paused) toast("已暂停，想继续再点一次「继续」");
+    });
+
+    stop.addEventListener("click", function () {
+      Voice.stop();
+      setLectureBtns(false);
+      pause.textContent = "⏸ 暂停";
+    });
+
+    function setLectureBtns(running) {
+      if (play) play.disabled = running;
+      if (pause) pause.disabled = !running;
+      if (stop) stop.disabled = !running;
+      if (pause) pause.textContent = "⏸ 暂停";
+    }
+  }
+
+  /* ---------------- 语音设置 ---------------- */
+  function openVoiceSet() {
+    var box = $("#voiceOptions");
+    var voices = (state.ttsVoices || []);
+    if (!voices.length) {
+      voices = [{ id: "zh-CN-XiaoxiaoNeural", name: "晓晓（女声·自然）", desc: "默认" }];
+    }
+    box.innerHTML = voices.map(function (v) {
+      return '<span class="chip' + (v.id === Voice.voice ? " sel" : "") + '" data-voice="' + esc(v.id) + '">' +
+        esc(v.name) + (v.desc ? ' <span class="m">' + esc(v.desc) + "</span>" : "") + "</span>";
+    }).join("");
+    $$("#voiceOptions .chip").forEach(function (c) {
+      c.addEventListener("click", function () {
+        Voice.voice = c.dataset.voice;
+        localStorage.setItem("tts_voice", Voice.voice);
+        $$("#voiceOptions .chip").forEach(function (x) { x.classList.toggle("sel", x === c); });
+        toast("已切换到：" + c.textContent.split(" ")[0]);
+      });
+    });
+    var rateVal = parseInt(String(Voice.speechRate).replace("%", ""), 10) || -8;
+    $("#rateRange").value = rateVal;
+    $("#rateLabel").textContent = (rateVal >= 0 ? "+" : "") + rateVal + "%";
+    $("#voiceDiag").innerHTML = Voice.neural === false
+      ? "⚠️ 服务端神经语音不可用，当前使用浏览器语音（音质较差）。<br/>请在项目目录执行 <code>python -m pip install edge-tts</code> 后刷新页面。"
+      : "✅ 使用服务端神经语音（edge-tts），音质接近真人。首次播放某句需合成 1–3 秒，之后走缓存。";
+    $("#voiceSetModal").classList.remove("hidden");
+  }
+
+  /* ---------------- 弹窗 ---------------- */
+  function openModal(title, content, isHtml) {
+    Voice.stop();
+    $("#modalTitle").textContent = title;
+    if (isHtml) $("#modalBody").innerHTML = content;
+    else $("#modalBody").textContent = content;
+    $("#modal").classList.remove("hidden");
+  }
+  function closeModal() { $("#modal").classList.add("hidden"); }
+
+  /* ---------------- 手写草稿板 ---------------- */
+  var scratch = {};
+
+  function initScratch(canvasId) {
+    var c = document.getElementById(canvasId);
+    if (!c || scratch[canvasId]) { resizeScratch(canvasId); return; }
+    var ctx = c.getContext("2d");
+    scratch[canvasId] = { drawing: false, mode: "pen", ctx: ctx, c: c };
+    var pos = function (ev) {
+      var r = c.getBoundingClientRect();
+      var x = (ev.clientX != null ? ev.clientX : (ev.touches && ev.touches[0].clientX)) - r.left;
+      var y = (ev.clientY != null ? ev.clientY : (ev.touches && ev.touches[0].clientY)) - r.top;
+      return { x: x * (c.width / r.width), y: y * (c.height / r.height) };
+    };
+    var down = function (ev) {
+      ev.preventDefault();
+      scratch[canvasId].drawing = true;
+      var p = pos(ev);
+      ctx.beginPath(); ctx.moveTo(p.x, p.y);
+    };
+    var move = function (ev) {
+      var s = scratch[canvasId];
+      if (!s.drawing) return;
+      ev.preventDefault();
+      var p = pos(ev);
+      ctx.lineWidth = s.mode === "erase" ? 26 : 2.6;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.strokeStyle = s.mode === "erase" ? "rgba(0,0,0,1)" : "#8fb6ff";
+      ctx.globalCompositeOperation = s.mode === "erase" ? "destination-out" : "source-over";
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+    };
+    var up = function () { scratch[canvasId].drawing = false; ctx.beginPath(); };
+    c.addEventListener("pointerdown", down);
+    c.addEventListener("pointermove", move);
+    c.addEventListener("pointerup", up);
+    c.addEventListener("pointerleave", up);
+    resizeScratch(canvasId);
+  }
+
+  function resizeScratch(canvasId) {
+    var c = document.getElementById(canvasId);
+    if (!c) return;
+    var r = c.getBoundingClientRect();
+    if (r.width < 10) return;
+    var data = null;
+    try { data = c.toDataURL(); } catch (e) { data = null; }
+    c.width = Math.round(r.width * 2);
+    c.height = Math.round(r.height * 2);
+    var ctx = c.getContext("2d");
+    ctx.scale(2, 2);
+    if (data && data.length > 2000) {
+      var img = new Image();
+      img.onload = function () { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(img, 0, 0, c.width, c.height); ctx.restore(); };
+      img.src = data;
+    }
+    if (scratch[canvasId]) scratch[canvasId].ctx = ctx;
+  }
+
+  function scratchDataUrl(canvasId) {
+    var c = document.getElementById(canvasId);
+    if (!c) return null;
+    try {
+      var blank = document.createElement("canvas");
+      blank.width = c.width; blank.height = c.height;
+      // 简单判断是否空白：抽样像素
+      var ctx = c.getContext("2d");
+      var d = ctx.getImageData(0, 0, c.width, c.height).data;
+      var painted = 0;
+      for (var i = 3; i < d.length; i += 4 * 97) { if (d[i] > 8) { painted++; if (painted > 30) break; } }
+      if (painted <= 30) return null;
+      return c.toDataURL("image/png");
+    } catch (e) { return null; }
+  }
+
+  function bindScratchControls(scopeSel) {
+    $$(scopeSel + " [data-scratch-act]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var act = b.dataset.scratchAct;
+        var canvas = $(scopeSel + " .scratch-canvas");
+        if (!canvas) return;
+        var cid = canvas.id;
+        if (act === "clear") {
+          var ctx = canvas.getContext("2d");
+          ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.restore();
+        } else if (scratch[cid]) scratch[cid].mode = act === "erase" ? "erase" : "pen";
+      });
+    });
+  }
+
+  /* ---------------- 事件绑定 ---------------- */
+  function bindEvents() {
+    $$(".nav-item").forEach(function (b) {
+      b.addEventListener("click", function () { switchView(b.dataset.view); });
+    });
+
+    $("#btnVoice").addEventListener("click", function () {
+      state.voiceOn = !state.voiceOn;
+      this.textContent = state.voiceOn ? "🔊 朗读：开" : "🔇 朗读：关";
+      if (!state.voiceOn) Voice.stop();
+      toast(state.voiceOn ? "语音朗读已开启" : "语音朗读已关闭");
+    });
+
+    $("#btnVoiceSet").addEventListener("click", function () { openVoiceSet(); });
+    $("#voiceSetClose").addEventListener("click", function () { $("#voiceSetModal").classList.add("hidden"); });
+    $("#voiceSetModal").addEventListener("click", function (ev) {
+      if (ev.target.id === "voiceSetModal") $("#voiceSetModal").classList.add("hidden");
+    });
+    $("#btnVoiceTest").addEventListener("click", function () {
+      Voice.stop();
+      var sample = "这道题考的是【有理数的加法】。先判断符号，再算绝对值。";
+      Voice.setQueue([sample]);
+      Voice.speakCurrent();
+    });
+    $("#btnVoiceReset").addEventListener("click", function () {
+      Voice.voice = "zh-CN-XiaoxiaoNeural";
+      Voice.speechRate = "-8%";
+      localStorage.setItem("tts_voice", Voice.voice);
+      localStorage.setItem("tts_rate", Voice.speechRate);
+      openVoiceSet();
+      toast("已恢复默认音色与语速");
+    });
+    $("#btnVoiceClearCache").addEventListener("click", async function () {
+      try {
+        var d = await api("/api/tts/clear");
+        toast("已清空语音缓存（" + (d.removed || 0) + " 个文件）", "ok");
+        openVoiceSet();
+      } catch (e) { toast("清空失败：" + e.message, "err"); }
+    });
+    $("#rateRange").addEventListener("input", function () {
+      var v = this.value;
+      $("#rateLabel").textContent = (v >= 0 ? "+" : "") + v + "%";
+      Voice.speechRate = (v >= 0 ? "+" : "") + v + "%";
+      localStorage.setItem("tts_rate", Voice.speechRate);
+    });
+
+    // 专注模式：全屏锁定 + 隐藏导航；退出需家长 PIN（设计文档 §4.4）
+    $("#btnFocus").addEventListener("click", function () {
+      if (!document.body.classList.contains("focus")) {
+        document.body.classList.add("focus");
+        toast("已进入专注模式，退出需要家长 PIN");
+        return;
+      }
+      var pin = window.prompt("退出专注模式，请输入家长 PIN（默认 2468，可在「专注模式」按钮右键提示中修改）：");
+      if (pin === null) return;
+      if (String(pin).trim() === FOCUS_PIN) {
+        document.body.classList.remove("focus");
+        toast("已退出专注模式");
+      } else {
+        toast("PIN 不正确，仍保持在专注模式", "err");
+      }
+    });
+
+    $("#kpSelect").addEventListener("change", function () { loadKp(this.value); });
+    $("#btnCardPractice").addEventListener("click", function () {
+      if (!state.kpId) return toast("先选一个知识点");
+      state.kpId = $("#kpSelect").value || state.kpId;
+      switchView("practice");
+      $("#practiceMode").value = "kp";
+      refreshPracticeTargets();
+      $("#practiceTarget").value = state.kpId;
+      startPractice();
+    });
+    $("#btnCardTutor").addEventListener("click", function () {
+      switchView("tutor");
+      startTutor({ kp_id: $("#kpSelect").value || state.kpId });
+    });
+
+    $("#practiceMode").addEventListener("change", refreshPracticeTargets);
+    $("#btnStartPractice").addEventListener("click", startPractice);
+    $("#btnTutorStart").addEventListener("click", function () { startTutor(); });
+    $("#btnPlanRefresh").addEventListener("click", loadPlan);
+    $("#btnExport").addEventListener("click", doExport);
+    $("#btnMistakeRedo").addEventListener("click", function () {
+      switchView("practice");
+      $("#practiceMode").value = "diagnose";
+      refreshPracticeTargets();
+      startPractice();
+    });
+    $("#btnTodayLearn").addEventListener("click", function () {
+      var o = state.overview;
+      var top = (o && o.today && o.today.actions && o.today.actions[0]) || (o && o.weak_top && o.weak_top[0]);
+      if (!top) return toast("先做一次练习，系统才知道从哪开始");
+      openKp(top.kp_id, "card");
+    });
+    $("#btnGraphMode").addEventListener("click", function () {
+      state.graphLayout = state.graphLayout === "chapter" ? "prereq" : "chapter";
+      if (state.graph) renderGraph();
+    });
+
+    $("#modalClose").addEventListener("click", closeModal);
+    $("#modal").addEventListener("click", function (ev) { if (ev.target.id === "modal") closeModal(); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { closeModal(); Voice.stop(); } });
+
+    $("#voicePlay").addEventListener("click", function () { Voice.pause(); });
+    $("#voiceNext").addEventListener("click", function () { Voice.next(); });
+    $("#voicePrev").addEventListener("click", function () { Voice.prev(); });
+    $("#voiceStop").addEventListener("click", function () { Voice.stop(); });
+
+    // 事件委托：知识点跳转 / 题目讲题
+    // 规则：先判「题目」，再判「知识点」；并且只匹配真正可点的行/胶囊，
+    // 避免父级容器带 data-kp 时把内部按钮的点击吞掉。
+    document.addEventListener("click", (function () {
+      var handled = false;
+      return function (ev) {
+        if (ev.target.closest("#modal, #voiceSetModal, #voiceBar")) return;   // 弹窗/语音条内不触发跳转
+        var q = ev.target.closest("[data-q]");
+        if (q && q.dataset.q) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          startTutorByQuestion(q.dataset.q);
+          return;
+        }
+        var t = ev.target.closest("[data-kp]");
+        // 只有知识点胶囊/行本身（不是整个面板容器）才响应跳转
+        if (t && t.dataset.kp && t.matches(".chip, .row, .gnode")) {
+          ev.preventDefault();
+          openKp(t.dataset.kp, "card");
+        }
+      };
+    })());
+
+    window.addEventListener("resize", function () {
+      if (state.view === "graph" && state.graph) renderGraph();
+      ["scratchCanvasCard", "scratchCanvasPractice", "scratchCanvasTutor", "scratchCanvasAl"].forEach(resizeScratch);
+    });
+
+    bindAlEvents();
+    ["scratchCanvasCard", "scratchCanvasPractice", "scratchCanvasTutor", "scratchCanvasAl"].forEach(initScratch);
+    bindScratchControls("#scratchCard");
+    bindScratchControls("#scratchPractice");
+    bindScratchControls("#scratchTutor");
+    bindSpeakButtons(document);
+  }
+
+  /* ---------------- 启动 ---------------- */
+  async function probeTts() {
+    try {
+      var d = await api("/api/tts/status");
+      Voice.neural = !!d.available;
+      state.ttsVoices = d.voices || [];
+      if (d.voices && d.voices.length && !d.voices.some(function (v) { return v.id === Voice.voice; })) {
+        Voice.voice = d.default_voice || d.voices[0].id;
+      }
+      var pill = $("#ttsPill");
+      if (pill) {
+        pill.textContent = Voice.neural ? "🔊 神经语音" : "🔊 系统语音";
+        pill.className = "pill " + (Voice.neural ? "ok" : "");
+        pill.title = Voice.neural ? "服务端 neural TTS（自然）" : "服务端不可用，已回落浏览器语音";
+      }
+      return d;
+    } catch (e) {
+      Voice.neural = false;
+      return null;
+    }
+  }
+
+  async function boot() {
+    bindEvents();
+    bindScopeEvents();
+    probeTts();
+    try {
+      var h = await api("/api/health");
+      var pill = $("#healthPill");
+      pill.textContent = "已连接 · " + h.kp_count + " 知识点 / " + h.question_count + " 题";
+      pill.className = "pill ok";
+      if (h.data_issues && h.data_issues.length) {
+        pill.textContent += " · 数据警告 " + h.data_issues.length;
+        pill.className = "pill bad";
+      }
+    } catch (e) {
+      var pill2 = $("#healthPill");
+      pill2.textContent = "连接失败";
+      pill2.className = "pill bad";
+      toast("后端未连接：" + e.message, "err");
+    }
+    // 先加载学科目录，再按当前册拉图谱
+    await loadSubjects();
+    if (scope.book) {
+      try {
+        var gb = await api("/api/graph?book_id=" + encodeURIComponent(scope.book) +
+                           "&subject=" + encodeURIComponent(scope.subject));
+        state.graph = gb;
+        state.kps = gb.nodes || [];
+        if (state.kps.length) {
+          state.kpId = state.kps[0].id;
+          await loadKpSelectors();
+          await loadKp(state.kpId);
+        }
+        switchView("overview");
+        return;
+      } catch (e) { /* 回落老逻辑 */ }
+    }
+    // 首次加载：拉一次图谱填充下拉
+    try {
+      var g = await api("/api/graph");
+      state.graph = g;
+      state.kps = g.nodes || [];
+      if (state.kps.length) {
+        state.kpId = state.kps[0].id;
+        await loadKpSelectors();
+      }
+    } catch (e) { /* 已在 health 里提示 */ }
+    switchView("overview");
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+
+  // 便于自测
+  window.__study = { state: state, api: api, switchView: switchView, Voice: Voice };
+  window.__studyAl = alState;   // 供自动化测试读取会话状态
+})();

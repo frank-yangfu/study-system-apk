@@ -1,0 +1,1388 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "10a",
+    "stage": "高中",
+    "grade": "高一上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_math_10a_1_1",
+      "name": "集合的概念与表示",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 集合与常用逻辑用语",
+      "section": "1.1 集合的概念 1.2 集合的表示",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_4_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·集合概念",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "集合中的元素具有确定性、互异性、无序性",
+        "常用数集：N 自然数集、N* 正整数集、Z 整数集、Q 有理数集、R 实数集",
+        "表示法有列举法、描述法、图示法",
+        "元素与集合之间是 ∈ 或 ∉ 的关系"
+      ],
+      "confusions": [
+        "把 0、{0}、∅ 混为一谈",
+        "描述法中代表元素写错或用错竖线",
+        "忽略元素的互异性，如把 {1,1,2} 当成三元素集合"
+      ],
+      "typical_types": [
+        "判断一组对象能否构成集合",
+        "判断元素与集合的关系",
+        "选择列举法或描述法表示集合"
+      ],
+      "mastery_signs": [
+        "能判断“接近 0 的数”不能构成集合",
+        "能写出方程 x²-2x-3=0 的解集 {-1,3}"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_1_2",
+      "name": "集合的基本运算",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 集合与常用逻辑用语",
+      "section": "1.3 集合的基本运算",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·交并补运算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "并集 A∪B 由属于 A 或属于 B 的元素组成",
+        "交集 A∩B 由同时属于 A 与 B 的元素组成",
+        "补集 ∁_U A 由属于 U 但不属于 A 的元素组成",
+        "区间集合的运算可借助数轴，注意端点是否取到"
+      ],
+      "confusions": [
+        "混淆 ∪ 与 ∩ 的含义",
+        "求补集时忘记全集 U 的范围",
+        "数轴上端点开闭判断错误"
+      ],
+      "typical_types": [
+        "求两个集合的交集与并集",
+        "求集合的补集",
+        "用数轴解决区间集合运算"
+      ],
+      "mastery_signs": [
+        "能求 A={x|-1<x<3}、B={x|0≤x≤4} 的交集为 [0,3)",
+        "能由 U={1,2,3,4,5}、A={1,3,5} 求 ∁_U A={2,4}"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_1_3",
+      "name": "充分条件与必要条件",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 集合与常用逻辑用语",
+      "section": "1.4 充分条件与必要条件",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·充要条件",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "若 p⇒q，则 p 是 q 的充分条件，q 是 p 的必要条件",
+        "若 p⇒q 且 q⇒p，则 p 是 q 的充要条件",
+        "从集合看：A⊆B 对应 p 是 q 的充分条件",
+        "判断充分不必要只需验证 p⇒q 真而 q⇒p 假"
+      ],
+      "confusions": [
+        "把充分与必要的方向弄反",
+        "混淆充分不必要与必要不充分",
+        "忽略反例验证不充分性"
+      ],
+      "typical_types": [
+        "判断 p 是 q 的什么条件",
+        "由条件关系反推集合包含关系",
+        "用具体数值举反例"
+      ],
+      "mastery_signs": [
+        "能判断 x>2 是 x>1 的充分不必要条件",
+        "能判断 x=1 是 x²=1 的充分不必要条件"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_2_1",
+      "name": "基本不等式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 一元二次函数、方程和不等式",
+      "section": "2.2 基本不等式",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·基本不等式求最值",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "a>0、b>0 时 a+b≥2√(ab)",
+        "当且仅当 a=b 时等号成立",
+        "常用形式 ab≤((a+b)/2)²",
+        "求最值要满足一正、二定、三相等"
+      ],
+      "confusions": [
+        "忽略 a、b 为正数的前提",
+        "忘记检验等号成立条件",
+        "把 2√(ab) 误写成 2ab"
+      ],
+      "typical_types": [
+        "用基本不等式求最小值",
+        "已知积求和的最小值",
+        "验证等号成立条件"
+      ],
+      "mastery_signs": [
+        "能求 x+4/x (x>0) 的最小值为 4",
+        "能由 ab=9 求 a+b 的最小值为 6"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_2_2",
+      "name": "二次函数与一元二次方程、不等式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 一元二次函数、方程和不等式",
+      "section": "2.3 二次函数与一元二次方程、不等式",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·一元二次不等式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "二次函数 y=ax²+bx+c 的图象与 x 轴交点即方程的根",
+        "a>0 时 ax²+bx+c>0 的解集在两根之外",
+        "a>0 时 ax²+bx+c<0 的解集在两根之间",
+        "两边同乘负数时不等号方向必须改变"
+      ],
+      "confusions": [
+        "大于取两根之间、小于取两根之外弄反",
+        "两边乘 -1 后忘记变号",
+        "判别式小于 0 时误判解集"
+      ],
+      "typical_types": [
+        "解一元二次不等式",
+        "由解集反推系数关系",
+        "三个二次的综合应用"
+      ],
+      "mastery_signs": [
+        "能解 x²-5x+6<0 得 2<x<3",
+        "能解 -x²+4x-3≥0 得 1≤x≤3"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_3_1",
+      "name": "函数的概念与表示",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 函数概念与性质",
+      "section": "3.1 函数的概念及其表示",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·函数概念",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "函数要求非空数集 A 中每个 x 在 B 中有唯一确定的 y 与之对应",
+        "函数的三要素是定义域、值域、对应关系",
+        "表示法有解析法、列表法、图象法",
+        "求定义域要考虑分母不为 0、偶次根式被开方数非负等"
+      ],
+      "confusions": [
+        "把一对多当作函数",
+        "混淆定义域与值域",
+        "忽略分段函数仍是一个函数"
+      ],
+      "typical_types": [
+        "判断一个对应是否为函数",
+        "求简单函数的定义域",
+        "判断两个函数是否为同一函数"
+      ],
+      "mastery_signs": [
+        "能判断 x→x² 是函数而 y²=x 不是",
+        "能求 f(x)=√(x-1) 的定义域为 [1,+∞)"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_3_2",
+      "name": "函数的单调性与最值",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 函数概念与性质",
+      "section": "3.2 函数的基本性质（单调性与最值）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·单调性",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "增函数：x₁<x₂ 时 f(x₁)<f(x₂)",
+        "减函数：x₁<x₂ 时 f(x₁)>f(x₂)",
+        "定义法证明按取值、作差、变形、定号、下结论五步",
+        "单调区间之间不能用并集符号连接"
+      ],
+      "confusions": [
+        "把单调区间写成并集",
+        "作差变形时符号出错",
+        "混淆单调区间与函数的定义域"
+      ],
+      "typical_types": [
+        "判断函数在给定区间的单调性",
+        "用定义法证明单调性",
+        "求函数在闭区间上的最值"
+      ],
+      "mastery_signs": [
+        "能判断 f(x)=x²-2x 在 [1,+∞) 上递增",
+        "能用定义法证明 f(x)=1/x 在 (0,+∞) 上递减"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_3_3",
+      "name": "函数的奇偶性",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 函数概念与性质",
+      "section": "3.3 函数的基本性质（奇偶性）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·奇偶性",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "偶函数满足 f(-x)=f(x)，图象关于 y 轴对称",
+        "奇函数满足 f(-x)=-f(x)，图象关于原点对称",
+        "判断奇偶性前必须先检查定义域是否关于原点对称",
+        "奇函数若在 x=0 有定义，则 f(0)=0"
+      ],
+      "confusions": [
+        "忽略定义域关于原点对称的前提",
+        "认为函数非奇即偶",
+        "把 f(-x)=f(x) 验算成 f(x)=f(x)"
+      ],
+      "typical_types": [
+        "判断具体函数的奇偶性",
+        "利用奇偶性求参数或函数值",
+        "奇偶性与单调性综合"
+      ],
+      "mastery_signs": [
+        "能判断 f(x)=x² 是偶函数、f(x)=x³ 是奇函数",
+        "能由奇函数在 0 处有值得出 f(0)=0"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_4_1",
+      "name": "指数与指数函数",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四章 指数函数与对数函数",
+      "section": "4.1 指数与指数幂的运算 4.2 指数函数",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·指数函数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分数指数幂 a^(m/n)=ⁿ√(a^m)（a>0）",
+        "指数函数 y=a^x 要求 a>0 且 a≠1，定义域为 R",
+        "a>1 时单调递增，0<a<1 时单调递减",
+        "指数函数图象恒过定点 (0,1)"
+      ],
+      "confusions": [
+        "忽略底数 a>0 且 a≠1 的限制",
+        "分数指数幂运算时指数相乘算错",
+        "把指数函数与幂函数混淆"
+      ],
+      "typical_types": [
+        "分数指数幂化简求值",
+        "比较指数幂的大小",
+        "求指数函数图象过的定点"
+      ],
+      "mastery_signs": [
+        "能算 8^(2/3)=4",
+        "能说出 y=a^x 恒过 (0,1)"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_4_2",
+      "name": "对数与对数函数",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四章 指数函数与对数函数",
+      "section": "4.3 对数 4.4 对数函数",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·对数函数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "log_a N 中 a>0 且 a≠1，真数 N>0",
+        "log_a(MN)=log_a M+log_a N",
+        "log_a(M/N)=log_a M-log_a N",
+        "对数函数 y=log_a x 过定点 (1,0)，a>1 时递增"
+      ],
+      "confusions": [
+        "忘记真数必须大于 0",
+        "误写 log_a(M+N)=log_a M+log_a N",
+        "混淆底数与真数的位置"
+      ],
+      "typical_types": [
+        "求对数型函数的定义域",
+        "对数式的化简求值",
+        "比较对数值的大小"
+      ],
+      "mastery_signs": [
+        "能求 y=log₂(x-1) 定义域为 (1,+∞)",
+        "能算 log₂8+log₃9=5"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_5_1",
+      "name": "任意角、弧度制与同角三角函数关系",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 5,
+      "chapter": "第五章 三角函数",
+      "section": "5.1 任意角和弧度制 5.2 三角函数的概念 5.3 同角三角函数基本关系",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·三角函数概念",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "180°=π 弧度，角度转弧度乘 π/180",
+        "设 P(x,y) 在终边上，r=√(x²+y²)，则 sin α=y/r，cos α=x/r，tan α=y/x",
+        "同角关系 sin²α+cos²α=1，tan α=sin α/cos α",
+        "正弦在一、二象限为正，余弦在一、四象限为正"
+      ],
+      "confusions": [
+        "角度与弧度混用",
+        "误记 sin²α+cos²α=sin α+cos α",
+        "求 cos α 时忽略角所在象限导致符号错误"
+      ],
+      "typical_types": [
+        "角度与弧度互化",
+        "由终边点求三角函数值",
+        "已知一个三角函数值求另一个"
+      ],
+      "mastery_signs": [
+        "能把 60° 化为 π/3",
+        "能由 sin α=3/5 且 α 为锐角求 cos α=4/5"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10a_5_2",
+      "name": "诱导公式与三角函数图象性质",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 5,
+      "chapter": "第五章 三角函数",
+      "section": "5.4 三角函数的图象与性质 5.5 诱导公式",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·诱导公式与图象",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "sin(π-α)=sin α，sin(π+α)=-sin α，sin(-α)=-sin α",
+        "cos(π-α)=-cos α，cos(-α)=cos α",
+        "y=sin x 的值域是 [-1,1]，最小正周期 2π，是奇函数",
+        "y=cos x 的最小正周期 2π，是偶函数"
+      ],
+      "confusions": [
+        "诱导公式符号判断错误",
+        "把 y=cos x 误判为奇函数",
+        "记错周期为 π"
+      ],
+      "typical_types": [
+        "用诱导公式化简求值",
+        "求三角函数的周期与最值",
+        "判断三角函数的奇偶性"
+      ],
+      "mastery_signs": [
+        "能说出 sin(π-α)=sin α",
+        "能说出 y=sin x 的最小正周期是 2π"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_10a_1_01",
+      "kp_id": "cnm_s_math_10a_1_1",
+      "type": "single",
+      "stem": "下面给出的四组对象中，能构成集合的是（ ）",
+      "options": [
+        "某校高一(1)班身高超过 170cm 的同学",
+        "接近 0 的实数",
+        "风景优美的某条小河",
+        "很小的正整数"
+      ],
+      "answer": [
+        "某校高一(1)班身高超过 170cm 的同学"
+      ],
+      "explanation": [
+        "集合元素必须确定，标准明确才能判断是否属于。",
+        "身高超过 170cm 有明确界限，可逐一判断，能构成集合。",
+        "「接近 0」「很小」没有数量界限，如 0.001 是否算很小无法确定。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "集合的确定性",
+        "170cm"
+      ]
+    },
+    {
+      "id": "q_math_10a_1_02",
+      "kp_id": "cnm_s_math_10a_1_1",
+      "type": "fill",
+      "stem": "用描述法表示方程 x²-2x-3=0 的解集为____。",
+      "options": [],
+      "answer": [
+        "{-1, 3}",
+        "{x | x=3 或 x=-1}",
+        "{x | x²-2x-3=0}"
+      ],
+      "explanation": [
+        "解方程 x²-2x-3=0，因式分解得 (x-3)(x+1)=0。",
+        "所以 x=3 或 x=-1。",
+        "解集可写为 {-1, 3}，也可写为 {x | x²-2x-3=0}。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "描述法",
+        "解方程"
+      ]
+    },
+    {
+      "id": "q_math_10a_1_03",
+      "kp_id": "cnm_s_math_10a_1_1",
+      "type": "judge",
+      "stem": "记 N 为自然数集、N* 为正整数集，则 0∈N 且 0∉N*。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "自然数集 N 包含 0，即 N={0,1,2,3,…}。",
+        "N* 是正整数集，不含 0，故 0∉N*。",
+        "两式都成立，答案是正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "常用数集",
+        "0 的归属"
+      ]
+    },
+    {
+      "id": "q_math_10a_2_01",
+      "kp_id": "cnm_s_math_10a_1_2",
+      "type": "single",
+      "stem": "已知集合 A={x | -1<x<3}，B={x | 0≤x≤4}，则 A∩B=（ ）",
+      "options": [
+        "{x | 0≤x<3}",
+        "{x | -1<x≤4}",
+        "{x | 0<x<3}",
+        "{x | -1<x<0}"
+      ],
+      "answer": [
+        "{x | 0≤x<3}"
+      ],
+      "explanation": [
+        "A∩B 取两集合的公共部分。",
+        "数轴上 A 为 (-1,3)，B 为 [0,4]。",
+        "公共部分是 [0,3)，即 {x | 0≤x<3}。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "交集",
+        "数轴"
+      ]
+    },
+    {
+      "id": "q_math_10a_2_02",
+      "kp_id": "cnm_s_math_10a_1_2",
+      "type": "fill",
+      "stem": "已知全集 U={1,2,3,4,5}，集合 A={1,3,5}，则 ∁_U A=____。",
+      "options": [],
+      "answer": [
+        "{2,4}"
+      ],
+      "explanation": [
+        "补集 ∁_U A 由属于 U 但不属于 A 的元素组成。",
+        "从 U 中去掉 1、3、5，剩下 2 和 4。",
+        "所以 ∁_U A={2,4}。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "补集",
+        "全集"
+      ]
+    },
+    {
+      "id": "q_math_10a_2_03",
+      "kp_id": "cnm_s_math_10a_1_2",
+      "type": "judge",
+      "stem": "已知 A={1,2}，B={1,2,3}，则 A∩B=A 且 A∪B=B。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "A∩B={1,2}∩{1,2,3}={1,2}=A。",
+        "A∪B={1,2}∪{1,2,3}={1,2,3}=B。",
+        "两式都成立，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "交并集",
+        "验证"
+      ]
+    },
+    {
+      "id": "q_math_10a_3_01",
+      "kp_id": "cnm_s_math_10a_1_3",
+      "type": "single",
+      "stem": "「x>2」是「x>1」的（ ）",
+      "options": [
+        "充分不必要条件",
+        "必要不充分条件",
+        "充要条件",
+        "既不充分也不必要条件"
+      ],
+      "answer": [
+        "充分不必要条件"
+      ],
+      "explanation": [
+        "由 x>2 一定能推出 x>1，因为 2>1，充分性成立。",
+        "由 x>1 不能推出 x>2，如 x=1.5 满足 x>1 但不满足 x>2。",
+        "所以是充分不必要条件，答案为充分不必要条件。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "充分条件",
+        "举反例"
+      ]
+    },
+    {
+      "id": "q_math_10a_3_02",
+      "kp_id": "cnm_s_math_10a_1_3",
+      "type": "fill",
+      "stem": "若 p 是 q 的必要不充分条件，则 q 是 p 的____条件。",
+      "options": [],
+      "answer": [
+        "充分不必要",
+        "充分不必要条件"
+      ],
+      "explanation": [
+        "必要不充分即 q⇒p 成立、p⇒q 不成立，例如 q 为 x>2、p 为 x>0。",
+        "验证：x=3 时 x>2 且 x>0；x=1 时 x>0 但 x≤2。",
+        "答案是 q 是 p 的充分不必要条件。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "必要条件",
+        "方向转换"
+      ]
+    },
+    {
+      "id": "q_math_10a_3_03",
+      "kp_id": "cnm_s_math_10a_1_3",
+      "type": "judge",
+      "stem": "设 p：x=1，q：x²=1，则 p 是 q 的充分不必要条件。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "x=1 时 x²=1²=1，故 p⇒q 成立。",
+        "x²=1 的解为 x=1 或 x=-1，不一定 x=1，故 q⇏p。",
+        "因此 p 是 q 的充分不必要条件，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "充要条件",
+        "二元方程"
+      ]
+    },
+    {
+      "id": "q_math_10a_4_01",
+      "kp_id": "cnm_s_math_10a_2_1",
+      "type": "single",
+      "stem": "已知 x>0，则 x+4/x 的最小值为（ ）",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "不存在最小值"
+      ],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "因为 x>0、4/x>0，可以使用基本不等式。",
+        "x+4/x≥2√(x·4/x)=2√4=4。",
+        "当且仅当 x=4/x 即 x=2 时取等号，最小值为 4。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "基本不等式",
+        "取等条件"
+      ]
+    },
+    {
+      "id": "q_math_10a_4_02",
+      "kp_id": "cnm_s_math_10a_2_1",
+      "type": "fill",
+      "stem": "若 a>0，b>0 且 ab=9，则 a+b 的最小值是____。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "由基本不等式 a+b≥2√(ab)。",
+        "代入 ab=9，得 a+b≥2√9=6。",
+        "当 a=b=3 时等号成立，故最小值为 6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "基本不等式",
+        "已知积求和"
+      ]
+    },
+    {
+      "id": "q_math_10a_4_03",
+      "kp_id": "cnm_s_math_10a_2_1",
+      "type": "judge",
+      "stem": "对任意实数 a、b，都有 a+b≥2√(ab) 成立。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "基本不等式要求 a>0、b>0，题中缺少正数条件。",
+        "反例：a=b=-1 时 a+b=-2，2√(ab)=2√1=2，显然 -2<2。",
+        "所以命题错误，答案是错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基本不等式",
+        "正数条件"
+      ]
+    },
+    {
+      "id": "q_math_10a_5_01",
+      "kp_id": "cnm_s_math_10a_2_2",
+      "type": "single",
+      "stem": "不等式 x²-5x+6<0 的解集是（ ）",
+      "options": [
+        "{x | 2<x<3}",
+        "{x | x<2 或 x>3}",
+        "{x | x<2}",
+        "{x | x>3}"
+      ],
+      "answer": [
+        "{x | 2<x<3}"
+      ],
+      "explanation": [
+        "方程 x²-5x+6=0 的根为 x=2 和 x=3。",
+        "抛物线 y=x²-5x+6 开口向上，小于 0 取两根之间。",
+        "故解集为 {x | 2<x<3}。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一元二次不等式",
+        "因式分解"
+      ]
+    },
+    {
+      "id": "q_math_10a_5_02",
+      "kp_id": "cnm_s_math_10a_2_2",
+      "type": "fill",
+      "stem": "不等式 -x²+4x-3≥0 的解集是____。",
+      "options": [],
+      "answer": [
+        "{x | 1≤x≤3}",
+        "[1,3]"
+      ],
+      "explanation": [
+        "两边乘 -1 并变号，化为 x²-4x+3≤0。",
+        "因式分解 (x-1)(x-3)≤0，两根为 1 和 3。",
+        "开口向上取两根之间，解集为 [1,3]。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "一元二次不等式",
+        "变号"
+      ]
+    },
+    {
+      "id": "q_math_10a_5_03",
+      "kp_id": "cnm_s_math_10a_2_2",
+      "type": "judge",
+      "stem": "若 a>0，则不等式 ax²+bx+c>0 的解集一定在方程 ax²+bx+c=0 的两根之间。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "a>0 时抛物线开口向上，大于 0 应在两根之外。",
+        "例如 x²-5x+6>0 的解集为 x<2 或 x>3，不在 (2,3) 内。",
+        "故该说法错误，答案为错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "三个二次",
+        "开口方向"
+      ]
+    },
+    {
+      "id": "q_math_10a_6_01",
+      "kp_id": "cnm_s_math_10a_3_1",
+      "type": "single",
+      "stem": "下面给出的对应中，能构成函数的是（ ）",
+      "options": [
+        "A={1,2,3}，B={1,4,9}，对应 f：x→x²",
+        "A={1,4}，B={2,-2}，对应 y²=x",
+        "A=R，B=R，对应 y²=x",
+        "A=Z，B=Z，对应 y=1/(x-1)"
+      ],
+      "answer": [
+        "A={1,2,3}，B={1,4,9}，对应 f：x→x²"
+      ],
+      "explanation": [
+        "函数要求 A 中每个元素在 B 中有唯一确定的像。",
+        "x→x² 时 1→1、2→4、3→9，每个 x 的像都唯一。",
+        "y²=x 使 x=4 对应 ±2，而 1/(x-1) 在 x=1 无意义。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "函数定义",
+        "唯一确定"
+      ]
+    },
+    {
+      "id": "q_math_10a_6_02",
+      "kp_id": "cnm_s_math_10a_3_1",
+      "type": "fill",
+      "stem": "已知函数 f(x)=√(x-1)，则 f(x) 的定义域是____。",
+      "options": [],
+      "answer": [
+        "[1,+∞)",
+        "{x | x≥1}"
+      ],
+      "explanation": [
+        "偶次根式要求被开方数非负。",
+        "由 x-1≥0 解得 x≥1。",
+        "故定义域为 [1,+∞)。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "定义域",
+        "根式"
+      ]
+    },
+    {
+      "id": "q_math_10a_6_03",
+      "kp_id": "cnm_s_math_10a_3_1",
+      "type": "judge",
+      "stem": "函数 f(x)=x² 与 g(t)=t² 表示同一个函数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "同一函数看定义域与对应关系，与自变量字母无关。",
+        "两者定义域均为 R，且 f(2)=2²=4、g(2)=2²=4。",
+        "对应关系一致，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "同一函数",
+        "定义域"
+      ]
+    },
+    {
+      "id": "q_math_10a_7_01",
+      "kp_id": "cnm_s_math_10a_3_2",
+      "type": "single",
+      "stem": "函数 f(x)=x²-2x 在区间 [1,+∞) 上（ ）",
+      "options": [
+        "单调递增",
+        "单调递减",
+        "先增后减",
+        "不具有单调性"
+      ],
+      "answer": [
+        "单调递增"
+      ],
+      "explanation": [
+        "配方得 f(x)=x²-2x=(x-1)²-1，对称轴为 x=1。",
+        "在 [1,+∞) 上 x 越大 (x-1)² 越大，f(x) 也越大。",
+        "故 f(x) 在 [1,+∞) 上单调递增。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "单调性",
+        "配方"
+      ]
+    },
+    {
+      "id": "q_math_10a_7_02",
+      "kp_id": "cnm_s_math_10a_3_2",
+      "type": "fill",
+      "stem": "函数 f(x)=1/x 在区间 (0,+∞) 上是____函数（填「增」或「减」）。",
+      "options": [],
+      "answer": [
+        "减",
+        "减函数"
+      ],
+      "explanation": [
+        "任取 0<x₁<x₂，考虑作差 f(x₁)-f(x₂)。",
+        "f(x₁)-f(x₂)=1/x₁-1/x₂=(x₂-x₁)/(x₁x₂)>0。",
+        "故 f(x₁)>f(x₂)，在 (0,+∞) 上单调递减。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "定义法",
+        "作差"
+      ]
+    },
+    {
+      "id": "q_math_10a_7_03",
+      "kp_id": "cnm_s_math_10a_3_2",
+      "type": "judge",
+      "stem": "若 f(x) 在 (0,1) 和 (2,3) 上都是增函数，则 f(x) 在 (0,1)∪(2,3) 上一定是增函数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "单调区间之间不能用并集连接，应分开表述。",
+        "反例：x∈(0,1) 时 f(x)=x，x∈(2,3) 时 f(x)=x-10。",
+        "此时 f(0.5)=0.5>f(2.5)=-7.5，故说法错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "单调区间",
+        "反例"
+      ]
+    },
+    {
+      "id": "q_math_10a_8_01",
+      "kp_id": "cnm_s_math_10a_3_3",
+      "type": "single",
+      "stem": "下面给出的函数中，是偶函数的是（ ）",
+      "options": [
+        "f(x)=x²",
+        "f(x)=x³",
+        "f(x)=x+1",
+        "f(x)=1/x（x>0）"
+      ],
+      "answer": [
+        "f(x)=x²"
+      ],
+      "explanation": [
+        "偶函数需定义域关于原点对称且 f(-x)=f(x)。",
+        "f(x)=x² 满足 f(-x)=(-x)²=x²=f(x)，是偶函数。",
+        "f(x)=x³ 满足 f(-x)=-x³=-f(x)，是奇函数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "奇偶性",
+        "定义验证"
+      ]
+    },
+    {
+      "id": "q_math_10a_8_02",
+      "kp_id": "cnm_s_math_10a_3_3",
+      "type": "fill",
+      "stem": "已知奇函数 f(x) 在 x=0 处有定义，则 f(0)=____。",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "奇函数满足 f(-x)=-f(x)。",
+        "令 x=0，得 f(0)=-f(0)。",
+        "所以 2f(0)=0，即 f(0)=0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "奇函数",
+        "f(0)=0"
+      ]
+    },
+    {
+      "id": "q_math_10a_8_03",
+      "kp_id": "cnm_s_math_10a_3_3",
+      "type": "judge",
+      "stem": "函数 f(x)=x²+x 是偶函数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "f(-x)=(-x)²+(-x)=x²-x。",
+        "而 f(x)=x²+x，故 f(-x)≠f(x)，不是偶函数。",
+        "且 f(-x)≠-f(x)，也不是奇函数，答案为错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "奇偶性",
+        "多项式"
+      ]
+    },
+    {
+      "id": "q_math_10a_9_01",
+      "kp_id": "cnm_s_math_10a_4_1",
+      "type": "single",
+      "stem": "指数函数 y=a^x（a>0 且 a≠1）的图象必经过点（ ）",
+      "options": [
+        "(0,1)",
+        "(1,0)",
+        "(0,0)",
+        "(1,1)"
+      ],
+      "answer": [
+        "(0,1)"
+      ],
+      "explanation": [
+        "在 y=a^x 中令 x=0，得 y=a⁰=1。",
+        "所以图象必过定点 (0,1)。",
+        "而 (1,0)、(0,0) 都不满足 y=a^x。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "指数函数",
+        "定点"
+      ]
+    },
+    {
+      "id": "q_math_10a_9_02",
+      "kp_id": "cnm_s_math_10a_4_1",
+      "type": "fill",
+      "stem": "计算 8 的三分之二次幂 8^(2/3) 的值。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "把 8 写成 2³，则 8^(2/3)=(2³)^(2/3)。",
+        "指数相乘：3×(2/3)=2。",
+        "故 8^(2/3)=2²=4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分数指数幂",
+        "化简"
+      ]
+    },
+    {
+      "id": "q_math_10a_9_03",
+      "kp_id": "cnm_s_math_10a_4_1",
+      "type": "judge",
+      "stem": "函数 y=2^x 与 y=(1/2)^x 的图象关于 y 轴对称。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "因为 (1/2)^x=2^(-x)。",
+        "把 y=2^x 中的 x 换成 -x，即得关于 y 轴的对称图象。",
+        "所以 y=2^(-x) 与 y=2^x 关于 y 轴对称，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "指数函数",
+        "图象对称"
+      ]
+    },
+    {
+      "id": "q_math_10a_10_01",
+      "kp_id": "cnm_s_math_10a_4_2",
+      "type": "single",
+      "stem": "函数 y=log₂(x-1) 的定义域是（ ）",
+      "options": [
+        "(1,+∞)",
+        "[1,+∞)",
+        "(0,+∞)",
+        "R"
+      ],
+      "answer": [
+        "(1,+∞)"
+      ],
+      "explanation": [
+        "对数函数要求真数严格大于 0。",
+        "由 x-1>0 解得 x>1。",
+        "故定义域为 (1,+∞)。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "对数函数",
+        "定义域"
+      ]
+    },
+    {
+      "id": "q_math_10a_10_02",
+      "kp_id": "cnm_s_math_10a_4_2",
+      "type": "fill",
+      "stem": "计算 log₂8 + log₃9 的值。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "因为 8=2³，所以 log₂8=3。",
+        "因为 9=3²，所以 log₃9=2。",
+        "故 log₂8+log₃9=3+2=5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "对数运算",
+        "化简求值"
+      ]
+    },
+    {
+      "id": "q_math_10a_10_03",
+      "kp_id": "cnm_s_math_10a_4_2",
+      "type": "judge",
+      "stem": "log₂(4×8)=log₂4+log₂8 成立。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "对数运算法则：log_a(MN)=log_a M+log_a N。",
+        "验算：log₂(4×8)=log₂32=5。",
+        "log₂4+log₂8=2+3=5，两边相等，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "对数运算法则",
+        "验算"
+      ]
+    },
+    {
+      "id": "q_math_10a_11_01",
+      "kp_id": "cnm_s_math_10a_5_1",
+      "type": "single",
+      "stem": "把 60° 化为弧度，结果是（ ）",
+      "options": [
+        "π/3",
+        "π/6",
+        "π/2",
+        "2π/3"
+      ],
+      "answer": [
+        "π/3"
+      ],
+      "explanation": [
+        "角度化弧度需乘以 π/180。",
+        "60°=60×π/180=π/3。",
+        "故 60° 等于 π/3 弧度。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "弧度制",
+        "角度互化"
+      ]
+    },
+    {
+      "id": "q_math_10a_11_02",
+      "kp_id": "cnm_s_math_10a_5_1",
+      "type": "fill",
+      "stem": "已知 sin α=3/5，且 α 为锐角，则 cos α=____。",
+      "options": [],
+      "answer": [
+        "4/5"
+      ],
+      "explanation": [
+        "由 sin²α+cos²α=1 得 cos²α=1-9/25=16/25。",
+        "α 为锐角，故 cos α>0，取正根。",
+        "所以 cos α=√(16/25)=4/5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "同角关系",
+        "象限符号"
+      ]
+    },
+    {
+      "id": "q_math_10a_11_03",
+      "kp_id": "cnm_s_math_10a_5_1",
+      "type": "judge",
+      "stem": "对任意角 α，都有 sin²α+cos²α=1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "设 P(x,y) 是 α 终边上一点，r=√(x²+y²)。",
+        "sin α=y/r，cos α=x/r，故 sin²α+cos²α=(x²+y²)/r²=1。",
+        "该恒等式对任意角成立，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "同角关系",
+        "任意角"
+      ]
+    },
+    {
+      "id": "q_math_10a_12_01",
+      "kp_id": "cnm_s_math_10a_5_2",
+      "type": "single",
+      "stem": "利用诱导公式计算 sin(π-α)，结果是（ ）",
+      "options": [
+        "sin α",
+        "-sin α",
+        "cos α",
+        "-cos α"
+      ],
+      "answer": [
+        "sin α"
+      ],
+      "explanation": [
+        "由诱导公式 sin(π-α)=sin α。",
+        "例如 α=π/6 时 sin(5π/6)=1/2，sin(π/6)=1/2，两者相等。",
+        "所以 sin(π-α)=sin α，答案为 sin α。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "诱导公式",
+        "符号"
+      ]
+    },
+    {
+      "id": "q_math_10a_12_02",
+      "kp_id": "cnm_s_math_10a_5_2",
+      "type": "fill",
+      "stem": "函数 y=sin x 的最小正周期是____。",
+      "options": [],
+      "answer": [
+        "2π",
+        "2π (即 360°)"
+      ],
+      "explanation": [
+        "正弦函数满足 sin(x+2π)=sin x。",
+        "2π 是使等式成立的最小正数。",
+        "故最小正周期为 2π。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "正弦函数",
+        "周期"
+      ]
+    },
+    {
+      "id": "q_math_10a_12_03",
+      "kp_id": "cnm_s_math_10a_5_2",
+      "type": "judge",
+      "stem": "函数 y=cos x 是奇函数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "cos(-x)=cos x，如 cos(-π/6)=cos(π/6)=√3/2，是偶函数。",
+        "例如 cos(π/3)=1/2，cos(-π/3)=1/2，两者相等。",
+        "它不是奇函数，答案为错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "余弦函数",
+        "奇偶性"
+      ]
+    }
+  ]
+}

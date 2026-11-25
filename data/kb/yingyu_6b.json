@@ -1,0 +1,1047 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "6b",
+    "stage": "小学",
+    "grade": "六年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yingyu_6b_1_1",
+      "name": "一般过去时：规则与不规则动词过去式",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 1,
+      "chapter": "第一单元 How was your weekend?",
+      "section": "Unit 1 语法·一般过去时",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6a_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·一般过去时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时表示过去发生的动作，常与 yesterday、last week 连用。",
+        "规则动词加 -ed，如 play→played、visit→visited。",
+        "不规则动词需单独记，如 go→went、do→did、have→had、see→saw。",
+        "否定句用 didn't + 动词原形，如 I didn't go to school yesterday."
+      ],
+      "confusions": [
+        "把 go 的过去式写成 goed，应为 went。",
+        "写成 I didn't went，didn't 后动词要用原形 go。",
+        "看到 yesterday 仍用一般现在时。"
+      ],
+      "typical_types": [
+        "动词过去式填空",
+        "选择正确时态",
+        "否定句改写"
+      ],
+      "mastery_signs": [
+        "能写出常见不规则动词的过去式",
+        "能用过去时描述上周末活动"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_2_1",
+      "name": "形容词比较级：-er 与 more 的用法",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 2,
+      "chapter": "第二单元 Did you go shopping?",
+      "section": "Unit 2 语法·形容词比较级",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·形容词比较级",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "比较级用于两者比较，常与 than 连用，如 taller than me。",
+        "单音节词一般加 -er，如 tall→taller、short→shorter。",
+        "以辅音加 y 结尾变 y 为 i 加 -er，如 happy→happier。",
+        "多音节词前加 more，如 beautiful→more beautiful；不规则 good→better。"
+      ],
+      "confusions": [
+        "写成 more taller，双重比较级。",
+        "把 happy 的比较级写成 happyer。",
+        "比较级后漏掉 than，如 This box is heavier that one。"
+      ],
+      "typical_types": [
+        "比较级形式填空",
+        "选择正确比较级",
+        "两者比较造句"
+      ],
+      "mastery_signs": [
+        "能写出 tall、happy、good 的比较级",
+        "能用 than 完成两者比较"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_3_1",
+      "name": "There be 句型及其一般过去时",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Where did you go?",
+      "section": "Unit 3 语法·There be",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·there be 句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "There be 表示「某地有某物」，be 动词与后面名词单复数一致。",
+        "There is a book on the desk. 桌上有本书。",
+        "一般过去时用 There was（单数）和 There were（复数）。",
+        "There be 句型遵循就近原则，如 There is some milk and two eggs."
+      ],
+      "confusions": [
+        "写成 There have a book，误用 have。",
+        "把 There were 与单数名词搭配，如 There were a cat。",
+        "忽略就近原则，写成 There are some milk。"
+      ],
+      "typical_types": [
+        "be 动词选择",
+        "过去式填空",
+        "就近原则判断"
+      ],
+      "mastery_signs": [
+        "能区分 There is 与 There are",
+        "能用 There was/were 描述过去"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_4_1",
+      "name": "一般将来时 be going to 结构",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 4,
+      "chapter": "第四单元 It's time to travel",
+      "section": "Unit 4 语法·be going to",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·一般将来时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "be going to + 动词原形表示打算或将要做某事。",
+        "主语 I 用 am going to，he/she/it 用 is going to，复数用 are going to。",
+        "常与 tomorrow、next week、this afternoon 等时间状语连用。",
+        "否定式在 be 后加 not，疑问式把 be 提前，如 Are you going to...?"
+      ],
+      "confusions": [
+        "写成 I am going to goes，to 后用三单。",
+        "漏掉 be 动词，写成 I going to visit。",
+        "把 be going to 后接动词-ing 形式。"
+      ],
+      "typical_types": [
+        "be going to 填空",
+        "计划描述",
+        "疑问否定转换"
+      ],
+      "mastery_signs": [
+        "能用 be going to 说出周末计划",
+        "能正确完成否定和疑问形式"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_1_2",
+      "name": "一般过去时的疑问与否定",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 1,
+      "chapter": "第一单元 How was your weekend?",
+      "section": "Unit 1 语法·did 句型",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·过去时句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时疑问句借助动词 did，如 Did you watch TV last night?",
+        "did 后面的实义动词要用原形，不能再用过去式。",
+        "否定句用 didn't + 动词原形，如 He didn't play football。",
+        "简略回答用 Yes, I did. 或 No, I didn't."
+      ],
+      "confusions": [
+        "写成 Did you went there?，did 后误用过去式。",
+        "写成 He didn't played，否定句中动词未还原。",
+        "用 Do 提问过去的事情。"
+      ],
+      "typical_types": [
+        "did 疑问句填空",
+        "否定句改写",
+        "简略回答"
+      ],
+      "mastery_signs": [
+        "能用 Did you...? 询问过去活动",
+        "能用 didn't 造否定句"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_2_2",
+      "name": "形容词比较级的拼写规则",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 2,
+      "chapter": "第二单元 Did you go shopping?",
+      "section": "Unit 2 语法·比较级构成",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·比较级拼写",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般单音节词直接加 -er，如 tall→taller、long→longer。",
+        "以不发音 e 结尾只加 -r，如 nice→nicer、large→larger。",
+        "重读闭音节双写末尾辅音加 -er，如 big→bigger、thin→thinner。",
+        "辅音加 y 结尾变 y 为 i 加 -er，如 heavy→heavier。"
+      ],
+      "confusions": [
+        "把 big 的比较级写成 biger，漏掉双写 g。",
+        "把 nice 的比较级写成 niceer。",
+        "把 heavy 写成 heavyer。"
+      ],
+      "typical_types": [
+        "比较级拼写填空",
+        "选择正确形式",
+        "判断拼写正误"
+      ],
+      "mastery_signs": [
+        "能按规则写出常见词的比较级",
+        "能识别不规则比较级"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_3_2",
+      "name": "There be 的否定与疑问",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Where did you go?",
+      "section": "Unit 3 语法·there be 句型",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·there be 句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "否定式在 be 后加 not，如 There isn't a book on the desk.",
+        "疑问式把 be 提到 there 前，如 Is there a bank near here?",
+        "肯定回答 Yes, there is.；否定回答 No, there aren't.",
+        "be 动词的形式要看后面的名词，遵循就近原则。"
+      ],
+      "confusions": [
+        "把疑问句写成 There is a bank?，未倒装。",
+        "回答 Is there...? 时用 Yes, it is。",
+        "isn't 与 aren't 混用。"
+      ],
+      "typical_types": [
+        "疑问句转换",
+        "否定句填空",
+        "简略回答"
+      ],
+      "mastery_signs": [
+        "能用 Is there...? 问路",
+        "能正确回答 there be 疑问句"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_4_2",
+      "name": "will 与 be going to 表示将来",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 4,
+      "chapter": "第四单元 It's time to travel",
+      "section": "Unit 4 语法·will 与 be going to",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·一般将来时拓展",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "will + 动词原形表示将来，如 I will call you tomorrow.",
+        "be going to 多表示打算、计划，如 We are going to travel.",
+        "will not 缩写为 won't，如 It won't rain tomorrow.",
+        "一般疑问句把 will 提前，如 Will you come? 答语 Yes, I will."
+      ],
+      "confusions": [
+        "写成 I will to go，will 后误加 to。",
+        "写成 I will goes，will 后用三单。",
+        "把 won't 写成 willn't。"
+      ],
+      "typical_types": [
+        "will 填空",
+        "将来时句型转换",
+        "will 与 be going to 辨析"
+      ],
+      "mastery_signs": [
+        "能用 will 表达将来的动作",
+        "能区分 will 与 be going to 的基本用法"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_6b_5_1",
+      "name": "情景交际：问路与指路",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 5,
+      "chapter": "第五单元 How can I get there?",
+      "section": "Unit 5 情景交际·问路",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·情景交际",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "问路常用 Excuse me. Where is the...? 或 How can I get to...?",
+        "指路常用 Go straight、Turn left/right、It's next to...。",
+        "向陌生人问路先说 Excuse me 表示礼貌。",
+        "对方指路后要说 Thank you. 表示感谢。"
+      ],
+      "confusions": [
+        "问路时直接说 Where is...? 不加 Excuse me，显得不礼貌。",
+        "把 Turn left 写成 Turn to left。",
+        "把 How can I get to there 中的 to 保留（there 前不用 to）。"
+      ],
+      "typical_types": [
+        "情景对话选择",
+        "指路用语填空",
+        "交际礼貌判断"
+      ],
+      "mastery_signs": [
+        "能用英语问路和指路",
+        "能在交际中使用礼貌用语"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_6b_1_1_01",
+      "kp_id": "cnm_p_yingyu_6b_1_1",
+      "type": "single",
+      "stem": "— What ___ you do last Sunday? — I ___ to the park with my friends.",
+      "options": [
+        "did; went",
+        "do; go",
+        "did; go",
+        "do; went"
+      ],
+      "answer": [
+        "did; went"
+      ],
+      "explanation": [
+        "last Sunday 表示过去，疑问句用助动词 did。",
+        "go 的过去式是不规则变化 went，不能用 goed。",
+        "正确句子是 What did you do? I went to the park."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般过去时",
+        "不规则动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_1_1_02",
+      "kp_id": "cnm_p_yingyu_6b_1_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：Lily ___ (visit) her grandparents last weekend.",
+      "options": [],
+      "answer": [
+        "visited"
+      ],
+      "explanation": [
+        "last weekend 表示过去，动词用一般过去时。",
+        "visit 是规则动词，直接加 -ed 变成 visited。",
+        "同类还有 play→played、watch→watched。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "一般过去时",
+        "规则动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_1_1_03",
+      "kp_id": "cnm_p_yingyu_6b_1_1",
+      "type": "judge",
+      "stem": "句子「I didn't saw a film yesterday.」是正确的，因为 saw 是 see 的过去式。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "助动词 didn't 后面必须接动词原形 see。",
+        "正确写法是 I didn't see a film yesterday.。",
+        "肯定句才用过去式 saw，如 I saw a film."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "否定句"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_2_1_01",
+      "kp_id": "cnm_p_yingyu_6b_2_1",
+      "type": "single",
+      "stem": "My brother is ___ than me, but I am ___ at English than him.",
+      "options": [
+        "taller; better",
+        "taller; gooder",
+        "tall; better",
+        "more taller; better"
+      ],
+      "answer": [
+        "taller; better"
+      ],
+      "explanation": [
+        "tall 是单音节词，比较级加 -er 变 taller。",
+        "good 是不规则变化，比较级是 better，不能写 gooder。",
+        "句中两处都有 than，必须用比较级形式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比较级",
+        "不规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_2_1_02",
+      "kp_id": "cnm_p_yingyu_6b_2_1",
+      "type": "fill",
+      "stem": "用括号内形容词的适当形式填空：This flower is ___ (beautiful) than that one.",
+      "options": [],
+      "answer": [
+        "more beautiful"
+      ],
+      "explanation": [
+        "beautiful 是多音节形容词，比较级前加 more。",
+        "句中出现 than，说明要用比较级而非原级。",
+        "不能写成 more beautifuler，这是双重比较级。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "比较级",
+        "多音节词"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_2_1_03",
+      "kp_id": "cnm_p_yingyu_6b_2_1",
+      "type": "judge",
+      "stem": "形容词 happy 的比较级是 happyer。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "happy 以辅音字母加 y 结尾，要变 y 为 i 再加 -er。",
+        "正确形式是 happier，如 She is happier today.。",
+        "同类变化还有 easy→easier、heavy→heavier。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "比较级",
+        "拼写规则"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_3_1_01",
+      "kp_id": "cnm_p_yingyu_6b_3_1",
+      "type": "single",
+      "stem": "There ___ a small village near the river ten years ago, but now there ___ a big town.",
+      "options": [
+        "was; is",
+        "is; was",
+        "were; is",
+        "was; are"
+      ],
+      "answer": [
+        "was; is"
+      ],
+      "explanation": [
+        "ten years ago 表示过去，a small village 是单数，用 was。",
+        "now 表示现在，a big town 是单数，用 is。",
+        "There be 句型不能用 have 或 has 代替。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "there be",
+        "时态"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_3_1_02",
+      "kp_id": "cnm_p_yingyu_6b_3_1",
+      "type": "fill",
+      "stem": "用 be 动词的适当形式填空：There ___ some students on the playground just now.",
+      "options": [],
+      "answer": [
+        "were"
+      ],
+      "explanation": [
+        "just now 表示刚才，句子用一般过去时。",
+        "some students 是复数，be 动词用 were。",
+        "若主语是 a student，则要用 was。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "there be",
+        "过去时"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_3_1_03",
+      "kp_id": "cnm_p_yingyu_6b_3_1",
+      "type": "judge",
+      "stem": "在句子「There is some milk and two eggs in the fridge.」中，be 动词应该用 are，因为有两样东西。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "There be 句型遵循就近原则，看靠近 be 的名词。",
+        "靠近 be 的是不可数名词 some milk，视为单数，用 is。",
+        "若改写为 There are two eggs and some milk，才用 are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "there be",
+        "就近原则"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_4_1_01",
+      "kp_id": "cnm_p_yingyu_6b_4_1",
+      "type": "single",
+      "stem": "— What are you going to do tomorrow? — I ___ visit my uncle in Beijing.",
+      "options": [
+        "am going to",
+        "is going to",
+        "are going to",
+        "going to"
+      ],
+      "answer": [
+        "am going to"
+      ],
+      "explanation": [
+        "主语 I 搭配 be 动词 am，写成 am going to。",
+        "be going to 后接动词原形 visit，不加 -s。",
+        "tomorrow 表示将来，正好用 be going to 结构。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "be going to"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_4_1_02",
+      "kp_id": "cnm_p_yingyu_6b_4_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：We are going to ___ (have) a picnic next Sunday.",
+      "options": [],
+      "answer": [
+        "have"
+      ],
+      "explanation": [
+        "be going to 后面必须接动词原形，填 have。",
+        "不能写成 are going to has 或 are going to having。",
+        "next Sunday 表示将来，用一般将来时。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般将来时",
+        "动词原形"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_4_1_03",
+      "kp_id": "cnm_p_yingyu_6b_4_1",
+      "type": "judge",
+      "stem": "句子「She is going to swims tomorrow.」是正确的，因为 she 是第三人称单数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "be going to 后的动词一律用原形，不受主语人称影响。",
+        "正确写法是 She is going to swim tomorrow.。",
+        "三单变化只出现在一般现在时的实义动词上。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "动词原形"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_1_2_01",
+      "kp_id": "cnm_p_yingyu_6b_1_2",
+      "type": "single",
+      "stem": "— ___ you ___ to the cinema last night? — Yes, I did. The film was great.",
+      "options": [
+        "Did; go",
+        "Do; go",
+        "Did; went",
+        "Are; going"
+      ],
+      "answer": [
+        "Did; go"
+      ],
+      "explanation": [
+        "last night 表示过去，疑问句借助动词 Did。",
+        "Did 后实义动词用原形 go，不能写 went。",
+        "答语 Yes, I did 与 Did 提问对应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "疑问句"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_1_2_02",
+      "kp_id": "cnm_p_yingyu_6b_1_2",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：Tom ___ (not do) his homework yesterday.",
+      "options": [],
+      "answer": [
+        "didn't do",
+        "did not do"
+      ],
+      "explanation": [
+        "yesterday 表示过去，否定用 didn't。",
+        "didn't 后接动词原形 do，写成 didn't do。",
+        "不能写成 didn't did 或 doesn't do。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般过去时",
+        "否定句"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_1_2_03",
+      "kp_id": "cnm_p_yingyu_6b_1_2",
+      "type": "judge",
+      "stem": "句子「Did she visited her teacher last week?」是正确的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "助动词 Did 已表示过去，后面动词要用原形 visit。",
+        "正确句子是 Did she visit her teacher last week?。",
+        "陈述句才是 She visited her teacher last week."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "疑问句"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_2_2_01",
+      "kp_id": "cnm_p_yingyu_6b_2_2",
+      "type": "single",
+      "stem": "选出比较级形式正确的一组：",
+      "options": [
+        "bigger, nicer, heavier",
+        "biger, niceer, heavyer",
+        "bigger, nicer, heavyer",
+        "biger, nicer, heavier"
+      ],
+      "answer": [
+        "bigger, nicer, heavier"
+      ],
+      "explanation": [
+        "big 双写 g 加 -er 变 bigger。",
+        "nice 以 e 结尾只加 -r 变 nicer；heavy 变 y 为 i 加 -er 变 heavier。",
+        "三种拼写规则都要掌握。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "比较级",
+        "拼写规则"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_2_2_02",
+      "kp_id": "cnm_p_yingyu_6b_2_2",
+      "type": "fill",
+      "stem": "用括号内形容词的适当形式填空：This box is ___ (heavy) than that one.",
+      "options": [],
+      "answer": [
+        "heavier"
+      ],
+      "explanation": [
+        "heavy 以辅音字母加 y 结尾，变 y 为 i 再加 -er。",
+        "heavier than 意为比……重。",
+        "不能写成 heavyer 或 more heavy。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "比较级",
+        "拼写"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_2_2_03",
+      "kp_id": "cnm_p_yingyu_6b_2_2",
+      "type": "judge",
+      "stem": "形容词 thin 的比较级是 thiner。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "thin 是重读闭音节，末尾辅音 n 要双写再加 -er。",
+        "正确形式是 thinner，如 He is thinner than his brother.。",
+        "类似的还有 hot→hotter、fat→fatter。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "比较级",
+        "双写"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_3_2_01",
+      "kp_id": "cnm_p_yingyu_6b_3_2",
+      "type": "single",
+      "stem": "— ___ there a hospital near here? — Yes, ___.",
+      "options": [
+        "Is; there is",
+        "Are; there are",
+        "Is; it is",
+        "Do; there do"
+      ],
+      "answer": [
+        "Is; there is"
+      ],
+      "explanation": [
+        "a hospital 是单数，be 动词用 Is 提问。",
+        "There be 疑问句的回答仍用 there，即 Yes, there is.。",
+        "不能用 it 回答，也不能用助动词 Do。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "there be",
+        "疑问句"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_3_2_02",
+      "kp_id": "cnm_p_yingyu_6b_3_2",
+      "type": "fill",
+      "stem": "用 be 动词的适当形式填空：There ___ (not) any students in the classroom now.",
+      "options": [],
+      "answer": [
+        "aren't",
+        "are not"
+      ],
+      "explanation": [
+        "students 是复数，be 动词用 are。",
+        "否定式在 are 后加 not，写成 There aren't any students.。",
+        "否定句中 some 通常改为 any。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "there be",
+        "否定句"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_3_2_03",
+      "kp_id": "cnm_p_yingyu_6b_3_2",
+      "type": "judge",
+      "stem": "「There are a pen and two books on the desk.」句子正确。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "There be 遵循就近原则，靠近 be 的是 a pen。",
+        "a pen 是单数，应用 There is a pen and two books.。",
+        "若先说 two books，才用 There are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "there be",
+        "就近原则"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_4_2_01",
+      "kp_id": "cnm_p_yingyu_6b_4_2",
+      "type": "single",
+      "stem": "— It may rain tomorrow. — Don't worry. I ___ take an umbrella with me.",
+      "options": [
+        "will",
+        "will to",
+        "am will",
+        "wills"
+      ],
+      "answer": [
+        "will"
+      ],
+      "explanation": [
+        "说话时临时决定带伞，用 will + 动词原形。",
+        "will 没有人称变化，不能写成 wills 或 am will。",
+        "will 后直接接 take，不加 to。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "will"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_4_2_02",
+      "kp_id": "cnm_p_yingyu_6b_4_2",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：It ___ (not) be easy, but I will try my best.",
+      "options": [],
+      "answer": [
+        "won't",
+        "will not"
+      ],
+      "explanation": [
+        "will not 的缩写形式是 won't，不是 willn't。",
+        "won't 后接动词原形 be，写成 It won't be easy.。",
+        "后半句 will try 也是将来时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般将来时",
+        "否定"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_4_2_03",
+      "kp_id": "cnm_p_yingyu_6b_4_2",
+      "type": "judge",
+      "stem": "句子「We are going to having a party tonight.」是正确的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "be going to 后必须接动词原形 have。",
+        "正确句子是 We are going to have a party tonight.。",
+        "不能写成 having 或 has。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "动词原形"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_5_1_01",
+      "kp_id": "cnm_p_yingyu_6b_5_1",
+      "type": "single",
+      "stem": "你在街上想问邮局在哪里，最合适的开头是（ ）",
+      "options": [
+        "Excuse me. Where is the post office?",
+        "Hey! Where is the post office?",
+        "Where the post office is?",
+        "Tell me the post office."
+      ],
+      "answer": [
+        "Excuse me. Where is the post office?"
+      ],
+      "explanation": [
+        "向陌生人问路先用 Excuse me 表示礼貌。",
+        "特殊疑问句语序是 Where is the post office?。",
+        "Hey 过于随意，Tell me 显得命令，均不合适。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "情景交际",
+        "问路"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_5_1_02",
+      "kp_id": "cnm_p_yingyu_6b_5_1",
+      "type": "single",
+      "stem": "别人问路时，你想说「直走，然后在书店右转」，应该说（ ）",
+      "options": [
+        "Go straight, then turn right at the bookstore.",
+        "Go straight, then turn to right at the bookstore.",
+        "Go straight, then turn the right at the bookstore.",
+        "Go straightly, then turn right at the bookstore."
+      ],
+      "answer": [
+        "Go straight, then turn right at the bookstore."
+      ],
+      "explanation": [
+        "Go straight 意为直走，straight 是副词不用 straightly。",
+        "turn right 是固定搭配，right 前不加 to 或 the。",
+        "在书店处用介词 at，即 at the bookstore。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "情景交际",
+        "指路"
+      ]
+    },
+    {
+      "id": "q_yingyu_6b_5_1_03",
+      "kp_id": "cnm_p_yingyu_6b_5_1",
+      "type": "judge",
+      "stem": "别人为你指路后，应该说「Thank you.」表示感谢。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "得到别人帮助后说 Thank you 是基本礼貌。",
+        "也可以说 Thanks a lot. 或 Thank you very much.。",
+        "问路前说 Excuse me，得到帮助后说 Thank you。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "情景交际",
+        "礼貌用语"
+      ]
+    }
+  ]
+}

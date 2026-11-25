@@ -1,0 +1,1408 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "1a",
+    "book": "1a",
+    "stage": "小学",
+    "grade": "一年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_math_1a_1_1",
+      "name": "数一数与比多少",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 1,
+      "chapter": "第一单元 准备课",
+      "section": "1.1 数一数、比多少",
+      "prerequisites": [],
+      "xining_exam_frequency": "low",
+      "xining_tag": "基础起步内容，了解即可",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "数数要按一定顺序一个一个地数，不重复、不遗漏",
+        "数到几，就用几表示物体的个数",
+        "比多少用一一对应：一方有多余的就多，都没有多余就同样多"
+      ],
+      "confusions": [
+        "数数时漏数或重复数同一个物体",
+        "只凭物体大小判断多少，不看个数",
+        "把「第几个」当成「一共几个」"
+      ],
+      "typical_types": [
+        "数一数图中物体的个数",
+        "用连线法比出两行物体的多少",
+        "判断「第几」和「几个」的区别"
+      ],
+      "mastery_signs": [
+        "能数出 20 以内物体的个数且不重不漏",
+        "能用一一对应说出谁多、多几个"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_2_1",
+      "name": "上下、前后、左右",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 2,
+      "chapter": "第二单元 位置",
+      "section": "2.1 上下、前后、左右",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "low",
+      "xining_tag": "基础起步内容，了解即可",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "说位置要说清「谁在谁的哪一面」",
+        "判断前后以自己面对的方向为准",
+        "两人同向时左右相同，面对面时左右相反"
+      ],
+      "confusions": [
+        "把「上面」说成「左面」",
+        "两人面对面时把对方的左手当成自己的左手",
+        "只说「在前面」不说「在谁的前面」"
+      ],
+      "typical_types": [
+        "看图说出物体的上下前后关系",
+        "判断两人面对面时的左右",
+        "按要求摆放物体"
+      ],
+      "mastery_signs": [
+        "能一次说清 3 个物体的相互位置",
+        "能区分同向与面对面的左右"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_3_1",
+      "name": "1~5 的认识与分与合",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 3,
+      "chapter": "第三单元 1~5 的认识和加减法",
+      "section": "3.1 1~5 的认识",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "1~5 各数会数、会读、会写",
+        "每个数都能分成两个数，如 5 分成 1 和 4",
+        "相邻的两个数相差 1"
+      ],
+      "confusions": [
+        "把 3 分成 2 和 2（3=2+2 是错的）",
+        "数字与物体的个数对不上",
+        "分与合只记住一组就以为全部"
+      ],
+      "typical_types": [
+        "数一数并写数字",
+        "填分与合",
+        "找相邻数"
+      ],
+      "mastery_signs": [
+        "能说出 5 的全部 4 组分与合",
+        "能正着数、倒着数 1~5"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_3_2",
+      "name": "比大小与第几",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 3,
+      "chapter": "第三单元 1~5 的认识和加减法",
+      "section": "3.2 比大小",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        ">、<、= 分别读作大于、小于、等于",
+        "符号的开口朝着大数，尖头朝着小数",
+        "「第几」表示顺序位置，「几个」表示数量"
+      ],
+      "confusions": [
+        "把 3<5 读成「3 大于 5」",
+        "把「第 5 个」当成「一共 5 个」",
+        "写符号时开口朝小数"
+      ],
+      "typical_types": [
+        "在○里填 >、<、=",
+        "看图说出排第几",
+        "把几个数按大小排序"
+      ],
+      "mastery_signs": [
+        "能正确读写三组比较式子",
+        "能说清「第几」与「几个」的不同"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_3_3",
+      "name": "5 以内的加法",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 3,
+      "chapter": "第三单元 1~5 的认识和加减法",
+      "section": "3.3 加法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "加法表示把两个数合起来，用 + 连接",
+        "算式 2+3=5 读作「2 加 3 等于 5」",
+        "用数的分与合算加法，交换加数位置和不变"
+      ],
+      "confusions": [
+        "把加法题算成减法",
+        "以为 2+3 和 3+2 的结果不同",
+        "把 0 加几算成 0"
+      ],
+      "typical_types": [
+        "看图列加法算式",
+        "口算 5 以内加法",
+        "填出算式中的加数"
+      ],
+      "mastery_signs": [
+        "1 分钟能算对 10 道 5 以内加法",
+        "能说出 2+3=5 表示的实际意思"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_3_4",
+      "name": "5 以内的减法与 0",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 3,
+      "chapter": "第三单元 1~5 的认识和加减法",
+      "section": "3.4 减法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "减法表示从总数里去掉一部分，用 - 连接",
+        "5-2=3 读作「5 减 2 等于 3」",
+        "一个数减 0 还得原数，两个相同的数相减得 0"
+      ],
+      "confusions": [
+        "把 5-0 算成 0",
+        "把 5-5 算成 5",
+        "把 5-2 读成「2 减 5」"
+      ],
+      "typical_types": [
+        "看图列减法算式",
+        "口算 5 以内减法",
+        "计算含 0 的减法"
+      ],
+      "mastery_signs": [
+        "能说出 5-2=3 的实际意思",
+        "能算对含 0 和得 0 的减法"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_4_1",
+      "name": "长方体、正方体、圆柱和球",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 4,
+      "chapter": "第四单元 认识图形（一）",
+      "section": "4.1 认识立体图形",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "长方体有 6 个平平的面，对面一样大",
+        "正方体 6 个面都是正方形",
+        "圆柱上下两个面是圆，球能向任意方向滚动"
+      ],
+      "confusions": [
+        "把长方体当成正方体",
+        "以为圆柱和球都不能滚动",
+        "只看大小不看形状就分类"
+      ],
+      "typical_types": [
+        "识别生活中的立体图形",
+        "按形状给物体分类",
+        "判断哪种图形能滚动"
+      ],
+      "mastery_signs": [
+        "能把一堆物体按 4 种形状分类",
+        "能说出球与圆柱滚动的不同"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_5_1",
+      "name": "6~10 的认识与分与合",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 5,
+      "chapter": "第五单元 6~10 的认识和加减法",
+      "section": "5.1 6~10 的认识",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "6~10 各数的顺序、读法和写法",
+        "10 可以分成 1 和 9、2 和 8、3 和 7、4 和 6、5 和 5",
+        "10 个一是一个十"
+      ],
+      "confusions": [
+        "把 10 写成 01",
+        "7 和 8 的顺序颠倒",
+        "10 的分与合只记住一两组"
+      ],
+      "typical_types": [
+        "数一数写数",
+        "填分与合",
+        "找相邻数"
+      ],
+      "mastery_signs": [
+        "能一次说出 10 的 5 组分与合",
+        "能按顺序数 0~10 并倒着数"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_5_2",
+      "name": "10 以内的加减法与连加连减",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 5,
+      "chapter": "第五单元 6~10 的认识和加减法",
+      "section": "5.2 10 以内的加减法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "10 以内的加减法用数的分与合计算",
+        "连加、连减都按从左到右的顺序算",
+        "加减混合也按从左到右的顺序算"
+      ],
+      "confusions": [
+        "连加时先去算后面两个数",
+        "把 8-3+2 算成 8-(3+2)=3",
+        "算完忘写结果"
+      ],
+      "typical_types": [
+        "口算 10 以内加减法",
+        "看图列连加连减算式",
+        "填数使等式成立"
+      ],
+      "mastery_signs": [
+        "能正确计算三个数的连加连减",
+        "能按图意列出正确的算式"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_6_1",
+      "name": "11~20 各数的认识",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 6,
+      "chapter": "第六单元 11~20 各数的认识",
+      "section": "6.1 11~20 各数的认识",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "10 个一是一个十",
+        "十几由 1 个十和几个一组成",
+        "20 由 2 个十组成，个位写 0"
+      ],
+      "confusions": [
+        "把 13 写成 103",
+        "把 2 个十写成 2",
+        "十几的十位和个位写颠倒"
+      ],
+      "typical_types": [
+        "看图写数",
+        "填数的组成",
+        "按顺序填数"
+      ],
+      "mastery_signs": [
+        "能说出 15 由 1 个十和 5 个一组成",
+        "能正确读写出 11~20 各数"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_7_1",
+      "name": "认识整时",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 7,
+      "chapter": "第七单元 认识钟表",
+      "section": "7.1 认识整时",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_6_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "钟面上有 12 个数字、12 个大格，有两根针",
+        "分针指向 12，时针指向几就是几时",
+        "整时可以写成「3 时」，也可以写成 3:00"
+      ],
+      "confusions": [
+        "分针指 12、时针指 3 说成 12 时",
+        "把电子表示写成 3:12",
+        "分不清时针和分针"
+      ],
+      "typical_types": [
+        "看钟面写时刻",
+        "按时刻画出指针",
+        "判断某个时刻说得对不对"
+      ],
+      "mastery_signs": [
+        "能正确读出 6 个整时",
+        "能用两种写法表示同一个整时"
+      ]
+    },
+    {
+      "id": "cnm_p_math_1a_8_1",
+      "name": "20 以内的进位加法（凑十法）",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 8,
+      "chapter": "第八单元 20 以内的进位加法",
+      "section": "8.1 9 加几",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1a_5_2",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_p_math_1a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "凑十法：看大数、拆小数、凑成十、再加剩下的",
+        "9 加几先把 9 凑成 10，要从另一个数里拿出 1",
+        "交换加数的位置，和不变"
+      ],
+      "confusions": [
+        "9+6 算成 14（少加 1）",
+        "拆错另一个数",
+        "凑成十以后忘记加剩下的数"
+      ],
+      "typical_types": [
+        "口算 9、8、7 加几",
+        "用凑十法说计算过程",
+        "填算式中的数"
+      ],
+      "mastery_signs": [
+        "能说出 9+6 的凑十过程",
+        "1 分钟能算对 10 道进位加法"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_1a_1_1_01",
+      "kp_id": "cnm_p_math_1a_1_1",
+      "type": "single",
+      "stem": "小猴原来有 5 个桃子，又摘来 3 个。现在小猴一共有多少个桃子？",
+      "options": [
+        "5 个",
+        "7 个",
+        "8 个",
+        "9 个"
+      ],
+      "answer": [
+        "8 个"
+      ],
+      "explanation": [
+        "原来有 5 个，从 5 开始接着数。",
+        "再数新摘的 3 个：6、7、8。",
+        "5+3 = 8，所以一共有 8 个桃子。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "接着数",
+        "数数",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_1_1_02",
+      "kp_id": "cnm_p_math_1a_1_1",
+      "type": "single",
+      "stem": "第一排摆了 7 支铅笔，第二排摆了 5 块橡皮。1 支铅笔对着 1 块橡皮，铅笔会比橡皮多出几支？",
+      "options": [
+        "1 支",
+        "2 支",
+        "3 支",
+        "5 支"
+      ],
+      "answer": [
+        "2 支"
+      ],
+      "explanation": [
+        "一一对应后，前 5 支铅笔各对 1 块橡皮。",
+        "铅笔还剩 7-5 = 2 支没有橡皮可对。",
+        "所以铅笔比橡皮多出 2 支。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一一对应",
+        "比多少"
+      ]
+    },
+    {
+      "id": "q_math_1a_1_1_03",
+      "kp_id": "cnm_p_math_1a_1_1",
+      "type": "fill",
+      "stem": "小朋友排队做操，从前往后数小明是第 4 个，他后面还有 3 个小朋友。这一队一共有____个小朋友。",
+      "options": [],
+      "answer": [
+        "7",
+        "7个",
+        "7 个"
+      ],
+      "explanation": [
+        "小明前面有 4-1 = 3 个小朋友。",
+        "前面 3 人加上小明：3+1 = 4 人。",
+        "再加上后面 3 人：4+3 = 7 人。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "排队问题",
+        "第几与几个"
+      ]
+    },
+    {
+      "id": "q_math_1a_2_1_01",
+      "kp_id": "cnm_p_math_1a_2_1",
+      "type": "single",
+      "stem": "书架上层放着 3 本故事书，下层放着 5 本漫画书。故事书在漫画书的（ ）",
+      "options": [
+        "上面",
+        "下面",
+        "左边",
+        "右边"
+      ],
+      "answer": [
+        "上面"
+      ],
+      "explanation": [
+        "两人都面向黑板坐，看到的左右方向相同。",
+        "小明坐在小红的左边，两人相差 1 个座位。",
+        "第 2 排从左数第 1 个是小明，那小红就在小明的右边。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "上下位置",
+        "位置描述"
+      ]
+    },
+    {
+      "id": "q_math_1a_2_1_02",
+      "kp_id": "cnm_p_math_1a_2_1",
+      "type": "single",
+      "stem": "教室里小明和小红都面向黑板坐，小明坐在小红的左边。那么小红坐在小明的（ ）",
+      "options": [
+        "左边",
+        "右边",
+        "前面",
+        "后面"
+      ],
+      "answer": [
+        "右边"
+      ],
+      "explanation": [
+        "教室里有 2 个座位挨着，小明坐左边那个。",
+        "小红坐右边那个，所以小红在小明的右边。",
+        "2 个座位左右相邻，位置正好互换。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "左右",
+        "相对位置"
+      ]
+    },
+    {
+      "id": "q_math_1a_2_1_03",
+      "kp_id": "cnm_p_math_1a_2_1",
+      "type": "fill",
+      "stem": "桌子上面放着 2 个杯子，桌子下面放着 1 个皮球。皮球在桌子的____面。",
+      "options": [],
+      "answer": [
+        "下",
+        "下面",
+        "桌面下"
+      ],
+      "explanation": [
+        "桌子上面放着 2 个杯子，在桌面上方。",
+        "桌子下面放着 1 个皮球，在桌面下方 1 层。",
+        "所以皮球在桌子的下面，答案填「下」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "上下位置",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_1_01",
+      "kp_id": "cnm_p_math_1a_3_1",
+      "type": "fill",
+      "stem": "把 5 个圆片分成两堆，一堆放 2 个，另一堆放____个。",
+      "options": [],
+      "answer": [
+        "3",
+        "3个",
+        "3 个"
+      ],
+      "explanation": [
+        "5 个圆片分成两堆，总数还是 5。",
+        "一堆是 2 个，另一堆就是 5-2 = 3 个。",
+        "验证：2+3 = 5，分对了。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "5的分与合",
+        "减法雏形"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_1_02",
+      "kp_id": "cnm_p_math_1a_3_1",
+      "type": "single",
+      "stem": "把 4 个苹果正好分成两堆，并且两堆同样多，应该怎么分？",
+      "options": [
+        "1 个和 3 个",
+        "2 个和 2 个",
+        "3 个和 1 个",
+        "4 个和 0 个"
+      ],
+      "answer": [
+        "2 个和 2 个"
+      ],
+      "explanation": [
+        "1 个和 3 个：1 ≠ 3，两堆不一样多。",
+        "2 个和 2 个：2 = 2，两堆同样多。",
+        "4-2 = 2，所以每堆 2 个正好分完。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "4的分与合",
+        "同样多"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_1_03",
+      "kp_id": "cnm_p_math_1a_3_1",
+      "type": "single",
+      "stem": "小朋友排队做游戏，小华排在第 3 个，他前面的小朋友有几个？",
+      "options": [
+        "1 个",
+        "2 个",
+        "3 个",
+        "4 个"
+      ],
+      "answer": [
+        "2 个"
+      ],
+      "explanation": [
+        "「第 3 个」表示从前数到他正好是 3 个人。",
+        "这 3 个人里有小华自己 1 个。",
+        "所以前面有 3-1 = 2 个小朋友。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "第几与几个",
+        "排队问题"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_2_01",
+      "kp_id": "cnm_p_math_1a_3_2",
+      "type": "single",
+      "stem": "在 3○5 的○里填上合适的符号，应该填（ ）",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "+"
+      ],
+      "answer": [
+        "<"
+      ],
+      "explanation": [
+        "3 个比 5 个少，所以 3 小于 5。",
+        "写「小于」用符号 <，尖头朝小数 3。",
+        "3<5 读作「3 小于 5」，填 <。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "大于小于号",
+        "符号方向"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_2_02",
+      "kp_id": "cnm_p_math_1a_3_2",
+      "type": "single",
+      "stem": "从左往右数小兔排第 4 个，这一排一共有 4 只小动物。下面哪句话是对的？",
+      "options": [
+        "小兔前面有 4 只小动物",
+        "小兔前面有 3 只小动物",
+        "小兔后面有 3 只小动物",
+        "小兔是第一个"
+      ],
+      "answer": [
+        "小兔前面有 3 只小动物"
+      ],
+      "explanation": [
+        "「第 4 个」说明数到小兔正好 4 只。",
+        "这 4 只里包括小兔自己 1 只。",
+        "所以前面有 4-1 = 3 只，后面 0 只。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "第几与几个",
+        "位置"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_2_03",
+      "kp_id": "cnm_p_math_1a_3_2",
+      "type": "fill",
+      "stem": "把 2、5、0、3 四个数按从小到大排列，排在最前面的数是____。",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "这四个数中 0 表示一个也没有。",
+        "0 比 2、3、5 都小。",
+        "所以从小到大排，最前面是 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "数的大小比较",
+        "排序"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_3_01",
+      "kp_id": "cnm_p_math_1a_3_3",
+      "type": "single",
+      "stem": "盘子里原来有 2 个苹果，妈妈又放进 3 个。现在盘子里一共有几个苹果？列式是（ ）",
+      "options": [
+        "2+3=5（个）",
+        "3-2=1（个）",
+        "2+3=6（个）",
+        "5-3=2（个）"
+      ],
+      "answer": [
+        "2+3=5（个）"
+      ],
+      "explanation": [
+        "原来 2 个，又放进 3 个，是合起来。",
+        "合起来用加法：2+3。",
+        "2 和 3 合起来是 5，所以 2+3 = 5（个）。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "加法意义",
+        "看图列式",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_3_02",
+      "kp_id": "cnm_p_math_1a_3_3",
+      "type": "fill",
+      "stem": "算一算：1+4=____。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "1 和 4 合起来是几，就是 1+4 的结果。",
+        "从 1 接着数 4 个：2、3、4、5。",
+        "所以 1+4 = 5。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "5以内加法",
+        "口算"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_3_03",
+      "kp_id": "cnm_p_math_1a_3_3",
+      "type": "single",
+      "stem": "小明算 3+2 时写成了 3+2=6，他错在哪里？",
+      "options": [
+        "把加法当成了减法",
+        "两个数合起来是 5，不是 6",
+        "3+2 应该等于 4",
+        "加号写错了"
+      ],
+      "answer": [
+        "两个数合起来是 5，不是 6"
+      ],
+      "explanation": [
+        "3 和 2 合起来，从 3 接着数 2 个：4、5。",
+        "所以 3+2 = 5。",
+        "他写成 6，是多算了 1 个，结果错了。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "加法计算",
+        "错因分析"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_4_01",
+      "kp_id": "cnm_p_math_1a_3_4",
+      "type": "single",
+      "stem": "树上有 5 只小鸟，飞走了 2 只，树上还剩几只？列式是（ ）",
+      "options": [
+        "5-2=3（只）",
+        "5+2=7（只）",
+        "2+3=5（只）",
+        "5-3=2（只）"
+      ],
+      "answer": [
+        "5-2=3（只）"
+      ],
+      "explanation": [
+        "原来 5 只，飞走 2 只，是从总数里去掉。",
+        "去掉用减法：5-2。",
+        "5 去掉 2 还剩 3，所以 5-2 = 3（只）。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "减法意义",
+        "看图列式",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_4_02",
+      "kp_id": "cnm_p_math_1a_3_4",
+      "type": "single",
+      "stem": "小马虎算 4-4 时得到 4，他认为减号后面的 4 可以不管。正确的结果应该是（ ）",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "8"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "4 个物体全部去掉 4 个，一个也不剩。",
+        "两个相同的数相减，结果是 0。",
+        "所以 4-4 = 0，不是 4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "得数为0的减法",
+        "减法意义"
+      ]
+    },
+    {
+      "id": "q_math_1a_3_4_03",
+      "kp_id": "cnm_p_math_1a_3_4",
+      "type": "fill",
+      "stem": "有 5 个气球，飞走了 1 个，还剩____个。",
+      "options": [],
+      "answer": [
+        "4",
+        "4个",
+        "4 个"
+      ],
+      "explanation": [
+        "5 个气球去掉飞走的 1 个。",
+        "5-1 = 4。",
+        "所以还剩 4 个气球。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "5以内减法",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_4_1_01",
+      "kp_id": "cnm_p_math_1a_4_1",
+      "type": "single",
+      "stem": "一个物体的六个面都是正方形，这个物体是（ ）",
+      "options": [
+        "长方体",
+        "正方体",
+        "圆柱",
+        "球"
+      ],
+      "answer": [
+        "正方体"
+      ],
+      "explanation": [
+        "正方体有 6 个面，6 个面都是完全一样的正方形。",
+        "长方体也有 6 个面，一般前后 2 个面是长方形。",
+        "题目说 6 个面都是正方形，所以是正方体。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正方体特征",
+        "图形辨认"
+      ]
+    },
+    {
+      "id": "q_math_1a_4_1_02",
+      "kp_id": "cnm_p_math_1a_4_1",
+      "type": "single",
+      "stem": "把长方体、正方体、圆柱、球放在斜面上，能向任意方向滚动的是（ ）",
+      "options": [
+        "长方体",
+        "正方体",
+        "圆柱",
+        "球"
+      ],
+      "answer": [
+        "球"
+      ],
+      "explanation": [
+        "球表面没有平平的面，各个方向都是圆的，能任意滚。",
+        "圆柱只能沿 1 个方向滚动，不能任意滚。",
+        "长方体、正方体有 6 个平面，只能滑动，所以选球。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "球的特征",
+        "滚动与滑动"
+      ]
+    },
+    {
+      "id": "q_math_1a_4_1_03",
+      "kp_id": "cnm_p_math_1a_4_1",
+      "type": "fill",
+      "stem": "易拉罐的形状是____。",
+      "options": [],
+      "answer": [
+        "圆柱",
+        "圆柱体"
+      ],
+      "explanation": [
+        "先看图：物体的上下两个面是一样大的圆形，侧面是弯曲的曲面。",
+        "这样形状的物体叫圆柱，比如易拉罐、茶杯、铅笔的笔杆。",
+        "题目给出的物体正是这个形状，所以答案是圆柱。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "圆柱特征",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_5_1_01",
+      "kp_id": "cnm_p_math_1a_5_1",
+      "type": "fill",
+      "stem": "和 7 相邻的两个数是 6 和____。",
+      "options": [],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "相邻的数相差 1。",
+        "7 后面的一个数是 7+1 = 8。",
+        "所以和 7 相邻的数是 6 和 8。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "相邻数",
+        "数的顺序"
+      ]
+    },
+    {
+      "id": "q_math_1a_5_1_02",
+      "kp_id": "cnm_p_math_1a_5_1",
+      "type": "single",
+      "stem": "10 可以分成 3 和几？",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": [
+        "7"
+      ],
+      "explanation": [
+        "10 分成 3 和几，用 10-3 来算。",
+        "3 和 7 合起来正好是 10：3+7 = 10。",
+        "所以 10 可以分成 3 和 7。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "10的分与合",
+        "减法"
+      ]
+    },
+    {
+      "id": "q_math_1a_5_1_03",
+      "kp_id": "cnm_p_math_1a_5_1",
+      "type": "single",
+      "stem": "把 10 个桃子平均分给 2 个小朋友，每人分到几个？",
+      "options": [
+        "4 个",
+        "5 个",
+        "6 个",
+        "10 个"
+      ],
+      "answer": [
+        "5 个"
+      ],
+      "explanation": [
+        "平均分就是每人分得同样多。",
+        "5 和 5 合起来是 10：5+5 = 10。",
+        "所以每人分到 5 个桃子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "10的分与合",
+        "平均分",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_1a_5_2_01",
+      "kp_id": "cnm_p_math_1a_5_2",
+      "type": "single",
+      "stem": "计算 8-3+2 的结果是（ ）",
+      "options": [
+        "3",
+        "7",
+        "9",
+        "13"
+      ],
+      "answer": [
+        "7"
+      ],
+      "explanation": [
+        "连减连加按从左到右的顺序算。",
+        "先算 8-3 = 5。",
+        "再算 5+2 = 7，所以结果是 7。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "加减混合",
+        "运算顺序"
+      ]
+    },
+    {
+      "id": "q_math_1a_5_2_02",
+      "kp_id": "cnm_p_math_1a_5_2",
+      "type": "fill",
+      "stem": "计算：6+3-4=____。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "按从左到右的顺序算。",
+        "先算 6+3 = 9。",
+        "再算 9-4 = 5，所以结果是 5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "加减混合",
+        "口算"
+      ]
+    },
+    {
+      "id": "q_math_1a_5_2_03",
+      "kp_id": "cnm_p_math_1a_5_2",
+      "type": "single",
+      "stem": "小丽算 10-2-3 时先去算 2-3，算不下去了。正确的结果是（ ）",
+      "options": [
+        "5",
+        "6",
+        "11",
+        "15"
+      ],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "连减必须按从左到右的顺序算。",
+        "先算 10-2 = 8。",
+        "再算 8-3 = 5，所以结果是 5。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "连减",
+        "运算顺序"
+      ]
+    },
+    {
+      "id": "q_math_1a_6_1_01",
+      "kp_id": "cnm_p_math_1a_6_1",
+      "type": "single",
+      "stem": "1 个十和 6 个一合起来是多少？",
+      "options": [
+        "16",
+        "61",
+        "106",
+        "7"
+      ],
+      "answer": [
+        "16"
+      ],
+      "explanation": [
+        "1 个十就是 10。",
+        "再加上 6 个一：10+6 = 16。",
+        "所以合起来是 16。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数的组成",
+        "十几的认识"
+      ]
+    },
+    {
+      "id": "q_math_1a_6_1_02",
+      "kp_id": "cnm_p_math_1a_6_1",
+      "type": "fill",
+      "stem": "15 里面有 1 个十和____个一。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "15 的十位上是 1，表示 1 个十。",
+        "个位上是 5，表示 5 个一。",
+        "验证：10+5 = 15，所以填 5。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "数位",
+        "数的组成"
+      ]
+    },
+    {
+      "id": "q_math_1a_6_1_03",
+      "kp_id": "cnm_p_math_1a_6_1",
+      "type": "single",
+      "stem": "2 个十合起来是多少？",
+      "options": [
+        "2",
+        "20",
+        "12",
+        "200"
+      ],
+      "answer": [
+        "20"
+      ],
+      "explanation": [
+        "1 个十是 10。",
+        "2 个十就是 10+10 = 20。",
+        "20 十位上是 2，个位上是 0，不能写成 2。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "2个十",
+        "整十数"
+      ]
+    },
+    {
+      "id": "q_math_1a_7_1_01",
+      "kp_id": "cnm_p_math_1a_7_1",
+      "type": "single",
+      "stem": "钟面上分针指向 12，时针指向 8，这时是（ ）",
+      "options": [
+        "8 时",
+        "12 时",
+        "20 时",
+        "8 时 12 分"
+      ],
+      "answer": [
+        "8 时"
+      ],
+      "explanation": [
+        "分针指向 12，说明正好是整时。",
+        "整时看时针，时针指向 8。",
+        "所以这时是 8 时。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "整时",
+        "看钟面"
+      ]
+    },
+    {
+      "id": "q_math_1a_7_1_02",
+      "kp_id": "cnm_p_math_1a_7_1",
+      "type": "fill",
+      "stem": "上午 3 时用电子表的写法表示是____。",
+      "options": [],
+      "answer": [
+        "3:00",
+        "3：00",
+        "03:00",
+        "3时",
+        "3 时"
+      ],
+      "explanation": [
+        "整时的电子表示，冒号前写时，冒号后写 00。",
+        "3 时表示 3 点整，分钟是 0 分。",
+        "所以写成 3:00。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "电子表示法",
+        "整时"
+      ]
+    },
+    {
+      "id": "q_math_1a_7_1_03",
+      "kp_id": "cnm_p_math_1a_7_1",
+      "type": "judge",
+      "stem": "判断：钟面上分针指向 12，时针指向 5，这时是 12 时。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "分针指向 12 只说明是整时，不表示几时。",
+        "整时要看时针指向几。",
+        "时针指向 5，所以是 5 时，不是 12 时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "整时判断",
+        "时针分针"
+      ]
+    },
+    {
+      "id": "q_math_1a_8_1_01",
+      "kp_id": "cnm_p_math_1a_8_1",
+      "type": "single",
+      "stem": "用凑十法计算 9+5 时，要先把 9 凑成 10，需要从 5 里拿出几？",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "9 再添上 1 就凑成 10：9+1 = 10。",
+        "所以要从 5 里拿出 1。",
+        "5 分成 1 和 4，10+4 = 14。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "凑十法",
+        "9加几"
+      ]
+    },
+    {
+      "id": "q_math_1a_8_1_02",
+      "kp_id": "cnm_p_math_1a_8_1",
+      "type": "fill",
+      "stem": "计算：9+7=____。",
+      "options": [],
+      "answer": [
+        "16"
+      ],
+      "explanation": [
+        "把 7 分成 1 和 6。",
+        "先算 9+1 = 10。",
+        "再算 10+6 = 16，所以 9+7 = 16。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "进位加法",
+        "凑十法"
+      ]
+    },
+    {
+      "id": "q_math_1a_8_1_03",
+      "kp_id": "cnm_p_math_1a_8_1",
+      "type": "single",
+      "stem": "小马虎用凑十法算 9+6，9+1=10 后却写成 10+5=14。正确的结果是（ ）",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": [
+        "15"
+      ],
+      "explanation": [
+        "把 6 分成 1 和 5，这是对的。",
+        "9+1 = 10，凑成了一个十。",
+        "还要加上剩下的 5：10+5 = 15，所以他算错了。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "凑十法",
+        "错因分析"
+      ]
+    }
+  ]
+}

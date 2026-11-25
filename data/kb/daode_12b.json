@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "道德与法治",
+    "book_id": "12b",
+    "stage": "高中",
+    "grade": "高三下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_daode_12b_1_1",
+      "name": "我国的根本政治制度与民主实践",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一单元 中国特色社会主义",
+      "section": "1.1 人民当家作主",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_12a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·人民当家作主",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "人民代表大会制度是我国的根本政治制度",
+        "人民代表大会制度遵循民主集中制原则",
+        "全国人大及常委会行使国家立法权",
+        "全过程人民民主是最广泛、最真实、最管用的民主"
+      ],
+      "confusions": [
+        "把人民代表大会制度与政党制度混淆",
+        "认为人大代表由选民直接选举产生",
+        "忽略民主集中制的组织原则"
+      ],
+      "typical_types": [
+        "政治制度辨析",
+        "国家机构职权分析",
+        "民主实践评价"
+      ],
+      "mastery_signs": [
+        "能说明人大代表产生方式",
+        "能分析民主集中制原则的体现"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_12b_1_2",
+      "name": "全面依法治国与国家治理",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一单元 中国特色社会主义",
+      "section": "1.2 全面依法治国",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_12b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·全面依法治国",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "全面依法治国是新时代中国特色社会主义的本质要求",
+        "科学立法、严格执法、公正司法、全民守法构成完整要求",
+        "法治国家、法治政府、法治社会一体建设",
+        "法治是国家治理体系和治理能力的重要依托"
+      ],
+      "confusions": [
+        "认为法治建设只需严格执法",
+        "把德治与法治割裂",
+        "忽略司法公正的保障作用"
+      ],
+      "typical_types": [
+        "依法治国环节分析",
+        "法治建设举措评价",
+        "国家治理能力分析"
+      ],
+      "mastery_signs": [
+        "能区分科学立法与严格执法的主体与对象",
+        "能说明法治与德治相结合的意义"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_12b_2_1",
+      "name": "经济与社会：高质量发展",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第二单元 经济与社会",
+      "section": "2.1 发展格局与共同富裕",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_12b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·高质量发展",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "我国实行以公有制为主体、多种所有制经济共同发展的基本经济制度",
+        "市场在资源配置中起决定性作用，更好发挥政府作用",
+        "共同富裕是社会主义的本质要求",
+        "新发展理念是创新、协调、绿色、开放、共享"
+      ],
+      "confusions": [
+        "把多种所有制经济共同发展等同于私有制为主体",
+        "认为共同富裕是同步同等富裕",
+        "忽略新发展理念的整体性"
+      ],
+      "typical_types": [
+        "基本经济制度辨析",
+        "新发展理念分析",
+        "共同富裕理解"
+      ],
+      "mastery_signs": [
+        "能列举基本经济制度的具体内容",
+        "能说明共享发展理念的内涵"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_12b_2_2",
+      "name": "文化自信与文化强国建设",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第二单元 经济与社会",
+      "section": "2.2 文化自信与文化强国",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_12b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·文化自信",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "文化自信是一个国家、民族发展中更基本、更深沉、更持久的力量",
+        "中华优秀传统文化是中华民族的突出优势",
+        "文化是一个国家、一个民族的灵魂",
+        "建设文化强国必须坚定文化自信、增强文化主体责任担当"
+      ],
+      "confusions": [
+        "把文化自信等同于盲目自大",
+        "认为传统文化不需要继承发展",
+        "忽略文化与经济政治相互影响的关系"
+      ],
+      "typical_types": [
+        "文化自信内涵分析",
+        "文化强国建设路径",
+        "具体文化现象评价"
+      ],
+      "mastery_signs": [
+        "能说明文化自信的来源与意义",
+        "能举例说明中华优秀传统文化的当代价值"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_daode_12b_1_1_01",
+      "kp_id": "cnm_s_daode_12b_1_1",
+      "type": "single",
+      "stem": "我国人民代表大会制度的组织原则是（ ）",
+      "options": [
+        "民主集中制",
+        "议行合一",
+        "三权分立",
+        "联邦制"
+      ],
+      "answer": [
+        "民主集中制"
+      ],
+      "explanation": [
+        "人民代表大会制度遵循民主集中制原则",
+        "人民统一行使国家权力，重大问题集体决定",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "人民代表大会制度|组织原则"
+      ]
+    },
+    {
+      "id": "q_daode_12b_1_1_02",
+      "kp_id": "cnm_s_daode_12b_1_1",
+      "type": "fill",
+      "stem": "我国的根本政治制度是 ____ 制度。",
+      "options": [],
+      "answer": [
+        "人民代表大会"
+      ],
+      "explanation": [
+        "人民代表大会制度是我国的根本政治制度",
+        "它保障了人民当家作主",
+        "所以填「人民代表大会」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "根本政治制度|人民代表大会"
+      ]
+    },
+    {
+      "id": "q_daode_12b_1_1_03",
+      "kp_id": "cnm_s_daode_12b_1_1",
+      "type": "judge",
+      "stem": "人大代表由选民直接选举产生。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "县级、乡级人大代表由选民直接选举产生",
+        "县级以上人大代表由下一级人民代表大会选举产生",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "人大代表|产生方式"
+      ]
+    },
+    {
+      "id": "q_daode_12b_1_2_01",
+      "kp_id": "cnm_s_daode_12b_1_2",
+      "type": "single",
+      "stem": "全面依法治国的要求包括科学立法、严格执法、公正司法和（ ）",
+      "options": [
+        "全民守法",
+        "以德治国",
+        "党的领导",
+        "人民监督"
+      ],
+      "answer": [
+        "全民守法"
+      ],
+      "explanation": [
+        "全面依法治国要求科学立法、严格执法、公正司法、全民守法",
+        "四者构成完整链条",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "全面依法治国|要求"
+      ]
+    },
+    {
+      "id": "q_daode_12b_1_2_02",
+      "kp_id": "cnm_s_daode_12b_1_2",
+      "type": "fill",
+      "stem": "法律是道德的保障，道德是法律的 ____。",
+      "options": [],
+      "answer": [
+        "补充"
+      ],
+      "explanation": [
+        "道德为法律实施提供思想與舆论支持",
+        "法律通过国家强制力保障道德规范实施",
+        "二者相辅相成，填「补充」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "法律与道德|关系"
+      ]
+    },
+    {
+      "id": "q_daode_12b_1_2_03",
+      "kp_id": "cnm_s_daode_12b_1_2",
+      "type": "judge",
+      "stem": "法治是国家治理体系和治理能力的重要依托，推进法治建设可以单独完成治理任务。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "法治是重要依托但不是全部",
+        "还需要-democratic制度、经济与文化等各要素配合",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "法治|国家治理"
+      ]
+    },
+    {
+      "id": "q_daode_12b_2_1_01",
+      "kp_id": "cnm_s_daode_12b_2_1",
+      "type": "single",
+      "stem": "我国的基本经济制度是（ ）",
+      "options": [
+        "公有制为主体、多种所有制经济共同发展",
+        "私有制为主体、多种所有制经济共同发展",
+        "完全公有制",
+        "完全按需分配"
+      ],
+      "answer": [
+        "公有制为主体、多种所有制经济共同发展"
+      ],
+      "explanation": [
+        "公有制为主体是社会主义市场经济的重要标志",
+        "多种所有制经济共同发展激发市场活力",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基本经济制度|内容"
+      ]
+    },
+    {
+      "id": "q_daode_12b_2_1_02",
+      "kp_id": "cnm_s_daode_12b_2_1",
+      "type": "fill",
+      "stem": "新发展理念包括创新、协调、绿色、开放和 ____。",
+      "options": [],
+      "answer": [
+        "共享"
+      ],
+      "explanation": [
+        "新发展理念的五大理念构成完整体系",
+        "共享发展解决的是社会公平正义问题",
+        "所以填「共享」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "新发展理念|内容"
+      ]
+    },
+    {
+      "id": "q_daode_12b_2_1_03",
+      "kp_id": "cnm_s_daode_12b_2_1",
+      "type": "judge",
+      "stem": "共同富裕意味着全体人民同时、同等程度地富裕。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "共同富裕是全体人民共同富裕，但不同地区富裕程度有差异",
+        "是分阶段推进的共同富裕",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "共同富裕|理解"
+      ]
+    },
+    {
+      "id": "q_daode_12b_2_2_01",
+      "kp_id": "cnm_s_daode_12b_2_2",
+      "type": "single",
+      "stem": "被称为一个国家、一个民族灵魂的是（ ）",
+      "options": [
+        "文化",
+        "经济",
+        "政治",
+        "科技"
+      ],
+      "answer": [
+        "文化"
+      ],
+      "explanation": [
+        "文化是一个国家、一个民族的灵魂",
+        "没有高度文化自信就没有文化自强",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "文化|地位"
+      ]
+    },
+    {
+      "id": "q_daode_12b_2_2_02",
+      "kp_id": "cnm_s_daode_12b_2_2",
+      "type": "fill",
+      "stem": "文化自信是一个国家、民族发展中更基本、更深沉、更持久的 ____。",
+      "options": [],
+      "answer": [
+        "力量"
+      ],
+      "explanation": [
+        "文化自信是更基本、更深沉、更持久的力量",
+        "它是一个国家、民族发展中的深层力量",
+        "所以填「力量」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "文化自信|地位"
+      ]
+    },
+    {
+      "id": "q_daode_12b_2_2_03",
+      "kp_id": "cnm_s_daode_12b_2_2",
+      "type": "judge",
+      "stem": "坚定文化自信就是认为本民族文化优于其他民族文化。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "文化自信建立在对本民族文化肯定同时尊重其他文化的基础上",
+        "盲目自大与夜郎自大不是文化自信",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "文化自信|辨析"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1494 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "5a",
+    "stage": "小学",
+    "grade": "五年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_math_5a_1_1",
+      "name": "小数乘整数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 1,
+      "chapter": "第一章 小数乘法",
+      "section": "1.1 小数乘整数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_4b_9_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·小数乘整数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "小数乘整数，先按整数乘法算出积，再点上小数点",
+        "因数中有几位小数，积就从右起数出几位点上小数点",
+        "积末尾有 0 的要化简，如 2.5×40=100",
+        "用单价×数量=总价解决购物问题"
+      ],
+      "confusions": [
+        "先按整数乘法算出积，再点上小数点",
+        "因数中有几位小数，积就从右起数出几位点上小数点",
+        "积末尾有 0 的要化简，如 2.5×40=100"
+      ],
+      "typical_types": [
+        "先点小数点再计算，或数错积的小数位数",
+        "忘记化简积末尾的 0，把 1.5×20 的结果写成 30.0",
+        "把小数乘整数错算成缩小结果"
+      ],
+      "mastery_signs": [
+        "能算出 1.5×20=30",
+        "能用 6.5×4=26 求买 4 支钢笔的总价"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_1_2",
+      "name": "小数乘小数与积的近似数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 1,
+      "chapter": "第一章 小数乘法",
+      "section": "1.2 小数乘小数 1.3 积的近似数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·小数乘小数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "小数乘小数，先按整数乘法算出积，再看两个因数共有几位小数",
+        "积的小数位数不够时，要在前面补 0 再点小数点",
+        "求积的近似数时，看比保留位数多一位的数，用四舍五入法",
+        "估算时把小数看成接近的整数判断积的范围"
+      ],
+      "confusions": [
+        "两个因数共有几位小数数错",
+        "小数位数不够时忘记在前面补 0",
+        "求近似数时忘记用四舍五入"
+      ],
+      "typical_types": [
+        "小数乘小数的计算",
+        "求积的近似数（保留几位小数）",
+        "单价×数量购物付钱"
+      ],
+      "mastery_signs": [
+        "能算出 0.25×0.4=0.1",
+        "能把 8.61 保留一位小数得 8.6"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_1_3",
+      "name": "整数乘法运算律推广到小数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 1,
+      "chapter": "第一章 小数乘法",
+      "section": "1.4 整数乘法运算律推广到小数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·小数简便运算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "整数乘法的交换律、结合律、分配律对小数乘法同样适用",
+        "如 1.25×0.8×8 可用结合律先算 1.25×0.8=1",
+        "如 2.5×101 用分配律拆成 2.5×100+2.5×1",
+        "简算时先观察数的特征，凑整计算"
+      ],
+      "confusions": [
+        "把分配律用错，只乘其中一个加数",
+        "凑整时改动了数的大小",
+        "认为运算律只对整数适用"
+      ],
+      "typical_types": [
+        "用运算律进行小数简算",
+        "选择合适的简算方法",
+        "简算结果的检验"
+      ],
+      "mastery_signs": [
+        "能算 1.25×0.8×8=8",
+        "能用分配律算 2.5×101=252.5"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_2_1",
+      "name": "用数对确定位置",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 2,
+      "chapter": "第二章 位置",
+      "section": "2.1 位置",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·数对与位置",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "竖排叫列，横排叫行，确定位置先说列再说行",
+        "数对 (3,4) 表示第 3 列第 4 行，列在前、行在后",
+        "同一列的数对第一个数相同，同一行的数对第二个数相同",
+        "数对中的两个数顺序不同，表示的位置不同"
+      ],
+      "confusions": [
+        "把列和行弄反，把第 3 列第 4 行写成 (4,3)",
+        "认为 (2,5) 和 (5,2) 表示同一个位置",
+        "数数列数时从 0 开始出错"
+      ],
+      "typical_types": [
+        "用数对表示位置",
+        "根据数对找位置",
+        "同列同行数对的特征"
+      ],
+      "mastery_signs": [
+        "能把第 3 列第 4 行写成数对 (3,4)",
+        "能由数对 (4,5) 说出是第 4 列第 5 行"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_3_1",
+      "name": "除数是整数的小数除法",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 3,
+      "chapter": "第三章 小数除法",
+      "section": "3.1 除数是整数的小数除法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·小数除以整数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "按整数除法的方法计算，商的小数点要和被除数的小数点对齐",
+        "整数部分不够商 1 时，要在个位商 0 占位",
+        "除到被除数末尾还有余数时，添 0 继续除",
+        "用总价÷数量=单价解决实际问题"
+      ],
+      "confusions": [
+        "商的小数点没有和被除数的小数点对齐",
+        "整数部分不够商 1 时忘记商 0 占位",
+        "余数后面忘记添 0 继续除"
+      ],
+      "typical_types": [
+        "小数除以整数的竖式计算",
+        "总价÷数量求单价",
+        "商 0 占位的处理"
+      ],
+      "mastery_signs": [
+        "能算出 6.4÷4=1.6",
+        "能算出 5.6÷7=0.8 并说明个位商 0"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_3_2",
+      "name": "一个数除以小数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 3,
+      "chapter": "第三章 小数除法",
+      "section": "3.2 一个数除以小数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·除数是小数的除法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "先把除数的小数点向右移动变成整数，被除数的小数点同时移动相同的位数",
+        "被除数位数不够时要在末尾补 0",
+        "依据是商不变的性质：被除数和除数同乘一个数（0 除外），商不变",
+        "用总长度÷每段长度=段数解决实际问题"
+      ],
+      "confusions": [
+        "只移动除数的小数点，忘记同时移动被除数",
+        "被除数位数不够时忘记补 0",
+        "移动位数数错，如把 0.4 变 40"
+      ],
+      "typical_types": [
+        "一个数除以小数的计算",
+        "移动小数点的位数",
+        "平均分段问题"
+      ],
+      "mastery_signs": [
+        "能算出 7.98÷4.2=1.9",
+        "能算出 3.6÷0.4=9 段彩带"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_3_3",
+      "name": "商的近似数与循环小数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 3,
+      "chapter": "第三章 小数除法",
+      "section": "3.3 商的近似数 3.4 循环小数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·商的近似数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "求商的近似数时，要除到比需要保留的位数多一位，再用四舍五入取值",
+        "循环小数：从小数部分某位起，一个数字或几个数字依次不断重复出现",
+        "重复出现的数字用循环点表示，如 1÷3=0.333…写作 0.3(循环)",
+        "小数分为有限小数和无限小数，循环小数是无限小数"
+      ],
+      "confusions": [
+        "取近似数时多除的位数不够，直接舍去",
+        "把 5.33333 这样的有限小数当成循环小数",
+        "保留位数与实际除的位数混淆"
+      ],
+      "typical_types": [
+        "求商的近似数",
+        "循环小数的判断与写法",
+        "有限小数与无限小数分类"
+      ],
+      "mastery_signs": [
+        "能把 1.616…保留两位小数得 1.62",
+        "能判断 5.33333 是有限小数不是循环小数"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_4_1",
+      "name": "事件发生的可能性",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 4,
+      "chapter": "第四章 可能性",
+      "section": "4.1 可能性",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·可能性大小",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生活中有些事件一定发生，有些可能发生，有些不可能发生",
+        "试验中所有可能的结果每种都有可能出现",
+        "可能性的大小与数量有关：数量越多，可能性越大",
+        "数量相同时，出现各种结果的可能性一样大"
+      ],
+      "confusions": [
+        "认为数量少的球不可能摸到",
+        "把一定发生与可能发生混淆",
+        "只看颜色种类不看数量判断可能性大小"
+      ],
+      "typical_types": [
+        "判断事件发生的确定性与不确定性",
+        "比较可能性的大小",
+        "根据数量设计摸球游戏规则"
+      ],
+      "mastery_signs": [
+        "能判断盒里全是红球时摸出的一定是红球",
+        "能比较 6 格红和 2 格黄中指针停在红色的可能性大"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_5_1",
+      "name": "用字母表示数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 5,
+      "chapter": "第五章 简易方程",
+      "section": "5.1 用字母表示数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·用字母表示数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "字母可以表示数、数量关系、运算律和计算公式",
+        "数与字母相乘省略乘号，数字写在字母前面，如 a×3 写作 3a",
+        "a×a 写作 a 的平方（a²），表示两个 a 相乘",
+        "含字母的式子既表示数量关系，也表示结果，如爸爸 age 是 a+26 岁"
+      ],
+      "confusions": [
+        "把 a+26 岁写成 26a 岁",
+        "数与字母相乘时把数写在字母后面或不省略乘号",
+        "把 a² 理解成 a×2"
+      ],
+      "typical_types": [
+        "用含字母的式子表示数量和数量关系",
+        "含字母式子的简写规则",
+        "代入数值求式子的值"
+      ],
+      "mastery_signs": [
+        "能用 a+26 表示爸爸的年龄",
+        "能把 a×a 简写成 a² 并说出含义"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_5_2",
+      "name": "方程的意义与解方程",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 5,
+      "chapter": "第五章 简易方程",
+      "section": "5.2 解简易方程",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·方程的意义与解法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "含有未知数的等式叫方程，必须既含未知数又是等式",
+        "使方程左右两边相等的未知数的值，叫方程的解",
+        "求方程的解的过程叫解方程",
+        "等式两边同时加减同一个数，或同乘、同除以同一个不为 0 的数，等式仍成立"
+      ],
+      "confusions": [
+        "把不等式或不含未知数的等式当成方程",
+        "解方程时两边不同时运算，破坏等量关系",
+        "把方程的解和解方程两个概念混淆"
+      ],
+      "typical_types": [
+        "判断一个式子是不是方程",
+        "用等式的性质解 x±a=b 和 ax=b 型方程",
+        "解方程后的检验"
+      ],
+      "mastery_signs": [
+        "能从 3+x=10、2x=8 等式子中挑出方程",
+        "能解 x-8=12 得 x=20，解 3x=15 得 x=5"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_5_3",
+      "name": "列方程解决实际问题",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 5,
+      "chapter": "第五章 简易方程",
+      "section": "5.3 实际问题与方程",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·列方程解应用题",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "列方程解应用题的步骤：找等量关系、设未知数、列方程、解方程并检验",
+        "总价=单价×数量、路程=速度×时间等是常用等量关系",
+        "「比一个数的几倍多几」可以列 a×n+b 型方程",
+        "设谁为 x 要看谁的量未知且便于表示其他量"
+      ],
+      "confusions": [
+        "找错等量关系，把「多几」写成「少几」",
+        "忘记设未知数就直接列式",
+        "解出方程后忘记检验或忘记写答语"
+      ],
+      "typical_types": [
+        "列方程求单价、数量",
+        "倍数关系的方程",
+        "差倍问题的方程解法"
+      ],
+      "mastery_signs": [
+        "能列 6x=240 解出足球单价 40 元",
+        "能列 2x+6=96 求出小军收集邮票 45 张"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_6_1",
+      "name": "平行四边形和三角形的面积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 6,
+      "chapter": "第六章 多边形的面积",
+      "section": "6.1 平行四边形的面积 6.2 三角形的面积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_5_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·平行四边形与三角形面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "平行四边形面积=底×高，用字母表示为 S=ah",
+        "三角形面积=底×高÷2，用字母表示为 S=ah÷2",
+        "等底等高的平行四边形面积相等，等底等高的三角形面积相等",
+        "三角形的面积是等底等高平行四边形面积的一半"
+      ],
+      "confusions": [
+        "求三角形面积时忘记除以 2",
+        "把平行四边形的邻边当成底和高相乘",
+        "没找准对应的底和高就计算"
+      ],
+      "typical_types": [
+        "平行四边形面积计算",
+        "三角形面积计算",
+        "等底等高面积关系的判断"
+      ],
+      "mastery_signs": [
+        "能算出底 8 米高 5 米的平行四边形面积是 40 平方米",
+        "能算出底 100cm 高 33cm 的红领巾面积是 1650 平方厘米"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5a_6_2",
+      "name": "梯形的面积与组合图形",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 6,
+      "chapter": "第六章 多边形的面积",
+      "section": "6.3 梯形的面积 6.4 组合图形的面积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·梯形面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "梯形面积=(上底+下底)×高÷2，用字母表示为 S=(a+b)h÷2",
+        "已知面积和上、下底，可以用逆推或方程求高",
+        "求组合图形的面积可以分割成基本图形，也可以添补",
+        "堆成梯形的圆木根数可用梯形面积公式：(顶层根数+底层根数)×层数÷2"
+      ],
+      "confusions": [
+        "忘记除以 2，或上下底相加顺序弄错",
+        "把梯形的腰当成高来计算",
+        "分割组合图形时多算或少算一部分"
+      ],
+      "typical_types": [
+        "梯形面积计算",
+        "由面积求梯形的高",
+        "用梯形公式求圆木堆根数"
+      ],
+      "mastery_signs": [
+        "能算出上底 4、下底 8、高 5 的梯形面积是 30 平方厘米",
+        "能算出顶层 3 根底层 8 根共 6 层的圆木共 33 根"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_5a_1_1_01",
+      "kp_id": "cnm_p_math_5a_1_1",
+      "type": "single",
+      "stem": "一支钢笔 6.5 元，小刚买了 4 支，一共要付多少元？",
+      "options": [
+        "26 元",
+        "24.5 元",
+        "2.6 元",
+        "260 元"
+      ],
+      "answer": [
+        "26 元"
+      ],
+      "explanation": [
+        "总价=单价×数量，列式 6.5×4。",
+        "先算 65×4=260，因数 6.5 有一位小数。",
+        "积点上一位小数得 26.0，化简是 26 元。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "小数乘整数",
+        "总价=单价×数量"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_1_02",
+      "kp_id": "cnm_p_math_5a_1_1",
+      "type": "fill",
+      "stem": "计算：1.5×20=____。",
+      "options": [],
+      "answer": [
+        "30",
+        "30.0"
+      ],
+      "explanation": [
+        "先按整数乘法算 15×20=300。",
+        "因数 1.5 有一位小数，积点上一位得 30.0。",
+        "末尾的 0 要化简，1.5×20=30。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "小数乘整数",
+        "积的化简"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_1_03",
+      "kp_id": "cnm_p_math_5a_1_1",
+      "type": "judge",
+      "stem": "计算 0.35×4 时，先算 35×4=140，再点上两位小数得 1.4，这样做是正确的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "先按整数乘法算 35×4=140。",
+        "因数 0.35 有两位小数，积点两位得 1.40。",
+        "化简末尾 0，1.40=1.4，做法正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "小数乘整数",
+        "积的小数位数"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_2_01",
+      "kp_id": "cnm_p_math_5a_1_2",
+      "type": "single",
+      "stem": "计算 0.25×0.4，结果是多少？",
+      "options": [
+        "0.1",
+        "1",
+        "0.01",
+        "0.001"
+      ],
+      "answer": [
+        "0.1"
+      ],
+      "explanation": [
+        "先算 25×4=100。",
+        "两个因数共有 2+1=3 位小数。",
+        "从右数三位得 0.100，化简为 0.1。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "小数乘小数",
+        "补 0 点小数点"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_2_02",
+      "kp_id": "cnm_p_math_5a_1_2",
+      "type": "fill",
+      "stem": "计算 2.46×3.5=8.61，把它保留一位小数约是____。",
+      "options": [],
+      "answer": [
+        "8.6"
+      ],
+      "explanation": [
+        "要看比保留位数多一位的百分位。",
+        "8.61 的百分位是 1，1<5 舍去。",
+        "所以 8.61 保留一位小数约是 8.6。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "积的近似数",
+        "四舍五入"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_2_03",
+      "kp_id": "cnm_p_math_5a_1_2",
+      "type": "single",
+      "stem": "每千克苹果 5.8 元，妈妈买 1.5 千克苹果应付多少元？",
+      "options": [
+        "8.7 元",
+        "87 元",
+        "0.87 元",
+        "9.3 元"
+      ],
+      "answer": [
+        "8.7 元"
+      ],
+      "explanation": [
+        "应付 5.8×1.5 元。",
+        "先算 58×15=870，共 2 位小数得 8.70。",
+        "化简末尾 0，应付 8.7 元。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "小数乘小数",
+        "购物付钱"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_3_01",
+      "kp_id": "cnm_p_math_5a_1_3",
+      "type": "single",
+      "stem": "计算 1.25×0.8×8，最简便的算法及正确结果是（ ）",
+      "options": [
+        "用结合律先算 1.25×0.8=1，结果是 8",
+        "从左往右依次算，结果是 8",
+        "用交换律先算 0.8×8，结果是 8",
+        "先把 1.25 化成 5/4 再算，结果是 8"
+      ],
+      "answer": [
+        "用结合律先算 1.25×0.8=1，结果是 8"
+      ],
+      "explanation": [
+        "1.25×0.8=1，正好凑整。",
+        "再算 1×8=8，结果正确且简便。",
+        "其余方法结果对但步骤多，不够简便。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "乘法结合律",
+        "凑整简算"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_3_02",
+      "kp_id": "cnm_p_math_5a_1_3",
+      "type": "fill",
+      "stem": "用简便方法计算 2.5×101=2.5×100+2.5×1=____。",
+      "options": [],
+      "answer": [
+        "252.5"
+      ],
+      "explanation": [
+        "101=100+1，用乘法分配律拆开。",
+        "2.5×100=250，2.5×1=2.5。",
+        "250+2.5=252.5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "乘法分配律",
+        "小数简算"
+      ]
+    },
+    {
+      "id": "q_math_5a_1_3_03",
+      "kp_id": "cnm_p_math_5a_1_3",
+      "type": "judge",
+      "stem": "0.72×(0.5+0.4)=0.72×0.5+0.72×0.4=0.36+0.288=0.648，这个计算过程正确。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "用了乘法分配律展开括号。",
+        "0.72×0.5=0.36，0.72×0.4=0.288。",
+        "0.36+0.288=0.648，每步都正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "乘法分配律",
+        "小数加减"
+      ]
+    },
+    {
+      "id": "q_math_5a_2_1_01",
+      "kp_id": "cnm_p_math_5a_2_1",
+      "type": "single",
+      "stem": "教室里小明的座位在第 3 列第 4 行，用数对表示是（ ）",
+      "options": [
+        "(3,4)",
+        "(4,3)",
+        "(3,3)",
+        "(4,4)"
+      ],
+      "answer": [
+        "(3,4)"
+      ],
+      "explanation": [
+        "数对先写列，再写行。",
+        "第 3 列第 4 行记作 (3,4)。",
+        "若写成 (4,3) 就变成第 4 列第 3 行了。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数对",
+        "先列后行"
+      ]
+    },
+    {
+      "id": "q_math_5a_2_1_02",
+      "kp_id": "cnm_p_math_5a_2_1",
+      "type": "fill",
+      "stem": "点 A 用数对 (2,6) 表示，点 B 在第 2 列第 3 行，点 B 的数对是____。",
+      "options": [],
+      "answer": [
+        "(2,3)"
+      ],
+      "explanation": [
+        "数对先列后行，第 2 列第 3 行。",
+        "写作 (2,3)。",
+        "它与 (2,6) 同列，行数从 6 变为 3。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "数对",
+        "同列特征"
+      ]
+    },
+    {
+      "id": "q_math_5a_2_1_03",
+      "kp_id": "cnm_p_math_5a_2_1",
+      "type": "single",
+      "stem": "奇思的座位用数对 (4,3) 表示，妙想与奇思在同一列，坐在第 5 行，妙想的数对是（ ）",
+      "options": [
+        "(4,5)",
+        "(5,4)",
+        "(4,3)",
+        "(5,5)"
+      ],
+      "answer": [
+        "(4,5)"
+      ],
+      "explanation": [
+        "同一列说明第一个数相同，都是 4。",
+        "第 5 行是第二个数 5。",
+        "所以妙想的数对是 (4,5)。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数对",
+        "同列特征"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_1_01",
+      "kp_id": "cnm_p_math_5a_3_1",
+      "type": "single",
+      "stem": "计算 6.4÷4，商是多少？",
+      "options": [
+        "1.6",
+        "0.16",
+        "16",
+        "1.4"
+      ],
+      "answer": [
+        "1.6"
+      ],
+      "explanation": [
+        "先算 6÷4 商 1 余 2。",
+        "落下 4 与余数组成 24 个 0.1，24÷4=6。",
+        "商的小数点与被除数对齐，得 1.6。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "小数除以整数",
+        "商的小数点"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_1_02",
+      "kp_id": "cnm_p_math_5a_3_1",
+      "type": "fill",
+      "stem": "王阿姨买了 5 盒同样的牛奶，一共付了 22.5 元，每盒牛奶____元。",
+      "options": [],
+      "answer": [
+        "4.5"
+      ],
+      "explanation": [
+        "总价÷数量=单价，列式 22.5÷5。",
+        "22.5÷5=4.5。",
+        "所以每盒牛奶 4.5 元。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "小数除以整数",
+        "单价"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_1_03",
+      "kp_id": "cnm_p_math_5a_3_1",
+      "type": "judge",
+      "stem": "计算 5.6÷7 时，整数部分不够商 1，要在个位商 0 占位，结果是 0.8。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "5<7，个位不够商 1，商 0 占位。",
+        "56 个 0.1 除以 7 得 8 个 0.1。",
+        "所以 5.6÷7=0.8，说法正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "商 0 占位",
+        "小数除法"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_2_01",
+      "kp_id": "cnm_p_math_5a_3_2",
+      "type": "single",
+      "stem": "计算 7.98÷4.2，商是多少？",
+      "options": [
+        "1.9",
+        "0.19",
+        "19",
+        "1.09"
+      ],
+      "answer": [
+        "1.9"
+      ],
+      "explanation": [
+        "除数 4.2 的小数点右移一位变 42。",
+        "被除数 7.98 也右移一位变 79.8。",
+        "79.8÷42=1.9。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "除数是小数",
+        "移动小数点"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_2_02",
+      "kp_id": "cnm_p_math_5a_3_2",
+      "type": "fill",
+      "stem": "计算：5.1÷0.6=____。",
+      "options": [],
+      "answer": [
+        "8.5"
+      ],
+      "explanation": [
+        "0.6 变 6，小数点右移一位。",
+        "5.1 也右移一位变 51。",
+        "51÷6=8.5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "除数是小数",
+        "商不变性质"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_2_03",
+      "kp_id": "cnm_p_math_5a_3_2",
+      "type": "single",
+      "stem": "一根彩带长 3.6 米，每 0.4 米剪成一段，这根彩带可以剪成几段？",
+      "options": [
+        "9 段",
+        "8 段",
+        "10 段",
+        "90 段"
+      ],
+      "answer": [
+        "9 段"
+      ],
+      "explanation": [
+        "列式 3.6÷0.4。",
+        "小数点同移一位得 36÷4=9。",
+        "所以可以剪成 9 段。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "除数是小数",
+        "分段问题"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_3_01",
+      "kp_id": "cnm_p_math_5a_3_3",
+      "type": "single",
+      "stem": "计算 19.4÷12 的商是 1.6166…，把商保留两位小数是（ ）",
+      "options": [
+        "1.62",
+        "1.61",
+        "1.6",
+        "1.7"
+      ],
+      "answer": [
+        "1.62"
+      ],
+      "explanation": [
+        "保留两位要看千分位。",
+        "千分位是 6，6≥5 要向前一位进 1。",
+        "所以 1.6166…≈1.62。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "商的近似数",
+        "四舍五入"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_3_02",
+      "kp_id": "cnm_p_math_5a_3_3",
+      "type": "fill",
+      "stem": "1÷3 的商是循环小数 0.333…，把它保留两位小数约是____。",
+      "options": [],
+      "answer": [
+        "0.33"
+      ],
+      "explanation": [
+        "1÷3=0.333…，是循环小数。",
+        "保留两位看千分位，千分位是 3。",
+        "3<5 舍去，约是 0.33。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "循环小数",
+        "近似数"
+      ]
+    },
+    {
+      "id": "q_math_5a_3_3_03",
+      "kp_id": "cnm_p_math_5a_3_3",
+      "type": "judge",
+      "stem": "5.33333 是一个循环小数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "循环小数的位数是无限的。",
+        "5.33333 只有 5 个 3，是有限小数。",
+        "写成 0.3(循环) 那样的无限形式才是循环小数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "循环小数",
+        "有限小数"
+      ]
+    },
+    {
+      "id": "q_math_5a_4_1_01",
+      "kp_id": "cnm_p_math_5a_4_1",
+      "type": "judge",
+      "stem": "盒子里装了 10 个红球，没有其他球，从中摸出一个，摸出的一定是红球。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "盒里装了 10 个红球，没有其他颜色。",
+        "每次摸出的只能是红球，不可能是别的球。",
+        "这是确定事件，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "确定事件",
+        "可能性"
+      ]
+    },
+    {
+      "id": "q_math_5a_4_1_02",
+      "kp_id": "cnm_p_math_5a_4_1",
+      "type": "single",
+      "stem": "一个转盘平均分成 8 格，红色占 6 格、黄色占 2 格，指针停在哪种颜色区域的可能性大？",
+      "options": [
+        "红色",
+        "黄色",
+        "一样大",
+        "无法确定"
+      ],
+      "answer": [
+        "红色"
+      ],
+      "explanation": [
+        "红色占 6 格，黄色占 2 格。",
+        "6>2，红色占的份数多。",
+        "数量越多可能性越大，所以停在红色的可能性大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "可能性大小",
+        "转盘游戏"
+      ]
+    },
+    {
+      "id": "q_math_5a_4_1_03",
+      "kp_id": "cnm_p_math_5a_4_1",
+      "type": "fill",
+      "stem": "盒子里有 3 个白球和 5 个黑球（除颜色外完全相同），摸出白球的可能性比摸出黑球的可能性____（填「大」或「小」）。",
+      "options": [],
+      "answer": [
+        "小"
+      ],
+      "explanation": [
+        "白球有 3 个，黑球有 5 个。",
+        "3<5，白球数量少。",
+        "数量少的摸到的可能性小。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "可能性大小",
+        "数量比较"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_1_01",
+      "kp_id": "cnm_p_math_5a_5_1",
+      "type": "single",
+      "stem": "小明今年 a 岁，爸爸比他大 26 岁，爸爸今年的年龄用含字母的式子表示是（ ）",
+      "options": [
+        "a+26",
+        "a-26",
+        "26a",
+        "26÷a"
+      ],
+      "answer": [
+        "a+26"
+      ],
+      "explanation": [
+        "爸爸年龄=小明的年龄+26。",
+        "用字母式表示就是 a+26 岁。",
+        "26a 表示 26 个 a，把大 26 岁错算成 26 倍了。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "用字母表示数",
+        "年龄差"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_1_02",
+      "kp_id": "cnm_p_math_5a_5_1",
+      "type": "fill",
+      "stem": "每支铅笔 0.5 元，买 x 支铅笔需要____元（用含字母的式子表示）。",
+      "options": [],
+      "answer": [
+        "0.5x",
+        "0.5×x"
+      ],
+      "explanation": [
+        "总价=单价×数量。",
+        "写成 0.5x。",
+        "数与字母相乘省略乘号，数写在前面。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "用字母表示数",
+        "总价公式"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_1_03",
+      "kp_id": "cnm_p_math_5a_5_1",
+      "type": "judge",
+      "stem": "a×a 可以简写成 a²，读作 a 的平方，表示两个 a 相乘。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "a² 是 a×a 的规定简写，表示两个 a 相乘。",
+        "如 a=5 时，a²=5×5=25，而 a×2=10。",
+        "两者含义不同，a² 读作 a 的平方。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "a 的平方",
+        "简写规则"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_2_01",
+      "kp_id": "cnm_p_math_5a_5_2",
+      "type": "single",
+      "stem": "在 3+x=10、4+5=9、x-2>6、2x=8 这四个式子中，方程一共有（ ）个",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "方程要含未知数且是等式。",
+        "3+x=10 和 2x=8 符合条件。",
+        "4+5=9 没有未知数，x-2>6 不是等式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方程的意义",
+        "等式与不等式"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_2_02",
+      "kp_id": "cnm_p_math_5a_5_2",
+      "type": "fill",
+      "stem": "解方程 x-8=12，则 x=____。",
+      "options": [],
+      "answer": [
+        "20"
+      ],
+      "explanation": [
+        "等式两边同时加 8。",
+        "x=12+8=20。",
+        "检验：20-8=12，左右两边相等。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "解方程",
+        "等式性质"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_2_03",
+      "kp_id": "cnm_p_math_5a_5_2",
+      "type": "fill",
+      "stem": "解方程 3x=15，则 x=____。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "等式两边同时除以 3。",
+        "x=15÷3=5。",
+        "检验：3×5=15，左右两边相等。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "解方程",
+        "等式性质"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_3_01",
+      "kp_id": "cnm_p_math_5a_5_3",
+      "type": "fill",
+      "stem": "学校买了 6 个同样的足球，一共付了 240 元。设每个足球 x 元，可列方程 6x=240，解得 x=____。",
+      "options": [],
+      "answer": [
+        "40"
+      ],
+      "explanation": [
+        "等量关系：单价×数量=总价。",
+        "即 x×6=240。",
+        "解得 x=40，每个足球 40 元。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "列方程",
+        "总价=单价×数量"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_3_02",
+      "kp_id": "cnm_p_math_5a_5_3",
+      "type": "single",
+      "stem": "小华收集了 96 张邮票，比小军收集张数的 2 倍多 6 张。设小军收集 x 张，下列方程正确的是（ ）",
+      "options": [
+        "2x+6=96",
+        "2x-6=96",
+        "x+6=96",
+        "96×2+6=x"
+      ],
+      "answer": [
+        "2x+6=96"
+      ],
+      "explanation": [
+        "小军的 2 倍是 2x。",
+        "比 2x 多 6 张就是 2x+6。",
+        "它等于 96，列 2x+6=96，解得 x=45。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "列方程",
+        "倍数关系"
+      ]
+    },
+    {
+      "id": "q_math_5a_5_3_03",
+      "kp_id": "cnm_p_math_5a_5_3",
+      "type": "fill",
+      "stem": "果园里有梨树 x 棵，苹果树的棵数是梨树的 3 倍，苹果树比梨树多 48 棵，列方程 3x-x=48，解得 x=____。",
+      "options": [],
+      "answer": [
+        "24"
+      ],
+      "explanation": [
+        "苹果树 3x 棵，比梨树多 3x-x。",
+        "3x-x=48，即 2x=48。",
+        "解得 x=24，梨树有 24 棵。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "列方程",
+        "差倍问题"
+      ]
+    },
+    {
+      "id": "q_math_5a_6_1_01",
+      "kp_id": "cnm_p_math_5a_6_1",
+      "type": "fill",
+      "stem": "一块平行四边形菜地，底是 8 米，高是 5 米，它的面积是____平方米。",
+      "options": [],
+      "answer": [
+        "40"
+      ],
+      "explanation": [
+        "平行四边形面积=底×高。",
+        "S=8×5=40。",
+        "面积是 40 平方米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平行四边形面积",
+        "S=ah"
+      ]
+    },
+    {
+      "id": "q_math_5a_6_1_02",
+      "kp_id": "cnm_p_math_5a_6_1",
+      "type": "single",
+      "stem": "一条红领巾是等腰三角形，底 100cm，高 33cm，它的面积是（ ）",
+      "options": [
+        "1650 cm²",
+        "3300 cm²",
+        "133 cm²",
+        "6600 cm²"
+      ],
+      "answer": [
+        "1650 cm²"
+      ],
+      "explanation": [
+        "三角形面积=底×高÷2。",
+        "S=100×33÷2=3300÷2。",
+        "=1650，单位是平方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "三角形面积",
+        "除以 2"
+      ]
+    },
+    {
+      "id": "q_math_5a_6_1_03",
+      "kp_id": "cnm_p_math_5a_6_1",
+      "type": "judge",
+      "stem": "等底等高的两个三角形，面积一定相等。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "三角形面积=底×高÷2。",
+        "底和高都相同，算出的积相同。",
+        "所以面积一定相等。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "等底等高",
+        "面积关系"
+      ]
+    },
+    {
+      "id": "q_math_5a_6_2_01",
+      "kp_id": "cnm_p_math_5a_6_2",
+      "type": "fill",
+      "stem": "一个梯形的上底 4cm、下底 8cm、高 5cm，它的面积是____平方厘米。",
+      "options": [],
+      "answer": [
+        "30"
+      ],
+      "explanation": [
+        "梯形面积=(上底+下底)×高÷2。",
+        "(4+8)×5÷2=12×5÷2。",
+        "=60÷2=30 平方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "梯形面积",
+        "(a+b)h÷2"
+      ]
+    },
+    {
+      "id": "q_math_5a_6_2_02",
+      "kp_id": "cnm_p_math_5a_6_2",
+      "type": "single",
+      "stem": "一个梯形的面积是 36cm²，上底 5cm、下底 7cm，它的高是（ ）",
+      "options": [
+        "6cm",
+        "9cm",
+        "12cm",
+        "3cm"
+      ],
+      "answer": [
+        "6cm"
+      ],
+      "explanation": [
+        "(5+7)×h÷2=36。",
+        "12h=36×2=72。",
+        "h=72÷12=6cm。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "梯形面积",
+        "逆推求高"
+      ]
+    },
+    {
+      "id": "q_math_5a_6_2_03",
+      "kp_id": "cnm_p_math_5a_6_2",
+      "type": "fill",
+      "stem": "一堆圆木堆成横截面为梯形的形状，顶层 3 根，底层 8 根，一共 6 层，这堆圆木共有____根。",
+      "options": [],
+      "answer": [
+        "33"
+      ],
+      "explanation": [
+        "根数=(顶层+底层)×层数÷2。",
+        "(3+8)×6÷2=66÷2。",
+        "=33 根。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "梯形公式应用",
+        "圆木问题"
+      ]
+    }
+  ]
+}

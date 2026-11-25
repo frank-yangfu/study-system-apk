@@ -1,0 +1,2098 @@
+{
+  "meta": {
+    "subject": "物理",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_wuli_11b_1_1",
+      "name": "磁场与磁感应强度",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 磁场",
+      "section": "1.1 磁场、磁感应强度",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·磁场与磁感应强度",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "磁体外部的磁场从 N 极指向 S 极，内部从 S 极指向 N 极",
+        "磁感应强度 B 是描述磁场强弱的物理量，单位是特斯拉 T",
+        "磁感线在磁体外部由 N 极指向 S 极，任一点的切线方向即该点磁场方向",
+        "匀强磁场中各点的磁感应强度大小和方向都相同"
+      ],
+      "confusions": [
+        "把磁感线当成真实存在的线，认为磁感线越密处一定有实物",
+        "认为磁感线方向是磁场对磁体的作用方向或受力方向",
+        "混淆磁场强度与磁感应强度",
+        "认为磁体在磁场中一定要沿磁感线运动"
+      ],
+      "typical_types": [
+        "磁感线方向与磁场方向的判断",
+        "磁感应强度的计算",
+        "地磁场方向的判断"
+      ],
+      "mastery_signs": [
+        "能说明磁感线是假想的曲线，磁体外部由 N 指向 S",
+        "能算出 B = 0.2 T、F = 0.4 N 时的导线长度 2 m"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_1_2",
+      "name": "安培力与磁力做功",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 磁场",
+      "section": "1.2 磁场对通电导线的作用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·安培力与左手定则",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "安培力大小 F = BILsinθ，θ 是电流方向与磁场方向的夹角",
+        "左手定则判断安培力方向：四指指电流方向，掌心对磁场方向",
+        "当电流方向与磁场平行时导线受力为零，垂直时受力最大",
+        "安培力是通电导线在磁场中受到的力，磁力对运动电荷的力叫洛伦兹力"
+      ],
+      "confusions": [
+        "把安培力大小写成 F = BIL 而忽略夹角",
+        "用右手定则判断安培力方向",
+        "认为通电导线一定受安培力，忽略电流与磁场平行的情况",
+        "把洛伦兹力与安培力当成两个毫无关系的力"
+      ],
+      "typical_types": [
+        "安培力大小与方向的计算",
+        "安培力做功与能量转化的分析",
+        "通电导线受力的情景判断"
+      ],
+      "mastery_signs": [
+        "能算出 B = 0.5 T、I = 4 A、θ = 30° 时 F = 1 N",
+        "能说明通电导线在匀强磁场中做匀速圆周运动时安培力提供向心力"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_1_3",
+      "name": "带电粒子在磁场中的运动",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 磁场",
+      "section": "1.3 磁场对运动电荷的作用 1.4 带电粒子在复合场中的运动",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_1_2",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_wuli_10a_4_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·带电粒子在磁场中运动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "洛伦兹力 F = qvBsinθ，方向垂直于速度方向和磁场方向",
+        "洛伦兹力对运动电荷不做功，因为它始终与速度垂直",
+        "带电粒子垂直进入匀强磁场时做匀速圆周运动",
+        "轨道半径 r = mv/(qB)，周期 T = 2πm/(qB)",
+        "在复合场中粒子同时受电场力和洛伦兹力，速度选择器满足 qE = qvB",
+        "回旋加速器中粒子在磁场中做半圆运动，每经过一次缝隙被加速一次"
+      ],
+      "confusions": [
+        "认为洛伦兹力对粒子做功从而改变动能",
+        "把带电粒子在电场中的运动轨迹与磁场中的混淆",
+        "在复合场中只考虑电场力或只考虑洛伦兹力",
+        "把速度选择器条件写成 E = vB 而漏掉 q"
+      ],
+      "typical_types": [
+        "洛伦兹力大小与轨道半径计算",
+        "带电粒子运动轨迹的定性判断",
+        "速度选择器与回旋加速器的原理分析"
+      ],
+      "mastery_signs": [
+        "能算出电子在 B = 0.1 T 磁场中的轨道半径约 5.7×10^-5 m",
+        "能算出速度选择器在 E = 1000 V/m、B = 0.2 T 时选出 v = 5000 m/s 的粒子"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_2_1",
+      "name": "电磁感应与楞次定律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 电磁感应",
+      "section": "2.1 电磁感应现象、感应电流方向",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·楞次定律与能量观点",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "感应电流产生的条件是闭合回路中磁通量发生变化",
+        "楞次定律：感应电流的磁场总要阻碍引起感应电流的磁通量变化",
+        "右手定则判断导体切割磁感线时感应电流的方向",
+        "从能量观点看，外力克服感应电动势做功，转化为其他形式的能"
+      ],
+      "confusions": [
+        "把楞次定律误用为\"感应磁场总与原磁场反向\"",
+        "只用\"阻碍变化\"解释现象而忽略\"能量不能凭空产生\"",
+        "右手定则与安培定则、左手定则混用",
+        "认为感应电流可以自行产生能量"
+      ],
+      "typical_types": [
+        "感应电流方向判断",
+        "楞次定律与能量观点的解释",
+        "感应电动势的定性比较"
+      ],
+      "mastery_signs": [
+        "能判断磁铁插入线圈时感应电流的方向并用能量观点说明",
+        "能说明感应过程必然伴随其他形式能量的增加"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_2_2",
+      "name": "法拉第电磁感应定律与自感",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 电磁感应",
+      "section": "2.2 法拉第电磁感应定律、互感和自感",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·感应电动势与自感",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "感应电动势 E = nΔΦ/Δt，感应电流 I = E/R",
+        "导体棒切割磁感线时 E = BLv，其中 L 为有效切割长度",
+        "自感电动势阻碍线圈自身电流的变化，自感系数 L 与匝数、形状有关",
+        "互感现象：一个线圈中电流变化在另一个线圈中产生感应电动势"
+      ],
+      "confusions": [
+        "切割磁感线时把 L 当成导线的总长度而不考虑有效长度",
+        "认为自感电动势的方向总与电流方向相同",
+        "把互感与自感混为一谈",
+        "计算 E = BLv 时漏掉速度或单位换算错误"
+      ],
+      "typical_types": [
+        "感应电动势的定量计算",
+        "自感现象的分析",
+        "互感与自感的应用判断"
+      ],
+      "mastery_signs": [
+        "能算出 B = 0.5 T、L = 0.4 m、v = 10 m/s 时 E = 2 V",
+        "能说明变压器利用的是互感现象"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_3_1",
+      "name": "交变电流与正弦交变电流",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 3,
+      "chapter": "第三章 交变电流",
+      "section": "3.1 交变电流、正弦交变电流",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·交变电流有效值",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "交变电流是大小和方向随时间周期性变化的电流",
+        "正弦式交变电流 i = I_m sinωt，峰值 I_m 与有效值 I 的关系 I = I_m/√2",
+        "周期 T、频率 f、角频率 ω 满足 ω = 2πf = 2π/T",
+        "交流电在电阻上产生的发热功率与同电压同电流的直流电相同"
+      ],
+      "confusions": [
+        "把有效值当成峰值使用",
+        "认为 220 V 是家庭电路的峰值电压",
+        "把 T 与 f 弄反",
+        "认为交流电的发热功率比直流电大"
+      ],
+      "typical_types": [
+        "有效值与峰值的换算",
+        "周期与频率的计算",
+        "交流电功率的计算"
+      ],
+      "mastery_signs": [
+        "能算出 220 V 交流电压的峰值为 311 V",
+        "能算出 50 Hz 交流电的周期为 0.02 s"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_3_2",
+      "name": "变压器与电能输送",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 3,
+      "chapter": "第三章 交变电流",
+      "section": "3.2 变压器、电能的输送",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·变压器与远距离输电",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "理想变压器电压比 U1/U2 = n1/n2，电流比 I1/I2 = n2/n1",
+        "理想变压器 U1I1 = U2I2，输入功率等于输出功率",
+        "远距离输电时提高输电电压可减小电流，从而减小损耗 I2r",
+        "电压互感器并联接入，电流互感器串联接入"
+      ],
+      "confusions": [
+        "把电压比与匝数比的关系记反",
+        "认为变压器能放大能量",
+        "认为提高输电电压会使输电电流增大",
+        "把电流互感器当成并联使用"
+      ],
+      "typical_types": [
+        "变压器变压变流计算",
+        "输电损耗的计算与比较",
+        "互感器接法判断"
+      ],
+      "mastery_signs": [
+        "能算出 220 V 降为 11 V 的变压器匝数比",
+        "能算出电压提高 10 倍后损耗功率降为原来的 1/100"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_4_1",
+      "name": "机械振动与单摆",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 4,
+      "chapter": "第四章 机械振动",
+      "section": "4.1 机械振动、简谐运动 4.2 单摆",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_2_1",
+          "type": "soft"
+        },
+        {
+          "id": "cnm_s_wuli_10a_2_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·简谐运动规律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "物体在平衡位置附近做往复运动叫机械振动",
+        "简谐运动位移 x = A sin(ωt + φ)，A 为振幅，ω 为圆频率",
+        "振幅 A 是振动过程中偏离平衡位置的最大距离",
+        "单摆在小角度摆动（一般不超过 10°）时可看作简谐运动",
+        "单摆周期 T = 2π√(L/g)，与摆球质量和振幅无关",
+        "单摆是测量重力加速度 g 的常用方法"
+      ],
+      "confusions": [
+        "认为振幅是平衡位置到最远点的距离的一半",
+        "把位移与路程混淆",
+        "认为单摆周期与摆球质量有关",
+        "把摆长算成悬点到摆球上端的距离"
+      ],
+      "typical_types": [
+        "振幅、周期与频率的计算",
+        "振动图像的分析",
+        "单摆周期的计算与重力加速度测量"
+      ],
+      "mastery_signs": [
+        "能由 x = 0.2 sin(4πt) m 读出振幅 0.2 m 和周期 0.5 s",
+        "能算出摆长 1 m 的单摆周期约为 2 s"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_5_1",
+      "name": "机械波的形成与传播",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 5,
+      "chapter": "第五章 机械波",
+      "section": "5.1 机械波的形成和传播、波的描述",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_4_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·波的描述与图像",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "机械波是介质中质点振动形式的传播，介质是波传播的必要条件",
+        "波的传播速度 v = λf = λ/T，只由介质本身决定",
+        "振动形式与能量沿波传播，质点不随波迁移",
+        "波长 λ 是相邻两个同相质点间沿传播方向的距离"
+      ],
+      "confusions": [
+        "认为波是介质整体随波向前移动",
+        "把波速与介质中质点的振动速度混为一谈",
+        "认为波速由波源振动频率决定",
+        "混淆波长与振幅的概念"
+      ],
+      "typical_types": [
+        "波速、波长、频率的计算",
+        "波的形成与传播条件的判断",
+        "波形图的分析"
+      ],
+      "mastery_signs": [
+        "能算出 f = 50 Hz、v = 340 m/s 时波长为 6.8 m",
+        "能说明质点只在平衡位置附近振动并不随波前进"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_5_2",
+      "name": "波的叠加、干涉与衍射",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 5,
+      "chapter": "第五章 机械波",
+      "section": "5.2 波的干涉和衍射",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·波的干涉与衍射",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两列波相遇时叠加，振动加强点与减弱点由两列波在该点的相位差决定",
+        "波程差 Δr = kλ 时为振动加强点，Δr = (k + ½)λ 时为减弱点",
+        "干涉是波叠加的一种特殊情况，两列波频率必须相同",
+        "波遇到障碍物或孔隙时偏离直线传播的现象叫衍射，明显衍射的条件是障碍物或孔隙尺寸与波长相当或更小"
+      ],
+      "confusions": [
+        "认为波相遇后就相互消失，忘记叠加后振幅可能增大",
+        "把干涉加强区画成振动位移之和的算术和",
+        "认为衍射只在小孔时发生，忽略小障碍物也能衍射",
+        "把衍射现象与光的直线传播绝对对立"
+      ],
+      "typical_types": [
+        "干涉加强与减弱条件的判断",
+        "干涉条纹间距的计算",
+        "衍射明显程度的判断"
+      ],
+      "mastery_signs": [
+        "能判断波程差为 λ 时为加强点",
+        "能计算 f = 500 Hz、v = 340 m/s 时双缝干涉条纹间距"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_6_1",
+      "name": "光的折射与全反射",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 6,
+      "chapter": "第六章 光",
+      "section": "6.1 光的折射、全反射",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_1_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·折射与全反射",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "折射定律 n = sin i / sin r，n = c/v，是相对介质的折射率",
+        "光从光密介质射向光疏介质时，折射角大于入射角",
+        "当入射角大于临界角 C 时发生全反射，sin C = 1/n",
+        "光在同种均匀介质中沿直线传播，光的频率不变而波速改变"
+      ],
+      "confusions": [
+        "把折射率写成真空光速与真空波速之比",
+        "认为光从空气射入水中折射角大于入射角",
+        "忘记全反射只能从光密介质射向光疏介质",
+        "认为光发生折射时频率和颜色都改变了"
+      ],
+      "typical_types": [
+        "折射定律与折射率的计算",
+        "全反射临界角的计算",
+        "光的传播方向判断"
+      ],
+      "mastery_signs": [
+        "能算出 n = 4/3 时临界角约 48.6°",
+        "能说明光从水进入空气时折射角大于入射角"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_6_2",
+      "name": "光的颜色 色散与光电效应",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 6,
+      "chapter": "第六章 光",
+      "section": "6.2 光的颜色、色散与光电效应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·色散与光电效应",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "白光经过三棱镜后分解成七色光，说明白光由多种色光组成",
+        "薄膜干涉中出现彩色条纹是白光中各色光干涉的结果",
+        "光电效应中光电子的最大初动能 Ek = hν - W0",
+        "普朗克常量 h = 6.63×10^-34 J·s，逸出功 W0 是金属逸出电子所需的最小能量"
+      ],
+      "confusions": [
+        "认为色散现象说明白光本身是一种颜色的光",
+        "把光电效应中的最大初动能写成 hν",
+        "认为任何光照在金属上都会发生光电效应",
+        "混淆光子能量与光电子最大初动能"
+      ],
+      "typical_types": [
+        "光电效应方程的计算",
+        "光电效应产生的条件判断",
+        "色散现象的解释"
+      ],
+      "mastery_signs": [
+        "能算出波长 400 nm 的光照射逸出功 2.0 eV 的金属时的最大初动能",
+        "能说明棱镜色散的原因是不同色光折射率不同"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_7_1",
+      "name": "光的干涉、衍射与偏振",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 7,
+      "chapter": "第七章 光的干涉与衍射",
+      "section": "7.1 光的干涉 7.2 光的衍射、光的偏振",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·双缝干涉条纹",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "双缝干涉条纹间距 Δx = Lλ/d，L 为双缝到屏的距离，d 为双缝间距",
+        "条纹间距与波长成正比，与双缝间距和屏距成反比",
+        "白光干涉条纹中央为白色，两侧为彩色条纹",
+        "光绕过障碍物或小孔偏离直线传播的现象叫光的衍射",
+        "障碍物或小孔尺寸与波长相当或更小时衍射最明显",
+        "光的偏振现象说明光是横波，纵波不能发生偏振"
+      ],
+      "confusions": [
+        "记错条纹间距公式，把 d 与 L 的位置弄反",
+        "认为光一定沿直线传播，不存在衍射",
+        "认为光的偏振说明光是纵波",
+        "把衍射明显程度与缝宽的关系记反"
+      ],
+      "typical_types": [
+        "双缝干涉条纹间距的计算",
+        "干涉条纹特征的分析",
+        "衍射与偏振现象的判断"
+      ],
+      "mastery_signs": [
+        "能算出 d = 0.2 mm、L = 2 m、λ = 600 nm 时条纹间距 6 mm",
+        "能说明光的偏振现象是光具有横波性的有力证据"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_8_1",
+      "name": "电磁波与电磁场",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 8,
+      "chapter": "第八章 电磁波与电磁场",
+      "section": "8.1 电磁波、电磁场",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_2_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·电磁波与电磁场",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "麦克斯韦提出变化的电场产生磁场，变化的磁场产生电场",
+        "电磁波是电磁场在空间传播的电磁扰动，可在真空中传播",
+        "真空中的电磁波传播速度 c = 3.0×10^8 m/s，与光速相同",
+        "电磁波是横波，电场和磁场方向都垂直于传播方向"
+      ],
+      "confusions": [
+        "认为电磁波必须有介质才能传播",
+        "把电磁波当作纵波",
+        "认为变化的电场不产生磁场",
+        "混淆电磁波与机械波"
+      ],
+      "typical_types": [
+        "电磁波性质的判断",
+        "电磁波速度与波长的计算",
+        "电磁场理论的基本判断"
+      ],
+      "mastery_signs": [
+        "能算出 3 GHz 电磁波的波长为 0.1 m",
+        "能说明光是一种电磁波"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_9_1",
+      "name": "原子结构与能级跃迁",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 9,
+      "chapter": "第九章 原子结构与性质",
+      "section": "9.1 原子结构、氢原子光谱",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·能级与原子光谱",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "原子由原子核和核外电子组成，原子半径约 10^-10 m",
+        "电子只能处于分立的能级，能级 E_n = -13.6/n² eV",
+        "跃迁时吸收或放出光子，hν = |E_m - E_n|",
+        "原子光谱是分立的线状光谱，氢原子光谱可用巴耳末公式描述"
+      ],
+      "confusions": [
+        "认为电子能量是连续变化的",
+        "把吸收光子和放出光子的能量关系写反",
+        "认为原子光谱是连续光谱",
+        "把能级公式中的负号丢掉"
+      ],
+      "typical_types": [
+        "能级计算与跃迁判断",
+        "原子光谱类型的识别",
+        "光子能量的计算"
+      ],
+      "mastery_signs": [
+        "能算出从 n = 2 跃迁到 n = 3 需要吸收 1.89 eV 能量",
+        "能说明氢原子光谱是线状光谱"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11b_10_1",
+      "name": "原子核结构与核反应方程",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 10,
+      "chapter": "第十章 原子核与核反应",
+      "section": "10.1 原子核结构、质谱仪与核反应方程",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·核反应方程式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "原子核由质子和中子组成，A = Z + N",
+        "核反应方程遵守质量数守恒和电荷数守恒",
+        "正电子发射 β+ 衰变，负电子发射 β- 衰变，都满足守恒",
+        "质谱仪利用电场加速和磁场偏转测量同位素的质荷比"
+      ],
+      "confusions": [
+        "在核反应方程中漏掉电子或中子",
+        "认为质量数守恒就是质量守恒",
+        "把 β 衰变写成质子发射",
+        "混淆质谱仪与回旋加速器的作用"
+      ],
+      "typical_types": [
+        "核反应方程式的书写与配平",
+        "衰变过程的计算",
+        "质谱仪原理的判断"
+      ],
+      "mastery_signs": [
+        "能由守恒配平 β- 衰变方程",
+        "能算出某核衰变后新核的质量数与电荷数"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_wuli_11b_1_1_01",
+      "kp_id": "cnm_s_wuli_11b_1_1",
+      "type": "single",
+      "stem": "在磁体外部，磁感线是从磁体的（ ）",
+      "options": [
+        "N 极指向 S 极",
+        "S 极指向 N 极",
+        "任何方向都可以",
+        "与磁场强弱无关的任意曲线"
+      ],
+      "answer": [
+        "N 极指向 S 极"
+      ],
+      "explanation": [
+        "磁感线在任一点切线方向即磁场方向 B，磁感线密度 ∝ B。",
+        "磁体外部 B 的方向是 N→S，磁体内部 B 的方向是 S→N。",
+        "磁感线处处满足 B ≠ 0 且方向唯一，首尾相接成闭合曲线。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "磁感线"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_1_02",
+      "kp_id": "cnm_s_wuli_11b_1_1",
+      "type": "single",
+      "stem": "长为 2 m 的导线垂直放在磁感应强度为 0.2 T 的匀强磁场中，导线受到的安培力为 0.4 N，则（ ）",
+      "options": [
+        "导线中的电流为 1 A",
+        "导线中的电流为 2 A",
+        "导线中的电流为 0.5 A",
+        "条件不足，无法确定电流"
+      ],
+      "answer": [
+        "导线中的电流为 1 A"
+      ],
+      "explanation": [
+        "安培力 F = BIL 得 I = F/(BL) = 0.4 N/(0.2 T×2 m)。",
+        "I = 0.4/0.4 = 1 A。",
+        "磁场方向与电流方向垂直时才满足 F = BIL。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "磁感应强度"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_1_03",
+      "kp_id": "cnm_s_wuli_11b_1_1",
+      "type": "fill",
+      "stem": "国际单位制中磁感应强度的单位是____，符号是 T。",
+      "options": [],
+      "answer": [
+        "特斯拉"
+      ],
+      "explanation": [
+        "磁感应强度的国际单位是特斯拉，符号 T。",
+        "1 T = 1 N/(A·m)，也是 1 Wb/m²。",
+        "地球表面附近的磁感应强度约为 5×10^-5 T。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "磁感应强度单位"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_1_04",
+      "kp_id": "cnm_s_wuli_11b_1_1",
+      "type": "judge",
+      "stem": "磁感线是真实存在的细线，它们在磁场中相交表示该处有两个方向的磁场。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "任一点磁场方向 B 唯一，B ≠ 0 故磁感线不能相交。",
+        "磁感线的疏密反映 B 的大小，B ∝ 磁感线的密度。",
+        "磁感线是为了形象描述磁场而假想的曲线，实际并不存在。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "磁感线"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_2_01",
+      "kp_id": "cnm_s_wuli_11b_1_2",
+      "type": "single",
+      "stem": "一段长 2 m 的通电导线处在磁感应强度为 0.5 T 的匀强磁场中，电流为 4 A，电流方向与磁场方向成 30° 角，则导线受到的安培力为（ ）",
+      "options": [
+        "2 N",
+        "4 N",
+        "1 N",
+        "0.5 N"
+      ],
+      "answer": [
+        "2 N"
+      ],
+      "explanation": [
+        "安培力 F = BILsinθ = 0.5 T × 4 A × 2 m × sin30°。",
+        "sin30° = 0.5，所以 F = 0.5×4×2×0.5 = 2 N。",
+        "若忘记乘 sin30°，会错算成 4 N。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "安培力"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_2_02",
+      "kp_id": "cnm_s_wuli_11b_1_2",
+      "type": "single",
+      "stem": "把一根通电直导线放在匀强磁场中，若电流方向与磁场方向平行，则该导线（ ）",
+      "options": [
+        "不受安培力作用",
+        "受到最大安培力",
+        "受到与磁场同向的安培力",
+        "受到垂直于磁场的安培力"
+      ],
+      "answer": [
+        "不受安培力作用"
+      ],
+      "explanation": [
+        "由 F = BILsinθ，θ = 0° 时 sinθ = 0，导线不受力。",
+        "电流方向与磁场垂直时 θ = 90°，安培力最大。",
+        "此时导线可自由沿磁场方向移动，不受横向安培力。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "安培力"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_2_03",
+      "kp_id": "cnm_s_wuli_11b_1_2",
+      "type": "judge",
+      "stem": "通电导线在磁场中运动时，安培力一定对导线做功，使导线的动能不断增大。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "当电流方向与速度方向垂直时，安培力 F = BIL 不做功。",
+        "只有安培力与速度同向时才对导线做正功 W = Fs cosθ。",
+        "例如通电线框在匀强磁场中整体平移时安培力不做净功。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "安培力做功"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_3_01",
+      "kp_id": "cnm_s_wuli_11b_1_3",
+      "type": "single",
+      "stem": "一个带正电的粒子以速度 v 垂直射入匀强磁场，粒子将（ ）",
+      "options": [
+        "做匀速圆周运动，速度大小不变",
+        "做匀加速直线运动",
+        "做匀减速直线运动",
+        "沿原方向做匀速直线运动"
+      ],
+      "answer": [
+        "做匀速圆周运动，速度大小不变"
+      ],
+      "explanation": [
+        "洛伦兹力 F = qvB 始终垂直于速度，只改变速度方向。",
+        "因为洛伦兹力不做功 W = 0，粒子的动能和速度大小都不变。",
+        "轨迹为圆周，圆心在粒子的入射点沿速度方向的垂线上。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "带电粒子在磁场中运动"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_3_02",
+      "kp_id": "cnm_s_wuli_11b_1_3",
+      "type": "single",
+      "stem": "一个电子（m = 9.1×10^-31 kg，q = 1.6×10^-19 C）以 v = 1.0×10^6 m/s 垂直射入 B = 0.1 T 的匀强磁场，则轨道半径为（ ）",
+      "options": [
+        "5.7×10^-5 m",
+        "5.7×10^-2 m",
+        "1.6×10^-5 m",
+        "5.7×10^-3 m"
+      ],
+      "answer": [
+        "5.7×10^-5 m"
+      ],
+      "explanation": [
+        "由 r = mv/(qB) 得 r = 9.1×10^-31 × 1.0×10^6 ÷ 1.6×10^-20。",
+        "分子为 9.1×10^-25，分母为 1.6×10^-20，故 r ≈ 5.7×10^-5 m。",
+        "该半径约为 0.57 mm，与显像管中电子偏转的实际情形相符。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "轨道半径"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_3_03",
+      "kp_id": "cnm_s_wuli_11b_1_3",
+      "type": "single",
+      "stem": "速度选择器中存在互相垂直的匀强电场 E = 1000 V/m 和匀强磁场 B = 0.2 T，能沿直线通过的粒子速度是（ ）",
+      "options": [
+        "5000 m/s",
+        "200 m/s",
+        "0.2 m/s",
+        "1000 m/s"
+      ],
+      "answer": [
+        "5000 m/s"
+      ],
+      "explanation": [
+        "沿直线通过的条件是电场力与洛伦兹力平衡，qE = qvB。",
+        "v = E/B = 1000 V/m ÷ 0.2 T = 5000 m/s。",
+        "电荷量 q 约去，说明该条件与粒子电荷量无关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "速度选择器"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_1_3_04",
+      "kp_id": "cnm_s_wuli_11b_1_3",
+      "type": "single",
+      "stem": "在回旋加速器中，带电粒子在电场中加速一次获得能量 qU，在磁场中做半圆运动后再进入电场。下列说法正确的是（ ）",
+      "options": [
+        "粒子在磁场中不做功，动能只由电场提供",
+        "粒子在磁场中因洛伦兹力做功而获得动能",
+        "粒子在磁场中速度不断增大",
+        "粒子在电场中做圆周运动"
+      ],
+      "answer": [
+        "粒子在磁场中不做功，动能只由电场提供"
+      ],
+      "explanation": [
+        "洛伦兹力 F = qvB 不做功，动能 E_k = ½mv² 不变。",
+        "粒子每次经过两极板缝隙被加速一次，获得能量 qU = Ed。",
+        "粒子在磁场中做半圆运动回到缝隙，靠电场完成加速。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "回旋加速器"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_2_1_01",
+      "kp_id": "cnm_s_wuli_11b_2_1",
+      "type": "single",
+      "stem": "把条形磁铁的 N 极缓慢插入闭合铝环，从能量观点看这一过程中（ ）",
+      "options": [
+        "外界必须克服感应电动势做功，铝环中产生焦耳热",
+        "铝环中电能凭空产生",
+        "磁铁的机械能转化为铝环的焦耳热",
+        "铝环温度降低，磁铁温度升高"
+      ],
+      "answer": [
+        "外界必须克服感应电动势做功，铝环中产生焦耳热"
+      ],
+      "explanation": [
+        "铝环中焦耳热 Q = I²Rt，来自外力克服阻力做的功。",
+        "磁通量增大（ΔΦ > 0）产生感应电流，铝环中有焦耳热。",
+        "这就是楞次定律的阻碍实质，电磁阻力阻碍磁铁插入。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "楞次定律",
+        "能量观点"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_2_1_02",
+      "kp_id": "cnm_s_wuli_11b_2_1",
+      "type": "single",
+      "stem": "若把上题中插入磁铁的速度加快，则铝环中产生的焦耳热（ ）",
+      "options": [
+        "增大",
+        "减小",
+        "不变",
+        "先增大后减小"
+      ],
+      "answer": [
+        "增大"
+      ],
+      "explanation": [
+        "速度加快使 ΔΦ/Δt 增大，感应电动势 E = nΔΦ/Δt 增大。",
+        "感应电流增大，铝环中产生的焦耳热 Q = I²Rt 增大。",
+        "ΔΦ 不变但 ΔΦ/Δt 变大，这是关键区别。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感应电动势"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_2_1_03",
+      "kp_id": "cnm_s_wuli_11b_2_1",
+      "type": "judge",
+      "stem": "在电磁感应现象中，若回路中产生感应电流，则一定有其他形式的能量转化为电能，能量不会凭空产生。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "焦耳热 Q = I²Rt 必有能量来源，即外力做的功。",
+        "感应电流做功形成焦耳热 Q = I²Rt，这部分能量必须有来源。",
+        "来源是外力克服电磁阻力做的功，如重力、拉力。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "能量观点"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_2_2_01",
+      "kp_id": "cnm_s_wuli_11b_2_2",
+      "type": "single",
+      "stem": "长 0.4 m 的导体棒在磁感应强度为 0.5 T 的匀强磁场中以 10 m/s 的速度垂直切割磁感线，则棒中产生的感应电动势是（ ）",
+      "options": [
+        "2 V",
+        "0.5 V",
+        "20 V",
+        "5 V"
+      ],
+      "answer": [
+        "2 V"
+      ],
+      "explanation": [
+        "导体棒切割磁感线时 E = BLv。",
+        "E = 0.5 T × 0.4 m × 10 m/s = 2 V。",
+        "公式中的 L 是切割磁感线的有效长度，不一定等于棒长。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "感应电动势"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_2_2_02",
+      "kp_id": "cnm_s_wuli_11b_2_2",
+      "type": "single",
+      "stem": "关于自感现象，下列说法正确的是（ ）",
+      "options": [
+        "线圈中电流增大时自感电动势阻碍电流增大，电流减小时阻碍电流减小",
+        "自感电动势总是阻碍电流的变化，与电流增大还是减小无关",
+        "自感电动势的方向总是与电流方向相同",
+        "自感系数与线圈匝数无关"
+      ],
+      "answer": [
+        "线圈中电流增大时自感电动势阻碍电流增大，电流减小时阻碍电流减小"
+      ],
+      "explanation": [
+        "自感电动势 E = -LΔI/Δt，阻碍线圈自身电流的变化。",
+        "电流增大时 E = -LΔI/Δt 阻碍增大，减小时则阻碍减小。",
+        "线圈匝数越多、形状越规则，自感系数 L 越大。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "自感"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_2_2_03",
+      "kp_id": "cnm_s_wuli_11b_2_2",
+      "type": "fill",
+      "stem": "互感现象是指一个线圈中电流变化时，在另一个线圈中产生____电动势的现象，变压器就是利用互感来改变交流电压的。",
+      "options": [],
+      "answer": [
+        "感应",
+        "感应电动势"
+      ],
+      "explanation": [
+        "互感使副线圈产生感应电动势 E = nΔΦ/Δt。",
+        "互感是自感的对称情形，发生在两个线圈之间。",
+        "变压器原线圈 1100 匝、副线圈 220 匝，靠 E = nΔΦ/Δt 传递电能。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "互感"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_3_1_01",
+      "kp_id": "cnm_s_wuli_11b_3_1",
+      "type": "single",
+      "stem": "某正弦式交变电流的峰值为 20 A，则它的有效值是（ ）",
+      "options": [
+        "10√2 A ≈ 14.1 A",
+        "20 A",
+        "10 A",
+        "40 A"
+      ],
+      "answer": [
+        "10√2 A ≈ 14.1 A"
+      ],
+      "explanation": [
+        "有效值 I = I_m/√2 = 20 A ÷ √2 = 10√2 A ≈ 14.1 A。",
+        "有效值 I = I_m/√2 是等效为恒定直流时的数值。",
+        "计算发热时一律用有效值 I，而不是峰值 I_m。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "有效值"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_3_1_02",
+      "kp_id": "cnm_s_wuli_11b_3_1",
+      "type": "single",
+      "stem": "电阻 R = 10 Ω 的电阻器接在电压有效值为 220 V 的交流电源上，则电阻器消耗的电功率是（ ）",
+      "options": [
+        "4840 W",
+        "9680 W",
+        "2420 W",
+        "220 W"
+      ],
+      "answer": [
+        "4840 W"
+      ],
+      "explanation": [
+        "交流电的发热功率 P = U²/R，用有效值计算。",
+        "P = (220 V)²/10 Ω = 48400/10 = 4840 W。",
+        "若误用峰值 311 V，会得到约 9680 W 的错误结果。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "交流功率"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_3_1_03",
+      "kp_id": "cnm_s_wuli_11b_3_1",
+      "type": "fill",
+      "stem": "我国电网交流电的频率为 50 Hz，则其周期为____s。",
+      "options": [],
+      "answer": [
+        "0.02"
+      ],
+      "explanation": [
+        "周期与频率互为倒数，T = 1/f = 1/50 Hz = 0.02 s。",
+        "角频率 ω = 2πf = 100π rad/s。",
+        "一个周期内电流方向改变两次，每半个周期改变一次。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "周期"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_3_2_01",
+      "kp_id": "cnm_s_wuli_11b_3_2",
+      "type": "single",
+      "stem": "一台理想变压器原、副线圈匝数比为 10∶1，原线圈接在 220 V 交流电源上，则副线圈输出电压为（ ）",
+      "options": [
+        "22 V",
+        "2200 V",
+        "11 V",
+        "220 V"
+      ],
+      "answer": [
+        "22 V"
+      ],
+      "explanation": [
+        "理想变压器电压比等于匝数比，U1/U2 = n1/n2 = 10。",
+        "U2 = 220 V ÷ 10 = 22 V。",
+        "副线圈电流则增大为原来的 10 倍，功率不变。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "变压器变压"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_3_2_02",
+      "kp_id": "cnm_s_wuli_11b_3_2",
+      "type": "single",
+      "stem": "一条输电线电阻为 10 Ω，用它输送功率 1000 W 的电能。若输送电压由 100 V 提高到 1000 V，则输电线上的损耗功率由 1000 W 降为（ ）",
+      "options": [
+        "10 W",
+        "100 W",
+        "1 W",
+        "1000 W"
+      ],
+      "answer": [
+        "10 W"
+      ],
+      "explanation": [
+        "输送功率不变，U = 100 V 时 I = 1000/100 = 10 A。",
+        "此时损耗 P = I²r = 10²×10 = 1000 W；电压提高 10 倍后 I = 1 A。",
+        "损耗变为 1²×10 = 10 W，降为原来的 1/100。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "远距离输电"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_3_2_03",
+      "kp_id": "cnm_s_wuli_11b_3_2",
+      "type": "fill",
+      "stem": "理想变压器原线圈接 220 V 交流电，副线圈接一个 11 Ω 的负载，测得副线圈电流为 10 A，则原线圈中的电流为____A。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "理想变压器输入功率等于输出功率，U1I1 = U2I2。",
+        "U2 = I2R = 10 A × 11 Ω = 110 V。",
+        "I1 = U2I2/U1 = 110×10/220 = 5 A。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "变压器变流"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_4_1_01",
+      "kp_id": "cnm_s_wuli_11b_4_1",
+      "type": "single",
+      "stem": "弹簧振子在平衡位置附近的振动图像中，从平衡位置到最大位移处的距离是 10 cm，则该振子的振幅是（ ）",
+      "options": [
+        "10 cm",
+        "20 cm",
+        "5 cm",
+        "不能确定"
+      ],
+      "answer": [
+        "10 cm"
+      ],
+      "explanation": [
+        "振幅是振动过程中偏离平衡位置的最大距离。",
+        "故 A = 10 cm，而不是最大距离与平衡位置距离的两倍。",
+        "振子从一侧最大位移到另一侧最大位移的路程是 4A = 40 cm。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "振幅"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_4_1_02",
+      "kp_id": "cnm_s_wuli_11b_4_1",
+      "type": "fill",
+      "stem": "某简谐运动的位移表达式为 x = 0.2 sin(4πt) m，则该振动的振幅是____m，周期是____s。",
+      "options": [],
+      "answer": [
+        "0.2，0.5",
+        "0.2,0.5"
+      ],
+      "explanation": [
+        "与 x = A sin(ωt + φ) 比较，振幅 A = 0.2 m。",
+        "角频率 ω = 4π rad/s，T = 2π/ω = 2π/(4π) = 0.5 s。",
+        "频率 f = 1/T = 2 Hz。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "简谐运动表达式"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_4_1_03",
+      "kp_id": "cnm_s_wuli_11b_4_1",
+      "type": "single",
+      "stem": "把摆长 1 m 的单摆从某地移到重力加速度更大的地方，则该单摆的周期（ ）",
+      "options": [
+        "变小",
+        "变大",
+        "不变",
+        "先变大后变小"
+      ],
+      "answer": [
+        "变小"
+      ],
+      "explanation": [
+        "单摆周期 T = 2π√(L/g)，摆长 L 不变而 g 变大。",
+        "故 T = 2π√(L/g) 减小，说明周期与当地 g 有关。",
+        "用单摆测 g 时必须考虑当地的重力加速度。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "单摆周期"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_4_1_04",
+      "kp_id": "cnm_s_wuli_11b_4_1",
+      "type": "single",
+      "stem": "某单摆的摆长变为原来的 4 倍，则它的周期变为原来的（ g 不变 ）",
+      "options": [
+        "2 倍",
+        "4 倍",
+        "1/2 倍",
+        "不变"
+      ],
+      "answer": [
+        "2 倍"
+      ],
+      "explanation": [
+        "由 T = 2π√(L/g) 知周期与摆长平方根成正比。",
+        "L 变为 4L 时 T = 2π√(4L/g) 变为 2T。",
+        "频率 f = 1/T 则变为原来的一半。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "单摆周期"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_1_01",
+      "kp_id": "cnm_s_wuli_11b_5_1",
+      "type": "single",
+      "stem": "关于机械波，下列说法正确的是（ ）",
+      "options": [
+        "波传播时介质质点只在平衡位置附近振动，振动形式和能量向前传播",
+        "波传播时介质质点随波一起向前运动",
+        "波可以在真空中传播",
+        "波速由波源的振动频率决定"
+      ],
+      "answer": [
+        "波传播时介质质点只在平衡位置附近振动，振动形式和能量向前传播"
+      ],
+      "explanation": [
+        "波速 v = λf 由介质决定，与波源频率 f 无关。",
+        "机械波是振动形式的传播，质点只在平衡位置附近振动，不随波迁移。",
+        "机械波必须有介质，真空中 v = 0，不能传播。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "机械波概念"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_1_02",
+      "kp_id": "cnm_s_wuli_11b_5_1",
+      "type": "single",
+      "stem": "声波在空气中的传播速度为 340 m/s，频率为 50 Hz，则该声波的波长是（ ）",
+      "options": [
+        "6.8 m",
+        "17000 m",
+        "0.147 m",
+        "340 m"
+      ],
+      "answer": [
+        "6.8 m"
+      ],
+      "explanation": [
+        "由 v = λf 得 λ = v/f = 340 m/s ÷ 50 Hz = 6.8 m。",
+        "频率越高 λ 越短，但波速 v = λf 仍由介质决定。",
+        "340 m/s 是 0 ℃ 空气中声速，20 ℃ 时约 344 m/s。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "波长计算"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_1_03",
+      "kp_id": "cnm_s_wuli_11b_5_1",
+      "type": "judge",
+      "stem": "声音在真空中传播的速度为 340 m/s，因为真空中没有任何介质也能传声。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "340 m/s 是空气中的声速，真空中 v = 0 无波。",
+        "机械波传播必须有介质，真空中的 v = 0，不能传声。",
+        "超声波也需要介质，真空中无法传播。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "机械波传播条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_2_01",
+      "kp_id": "cnm_s_wuli_11b_5_2",
+      "type": "single",
+      "stem": "两列频率相同的水波相遇，某点的波程差为 2.5λ，则该点是振动（ ）",
+      "options": [
+        "减弱点",
+        "加强点",
+        "最大位移处",
+        "无法判断"
+      ],
+      "answer": [
+        "减弱点"
+      ],
+      "explanation": [
+        "波程差 Δr = 2.5λ = (2 + 0.5)λ，满足减弱点条件。",
+        "减弱点条件为 Δr = (k + ½)λ，其中 k 为整数。",
+        "振动加强点的条件是 Δr = kλ。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "干涉条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_2_02",
+      "kp_id": "cnm_s_wuli_11b_5_2",
+      "type": "single",
+      "stem": "把一列水波从宽缝的后面传到狭缝的后面，狭缝宽度逐渐减小。当狭缝宽度与波长相当或比波长更小时，观察到的现象是（ ）",
+      "options": [
+        "衍射现象十分明显，波绕过狭缝边缘向两侧扩展",
+        "波完全沿直线传播，边缘毫无变化",
+        "波完全不能通过狭缝",
+        "波变成竖直方向传播的横波"
+      ],
+      "answer": [
+        "衍射现象十分明显，波绕过狭缝边缘向两侧扩展"
+      ],
+      "explanation": [
+        "缝宽 a 与波长 λ 相当（a ≤ λ）时衍射最明显。",
+        "障碍物尺寸与 λ 相当（尺寸 ≈ λ）时衍射最显著。",
+        "这说明波的直线传播只是障碍物远大于 λ 时的近似。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "衍射条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_2_03",
+      "kp_id": "cnm_s_wuli_11b_5_2",
+      "type": "fill",
+      "stem": "两列频率相同的波在某点的波程差为整数倍波长，则该点为振动____点，其振幅等于两列波振幅之和。",
+      "options": [],
+      "answer": [
+        "加强"
+      ],
+      "explanation": [
+        "波程差 Δr = kλ 时两列波同相叠加，振动加强。",
+        "加强点振幅 A = A1 + A2，等于两个波源振幅的代数和。",
+        "若 Δr = (k + ½)λ，则为减弱点，振幅接近零。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "干涉加强"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_5_2_04",
+      "kp_id": "cnm_s_wuli_11b_5_2",
+      "type": "judge",
+      "stem": "两列频率不同的波相遇时也能形成稳定的干涉条纹，因为波的叠加规律与频率无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "稳定干涉要求两列波频率 f1 = f2、相位差恒定。",
+        "频率不同时叠加出现拍现象，条纹位置随时间移动（Δf ≠ 0）。",
+        "所以干涉是波的叠加的一种特殊情况。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "干涉条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_1_01",
+      "kp_id": "cnm_s_wuli_11b_6_1",
+      "type": "single",
+      "stem": "一束光从空气射入折射率为 4/3 的水中，入射角为 30°，则折射角的正弦值是（ ）",
+      "options": [
+        "0.375",
+        "0.75",
+        "0.25",
+        "0.9"
+      ],
+      "answer": [
+        "0.375"
+      ],
+      "explanation": [
+        "由 n = sini/sinr 得 sinr = sini/n = 0.5 ÷ (4/3)。",
+        "sinr = 0.5 × 3/4 = 0.375。",
+        "折射角约 22°，小于入射角 30°。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "折射定律"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_1_02",
+      "kp_id": "cnm_s_wuli_11b_6_1",
+      "type": "single",
+      "stem": "光从折射率为 2 的玻璃射向空气，玻璃对空气的临界角的正弦值是（ ）",
+      "options": [
+        "0.5",
+        "2",
+        "1",
+        "0.25"
+      ],
+      "answer": [
+        "0.5"
+      ],
+      "explanation": [
+        "全反射临界条件 sin C = n₂/n₁ = 1/2 = 0.5。",
+        "C ≈ 30°，入射角大于 30° 时发生全反射。",
+        "全反射只能从光密介质射向光疏介质时发生。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "全反射"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_1_03",
+      "kp_id": "cnm_s_wuli_11b_6_1",
+      "type": "fill",
+      "stem": "光从空气射入水中时，频率和颜色____（填\"改变\"或\"不变\"），但传播速度变小、波长变短。",
+      "options": [],
+      "answer": [
+        "不变"
+      ],
+      "explanation": [
+        "光从空气进入水中时频率保持不变，仍是 6.25×10^14 Hz。",
+        "由 v = c/n = 3.0×10^8/(4/3) = 2.25×10^8 m/s 知波速变小。",
+        "再由 λ = v/f 知波长变短，而频率 f 不变故颜色不变。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光的折射"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_2_01",
+      "kp_id": "cnm_s_wuli_11b_6_2",
+      "type": "single",
+      "stem": "用波长为 500 nm 的单色光照射某金属，能发生光电效应，光电子的最大初动能为 1.0 eV，则该金属的逸出功为（ ）",
+      "options": [
+        "1.5 eV",
+        "2.5 eV",
+        "1.0 eV",
+        "0.5 eV"
+      ],
+      "answer": [
+        "1.5 eV"
+      ],
+      "explanation": [
+        "光子的能量 E = hc/λ = 1240 eV·nm / 500 nm = 2.48 eV。",
+        "由 Ek = hν - W0 得 W0 = 2.48 eV - 1.0 eV = 1.48 eV ≈ 1.5 eV。",
+        "逸出功是金属本身的属性，与入射光强无关。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "光电效应"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_2_02",
+      "kp_id": "cnm_s_wuli_11b_6_2",
+      "type": "single",
+      "stem": "用强度相同但频率不同的光分别照射同一种金属，频率较高的一束光产生的光电子（ ）",
+      "options": [
+        "最大初动能更大",
+        "最大初动能更小",
+        "最大初动能相同",
+        "一定不能发生光电效应"
+      ],
+      "answer": [
+        "最大初动能更大"
+      ],
+      "explanation": [
+        "由 E_k = hν - W0，频率越高 hν 越大，光电子最大初动能越大。",
+        "光强只决定单位时间内的光子数，不影响 E_k = hν - W0。",
+        "光电流的大小主要由光强决定。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光电效应规律"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_2_03",
+      "kp_id": "cnm_s_wuli_11b_6_2",
+      "type": "fill",
+      "stem": "白光通过三棱镜后被分解成七色光，这说明白光是由多种____光混合而成的。",
+      "options": [],
+      "answer": [
+        "色"
+      ],
+      "explanation": [
+        "各色光折射率 n 不同，n红 < n紫，偏折角也就不同。",
+        "由 n = sin i / sin r 知，频率 f 越大 n 越大、偏折越明显。",
+        "牛顿的色散实验说明白光由七种色光组成。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "色散"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_6_2_04",
+      "kp_id": "cnm_s_wuli_11b_6_2",
+      "type": "judge",
+      "stem": "用紫外线照射金属会发生光电效应，用红外线照射同一金属也一定能发生光电效应。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "发生条件是 hν ≥ W0，红外线光子能量常不足。",
+        "是否发生光电效应取决于 hν 是否大于逸出功 W0。",
+        "当 ν < ν0 时，无论光强多大都不发生光电效应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光电效应条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_7_1_01",
+      "kp_id": "cnm_s_wuli_11b_7_1",
+      "type": "single",
+      "stem": "在双缝干涉实验中，双缝到光屏的距离 L = 2 m，双缝间距 d = 0.2 mm，用波长 λ = 600 nm 的单色光做实验，则相邻亮条纹的间距是（ ）",
+      "options": [
+        "6 mm",
+        "3 mm",
+        "12 mm",
+        "1.2 mm"
+      ],
+      "answer": [
+        "6 mm"
+      ],
+      "explanation": [
+        "由 Δx = Lλ/d 得 Δx = 2 m × 600×10^-9 m ÷ 0.2×10^-3 m。",
+        "分子为 1.2×10^-6 m²，除以 2×10^-4 m 得 Δx = 6×10^-3 m。",
+        "即 6 mm，注意把 0.2 mm 换成 2×10^-4 m。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "双缝干涉"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_7_1_02",
+      "kp_id": "cnm_s_wuli_11b_7_1",
+      "type": "single",
+      "stem": "在双缝干涉实验中，保持 L、d 不变而换用波长更长的单色光，则相邻亮条纹的间距（ ）",
+      "options": [
+        "变大",
+        "变小",
+        "不变",
+        "先变大后变小"
+      ],
+      "answer": [
+        "变大"
+      ],
+      "explanation": [
+        "由 Δx = Lλ/d 知条纹间距 Δx 与波长 λ 成正比。",
+        "λ 变长则 Δx = Lλ/d 变大，条纹间距变大。",
+        "红光 λ 比蓝光长，红色条纹间距更大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "条纹间距"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_7_1_03",
+      "kp_id": "cnm_s_wuli_11b_7_1",
+      "type": "single",
+      "stem": "把一束光通过很窄的单缝后，光屏上出现明暗相间的条纹，这些条纹超出了缝的几何尺寸。这一现象说明（ ）",
+      "options": [
+        "光发生了衍射，光不是严格沿直线传播的",
+        "光的传播方向发生了偏折是因为空气不均匀",
+        "单缝把光分成了许多份",
+        "光屏上的条纹是单缝的像"
+      ],
+      "answer": [
+        "光发生了衍射，光不是严格沿直线传播的"
+      ],
+      "explanation": [
+        "缝宽 a 与波长 λ 越接近（a ≈ λ），衍射条纹越宽。",
+        "条纹宽度 Δx > 缝宽 a，这是衍射的典型特征。",
+        "这与光的直线传播规律并不矛盾，直线传播只是近似。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光的衍射"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_7_1_04",
+      "kp_id": "cnm_s_wuli_11b_7_1",
+      "type": "single",
+      "stem": "光的偏振现象说明光是（ ）",
+      "options": [
+        "横波",
+        "纵波",
+        "既是横波又是纵波",
+        "无法判断是横波还是纵波"
+      ],
+      "answer": [
+        "横波"
+      ],
+      "explanation": [
+        "只有横波能偏振，光的振动方向与传播方向互相垂直。",
+        "马吕斯定律 I = I0 cos²θ 表明偏振现象是光横波性的证据。",
+        "偏振片选出与偏振方向夹角 θ 的分量 I = I0 cos²θ。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光的偏振"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_8_1_01",
+      "kp_id": "cnm_s_wuli_11b_8_1",
+      "type": "single",
+      "stem": "麦克斯韦电磁场理论指出，变化的电场会在周围空间产生（ ）",
+      "options": [
+        "磁场，变化的磁场又产生电场",
+        "电荷",
+        "电流",
+        "与电场无关的恒定磁场"
+      ],
+      "answer": [
+        "磁场，变化的磁场又产生电场"
+      ],
+      "explanation": [
+        "麦克斯韦提出：变化的电场 E 产生磁场 B，变化的磁场 B 又产生电场 E。",
+        "两者的相互激发关系可写成 ∂E/∂t ∝ B 与 ∂B/∂t ∝ E。",
+        "电磁波在真空中速度 c = 1/√(ε0μ0) ≈ 3.0×10^8 m/s。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电磁场理论"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_8_1_02",
+      "kp_id": "cnm_s_wuli_11b_8_1",
+      "type": "single",
+      "stem": "下列关于电磁波的说法正确的是（ ）",
+      "options": [
+        "电磁波是横波，能在真空中传播",
+        "电磁波只能在介质中传播",
+        "电磁波是纵波",
+        "电磁波的速度小于光速"
+      ],
+      "answer": [
+        "电磁波是横波，能在真空中传播"
+      ],
+      "explanation": [
+        "电磁波的电场 E ⊥ 磁场 B ⊥ 传播方向，是横波。",
+        "真空中电磁波速度 c = 3.0×10^8 m/s，与光速相同。",
+        "光本身就是电磁波，可见光只是其中很小一段。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电磁波性质"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_8_1_03",
+      "kp_id": "cnm_s_wuli_11b_8_1",
+      "type": "fill",
+      "stem": "某无线电波的频率为 3.0×10^9 Hz，在真空中的传播速度为 3.0×10^8 m/s，则它的波长为____m。",
+      "options": [],
+      "answer": [
+        "0.1"
+      ],
+      "explanation": [
+        "由 λ = c/f 得 λ = 3.0×10^8 m/s ÷ 3.0×10^9 Hz。",
+        "λ = 0.1 m，即 10 cm。",
+        "频率越高的电磁波波长越短，方向性越好。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "电磁波波长"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_8_1_04",
+      "kp_id": "cnm_s_wuli_11b_8_1",
+      "type": "judge",
+      "stem": "可见光、紫外线、红外线、X 射线和 γ 射线都是电磁波，它们在真空中的传播速度都相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "各种电磁波在真空中的速度都是 c = 3.0×10^8 m/s。",
+        "它们的区别在于频率 f ≠ f' 和波长 λ ≠ λ'。",
+        "真空中 c 相同，说明光就是电磁波。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电磁波家族"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_9_1_01",
+      "kp_id": "cnm_s_wuli_11b_9_1",
+      "type": "single",
+      "stem": "氢原子从 n = 2 能级跃迁到 n = 3 能级，需要吸收的光子能量约为（ ）",
+      "options": [
+        "1.89 eV",
+        "2.86 eV",
+        "13.6 eV",
+        "10.2 eV"
+      ],
+      "answer": [
+        "1.89 eV"
+      ],
+      "explanation": [
+        "E_2 = -13.6/4 = -3.4 eV，E_3 = -13.6/9 ≈ -1.51 eV。",
+        "ΔE = E_3 - E_2 = -1.51 - (-3.4) = 1.89 eV。",
+        "从低能级跃迁到高能级必须吸收能量。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "能级跃迁"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_9_1_02",
+      "kp_id": "cnm_s_wuli_11b_9_1",
+      "type": "single",
+      "stem": "关于原子光谱，下列说法正确的是（ ）",
+      "options": [
+        "原子光谱是分立的线状光谱，说明原子能量是量子化的",
+        "原子光谱是连续光谱",
+        "线状光谱说明原子能量是连续的",
+        "任何原子的光谱都一样"
+      ],
+      "answer": [
+        "原子光谱是分立的线状光谱，说明原子能量是量子化的"
+      ],
+      "explanation": [
+        "谱线分立说明能级分立，E_n = -13.6/n² eV 是量子化的。",
+        "每种原子都有特征谱线，hν = ΔE，可用于鉴别元素。",
+        "太阳光通过棱镜的连续光谱中出现暗线，就是吸收光谱。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "原子光谱"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_9_1_03",
+      "kp_id": "cnm_s_wuli_11b_9_1",
+      "type": "fill",
+      "stem": "氢原子从基态跃迁到 n = 4 能级，需要吸收的能量为____eV。",
+      "options": [],
+      "answer": [
+        "12.75",
+        "12.8"
+      ],
+      "explanation": [
+        "E_1 = -13.6 eV，E_4 = -13.6/16 = -0.85 eV。",
+        "ΔE = E_4 - E_1 = -0.85 - (-13.6) = 12.75 eV。",
+        "若跃迁到 n = ∞，需要的能量为 13.6 eV，即电离能。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "能级计算"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_9_1_04",
+      "kp_id": "cnm_s_wuli_11b_9_1",
+      "type": "judge",
+      "stem": "原子中的电子可以从一个能级跃迁到另一个能级，也可以从一个能级直接跃迁到另一个能级而不经过中间能级。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "电子既可吸收光子跃迁到高能级，也可放出光子跃迁到低能级。",
+        "跃迁前后能量差必须等于光子能量 hν = ΔE。",
+        "例如从 n = 2 跃迁到 n = 3 需吸收 1.89 eV 的光子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "能级跃迁"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_10_1_01",
+      "kp_id": "cnm_s_wuli_11b_10_1",
+      "type": "single",
+      "stem": "某放射性原子核 210_82Pb 发生 β- 衰变，衰变产物是（ ）",
+      "options": [
+        "210_83Bi",
+        "210_81Tl",
+        "210_84Po",
+        "210_82Pb"
+      ],
+      "answer": [
+        "210_83Bi"
+      ],
+      "explanation": [
+        "β- 衰变后 A = 210 不变，Z 由 82 变为 83。",
+        "β- 衰变是原子核放出电子，A 不变而 Z 加 1。",
+        "电荷数由 82 变为 83 得到铋-210，符合 A = Z + N。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "β衰变"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_10_1_02",
+      "kp_id": "cnm_s_wuli_11b_10_1",
+      "type": "single",
+      "stem": "核反应方程 235_92U + 1_0n → 144_56Ba + 89_36Kr + x，式中 x 是（ ）",
+      "options": [
+        "3 个中子",
+        "3 个质子",
+        "1 个中子",
+        "2 个质子"
+      ],
+      "answer": [
+        "3 个中子"
+      ],
+      "explanation": [
+        "由质量数守恒 235 + 1 = 144 + 89 + x，得 x = 3。",
+        "电荷数守恒 92 + 0 = 56 + 36，方程自洽，说明 x 不带电。",
+        "这些中子继续轰击其他铀核，形成链式反应。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核反应方程"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_10_1_03",
+      "kp_id": "cnm_s_wuli_11b_10_1",
+      "type": "fill",
+      "stem": "在核反应 26_13Al → 26_12Mg + x 中，x 的质量数为 0、电荷数为 +1，则 x 是____，该过程属于 β+ 衰变（正电子发射）。",
+      "options": [],
+      "answer": [
+        "正电子",
+        "e+",
+        "0_+1e"
+      ],
+      "explanation": [
+        "质量数守恒说明 x 的质量数 A = 0，电荷数守恒说明 x 带正电。",
+        "所以 x 是正电子（0_+1e），这是 β+ 衰变。",
+        "电荷数守恒说明 13 = 12 + 1，x 带一个单位正电荷。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核反应方程"
+      ]
+    },
+    {
+      "id": "q_wuli_11b_10_1_04",
+      "kp_id": "cnm_s_wuli_11b_10_1",
+      "type": "judge",
+      "stem": "在核反应方程中，质量数守恒表示反应前后核子的总数不变，但体系的质量并不严格相等。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "质量数只是核子数目的量度，不等于实际质量 m。",
+        "核子结合能不同，反应前后存在质量亏损 Δm ≠ 0。",
+        "按 E = Δmc²，亏损质量转化为释放的能量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "质量数守恒"
+      ]
+    }
+  ]
+}

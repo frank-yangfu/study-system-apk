@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_shengwu_11b_1_1",
+      "name": "基因工程与细胞工程",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 基因工程与细胞工程",
+      "section": "1.1 基因工程",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_11a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·基因工程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "基因工程的核心工具是限制性核酸内切酶、DNA连接酶和载体",
+        "基因工程操作的基本程序包括四个步骤",
+        "PCR 技术需要模板、引物、耐高温 Taq 酶和四种脱氧核苷酸",
+        "植物组织培养的理论基础是细胞的全能性"
+      ],
+      "confusions": [
+        "把限制酶的作用说成连接DNA片段",
+        "认为DNA连接酶能识别特定核苷酸序列",
+        "认为PCR需要解旋酶"
+      ],
+      "typical_types": [
+        "基因工程工具分析",
+        "操作程序梳理",
+        "PCR 原理与应用"
+      ],
+      "mastery_signs": [
+        "能说明限制酶切割产生黏性末端",
+        "能判断 PCR 各成分的作用"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_11b_1_2",
+      "name": "发酵工程与酶的应用",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第二章 发酵工程与酶的应用",
+      "section": "2.1 发酵工程",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·发酵工程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "果酒发酵的菌种是酵母菌，条件是18到30℃并先通气后密封",
+        "果醋发酵的菌种是醋酸菌，条件是30到35℃并持续通气",
+        "泡菜制作利用乳酸菌进行无氧发酵",
+        "酶的固定化技术使酶可重复利用"
+      ],
+      "confusions": [
+        "把果酒与果醋的菌种弄混",
+        "认为泡菜发酵需持续通气",
+        "认为固定化酶会失去催化活性"
+      ],
+      "typical_types": [
+        "发酵条件控制分析",
+        "菌种与产物对应",
+        "固定化酶应用"
+      ],
+      "mastery_signs": [
+        "能说明果醋发酵必须持续通气的原因",
+        "能解释固定化酶可重复使用的原理"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_11b_2_1",
+      "name": "微生物培养与传统发酵技术",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第三章 微生物培养与发酵工程实践",
+      "section": "3.1 微生物培养",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_11b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·微生物培养",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "培养基按物理性质分液体与固体，按功能分选择培养基与鉴别培养基",
+        "微生物培养需要适宜的温度、pH和水分等条件",
+        "无菌技术包括消毒和灭菌，灭菌更彻底",
+        "平板划线法与稀释涂布平板法是常用接种方法"
+      ],
+      "confusions": [
+        "把灭菌与消毒混为一谈",
+        "认为固体培养基不需要加琼脂",
+        "认为平板划线法可用于计数"
+      ],
+      "typical_types": [
+        "培养基成分与作用分析",
+        "无菌技术要点",
+        "接种方法比较"
+      ],
+      "mastery_signs": [
+        "能区分选择培养基与鉴别培养基的作用",
+        "能说明平板划线法不能计数的原因"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_11b_2_2",
+      "name": "生物技术的安全性与伦理问题",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第三章 微生物培养与发酵工程实践",
+      "section": "3.2 生物安全与伦理",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·生物伦理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "转基因生物的安全性争议集中在食物安全、生物安全和环境安全",
+        "生物武器具有传染性强、传播途径多、难以防治的特点",
+        "应对生物安全应趋利避害、加强防范而非全面禁止",
+        "器官移植面临免疫排斥和供体器官不足两大问题"
+      ],
+      "confusions": [
+        "认为转基因生物一定有害",
+        "认为解决生物安全问题应禁止一切研究",
+        "忽略器官移植需长期使用免疫抑制剂的弊端"
+      ],
+      "typical_types": [
+        "转基因利弊分析",
+        "生物安全防范措施",
+        "器官移植问题分析"
+      ],
+      "mastery_signs": [
+        "能说明转基因抗虫棉减少农药使用的意义",
+        "能指出器官移植的免疫排斥问题"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_11b_1_1_01",
+      "kp_id": "cnm_s_shengwu_11b_1_1",
+      "type": "single",
+      "stem": "基因工程中限制性核酸内切酶的作用是（ ）",
+      "options": [
+        "识别特定核苷酸序列并在特定位点切割DNA",
+        "把不同DNA片段连接在一起",
+        "把目的基因导入受体细胞",
+        "检测目的基因是否插入"
+      ],
+      "answer": [
+        "识别特定核苷酸序列并在特定位点切割DNA"
+      ],
+      "explanation": [
+        "限制酶能识别特定序列并切断磷酸二酯键，产生黏性末端或平末端",
+        "DNA连接酶负责连接，载体负责导入",
+        "检测需DNA分子杂交技术，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基因工程|工具酶"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_1_1_02",
+      "kp_id": "cnm_s_shengwu_11b_1_1",
+      "type": "fill",
+      "stem": "基因工程中，将目的基因导入受体细胞常用 ____ 病毒作为载体。",
+      "options": [],
+      "answer": [
+        "噬菌体"
+      ],
+      "explanation": [
+        "常用的载体有质粒、噬菌体和动植物病毒",
+        "噬菌体常用于噬菌体侵染细菌的实验",
+        "所以填「噬菌体」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基因工程|载体"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_1_1_03",
+      "kp_id": "cnm_s_shengwu_11b_1_1",
+      "type": "judge",
+      "stem": "PCR 技术扩增 DNA 时需要解旋酶使 DNA 双链解开。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "PCR 靠高温使DNA双链解开，不需要解旋酶",
+        "但普通DNA聚合酶不耐高温，要用Taq酶",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "PCR|原理"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_1_2_01",
+      "kp_id": "cnm_s_shengwu_11b_1_2",
+      "type": "single",
+      "stem": "制作果醋与制作果酒相比，必须改变的条件是（ ）",
+      "options": [
+        "持续通气",
+        "先通气后密封",
+        "18到30℃的温度",
+        "使用酵母菌"
+      ],
+      "answer": [
+        "持续通气"
+      ],
+      "explanation": [
+        "果酒发酵是酵母菌的无氧发酵，需先通气后密封",
+        "果醋发酵是醋酸菌的有氧发酵，必须持续通气",
+        "菌种也不同，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "发酵|条件控制"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_1_2_02",
+      "kp_id": "cnm_s_shengwu_11b_1_2",
+      "type": "fill",
+      "stem": "制作泡菜利用的微生物是 ____，它进行无氧发酵产生乳酸。",
+      "options": [],
+      "answer": [
+        "乳酸菌"
+      ],
+      "explanation": [
+        "泡菜制作利用乳酸菌在无氧条件下发酵",
+        "随发酵时间延长乳酸含量不断增加",
+        "所以填「乳酸菌」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "泡菜|菌种"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_1_2_03",
+      "kp_id": "cnm_s_shengwu_11b_1_2",
+      "type": "judge",
+      "stem": "固定化酶技术可以提高酶的利用率，因为酶固定后不再参与反应。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "固定化酶只把酶与载体结合便于回收重复使用",
+        "酶仍具有催化活性并参与反应",
+        "只是不能随反应物流动，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "酶的固定化|原理"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_2_1_01",
+      "kp_id": "cnm_s_shengwu_11b_2_1",
+      "type": "single",
+      "stem": "在培养基中加入特定抗生素以筛选含抗药性基因的受体细胞，这类培养基属于（ ）",
+      "options": [
+        "选择培养基",
+        "鉴别培养基",
+        "固体培养基",
+        "液体培养基"
+      ],
+      "answer": [
+        "选择培养基"
+      ],
+      "explanation": [
+        "选择培养基通过特定条件促进或抑制特定微生物生长",
+        "抗生素抑制不具抗药性的细胞生长",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "培养基|选择培养基"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_2_1_02",
+      "kp_id": "cnm_s_shengwu_11b_2_1",
+      "type": "fill",
+      "stem": "微生物培养中，消灭物杂菌的彻底方法叫 ____。",
+      "options": [],
+      "answer": [
+        "灭菌"
+      ],
+      "explanation": [
+        "消毒用较温和方法杀死物体表面或内部部分微生物",
+        "灭菌用强烈理化因素杀死物杂菌的全部微生物",
+        "所以填「灭菌」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "无菌技术|灭菌"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_2_1_03",
+      "kp_id": "cnm_s_shengwu_11b_2_1",
+      "type": "judge",
+      "stem": "平板划线法可用于微生物的计数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "平板划线法通过连续划线稀释获得单菌落",
+        "计数应使用稀释涂布平板法",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "接种方法|计数"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_2_2_01",
+      "kp_id": "cnm_s_shengwu_11b_2_2",
+      "type": "single",
+      "stem": "关于转基因生物的安全性，正确的态度是（ ）",
+      "options": [
+        "既看到有利一面也要评估潜在风险并采取防范措施",
+        "转基因生物一定有害应全面禁止",
+        "转基因生物完全安全不必检测",
+        "只要有利就无须考虑风险"
+      ],
+      "answer": [
+        "既看到有利一面也要评估潜在风险并采取防范措施"
+      ],
+      "explanation": [
+        "转基因抗虫棉可减少农药使用，是有利一面",
+        "仍需评估其对食物安全和生态的影响",
+        "所以答案是审慎评估，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "转基因|安全性评价"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_2_2_02",
+      "kp_id": "cnm_s_shengwu_11b_2_2",
+      "type": "fill",
+      "stem": "器官移植面临的主要问题之一是患者的 ____ 反应，需长期使用免疫抑制药物。",
+      "options": [],
+      "answer": [
+        "免疫排斥"
+      ],
+      "explanation": [
+        "供体器官与受体组织相容性抗原不同会引发免疫排斥",
+        "长期使用免疫抑制剂会降低机体抵抗力",
+        "所以填「免疫排斥」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "器官移植|免疫排斥"
+      ]
+    },
+    {
+      "id": "q_shengwu_11b_2_2_03",
+      "kp_id": "cnm_s_shengwu_11b_2_2",
+      "type": "judge",
+      "stem": "解决生物安全问题的基本原则是禁止一切生物技术研究。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "生物技术有利有弊，应趋利避害并加强防范",
+        "全面禁止既不现实也浪费技术价值",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "生物安全|原则"
+      ]
+    }
+  ]
+}

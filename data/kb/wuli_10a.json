@@ -1,0 +1,1986 @@
+{
+  "meta": {
+    "subject": "物理",
+    "book_id": "10a",
+    "stage": "高中",
+    "grade": "高一上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_wuli_10a_1_1",
+      "name": "质点、参考系与坐标系",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 运动的描述",
+      "section": "1.1 质点 参考系和坐标系",
+      "prerequisites": [
+        {
+          "id": "cnm_j_wuli_9b_4_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·质点与参考系",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "质点是用来代替物体的有质量的点，研究时可忽略物体的大小和形状",
+        "参考系是描述物体运动时假定不动的物体，选不同参考系运动描述不同",
+        "一般用平面直角坐标系描述物体的位置，用 x、y 表示两个坐标",
+        "理想化模型是物理学研究问题的重要方法，质点是其中最常见的模型"
+      ],
+      "confusions": [
+        "认为质点没有质量，质点是有质量的点",
+        "认为质点是真实存在的小颗粒，忘记它是理想化模型",
+        "研究起跑姿势时仍把运动员当质点",
+        "认为参考系必须选地面，任何参考系都一样"
+      ],
+      "typical_types": [
+        "判断某物体能否看作质点",
+        "选择合适的参考系描述运动",
+        "用坐标表示物体的位置"
+      ],
+      "mastery_signs": [
+        "能说明研究百米跑成绩时运动员可看作质点",
+        "能算出坐标 (-3 m, 4 m) 的点到原点的距离是 5 m"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_1_2",
+      "name": "位移与时间",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 运动的描述",
+      "section": "1.2 位移与时间",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·位移与路程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "位移是物体由初位置到末位置的有向线段，是矢量",
+        "路程是物体运动轨迹的实际长度，是标量",
+        "只有单向的直线运动中，位移大小才与路程相等",
+        "时刻是时间轴上的一个点，时间是两个时刻的间隔"
+      ],
+      "confusions": [
+        "把位移和路程混为一谈，绕回原处时认为路程为零",
+        "认为回到出发点位移也为零是错误的——其实位移确实为零但路程不为零",
+        "认为位移一定有大小没有方向",
+        "把时间间隔写成时刻"
+      ],
+      "typical_types": [
+        "区分位移与路程",
+        "由位移和路程求位移大小",
+        "时间与时刻的换算"
+      ],
+      "mastery_signs": [
+        "能算出沿半径 5 m 圆周走一圈的路程是 10π m",
+        "能算出先东走 60 m 再北走 80 m 的位移是 100 m"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_1_3",
+      "name": "速度",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 运动的描述",
+      "section": "1.3 速度",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·平均速度与瞬时速度",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "平均速度等于位移与对应时间之比，是矢量",
+        "瞬时速度描述某一时刻的速度，方向沿轨迹切线方向",
+        "速率是路程与时间之比，是标量",
+        "1 km/h = 1/3.6 m/s，60 km/h = 16.7 m/s"
+      ],
+      "confusions": [
+        "把平均速度和平均速率混为一谈",
+        "认为回到出发点的平均速度不为零",
+        "单位换算时把 1 m/s = 3.6 km/h 用反",
+        "认为瞬时速度方向总是沿物体运动轨迹的切线方向的反方向"
+      ],
+      "typical_types": [
+        "平均速度与平均速率的计算",
+        "瞬时速度方向的判断",
+        "速度单位的换算"
+      ],
+      "mastery_signs": [
+        "能算出跑完两圈的平均速度是零而平均速率是 4 m/s",
+        "能把 108 km/h 换算成 30 m/s 并算出 30 s 内通过 900 m"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_1_4",
+      "name": "加速度",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 运动的描述",
+      "section": "1.4 加速度",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·加速度与速度变化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "加速度描述速度变化的快慢，a = Δv/Δt，是矢量",
+        "加速度方向与速度变化量 Δv 的方向相同",
+        "速度减小时，加速度方向与速度方向相反",
+        "加速度大不代表速度大，速度大也不代表加速度大"
+      ],
+      "confusions": [
+        "认为加速度大就一定速度大",
+        "认为物体速度为零时加速度必为零",
+        "减速运动中把加速度方向与速度方向搞反",
+        "把速度变化量 Δv 与速度 v 混为一谈"
+      ],
+      "typical_types": [
+        "加速度大小的计算",
+        "加速度方向的判断",
+        "速度与加速度关系的辨析"
+      ],
+      "mastery_signs": [
+        "能算出甲 2 m/s²、乙 1 m/s² 并比较加速度大小",
+        "能说明赛车起步时速度小但加速度很大"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_2_1",
+      "name": "匀变速直线运动的规律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 匀变速直线运动的研究",
+      "section": "2.1 匀变速直线运动的规律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_1_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·匀变速直线运动公式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "匀变速直线运动的速度随时间均匀变化，加速度恒定",
+        "速度公式 v = v0 + at，式中 t 是从开始计时起的时间",
+        "位移公式 x = v0t + ½at²",
+        "平均速度 v̄ = (v0 + v)/2 = v0 + ½at"
+      ],
+      "confusions": [
+        "把 x = v0t + ½at² 写成 x = ½at² 而漏掉初速度项",
+        "把 t 误用为从末时刻倒推的时间",
+        "用平均速度公式处理变加速运动",
+        "忘记把 a 的正负号带入公式判断运动方向"
+      ],
+      "typical_types": [
+        "用速度公式求末速度",
+        "用位移公式求位移",
+        "用平均速度公式简化计算"
+      ],
+      "mastery_signs": [
+        "能算出 6 s 内匀加速的位移 36 m 和末速度 12 m/s",
+        "能算出速度由 4 m/s 增至 16 m/s 时行驶了 60 m"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_2_2",
+      "name": "匀变速直线运动的位移与速度关系",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 匀变速直线运动的研究",
+      "section": "2.2 匀变速直线运动的速度与位移关系",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·速度位移公式与逐差法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "速度与位移关系式 v² - v0² = 2ax，适用于加速度恒定的直线运动",
+        "该公式不涉及时间，做斜面、竖直上抛等题目时更方便",
+        "逐差法：连续相等时间间隔内的位移差 Δx = aT²",
+        "平均速度 v̄ = (v0 + v)/2 只适用于匀变速直线运动"
+      ],
+      "confusions": [
+        "把 v² - v0² = 2ax 误写成 v² = v0² + ax",
+        "在变加速运动中套用速度位移公式",
+        "用 Δx = aT 计算加速度，漏掉 T²",
+        "认为公式中 x 必须是位移大小，忽略方向"
+      ],
+      "typical_types": [
+        "用速度位移公式求位移",
+        "用逐差法求加速度",
+        "比较各公式的适用条件"
+      ],
+      "mastery_signs": [
+        "能算出速度由 10 m/s 减到零时位移是 25 m",
+        "能由 Δx = 1.25 m、T = 0.5 s 求出 a = 5 m/s²"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_2_3",
+      "name": "自由落体运动",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 匀变速直线运动的研究",
+      "section": "2.3 自由落体运动",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·自由落体与竖直上抛",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "自由落体是初速度为零、只受重力作用的匀加速直线运动",
+        "重力加速度 g = 9.8 m/s²，计算时常取 10 m/s²",
+        "自由落体规律 v = gt，h = ½gt²，v² = 2gh",
+        "第 n s 内位移 h = ½g(2n - 1)，第 1 s 内、第 2 s 内、第 3 s 内之比为 1∶3∶5"
+      ],
+      "confusions": [
+        "认为重力加速度与物体质量有关",
+        "把 g 取成 9.8 与 10 混用导致答案不一致",
+        "竖直上抛忘记先判断上升还是下降过程",
+        "把自由落体的初速度写成不为零"
+      ],
+      "typical_types": [
+        "自由落体时间与末速度的计算",
+        "自由落体分段位移规律",
+        "伽利略斜塔实验的解释"
+      ],
+      "mastery_signs": [
+        "能算出 45 m 高处落下 3 s 落地，末速度 30 m/s",
+        "能说明重物与轻物同时落地与质量无关"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_3_1",
+      "name": "重力",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 相互作用—力",
+      "section": "3.1 重力",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中高频·重力与重心",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "重力是地球对物体的吸引力，大小 G = mg",
+        "重力方向竖直向下，指向地心",
+        "重心是物体所受重力的等效作用点",
+        "地球表面 g 约 9.8 m/s²，赤道处较小、两极处较大"
+      ],
+      "confusions": [
+        "把重力与质量混为一谈，忘记 G = mg 中有 g",
+        "认为重力方向垂直于斜面而不是竖直向下",
+        "把重力的方向说成指向正下方而非地心",
+        "认为重心一定在物体实体内部"
+      ],
+      "typical_types": [
+        "重力大小的计算",
+        "重力方向的判断",
+        "重心的确定"
+      ],
+      "mastery_signs": [
+        "能算出质量 5 kg 物体所受重力为 50 N",
+        "能由 G = 20 N、m = 2 kg 求出 g = 10 m/s²"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_3_2",
+      "name": "弹力与胡克定律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 相互作用—力",
+      "section": "3.2 弹力",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·弹力与胡克定律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "发生弹性形变的物体，对支持物和接触面产生弹力",
+        "弹力方向垂直接触面，绳的拉力沿绳指向绳收缩的方向",
+        "胡克定律 F = kx，x 是形变量而不是弹簧总长度",
+        "轻绳只能拉不能推，轻弹簧既可拉又可压"
+      ],
+      "confusions": [
+        "把弹簧长度当成形变量代入胡克定律",
+        "认为轻绳也能产生推力",
+        "认为弹力一定等于物体的重力",
+        "忽略绳、弹簧质量，把绳张力各处看成相等"
+      ],
+      "typical_types": [
+        "胡克定律计算形变量",
+        "弹力方向的判断",
+        "弹簧测力计的使用"
+      ],
+      "mastery_signs": [
+        "能算出劲度系数 200 N/m 的弹簧挂 2 kg 物体伸长 10 cm",
+        "能判断静止悬挂物体的绳拉力方向竖直向上"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_3_3",
+      "name": "摩擦力",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 相互作用—力",
+      "section": "3.3 摩擦力",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·静摩擦与滑动摩擦",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "滑动摩擦力大小 f = μF_N，与压力和粗糙程度有关",
+        "静摩擦力大小由平衡条件或动力学条件决定，在 0 与最大静摩擦力之间",
+        "摩擦力方向与相对运动方向或相对运动趋势方向相反",
+        "摩擦力可以阻碍运动，也可以使物体运动（如传送带、刹车）"
+      ],
+      "confusions": [
+        "认为静摩擦力总等于 μF_N，忽略最大值限制",
+        "把最大静摩擦力与实际受到的摩擦力混为一谈",
+        "认为运动物体受到的摩擦力大小与推力大小成正比",
+        "认为摩擦力总是阻碍物体运动，因而传送带无法输送物体"
+      ],
+      "typical_types": [
+        "摩擦力方向的判断",
+        "滑动摩擦力大小的计算",
+        "静摩擦力的取值分析"
+      ],
+      "mastery_signs": [
+        "能算出 μ = 0.3、m = 2 kg 时最大静摩擦力为 6 N",
+        "能判断水平传送带靠摩擦力使物体随带运动"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_3_4",
+      "name": "力的合成与分解",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 相互作用—力",
+      "section": "3.4 力的合成与分解",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·合力与分力",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "合力与分力是等效替代关系，遵循平行四边形定则",
+        "两分力夹角为 θ 时 F = √(F1² + F2² + 2F1F2cosθ)",
+        "合力范围 |F1 - F2| ≤ F ≤ F1 + F2",
+        "分解是合成的逆运算，斜面上通常取水平、竖直方向正交分解"
+      ],
+      "confusions": [
+        "认为合力一定比每个分力都大",
+        "把合力与分力看成同时作用在物体上的力",
+        "正交分解时把重力沿斜面的分力写成 mg cosθ",
+        "合力为零时认为物体一定静止"
+      ],
+      "typical_types": [
+        "合力大小的计算",
+        "正交分解求分力",
+        "合力范围与最大最小值"
+      ],
+      "mastery_signs": [
+        "能算出 6 N 与 8 N 垂直两力的合力为 10 N",
+        "能算出 4 kg 物体在 30° 斜面上重力沿斜面分力为 20 N"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_4_1",
+      "name": "牛顿第一定律与惯性",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四章 运动和力的关系",
+      "section": "4.1 牛顿第一定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·牛顿第一定律与惯性",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一切物体总保持匀速直线运动或静止状态，直到有外力迫使它改变为止",
+        "力是改变物体运动状态的原因，不是维持运动的原因",
+        "惯性是物体保持原有运动状态不变的性质，其量度是质量",
+        "牛顿第一定律是在实验事实基础上经理想推理得出的，不能直接实验验证"
+      ],
+      "confusions": [
+        "认为牛顿第一定律可以直接用实验验证",
+        "认为速度大的物体惯性大",
+        "认为惯性是一种力，或受到外力时惯性会消失",
+        "认为力是维持物体运动的原因"
+      ],
+      "typical_types": [
+        "惯性的判断",
+        "理想推理方法的理解",
+        "生活中的惯性现象分析"
+      ],
+      "mastery_signs": [
+        "能说明加速行驶的列车中抛出的小球相对车厢向后运动",
+        "能指出质量是惯性大小的唯一量度"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_4_2",
+      "name": "牛顿第二定律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四章 运动和力的关系",
+      "section": "4.2 牛顿第二定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_3_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·牛顿第二定律应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "F合 = ma，式中 F 是物体所受合外力，a 与 F 同向",
+        "1 N = 1 kg·m/s²",
+        "加速度由合外力和质量共同决定，与物体原有速度无关",
+        "分方向列式，先选正方向再确定各力的正负",
+        "牛顿运动定律包括牛顿第一定律、第二定律和第三定律，共同描述力与运动的关系"
+      ],
+      "confusions": [
+        "把 F = ma 中的 F 误认为某一个力而不是合外力",
+        "求解时忘记选正方向导致符号混乱",
+        "认为物体做匀速圆周运动时合外力为零",
+        "在 F = ma 中把 a 写成速率，忽略矢量性"
+      ],
+      "typical_types": [
+        "由合外力求加速度",
+        "由加速度求位移",
+        "单位与量纲的判断"
+      ],
+      "mastery_signs": [
+        "能算出 12 N 拉力使 4 kg 物体产生 3 m/s² 加速度并位移 6 m",
+        "能说明 1 N = 1 kg·m/s² 的含义"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_10a_4_3",
+      "name": "超重失重与牛顿第三定律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四章 运动和力的关系",
+      "section": "4.3 超重和失重、4.4 牛顿第三定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·超重失重与第三定律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "牛顿第三定律：作用力与反作用力大小相等、方向相反、作用在不同物体上",
+        "作用力与反作用力总是同时产生、同时变化、同时消失",
+        "超重时支持力或拉力大于重力，失重时小于重力，完全失重时等于零",
+        "称重计的示数等于支持力，不一定等于重力"
+      ],
+      "confusions": [
+        "把作用力与反作用力当成作用在同一物体上的平衡力",
+        "认为超重失重是重力变大了或变小了",
+        "把一对作用力与反作用力与一对平衡力混为一谈",
+        "认为电梯加速上升时体重计示数等于 mg"
+      ],
+      "typical_types": [
+        "超重失重的判断与计算",
+        "第三定律的应用",
+        "受力分析中的整体法与隔离法"
+      ],
+      "mastery_signs": [
+        "能算出 50 kg 的人随电梯以 1 m/s² 上升时体重计示数为 550 N",
+        "能指出人推车时人与车之间的作用力是作用力与反作用力"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_wuli_10a_1_1_01",
+      "kp_id": "cnm_s_wuli_10a_1_1",
+      "type": "single",
+      "stem": "在测量 400 m 跑道上运动员跑步成绩时，运动员身高 1.75 m 远小于跑道长度，此时可以把运动员看作（ ）",
+      "options": [
+        "质点",
+        "不能看作质点，因为有确定的大小",
+        "质点，因为运动员的质量很小",
+        "质点，因为跑道是曲线"
+      ],
+      "answer": [
+        "质点"
+      ],
+      "explanation": [
+        "研究跑一圈的时间，运动员身高 1.75 m ≪ 跑道 400 m，可忽略。",
+        "质点是有质量 m = 70 kg、大小 d ≈ 0 的理想化模型。",
+        "能否看作质点取决于尺度：1.75 m ≪ 400 m 时可忽略。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "质点",
+        "理想化模型"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_1_02",
+      "kp_id": "cnm_s_wuli_10a_1_1",
+      "type": "fill",
+      "stem": "坐在行驶的汽车里的人看到路旁的树木向后退去，而司机看到树木静止不动，这说明物体的运动和静止是相对的，判断运动和静止必须先选定____。",
+      "options": [],
+      "answer": [
+        "参考系",
+        "参照物"
+      ],
+      "explanation": [
+        "参考系是假定不动的物体，选不同参考系运动描述不同。",
+        "以地面为参考系，树的位置 Δx = 0，判定为静止。",
+        "以车厢为参考系，树的 Δx < 0 不断减小，判定为运动。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "参考系"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_1_03",
+      "kp_id": "cnm_s_wuli_10a_1_1",
+      "type": "single",
+      "stem": "在平面直角坐标系中，某质点的坐标为 (-3 m, 4 m)，则该质点到原点的距离是（ ）",
+      "options": [
+        "5 m",
+        "7 m",
+        "1 m",
+        "12 m"
+      ],
+      "answer": [
+        "5 m"
+      ],
+      "explanation": [
+        "距离 = √((-3)² + 4²) = √(9 + 16) = √25 = 5 m。",
+        "位移大小 s = √(x² + y²)，只能由两个分量求模。",
+        "若只求到 x 轴距离为 4 m，到 y 轴距离为 3 m。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "坐标系",
+        "距离计算"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_1_04",
+      "kp_id": "cnm_s_wuli_10a_1_1",
+      "type": "judge",
+      "stem": "质点是真实存在于物体内部的小点，它没有质量，只是体积特别小。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "质点是理想化模型，不是真实存在的小点。",
+        "质点保持全部质量 m = 70 kg，只是大小 d ≈ 0。",
+        "能否看作质点取决于尺度：1.75 m ≪ 400 m 时可忽略。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "质点"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_2_01",
+      "kp_id": "cnm_s_wuli_10a_1_2",
+      "type": "single",
+      "stem": "物体沿半径为 5 m 的圆形轨道运动一周后回到出发点，物体的路程和位移分别是（ ）",
+      "options": [
+        "路程 10π m，位移为零",
+        "路程为零，位移 10π m",
+        "路程 10π m，位移 10π m",
+        "路程 5 m，位移为零"
+      ],
+      "answer": [
+        "路程 10π m，位移为零"
+      ],
+      "explanation": [
+        "路程等于轨迹长度，一周为 2πR = 2π×5 = 10π m。",
+        "位移是初末位置的有向线段，回到出发点位移为零。",
+        "若走直线 10 m 往返，则 s = 20 m 而位移仍为零。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "位移",
+        "路程"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_2_02",
+      "kp_id": "cnm_s_wuli_10a_1_2",
+      "type": "single",
+      "stem": "一位同学从家出发先向东走 60 m，再向北走 80 m，他这次运动的位移大小和路程分别是（ ）",
+      "options": [
+        "位移 100 m，路程 140 m",
+        "位移 140 m，路程 100 m",
+        "位移 100 m，路程 100 m",
+        "位移 140 m，路程 140 m"
+      ],
+      "answer": [
+        "位移 100 m，路程 140 m"
+      ],
+      "explanation": [
+        "位移大小 = √(60² + 80²) = √(10000) = 100 m。",
+        "路程 = 60 + 80 = 140 m，是两段直线长度之和。",
+        "位移只由初末位置决定，路程则与运动路径有关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "位移",
+        "路程"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_2_03",
+      "kp_id": "cnm_s_wuli_10a_1_2",
+      "type": "judge",
+      "stem": "物体沿直线从 A 点运动到 B 点后又返回 A 点，这次运动的位移为零，因此路程也等于零。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "返回 A 点位移确实为零，但路程是两段距离之和，不为零。",
+        "若 A、B 相距 20 m，则 s = 20 + 20 = 40 m。",
+        "位移 = 初末位置的有向线段，此处 Δx = 0。",
+        "只有物体根本没有移动时，路程才等于零。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "位移",
+        "路程"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_2_04",
+      "kp_id": "cnm_s_wuli_10a_1_2",
+      "type": "fill",
+      "stem": "物体做直线运动，从 t1 = 2 s 运动到 t2 = 7 s，则物体运动的时间间隔是____s，这段时间对应时间轴上从 2 s 到 7 s 的长度。",
+      "options": [],
+      "answer": [
+        "5",
+        "5 s"
+      ],
+      "explanation": [
+        "时间间隔 Δt = t2 - t1 = 7 s - 2 s = 5 s。",
+        "Δt = 5 s，对应时间轴上从 2 s 到 7 s 的长度。",
+        "时刻是时间轴上的一个点，时间是两个时刻的间隔。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "时间间隔"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_3_01",
+      "kp_id": "cnm_s_wuli_10a_1_3",
+      "type": "single",
+      "stem": "一名运动员沿周长 400 m 的跑道跑完两圈用时 200 s，他的平均速度大小是（ ）",
+      "options": [
+        "0",
+        "2 m/s",
+        "4 m/s",
+        "1 m/s"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "跑完两圈回到出发点，位移为零，v = 0/200 = 0 m/s。",
+        "平均速率 = 路程/时间 = 800/200 = 4 m/s，不为零。",
+        "平均速度是矢量，位移为零时必为零；速率才是标量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平均速度",
+        "平均速率"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_3_02",
+      "kp_id": "cnm_s_wuli_10a_1_3",
+      "type": "single",
+      "stem": "汽车在高速公路上以 108 km/h 的速度匀速行驶 30 s，通过的距离是（ ）",
+      "options": [
+        "900 m",
+        "300 m",
+        "3.24 km",
+        "90 m"
+      ],
+      "answer": [
+        "900 m"
+      ],
+      "explanation": [
+        "108 km/h = 108/3.6 = 30 m/s。",
+        "s = vt = 30 m/s × 30 s = 900 m。",
+        "换算时先统一成国际单位再代入公式，不容易算错。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "速度换算"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_3_03",
+      "kp_id": "cnm_s_wuli_10a_1_3",
+      "type": "fill",
+      "stem": "汽车行驶中仪表盘指针由 60 km/h 变到 72 km/h 用了 5 s，则这 5 s 内的平均速度是____km/h。",
+      "options": [],
+      "answer": [
+        "6",
+        "6 km/h",
+        "+6"
+      ],
+      "explanation": [
+        "平均速度 = (72 - 60)/5 = 12/5 = 6 km/h。",
+        "表中 60 km/h 是该时刻的瞬时速度，不是这 5 s 的平均值。",
+        "中间时刻瞬时速度 (60 + 72)/2 = 66 km/h，远大于平均速度。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平均速度",
+        "瞬时速度"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_3_04",
+      "kp_id": "cnm_s_wuli_10a_1_3",
+      "type": "judge",
+      "stem": "做曲线运动的物体，其瞬时速度方向一定沿轨迹在该点所在曲线的切线方向。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "瞬时速度方向由极限思想得到，沿轨迹切线方向。",
+        "曲线运动中 v ⊥ a，切线方向随位置改变。",
+        "直线运动中 v ∥ a，|v| 保持不变，方向也不变。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "瞬时速度",
+        "切线方向"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_4_01",
+      "kp_id": "cnm_s_wuli_10a_1_4",
+      "type": "single",
+      "stem": "甲、乙两物体沿同一直线运动，甲在 5 s 内速度由 2 m/s 增大到 12 m/s，乙在 10 s 内速度由 12 m/s 减小到 2 m/s，两物体加速度大小之比是（ ）",
+      "options": [
+        "1∶2",
+        "2∶1",
+        "1∶1",
+        "4∶1"
+      ],
+      "answer": [
+        "1∶2"
+      ],
+      "explanation": [
+        "甲 a = (12 - 2)/5 = 2 m/s²，乙 a = (2 - 12)/10 = -1 m/s²。",
+        "加速度大小之比为 2∶1 = 1∶2，与时间和速度变化量都有关。",
+        "速度减小不代表加速度小，只说明加速度与速度方向相反。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "加速度",
+        "矢量运算"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_4_02",
+      "kp_id": "cnm_s_wuli_10a_1_4",
+      "type": "single",
+      "stem": "赛车在直线赛道上从静止开始加速，10 s 内速度由 0 增大到 100 m/s，随后保持匀速行驶，赛车加速阶段的加速度大小是（ ）",
+      "options": [
+        "10 m/s²",
+        "100 m/s²",
+        "1 m/s²",
+        "0.1 m/s²"
+      ],
+      "answer": [
+        "10 m/s²"
+      ],
+      "explanation": [
+        "a = Δv/Δt = (100 - 0)/10 = 10 m/s²。",
+        "匀速阶段的加速度 a = 0，说明加速度反映速度变化快慢。",
+        "速度 100 m/s 与加速度 10 m/s² 是两个不同的物理量。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "加速度计算"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_4_03",
+      "kp_id": "cnm_s_wuli_10a_1_4",
+      "type": "fill",
+      "stem": "竖直向上抛出的小球到达最高点时速度为零，随后向下加速下落，则小球在最高点之后的速度方向与加速度方向____（填“相同”或“相反”）。",
+      "options": [],
+      "answer": [
+        "相同"
+      ],
+      "explanation": [
+        "最高点后小球向下加速，速度方向和加速度方向都向下。",
+        "加速度方向总与 Δv 同向，即 a = Δv/Δt 的方向。",
+        "取向下为正时 a = g = 9.8 m/s²，v 与 a 同向。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "加速度方向"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_1_4_04",
+      "kp_id": "cnm_s_wuli_10a_1_4",
+      "type": "single",
+      "stem": "关于加速度与速度的关系，下列判断正确的是（ ）",
+      "options": [
+        "速度大的物体加速度不一定大",
+        "速度为零的物体加速度必定为零",
+        "加速度为零的物体速度必定为零",
+        "物体加速时加速度方向与速度方向相反"
+      ],
+      "answer": [
+        "速度大的物体加速度不一定大"
+      ],
+      "explanation": [
+        "加速度表示速度变化的快慢，与速度大小没有必然联系。",
+        "速度 v = 0 时加速度可以很大，如竖直上抛最高点 a = g。",
+        "加速度 a = 0 时物体做匀速直线运动，v 不一定为零。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "速度与加速度"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_1_01",
+      "kp_id": "cnm_s_wuli_10a_2_1",
+      "type": "single",
+      "stem": "汽车从静止开始做匀加速直线运动，加速度为 2 m/s²，6 s 内汽车的位移和末速度分别是（ ）",
+      "options": [
+        "位移 36 m，末速度 12 m/s",
+        "位移 12 m，末速度 36 m/s",
+        "位移 36 m，末速度 6 m/s",
+        "位移 72 m，末速度 12 m/s"
+      ],
+      "answer": [
+        "位移 36 m，末速度 12 m/s"
+      ],
+      "explanation": [
+        "v = v0 + at = 0 + 2×6 = 12 m/s。",
+        "x = v0t + ½at² = 0 + ½×2×6² = 36 m。",
+        "平均速度 = (0 + 12)/2 = 6 m/s，x = 6×6 = 36 m。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "匀变速公式"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_1_02",
+      "kp_id": "cnm_s_wuli_10a_2_1",
+      "type": "single",
+      "stem": "汽车在平直公路上以 4 m/s 的速度匀加速行驶，加速度为 2 m/s²，当速度增大到 16 m/s 时汽车已行驶的路程是（ ）",
+      "options": [
+        "60 m",
+        "30 m",
+        "48 m",
+        "120 m"
+      ],
+      "answer": [
+        "60 m"
+      ],
+      "explanation": [
+        "t = (v - v0)/a = (16 - 4)/2 = 6 s。",
+        "x = v0t + ½at² = 4×6 + ½×2×36 = 24 + 36 = 60 m。",
+        "也可先求平均速度 (4 + 16)/2 = 10 m/s，再 x = 10×6 = 60 m。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "位移公式",
+        "速度公式"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_1_03",
+      "kp_id": "cnm_s_wuli_10a_2_1",
+      "type": "fill",
+      "stem": "一物体沿直线做匀变速直线运动，初速度 5 m/s，加速度大小 2 m/s² 且与初速度方向相反，则第 2 s 末的速度大小是____m/s。",
+      "options": [],
+      "answer": [
+        "1",
+        "1 m/s"
+      ],
+      "explanation": [
+        "取初速度方向为正，a = -2 m/s²，v = v0 + at = 5 - 2×2 = 1 m/s。",
+        "第 3 s 末 v = 5 - 2×3 = -1 m/s，说明物体已反向运动。",
+        "速度为负只表示方向与正方向相反，求大小时取绝对值。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "速度公式",
+        "正负号"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_1_04",
+      "kp_id": "cnm_s_wuli_10a_2_1",
+      "type": "judge",
+      "stem": "在匀变速直线运动中，平均速度大小一定等于初、末瞬时速度的算术平均值。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "匀变速直线运动中速度随时间均匀变化，故 v̄ = (v0 + v)/2。",
+        "该式只对匀变速直线运动成立，变加速运动不能用。",
+        "由 x = v0t + ½at² 除以 t 也得同样结果，二者等价。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平均速度"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_2_01",
+      "kp_id": "cnm_s_wuli_10a_2_2",
+      "type": "single",
+      "stem": "物体以 10 m/s 的初速度做匀减速直线运动，加速度大小为 2 m/s²，速度减为零时物体运动的位移大小是（ ）",
+      "options": [
+        "25 m",
+        "50 m",
+        "5 m",
+        "10 m"
+      ],
+      "answer": [
+        "25 m"
+      ],
+      "explanation": [
+        "由 0 - 10² = 2×(-2)×x 解得 x = 100/4 = 25 m。",
+        "减速到零所用时间 t = (0 - 10)/(-2) = 5 s。",
+        "平均速度 = (10 + 0)/2 = 5 m/s，x = 5×5 = 25 m。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "速度位移公式"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_2_02",
+      "kp_id": "cnm_s_wuli_10a_2_2",
+      "type": "single",
+      "stem": "在匀变速直线运动中，相邻相等时间间隔 T 内相邻两段位移之差 Δx = aT²。若 T = 0.5 s、Δx = 1.25 m，则该运动的加速度大小是（ ）",
+      "options": [
+        "5 m/s²",
+        "10 m/s²",
+        "2.5 m/s²",
+        "0.5 m/s²"
+      ],
+      "answer": [
+        "5 m/s²"
+      ],
+      "explanation": [
+        "a = Δx/T² = 1.25/(0.5)² = 1.25/0.25 = 5 m/s²。",
+        "Δx = aT² 只适用于加速度恒定的匀变速直线运动。",
+        "若误写成 a = Δx/T，会得到 2.5 m/s² 的错误结果。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "逐差法"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_2_03",
+      "kp_id": "cnm_s_wuli_10a_2_2",
+      "type": "fill",
+      "stem": "某物体做匀变速直线运动，速度由 2 m/s 均匀增大到 7 m/s，这段时间内的平均速度大小是____m/s。",
+      "options": [],
+      "answer": [
+        "4.5",
+        "4.5 m/s"
+      ],
+      "explanation": [
+        "匀变速直线运动平均速度 v̄ = (v0 + v)/2 = (2 + 7)/2 = 4.5 m/s。",
+        "该式只对匀变速直线运动成立，变加速运动不能用。",
+        "由 x = ½(v0 + v)t 除以 t 求得同样是 4.5 m/s。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平均速度"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_2_04",
+      "kp_id": "cnm_s_wuli_10a_2_2",
+      "type": "judge",
+      "stem": "对做匀变速直线运动的物体，只要初末速度和位移满足 v² - v0² = 2ax，就可求出加速度，与运动时间无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "v² - v0² = 2ax 中不含时间 t，故可反解加速度。",
+        "反解得 a = (v² - v0²)/(2x)，与用时间求出的 a 相同。",
+        "但该式要求加速度恒定，变加速运动不能套用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "速度位移公式"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_3_01",
+      "kp_id": "cnm_s_wuli_10a_2_3",
+      "type": "single",
+      "stem": "从 45 m 高处自由释放一个小球，不计空气阻力，g 取 10 m/s²，小球落地时的速度和下落时间分别是（ ）",
+      "options": [
+        "30 m/s，3 s",
+        "10 m/s，3 s",
+        "30 m/s，9 s",
+        "15 m/s，3 s"
+      ],
+      "answer": [
+        "30 m/s，3 s"
+      ],
+      "explanation": [
+        "由 h = ½gt² 得 t = √(2×45/10) = √9 = 3 s。",
+        "落地速度 v = gt = 10×3 = 30 m/s。",
+        "也可用 v = √(2gh) = √(2×10×45) = 30 m/s 验算。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "自由落体"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_3_02",
+      "kp_id": "cnm_s_wuli_10a_2_3",
+      "type": "single",
+      "stem": "不计空气阻力时，质量 2 kg 的铁球与质量 0.5 kg 的木球从同一高度同时自由落下，两者落地的时间关系是（ ）",
+      "options": [
+        "同时落地",
+        "铁球先落地",
+        "木球先落地",
+        "质量大的先落地"
+      ],
+      "answer": [
+        "同时落地"
+      ],
+      "explanation": [
+        "自由落体是初速度为零的匀加速运动，a = g，与质量无关。",
+        "落地时间 t = √(2h/g) 只由下落高度 h 决定。",
+        "这正是伽利略斜塔实验所说明的结论。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "自由落体",
+        "伽利略实验"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_3_03",
+      "kp_id": "cnm_s_wuli_10a_2_3",
+      "type": "fill",
+      "stem": "自由落体运动中，第 1 s 内、第 2 s 内、第 3 s 内通过的位移之比为____。",
+      "options": [],
+      "answer": [
+        "1∶3∶5",
+        "1:3:5",
+        "1、3、5"
+      ],
+      "explanation": [
+        "第 n s 内位移 h = ½g[n² - (n - 1)²] = ½g(2n - 1)。",
+        "故三段之比为 (2×1-1)∶(2×2-1)∶(2×3-1) = 1∶3∶5。",
+        "取 g = 10 m/s² 时三段位移分别为 5 m、15 m、25 m。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "自由落体分段位移"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_2_3_04",
+      "kp_id": "cnm_s_wuli_10a_2_3",
+      "type": "judge",
+      "stem": "自由落体运动的加速度方向竖直向下，大小为重力加速度 g，与物体的质量无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "自由落体只受重力，加速度 a = g = 9.8 m/s²。",
+        "g 由地球和物体所在位置决定，与物体质量 m 无关。",
+        "地面附近可认为 g 恒定，计算时常取 g = 10 m/s²。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "自由落体",
+        "重力加速度"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_1_01",
+      "kp_id": "cnm_s_wuli_10a_3_1",
+      "type": "single",
+      "stem": "一个质量为 5 kg 的物体放在水平地面上，它受到的重力大小是（ g 取 10 m/s² ）（ ）",
+      "options": [
+        "50 N",
+        "5 N",
+        "0.5 N",
+        "500 N"
+      ],
+      "answer": [
+        "50 N"
+      ],
+      "explanation": [
+        "G = mg = 5 kg × 10 m/s² = 50 N。",
+        "重力的单位是牛顿 N，质量单位是千克 kg，二者不能混用。",
+        "物体还受地面支持力 N = mg = 50 N，但本题问的是重力。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "重力计算"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_1_02",
+      "kp_id": "cnm_s_wuli_10a_3_1",
+      "type": "single",
+      "stem": "质量均匀的三角形支架，它所受重力的等效作用点（重心）位于（ ）",
+      "options": [
+        "三条中线的交点",
+        "三角形的一个顶点",
+        "任意一条边的中点",
+        "三角形外接圆的圆心"
+      ],
+      "answer": [
+        "三条中线的交点"
+      ],
+      "explanation": [
+        "重心是重力的等效作用点，满足 G1r1 = G2r2。",
+        "均匀三角形支架的重心在三条中线交点，占中线长 2/3。",
+        "重心不一定落在实体上，如圆环重心在半径 R = r 的圆心空处。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "重心"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_1_03",
+      "kp_id": "cnm_s_wuli_10a_3_1",
+      "type": "fill",
+      "stem": "在地球表面附近，一个质量为 2 kg 的物体所受重力为 20 N，则此处的重力加速度 g =____m/s²。",
+      "options": [],
+      "answer": [
+        "10",
+        "10 m/s²"
+      ],
+      "explanation": [
+        "由 G = mg 得 g = G/m = 20 N / 2 kg = 10 m/s²。",
+        "g 随纬度、高度而变，赤道约 9.8 m/s²，两极约 9.83 m/s²。",
+        "g 是当地的重力加速度，与物体质量 m = 2 kg 无关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "重力加速度"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_1_04",
+      "kp_id": "cnm_s_wuli_10a_3_1",
+      "type": "judge",
+      "stem": "把物体从赤道移到两极，物体的质量不变，所受重力变小。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "质量 m 是物体所含物质的多少，不随位置改变。",
+        "两极处 g ≈ 9.83 m/s²，G = mg 变大而不是变小。",
+        "注意区分 m 与 G = mg，二者不能互相替换。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "质量与重力"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_2_01",
+      "kp_id": "cnm_s_wuli_10a_3_2",
+      "type": "single",
+      "stem": "一根原长 10 cm、劲度系数 200 N/m 的轻弹簧，下端挂一个质量 2 kg 的物体后静止，g 取 10 m/s²，弹簧的伸长量为（ ）",
+      "options": [
+        "10 cm",
+        "20 cm",
+        "5 cm",
+        "1 cm"
+      ],
+      "answer": [
+        "10 cm"
+      ],
+      "explanation": [
+        "弹簧拉力 F = mg = 2 × 10 = 20 N。",
+        "由 F = kx 得 x = F/k = 20 N / 200 N/m = 0.1 m = 10 cm。",
+        "x 是伸长量，弹簧此时总长为 20 cm，两者不要混淆。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "胡克定律"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_2_02",
+      "kp_id": "cnm_s_wuli_10a_3_2",
+      "type": "single",
+      "stem": "用细绳把一个物体悬挂在天花板上并保持静止，物体受到的绳子拉力方向是（ ）",
+      "options": [
+        "竖直向上",
+        "竖直向下",
+        "水平方向",
+        "沿绳背离悬挂点"
+      ],
+      "answer": [
+        "竖直向上"
+      ],
+      "explanation": [
+        "轻绳只能拉不能推，拉力方向沿绳指向绳收缩方向。",
+        "物体静止时拉力与重力平衡，F = mg = 20 N。",
+        "支持力方向垂直接触面 N = mg，绳的拉力沿绳本身。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "弹力方向"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_2_03",
+      "kp_id": "cnm_s_wuli_10a_3_2",
+      "type": "judge",
+      "stem": "把一根轻弹簧竖直悬挂，下端挂一个物体，物体静止时弹簧对物体的弹力一定大于物体受到的重力。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "物体静止时受力平衡，弹力 F = kx = mg = 20 N。",
+        "由 F = kx 得 x = 20/200 = 0.1 m，即 10 cm。",
+        "只有加速上升或加速下落时，F 才大于或小于 mg。",
+        "轻绳只能拉不能推，但轻弹簧既能被拉也能被压。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平衡条件",
+        "弹力"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_2_04",
+      "kp_id": "cnm_s_wuli_10a_3_2",
+      "type": "fill",
+      "stem": "某弹簧在 20 N 的拉力作用下伸长 4 cm，则该弹簧的劲度系数为____N/m。",
+      "options": [],
+      "answer": [
+        "500",
+        "500 N/m"
+      ],
+      "explanation": [
+        "由 F = kx 得 k = F/x = 20 N / 0.04 m = 500 N/m。",
+        "x 是形变量，4 cm = 0.04 m，换算错会差 100 倍。",
+        "劲度系数 k 越大，弹簧越不容易被拉伸。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "胡克定律",
+        "单位换算"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_3_01",
+      "kp_id": "cnm_s_wuli_10a_3_3",
+      "type": "single",
+      "stem": "质量 2 kg 的物体放在水平桌面上，与桌面间的动摩擦因数为 0.3，g 取 10 m/s²。用 5 N 的水平力推它，物体保持静止，此时物体受到的摩擦力大小是（ ）",
+      "options": [
+        "5 N",
+        "6 N",
+        "0 N",
+        "2 N"
+      ],
+      "answer": [
+        "5 N"
+      ],
+      "explanation": [
+        "最大静摩擦力 f最大 = μF_N = 0.3×20 = 6 N，大于推力 5 N。",
+        "物体静止，静摩擦力由平衡条件决定，f = F = 5 N。",
+        "静摩擦力不是总等于 μF_N，而是在 0 到 6 N 间变化。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "静摩擦力"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_3_02",
+      "kp_id": "cnm_s_wuli_10a_3_3",
+      "type": "single",
+      "stem": "用 8 N 的水平力推桌面上静止的物体（m = 2 kg，μ = 0.3，g = 10 m/s²），物体被推动开始滑动，滑动后物体受到的摩擦力大小是（ ）",
+      "options": [
+        "6 N",
+        "8 N",
+        "0 N",
+        "2 N"
+      ],
+      "answer": [
+        "6 N"
+      ],
+      "explanation": [
+        "8 N > f最大 = 6 N，物体滑动，摩擦力变为滑动摩擦力。",
+        "滑动后 f = μF_N = 0.3 × 2 × 10 = 6 N。",
+        "滑动摩擦力大小与推力 8 N 无关，只要发生相对滑动。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "滑动摩擦力"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_3_03",
+      "kp_id": "cnm_s_wuli_10a_3_3",
+      "type": "fill",
+      "stem": "汽车以 20 m/s 的速度在水平公路上行驶，紧急刹车时轮胎与地面间的动摩擦因数为 0.4，g 取 10 m/s²，则刹车过程中汽车受到的滑动摩擦力方向与汽车运动方向____（填“相同”或“相反”）。",
+      "options": [],
+      "answer": [
+        "相反"
+      ],
+      "explanation": [
+        "滑动摩擦力 f = μF_N 方向与相对运动方向相反。",
+        "汽车向前运动，故摩擦力向后，a = f/m < 0 起减速作用。",
+        "急刹车时轮胎仍向前滑动，所以是滑动摩擦力。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "摩擦力方向"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_3_04",
+      "kp_id": "cnm_s_wuli_10a_3_3",
+      "type": "single",
+      "stem": "水平传送带以速度 v 匀速运行，把物体轻放上去后，物体最终与传送带一起做匀速运动，此时物体受到的摩擦力大小是（ ）",
+      "options": [
+        "0",
+        "μmg",
+        "ma",
+        "等于传送带对物体的压力"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "物体与传送带间无相对滑动，静摩擦力由平衡条件决定。",
+        "匀速运动合力为零，故水平方向摩擦力 f = 0。",
+        "物体靠摩擦力起动并加速，加速阶段 f = μF_N ≠ 0。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "传送带",
+        "静摩擦力"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_4_01",
+      "kp_id": "cnm_s_wuli_10a_3_4",
+      "type": "single",
+      "stem": "两个共点力 F1 = 6 N、F2 = 8 N，夹角为 90°，则这两个力的合力大小是（ ）",
+      "options": [
+        "10 N",
+        "14 N",
+        "2 N",
+        "48 N"
+      ],
+      "answer": [
+        "10 N"
+      ],
+      "explanation": [
+        "夹角 90° 时 F = √(F1² + F2²) = √(36 + 64) = 10 N。",
+        "两力同向时合力为 6 + 8 = 14 N，反向时为 2 N。",
+        "合力范围在 2 N 到 14 N 之间，随夹角变化。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "力的合成"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_4_02",
+      "kp_id": "cnm_s_wuli_10a_3_4",
+      "type": "single",
+      "stem": "倾角为 30° 的斜面上放一个质量 4 kg 的物体，g 取 10 m/s²，物体静止在斜面上，则重力沿斜面方向的分力大小是（ ）",
+      "options": [
+        "20 N",
+        "10 N",
+        "17.3 N",
+        "34.6 N"
+      ],
+      "answer": [
+        "20 N"
+      ],
+      "explanation": [
+        "重力 G = mg = 4 × 10 = 40 N。",
+        "沿斜面分力 G sin30° = 40 × 0.5 = 20 N。",
+        "垂直斜面分力 G cos30° = 40 × 0.866 ≈ 34.6 N。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "力的分解"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_4_03",
+      "kp_id": "cnm_s_wuli_10a_3_4",
+      "type": "fill",
+      "stem": "两个共点力的大小分别为 5 N 和 12 N，则这两个力的合力的最大值为____N。",
+      "options": [],
+      "answer": [
+        "17",
+        "17 N"
+      ],
+      "explanation": [
+        "两力同向时合力最大，F = 5 + 12 = 17 N。",
+        "两力反向时合力最小，F = 12 - 5 = 7 N。",
+        "合力大小在 7 N 到 17 N 之间随夹角连续变化。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "合力范围"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_3_4_04",
+      "kp_id": "cnm_s_wuli_10a_3_4",
+      "type": "judge",
+      "stem": "一个物体受到的两个共点力大小分别为 5 N 和 3 N，夹角为 180°，则这两个力的合力大小为 8 N。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "两力反向时合力为两力之差，F = 5 - 3 = 2 N。",
+        "同向时才是 5 + 3 = 8 N，题目给的是 180°。",
+        "合力范围是 2 N 到 8 N，8 N 是最大值而非此处值。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "力的合成"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_1_01",
+      "kp_id": "cnm_s_wuli_10a_4_1",
+      "type": "single",
+      "stem": "在匀速直线行驶的列车车厢内，竖直向上抛出一小球，小球相对车厢上升后落回原处。若车厢突然向前加速，小球将（ ）",
+      "options": [
+        "相对车厢向后运动",
+        "相对车厢向前运动",
+        "仍然落回原处",
+        "相对车厢竖直向上运动"
+      ],
+      "answer": [
+        "相对车厢向后运动"
+      ],
+      "explanation": [
+        "小球保持原有速度 v，车厢加速后前进速度变大。",
+        "相对车厢，小球的 Δv = -a·t < 0，表现为向后运动。",
+        "车厢加速度 a = 1 m/s²，2 s 后 v车 = v0 + at = v0 + 2 m/s。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "惯性",
+        "牛顿第一定律"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_1_02",
+      "kp_id": "cnm_s_wuli_10a_4_1",
+      "type": "single",
+      "stem": "光滑水平面上一个质量 5 kg 的木块受到水平恒力作用做直线运动。关于这个木块的惯性，下列说法正确的是（ ）",
+      "options": [
+        "惯性大小用质量 5 kg 衡量，与速度大小无关",
+        "速度越大，惯性越大",
+        "受到水平恒力时惯性增大",
+        "惯性与物体是否受力有关"
+      ],
+      "answer": [
+        "惯性大小用质量 5 kg 衡量，与速度大小无关"
+      ],
+      "explanation": [
+        "惯性由质量 m = 5 kg 唯一决定，与速度 v 的大小无关。",
+        "速度从 v = 0 变到很大，或有无受力 F，都不改变惯性。",
+        "力 F 是改变运动状态的原因，不是产生惯性的原因。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "惯性",
+        "质量"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_1_03",
+      "kp_id": "cnm_s_wuli_10a_4_1",
+      "type": "judge",
+      "stem": "牛顿第一定律是直接通过实验测量验证得到的物理定律。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "牛顿第一定律是理想推理的产物，可写成 F合 = ma = 0。",
+        "斜面实验只能说明力 F 不是维持运动的原因。",
+        "F合 = 0 时物体保持匀速或静止状态。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "牛顿第一定律"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_1_04",
+      "kp_id": "cnm_s_wuli_10a_4_1",
+      "type": "fill",
+      "stem": "在光滑冰面上行驶的汽车突然刹车，坐在车内的乘客会向前倾倒，这说明乘客由于____而保持原来较快的运动状态。",
+      "options": [],
+      "answer": [
+        "惯性",
+        "有惯性"
+      ],
+      "explanation": [
+        "乘客原来与车同速 v = 20 m/s，刹车后车减速而乘客保持 v。",
+        "刹车时车速减到 0，乘客因惯性仍保持 v = 20 m/s。",
+        "惯性只与质量 m 有关，m = 70 kg 的人倾倒更明显。",
+        "若系好安全带，刹车时乘客就不会向前倾倒。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "惯性现象"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_2_01",
+      "kp_id": "cnm_s_wuli_10a_4_2",
+      "type": "single",
+      "stem": "质量 4 kg 的物体静止在光滑水平面上，受到水平方向 12 N 的拉力作用，2 s 内物体的加速度和位移分别是（ ）",
+      "options": [
+        "3 m/s²，6 m",
+        "3 m/s²，12 m",
+        "48 m/s²，96 m",
+        "3 m/s²，3 m"
+      ],
+      "answer": [
+        "3 m/s²，6 m"
+      ],
+      "explanation": [
+        "由 F = ma 得 a = F/m = 12 N / 4 kg = 3 m/s²。",
+        "x = ½at² = ½×3×2² = 6 m。",
+        "水平面光滑，重力与支持力平衡，合力就是 12 N。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "牛顿第二定律"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_2_02",
+      "kp_id": "cnm_s_wuli_10a_4_2",
+      "type": "single",
+      "stem": "国际单位制中力的单位是牛顿，1 N 等于（ ）",
+      "options": [
+        "1 kg·m/s²",
+        "1 kg·m/s",
+        "1 kg·m²/s²",
+        "1 kg·m/s³"
+      ],
+      "answer": [
+        "1 kg·m/s²"
+      ],
+      "explanation": [
+        "由 F = ma，1 N = 1 kg × 1 m/s² = 1 kg·m/s²。",
+        "功的单位是 J = N·m = kg·m²/s²。",
+        "功率的单位是 W = J/s = kg·m²/s³。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "单位制"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_2_03",
+      "kp_id": "cnm_s_wuli_10a_4_2",
+      "type": "fill",
+      "stem": "质量 2 kg 的小车在水平面上运动，受到与运动方向相反的 4 N 阻力，要使小车做匀速直线运动，应给小车施加的水平拉力为____N。",
+      "options": [],
+      "answer": [
+        "4",
+        "4 N"
+      ],
+      "explanation": [
+        "匀速直线运动加速度 a = 0，合力为零。",
+        "由 F合 = ma = 0 得拉力大小等于阻力 4 N。",
+        "此时小车速度大小不变，方向也不变。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "平衡条件"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_2_04",
+      "kp_id": "cnm_s_wuli_10a_4_2",
+      "type": "judge",
+      "stem": "做匀速圆周运动的物体所受合外力为零，因为它的速度大小没有改变。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "速度大小不变只说明切向加速度 a切 = 0，径向加速度不为零。",
+        "匀速圆周运动的合外力指向圆心，大小 F = mv²/r。",
+        "只有 v 的大小和方向都不变时，合外力 F = 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "匀速圆周运动"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_3_01",
+      "kp_id": "cnm_s_wuli_10a_4_3",
+      "type": "single",
+      "stem": "质量 50 kg 的人站在电梯内的体重计上，电梯以 1.0 m/s² 的加速度竖直向上运动，g 取 10 m/s²，体重计的示数是（ ）",
+      "options": [
+        "550 N",
+        "500 N",
+        "450 N",
+        "510 N"
+      ],
+      "answer": [
+        "550 N"
+      ],
+      "explanation": [
+        "对人有 N - mg = ma，得 N = m(g + a) = 50×(10 + 1) = 550 N。",
+        "加速度向上时处于超重状态，示数大于重力 500 N。",
+        "若电梯加速下降，示数为 50×(10 - 1) = 450 N，属失重。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "超重",
+        "牛顿第二定律"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_3_02",
+      "kp_id": "cnm_s_wuli_10a_4_3",
+      "type": "single",
+      "stem": "人用力 F 推静止在光滑水平面上的小车，小车受到的这个力与人对小车的推力大小相比是（ ）",
+      "options": [
+        "大小相等、方向相反",
+        "大于推力",
+        "小于推力",
+        "为零"
+      ],
+      "answer": [
+        "大小相等、方向相反"
+      ],
+      "explanation": [
+        "牛顿第三定律：F人 = -F车，大小相等、方向相反。",
+        "反作用力与小车是否运动无关，小车静止时也存在反作用力。",
+        "两力分别作用在人和小车上，F人 ≠ -F支，非平衡力。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "牛顿第三定律"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_3_03",
+      "kp_id": "cnm_s_wuli_10a_4_3",
+      "type": "fill",
+      "stem": "质量 60 kg 的人站在加速下降的电梯里，电梯对人的支持力小于重力 600 N。若电梯恰好自由下落，则电梯对人的支持力为____N。",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "完全失重时 a = g，支持力 F_N = m(g - a) = 0。",
+        "失重时加速度向下，F_N = m(g - a) 小于 mg。",
+        "体重计示数反映的是支持力，不是人的重力。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完全失重"
+      ]
+    },
+    {
+      "id": "q_wuli_10a_4_3_04",
+      "kp_id": "cnm_s_wuli_10a_4_3",
+      "type": "judge",
+      "stem": "人站在电梯中，电梯加速上升时人受到的重力变大，电梯加速下降时人受到的重力变小。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "重力 G = mg 只由质量和当地 g 决定，不随电梯运动改变。",
+        "改变的是支持力 N = m(g ± a)，即超重和失重。",
+        "体重计示数变化不代表人的重力 G 发生变化。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "超重失重",
+        "重力"
+      ]
+    }
+  ]
+}

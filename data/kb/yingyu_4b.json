@@ -1,0 +1,1442 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "4b",
+    "stage": "小学",
+    "grade": "四年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yingyu_4b_1_1",
+      "name": "学校场所词汇与序数楼层",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 1,
+      "chapter": "第一单元 My school",
+      "section": "Unit 1 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_6_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·学校场所",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "学校场所：library 图书馆、playground 操场、art room 美术教室、computer room 计算机房",
+        "music room 音乐教室、teachers' office 教师办公室、first floor 一楼、second floor 二楼",
+        "first 是第一、second 是第二，都是序数词",
+        "teachers' office 的撇号在 s 后面，表示「老师们的」"
+      ],
+      "confusions": [
+        "把 second floor 说成 two floor",
+        "把 library 拼成 libary",
+        "把 teachers' office 写成 teacher's office（少一个 s）"
+      ],
+      "typical_types": [
+        "看中文选学校场所单词",
+        "补全位置描述",
+        "判断序数词用法"
+      ],
+      "mastery_signs": [
+        "能拼写 library、playground、art room",
+        "能说 The library is on the second floor."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_1_2",
+      "name": "Is this the ...? 与 Where is ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 1,
+      "chapter": "第一单元 My school",
+      "section": "Unit 1 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·学校问路",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Is this the library? 意为「这是图书馆吗？」，答 Yes, it is. / No, it isn't.",
+        "Where is the teachers' office? 问「教师办公室在哪里」",
+        "答语 It's on the first floor.，介词用 on",
+        "next to 意为「紧挨着、在……旁边」"
+      ],
+      "confusions": [
+        "答楼层用 in the first floor，应用 on",
+        "把 next to 与 next 混用",
+        "Is this ...? 的简答用 Yes, it is.，不能用 Yes, this is."
+      ],
+      "typical_types": [
+        "补全问路对话",
+        "选择正确的简答",
+        "判断方位表达"
+      ],
+      "mastery_signs": [
+        "能对 Is this the art room? 正确简答",
+        "能说 It's next to the library."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_2_1",
+      "name": "时间表达与 It's time for ...",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 2,
+      "chapter": "第二单元 What time is it?",
+      "section": "Unit 2 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·时间表达",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "整点表达：It's 7 o'clock.，o'clock 意为「……点钟」",
+        "作息短语：get up 起床、go to school 去上学、go home 回家、go to bed 睡觉",
+        "It's time for + 名词，如 It's time for breakfast.",
+        "breakfast 早餐、lunch 午餐、dinner 晚餐"
+      ],
+      "confusions": [
+        "说 It's 7 clock，漏掉 o'clock 的撇号",
+        "把 It's time for 后接动词原形",
+        "把 go to bed 写成 go to the bed"
+      ],
+      "typical_types": [
+        "选择恰当的时间表达",
+        "补全作息短语",
+        "判断 It's time for 用法"
+      ],
+      "mastery_signs": [
+        "能说 It's 7 o'clock. It's time for breakfast.",
+        "能拼写 get up、go to school、go to bed"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_2_2",
+      "name": "It's time to ... 与课程名称",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 2,
+      "chapter": "第二单元 What time is it?",
+      "section": "Unit 2 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·课程与句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "It's time to + 动词原形，如 It's time to go to school.",
+        "课程名：English class 英语课、music class 音乐课、PE class 体育课",
+        "It's time for + 名词 与 It's time to + 动词 是两种搭配",
+        "PE 意为「体育」，两个字母都要大写"
+      ],
+      "confusions": [
+        "说 It's time for go to school（for 后接了动词）",
+        "把 PE class 写成 pe class",
+        "把 It's time to 后接名词"
+      ],
+      "typical_types": [
+        "选择 for 或 to",
+        "补全课程名称",
+        "判断句型搭配"
+      ],
+      "mastery_signs": [
+        "能区分 It's time for lunch 与 It's time to have lunch",
+        "能拼写 PE class、music class"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_3_1",
+      "name": "天气词汇与 What's the weather like?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Weather",
+      "section": "Unit 3 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·天气问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "天气词：cold 冷的、cool 凉爽的、warm 温暖的、hot 热的",
+        "还有 sunny 晴朗的、windy 有风的、cloudy 多云的、snowy 下雪的、rainy 下雨的",
+        "问天气用 What's the weather like?，答语 It's + 天气词",
+        "天气词多以 -y 结尾，由名词加 y 构成，如 sun→sunny"
+      ],
+      "confusions": [
+        "问天气错用 How's the weather like（多了一个 like）",
+        "把 cool（凉爽）与 cold（冷）混淆",
+        "把 rainy 拼成 rainny"
+      ],
+      "typical_types": [
+        "看中文选天气单词",
+        "补全天气问答",
+        "判断构词规律"
+      ],
+      "mastery_signs": [
+        "能说出 9 个天气词",
+        "能对 What's the weather like? 正确作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_3_2",
+      "name": "Can I go outside? 与天气建议",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Weather",
+      "section": "Unit 3 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·天气与活动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Can I go outside now? 意为「我现在可以出去吗？」，征求意见",
+        "肯定答语 Yes, you can. 否定答语 No, you can't.",
+        "It's cold outside. 意为「外面很冷」，outside 是副词",
+        "Have some lunch, please. 用于劝人吃饭"
+      ],
+      "confusions": [
+        "对 Can I ...? 答 Yes, I can，主语应对应 you",
+        "把 outside（外面）与 inside（里面）弄反",
+        "把 can't 写成 cant"
+      ],
+      "typical_types": [
+        "选择正确的简答",
+        "补全征求意见对话",
+        "判断天气建议是否合理"
+      ],
+      "mastery_signs": [
+        "能对 Can I go outside? 答 Yes, you can.",
+        "能说 It's rainy. Take an umbrella."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_4_1",
+      "name": "农场蔬菜与动物词汇",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 4,
+      "chapter": "第四单元 At the farm",
+      "section": "Unit 4 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·农场词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "蔬菜：tomato 西红柿、potato 土豆、green beans 青豆、carrot 胡萝卜",
+        "动物：horse 马、cow 奶牛、sheep 绵羊、hen 母鸡",
+        "tomato 的复数 tomatoes，potato 的复数 potatoes，都加 es",
+        "sheep 的单复数同形，两只羊是 two sheep"
+      ],
+      "confusions": [
+        "把 tomato 复数写成 tomatos",
+        "把 sheep 复数写成 sheeps",
+        "把 hen（母鸡）与 horse（马）混淆"
+      ],
+      "typical_types": [
+        "看中文选农场单词",
+        "补全农场情境对话",
+        "判断名词复数"
+      ],
+      "mastery_signs": [
+        "能拼写 8 个农场单词",
+        "能写出 tomatoes、potatoes、sheep"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_4_2",
+      "name": "Are these ...? 与 These are ...",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 4,
+      "chapter": "第四单元 At the farm",
+      "section": "Unit 4 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·复数问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Are these carrots? 意为「这些是胡萝卜吗？」，答 Yes, they are. / No, they aren't.",
+        "These are tomatoes. 意为「这些是西红柿」，these 指近处复数",
+        "Those are horses. 用 those 指远处复数",
+        "these 的对应单数是 this，those 的对应单数是 that"
+      ],
+      "confusions": [
+        "对 Are these ...? 答 Yes, these are",
+        "把这些（these）与那些（those）混用",
+        "指近处复数时用 this"
+      ],
+      "typical_types": [
+        "选择 these 或 those",
+        "补全复数问答",
+        "判断简答规范"
+      ],
+      "mastery_signs": [
+        "能对 Are these potatoes? 答 Yes, they are.",
+        "能说 These are green beans."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_5_1",
+      "name": "衣物词汇与 Whose ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 5,
+      "chapter": "第五单元 My clothes",
+      "section": "Unit 5 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·衣物与所属",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "衣物：clothes 衣服、pants 裤子、socks 袜子、shirt 衬衫、skirt 短裙",
+        "sweater 毛衣、jacket 夹克、shorts 短裤、hat 帽子、dress 连衣裙",
+        "pants、shorts、socks 常以复数形式出现",
+        "Whose ... is this? 问「这是谁的……？」"
+      ],
+      "confusions": [
+        "说 a pants 表示一条裤子（pants 是复数）",
+        "把 skirt（短裙）与 shirt（衬衫）混淆",
+        "把 whose 写成 who's"
+      ],
+      "typical_types": [
+        "看中文选衣物单词",
+        "补全所属问答",
+        "判断名词形式"
+      ],
+      "mastery_signs": [
+        "能拼写 10 个衣物单词",
+        "能说 Whose skirt is this?"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_5_2",
+      "name": "名词性物主代词 mine/yours",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 5,
+      "chapter": "第五单元 My clothes",
+      "section": "Unit 5 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·物主代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "mine 意为「我的（东西）」，yours 意为「你的（东西）」，后面不接名词",
+        "hers 她的、his 他的、ours 我们的、theirs 他们的",
+        "It's mine. 意为「它是我的」，不能说 It's my.",
+        "形容词性物主代词 my 后必须接名词，名词性物主代词 mine 单独用"
+      ],
+      "confusions": [
+        "说 It's my. 表示「它是我的」",
+        "把 mine 与 my 的用法混为一谈",
+        "认为 yours 后面还要接名词"
+      ],
+      "typical_types": [
+        "选择 my 或 mine",
+        "补全所属对话",
+        "判断物主代词用法"
+      ],
+      "mastery_signs": [
+        "能说 It's mine. / It's yours.",
+        "能区分 my bag 与 mine 的使用"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_6_1",
+      "name": "购物词汇与 How much ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 6,
+      "chapter": "第六单元 Shopping",
+      "section": "Unit 6 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·购物问价",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "商品：gloves 手套、scarf 围巾、umbrella 雨伞、sunglasses 太阳镜",
+        "How much is it? 问单数物品价格，答语 It's + 价格",
+        "How much are they? 问复数物品价格，答语 They're + 价格",
+        "数字：twenty 20、thirty 30、forty 40、fifty 50、sixty 60、seventy 70、eighty 80、ninety 90"
+      ],
+      "confusions": [
+        "问复数价格用 How much is they",
+        "把 forty 写成 fourty",
+        "把 eighty 写成 eightty"
+      ],
+      "typical_types": [
+        "看中文选商品单词",
+        "补全问价对话",
+        "判断数字拼写"
+      ],
+      "mastery_signs": [
+        "能拼写 8 个两位数数字",
+        "能对 How much is it? 作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4b_6_2",
+      "name": "购物评价：expensive/cheap/pretty",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级下册",
+      "book_id": "4b",
+      "chapter_no": 6,
+      "chapter": "第六单元 Shopping",
+      "section": "Unit 6 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·购物评价",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "expensive 昂贵的、cheap 便宜的、pretty 漂亮的、nice 好看的",
+        "评价价格可说 That's expensive. / That's cheap.",
+        "Can I help you? 是售货员的招呼语，意为「需要帮忙吗？」",
+        "I'll take it. 意为「我买下了」"
+      ],
+      "confusions": [
+        "把 expensive（贵）与 cheap（便宜）弄反",
+        "把 pretty（漂亮的）当成「相当的」",
+        "对 Can I help you? 答 Yes, I can（应答 Yes, please. 或直接说要买什么）"
+      ],
+      "typical_types": [
+        "选择恰当的购物评价",
+        "补全购物对话",
+        "判断交际用语"
+      ],
+      "mastery_signs": [
+        "能说 It's too expensive.",
+        "能对 Can I help you? 正确回应"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_4b_1_01",
+      "kp_id": "cnm_p_yingyu_4b_1_1",
+      "type": "single",
+      "stem": "学校里借书、看书的地方「图书馆」，英语单词是（ ）",
+      "options": [
+        "library",
+        "playground",
+        "art room",
+        "music room"
+      ],
+      "answer": [
+        "library"
+      ],
+      "explanation": [
+        "library 意为「图书馆」，是借书看书的地方。",
+        "playground 是操场，art room 是美术教室，music room 是音乐教室。",
+        "library 的复数是 libraries，把 y 变 i 加 es。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "学校场所",
+        "library",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_1_02",
+      "kp_id": "cnm_p_yingyu_4b_1_1",
+      "type": "fill",
+      "stem": "补全句子：The teachers' office is on the ____ floor.（在二楼）",
+      "options": [],
+      "answer": [
+        "second",
+        "2nd",
+        "Second"
+      ],
+      "explanation": [
+        "二楼写作 the second floor，second 是序数词「第二」。",
+        "楼层前的介词用 on，即 on the second floor。",
+        "一楼是 the first floor，first 是序数词「第一」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "second floor",
+        "序数词",
+        "位置表达"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_1_03",
+      "kp_id": "cnm_p_yingyu_4b_1_1",
+      "type": "single",
+      "stem": "「教师办公室」的正确写法是下面哪一个（ ）",
+      "options": [
+        "teachers' office",
+        "teacher's office",
+        "teachers office",
+        "teacher office"
+      ],
+      "answer": [
+        "teachers' office"
+      ],
+      "explanation": [
+        "教师办公室是多个老师的办公室，所有格用 teachers'。",
+        "以 s 结尾的复数名词所有格只在 s 后加撇号。",
+        "teacher's office 指一位老师的办公室，与词义不符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "teachers' office",
+        "名词所有格",
+        "撇号"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_1_04",
+      "kp_id": "cnm_p_yingyu_4b_1_2",
+      "type": "single",
+      "stem": "同学问 Is this the art room?，这里确实是美术教室，你应回答（ ）",
+      "options": [
+        "Yes, it is.",
+        "Yes, this is.",
+        "Yes, that is.",
+        "Yes, I am."
+      ],
+      "answer": [
+        "Yes, it is."
+      ],
+      "explanation": [
+        "Is this ...? 的肯定简答是 Yes, it is.，用 it 代替 this。",
+        "不能用 Yes, this is.，简答主语要换成 it。",
+        "Yes, I am. 答的是 Are you ...? 问句，主语不符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Is this",
+        "简答",
+        "it 指代"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_1_05",
+      "kp_id": "cnm_p_yingyu_4b_1_2",
+      "type": "fill",
+      "stem": "补全答语：— Where is the library? — It's ____ the second floor.",
+      "options": [],
+      "answer": [
+        "on",
+        "on."
+      ],
+      "explanation": [
+        "表示在第几层楼，介词用 on，即 on the second floor。",
+        "Where is ...? 问位置，答语 It's + 介词短语。",
+        "second floor 意为「二楼」，second 是序数词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "on the floor",
+        "介词",
+        "位置问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_1_06",
+      "kp_id": "cnm_p_yingyu_4b_1_2",
+      "type": "judge",
+      "stem": "判断：next to 的意思是「紧挨着、在……旁边」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "next to 是方位短语，意为「紧挨着、在……旁边」。",
+        "如 The art room is next to the library 意为「美术教室在图书馆旁边」。",
+        "next to 后直接接名词，不再加介词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "next to",
+        "方位短语",
+        "句意理解"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_2_01",
+      "kp_id": "cnm_p_yingyu_4b_2_1",
+      "type": "single",
+      "stem": "早上七点整，用英语说「现在七点钟」应当是（ ）",
+      "options": [
+        "It's 7 o'clock.",
+        "It's 7 clock.",
+        "It's 7 hours.",
+        "It's seven oclock."
+      ],
+      "answer": [
+        "It's 7 o'clock."
+      ],
+      "explanation": [
+        "整点表达用 It's + 数字 + o'clock，如 It's 7 o'clock.",
+        "o'clock 中间有撇号，不能写成 oclock 或 clock。",
+        "o'clock 是 of the clock 的缩写，只用于整点。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "时间表达",
+        "o'clock",
+        "整点"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_2_02",
+      "kp_id": "cnm_p_yingyu_4b_2_1",
+      "type": "fill",
+      "stem": "补全短语：____ up（起床）",
+      "options": [],
+      "answer": [
+        "get",
+        "Get"
+      ],
+      "explanation": [
+        "get up 意为「起床」，是常用的作息短语。",
+        "get 意为「得到、变得」，up 表示「向上」。",
+        "同类短语还有 go to school 去上学、go to bed 睡觉。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "get up",
+        "作息短语",
+        "动词短语"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_2_03",
+      "kp_id": "cnm_p_yingyu_4b_2_1",
+      "type": "single",
+      "stem": "下面哪个短语表示「去睡觉」（ ）",
+      "options": [
+        "go to bed",
+        "go to school",
+        "go home",
+        "get up"
+      ],
+      "answer": [
+        "go to bed"
+      ],
+      "explanation": [
+        "go to bed 意为「上床睡觉」，bed 前不加 the。",
+        "go to school 是去上学，go home 是回家。",
+        "get up 是起床，与 go to bed 相反。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "go to bed",
+        "作息短语",
+        "反义"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_2_04",
+      "kp_id": "cnm_p_yingyu_4b_2_2",
+      "type": "single",
+      "stem": "「该去上学了」用英语表达，下面哪句正确（ ）",
+      "options": [
+        "It's time to go to school.",
+        "It's time for go to school.",
+        "It's time to school.",
+        "It's time for go school."
+      ],
+      "answer": [
+        "It's time to go to school."
+      ],
+      "explanation": [
+        "It's time to + 动词原形，go to school 是动词短语，搭配正确。",
+        "It's time for 后接名词，不能接动词 go。",
+        "It's time to school 缺了动词，语法不完整。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "It's time to",
+        "动词原形",
+        "句型搭配"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_2_05",
+      "kp_id": "cnm_p_yingyu_4b_2_2",
+      "type": "fill",
+      "stem": "补全句子：It's time ____ lunch.（该吃午饭了）",
+      "options": [],
+      "answer": [
+        "for",
+        "for."
+      ],
+      "explanation": [
+        "It's time for + 名词，lunch 是名词，所以用 for。",
+        "It's time for lunch 意为「该吃午饭了」。",
+        "若用动词则说 It's time to have lunch。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "It's time for",
+        "for/to",
+        "lunch"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_2_06",
+      "kp_id": "cnm_p_yingyu_4b_2_2",
+      "type": "judge",
+      "stem": "判断：PE class 中的 PE 是 Physical Education 的缩写，意为「体育课」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "PE 是 Physical Education 的缩写，意为「体育、体育课」。",
+        "缩写字母要大写，写作 PE class，不能写成 pe class。",
+        "同类课程还有 music class 音乐课、English class 英语课。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "PE class",
+        "缩写",
+        "课程名称"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_3_01",
+      "kp_id": "cnm_p_yingyu_4b_3_1",
+      "type": "single",
+      "stem": "下雪天，形容天气「下雪的」，英语单词是（ ）",
+      "options": [
+        "snowy",
+        "sunny",
+        "windy",
+        "rainy"
+      ],
+      "answer": [
+        "snowy"
+      ],
+      "explanation": [
+        "snowy 意为「下雪的」，由名词 snow 加 y 构成。",
+        "sunny 是晴朗的，windy 是有风的，rainy 是下雨的。",
+        "It's snowy today 意为「今天下雪」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "天气词汇",
+        "snowy",
+        "构词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_3_02",
+      "kp_id": "cnm_p_yingyu_4b_3_1",
+      "type": "fill",
+      "stem": "补全问句：What's the weather ____ in Beijing?（北京的天气怎么样）",
+      "options": [],
+      "answer": [
+        "like",
+        "like?"
+      ],
+      "explanation": [
+        "What's the weather like? 是问天气的固定句型，like 不能省。",
+        "答语 It's sunny. 意为「天气晴朗」。",
+        "注意不能用 How's the weather like，how 与 like 不并用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "What's the weather like",
+        "问天气",
+        "固定句型"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_3_03",
+      "kp_id": "cnm_p_yingyu_4b_3_1",
+      "type": "single",
+      "stem": "由名词 sun（太阳）变成形容词「晴朗的」，正确写法是（ ）",
+      "options": [
+        "sunny",
+        "suny",
+        "sunning",
+        "sunn"
+      ],
+      "answer": [
+        "sunny"
+      ],
+      "explanation": [
+        "sun 变形容词时双写 n 再加 y，即 sunny。",
+        "同类变化：wind→windy、cloud→cloudy、rain→rainy。",
+        "sunny 意为「晴朗的」，如 It's sunny today."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "sunny",
+        "构词法",
+        "双写"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_3_04",
+      "kp_id": "cnm_p_yingyu_4b_3_2",
+      "type": "single",
+      "stem": "外面下着大雨，你想问妈妈「我现在可以出去吗」，应当说（ ）",
+      "options": [
+        "Can I go outside now?",
+        "Can I go inside now?",
+        "I go outside now.",
+        "Do I go outside?"
+      ],
+      "answer": [
+        "Can I go outside now?"
+      ],
+      "explanation": [
+        "Can I ...? 用于礼貌地征求意见，意为「我可以……吗」。",
+        "outside 意为「在外面、到外面」，与 inside（里面）相对。",
+        "I go outside 是陈述句，不是征求意见。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Can I",
+        "outside",
+        "征求意见"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_3_05",
+      "kp_id": "cnm_p_yingyu_4b_3_2",
+      "type": "fill",
+      "stem": "补全答语：— Can I go outside now? — No, you ____. It's rainy.",
+      "options": [],
+      "answer": [
+        "can't",
+        "cannot",
+        "can not",
+        "can't."
+      ],
+      "explanation": [
+        "Can I ...? 的否定简答是 No, you can't.，主语对应 you。",
+        "can't 是 cannot 的缩写，不能写成 cant。",
+        "It's rainy 意为「天在下雨」，是不让出去的理由。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "can't",
+        "否定简答",
+        "rainy"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_3_06",
+      "kp_id": "cnm_p_yingyu_4b_3_2",
+      "type": "judge",
+      "stem": "判断：对 Can I go outside? 作肯定回答时应当说 Yes, I can.。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "问句主语是 I，答语要换成 you，即 Yes, you can.",
+        "简答中的主语随说话对象转换，不能照抄 I。",
+        "否定简答同样说 No, you can't."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Can I",
+        "主语转换",
+        "简答"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_4_01",
+      "kp_id": "cnm_p_yingyu_4b_4_1",
+      "type": "single",
+      "stem": "地里长的红色蔬菜「西红柿」，英语单词是（ ）",
+      "options": [
+        "tomato",
+        "potato",
+        "carrot",
+        "green beans"
+      ],
+      "answer": [
+        "tomato"
+      ],
+      "explanation": [
+        "tomato 意为「西红柿」，复数是 tomatoes。",
+        "potato 是土豆，carrot 是胡萝卜，green beans 是青豆。",
+        "西红柿成熟后是红色的，土豆和胡萝卜不是红色。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "农场词汇",
+        "tomato",
+        "蔬菜"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_4_02",
+      "kp_id": "cnm_p_yingyu_4b_4_1",
+      "type": "fill",
+      "stem": "补全句子：I have two ____.（我有两个土豆）",
+      "options": [],
+      "answer": [
+        "potatoes"
+      ],
+      "explanation": [
+        "potato 意为「土豆」，以 o 结尾，复数加 es 变成 potatoes。",
+        "two 表示两个，后面的可数名词必须用复数。",
+        "同类还有 tomato→tomatoes、hero→heroes。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "potatoes",
+        "名词复数",
+        "potato"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_4_03",
+      "kp_id": "cnm_p_yingyu_4b_4_1",
+      "type": "single",
+      "stem": "下面哪个单词的单复数形式相同，两只「绵羊」仍写作 two ____（ ）",
+      "options": [
+        "sheep",
+        "cow",
+        "horse",
+        "hen"
+      ],
+      "answer": [
+        "sheep"
+      ],
+      "explanation": [
+        "sheep 的单复数同形，两只羊写作 two sheep，不加 s。",
+        "cow 奶牛、horse 马、hen 母鸡的复数都加 s。",
+        "同类单复数同形的还有 fish、deer。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "sheep",
+        "单复数同形",
+        "农场动物"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_4_04",
+      "kp_id": "cnm_p_yingyu_4b_4_2",
+      "type": "single",
+      "stem": "指着近处的一堆胡萝卜问「这些是胡萝卜吗」，下面哪句正确（ ）",
+      "options": [
+        "Are these carrots?",
+        "Are those carrots?",
+        "Is this carrots?",
+        "Are these carrot?"
+      ],
+      "answer": [
+        "Are these carrots?"
+      ],
+      "explanation": [
+        "指近处复数用 these，问句为 Are these carrots?",
+        "这一堆是复数，carrot 要用复数 carrots。",
+        "Is this 用于单数，与 carrots 不搭配。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Are these",
+        "复数问答",
+        "these/those"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_4_05",
+      "kp_id": "cnm_p_yingyu_4b_4_2",
+      "type": "fill",
+      "stem": "补全答语：— Are these potatoes? — Yes, they ____.",
+      "options": [],
+      "answer": [
+        "are",
+        "are."
+      ],
+      "explanation": [
+        "Are these ...? 的肯定简答是 Yes, they are.，主语换成 they。",
+        "不能答 Yes, these are，简答中 these 要换成 they。",
+        "否定简答是 No, they aren't."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "Yes they are",
+        "简答",
+        "they 指代"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_4_06",
+      "kp_id": "cnm_p_yingyu_4b_4_2",
+      "type": "judge",
+      "stem": "判断：these 指近处的复数，those 指远处的复数。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "these 是 this 的复数，指近处的人或物。",
+        "those 是 that 的复数，指远处的人或物。",
+        "These are tomatoes 指近处的西红柿，Those are horses 指远处的马。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "these/those",
+        "远近",
+        "指示代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_5_01",
+      "kp_id": "cnm_p_yingyu_4b_5_1",
+      "type": "single",
+      "stem": "「袜子」的英语单词是下面哪一个（ ）",
+      "options": [
+        "socks",
+        "pants",
+        "shirt",
+        "hat"
+      ],
+      "answer": [
+        "socks"
+      ],
+      "explanation": [
+        "socks 意为「袜子」，通常用复数形式。",
+        "pants 是裤子，shirt 是衬衫，hat 是帽子。",
+        "a pair of socks 意为「一双袜子」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "衣物词汇",
+        "socks",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_5_02",
+      "kp_id": "cnm_p_yingyu_4b_5_1",
+      "type": "fill",
+      "stem": "补全问句：____ skirt is this?（这是谁的短裙）",
+      "options": [],
+      "answer": [
+        "Whose",
+        "whose"
+      ],
+      "explanation": [
+        "Whose 意为「谁的」，用来询问物品的所属。",
+        "Whose skirt is this? 是问「这是谁的短裙」的固定句型。",
+        "注意区分 Whose（谁的）与 Who's（是谁）。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "Whose",
+        "所属提问",
+        "Who's/Whose"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_5_03",
+      "kp_id": "cnm_p_yingyu_4b_5_1",
+      "type": "single",
+      "stem": "一条裤子用英语表达，下面哪个正确（ ）",
+      "options": [
+        "a pair of pants",
+        "a pants",
+        "a pant",
+        "one pants"
+      ],
+      "answer": [
+        "a pair of pants"
+      ],
+      "explanation": [
+        "pants 总是以复数形式出现，一条裤子说 a pair of pants。",
+        "不能说 a pants，pants 不能直接用 a 修饰。",
+        "同类还有 a pair of shorts、a pair of socks。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "pants",
+        "量词",
+        "a pair of"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_5_04",
+      "kp_id": "cnm_p_yingyu_4b_5_2",
+      "type": "single",
+      "stem": "「它是我的」用英语表达，下面哪句正确（ ）",
+      "options": [
+        "It's mine.",
+        "It's my.",
+        "It's me.",
+        "It's I."
+      ],
+      "answer": [
+        "It's mine."
+      ],
+      "explanation": [
+        "mine 是名词性物主代词，意为「我的东西」，后面不接名词。",
+        "my 是形容词性物主代词，必须后接名词，如 my book。",
+        "It's my. 缺少名词，语法不完整。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "mine",
+        "物主代词",
+        "It's mine"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_5_05",
+      "kp_id": "cnm_p_yingyu_4b_5_2",
+      "type": "fill",
+      "stem": "补全对话：— Whose sweater is this? — It's ____.（是你的）",
+      "options": [],
+      "answer": [
+        "yours"
+      ],
+      "explanation": [
+        "yours 是名词性物主代词，意为「你的东西」，可单独使用。",
+        "Whose sweater is this? 问「这是谁的毛衣」，答语用 It's yours.",
+        "your 是形容词性物主代词，后面必须接名词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "yours",
+        "名词性物主代词",
+        "Whose"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_5_06",
+      "kp_id": "cnm_p_yingyu_4b_5_2",
+      "type": "judge",
+      "stem": "判断：句子 These are my shoes. 中的 my 可以换成 mine 而不改变意思。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "my 是形容词性物主代词，后面必须接名词，即 my shoes。",
+        "mine 是名词性物主代词，后面不能再接名词。",
+        "These are mine. 才是「这些是我的」，两句结构不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "my/mine",
+        "物主代词",
+        "替换"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_6_01",
+      "kp_id": "cnm_p_yingyu_4b_6_1",
+      "type": "single",
+      "stem": "下雨天出门要带的「雨伞」，英语单词是（ ）",
+      "options": [
+        "umbrella",
+        "scarf",
+        "gloves",
+        "sunglasses"
+      ],
+      "answer": [
+        "umbrella"
+      ],
+      "explanation": [
+        "umbrella 意为「雨伞」，以元音音素开头，用 an umbrella。",
+        "scarf 是围巾，gloves 是手套，sunglasses 是太阳镜。",
+        "It's rainy. Take an umbrella. 意为「下雨了，带把伞」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "umbrella",
+        "购物词汇",
+        "冠词 an"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_6_02",
+      "kp_id": "cnm_p_yingyu_4b_6_1",
+      "type": "fill",
+      "stem": "补全问句：How ____ is this scarf?（这条围巾多少钱）",
+      "options": [],
+      "answer": [
+        "much",
+        "much?"
+      ],
+      "explanation": [
+        "How much is ...? 用来询问单数物品的价格。",
+        "答语 It's twenty yuan. 意为「二十元」。",
+        "How many 问数量，How much 问价钱或不可数数量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "How much",
+        "问价格",
+        "scarf"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_6_03",
+      "kp_id": "cnm_p_yingyu_4b_6_1",
+      "type": "single",
+      "stem": "数字「四十」的英语拼写是下面哪一个（ ）",
+      "options": [
+        "forty",
+        "fourty",
+        "fourteen",
+        "four"
+      ],
+      "answer": [
+        "forty"
+      ],
+      "explanation": [
+        "40 写作 forty，拼写中没有字母 u，不能写成 fourty。",
+        "fourteen 是 14，four 是 4，都与 40 不同。",
+        "几十的词尾都是 -ty，如 thirty、fifty、sixty。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "forty",
+        "数字拼写",
+        "易错"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_6_04",
+      "kp_id": "cnm_p_yingyu_4b_6_2",
+      "type": "single",
+      "stem": "一件外套标价 500 元，你觉得太贵了，可以说（ ）",
+      "options": [
+        "It's too expensive.",
+        "It's too cheap.",
+        "It's very nice.",
+        "It's too pretty."
+      ],
+      "answer": [
+        "It's too expensive."
+      ],
+      "explanation": [
+        "expensive 意为「昂贵的」，too 表示「太」，It's too expensive 即「太贵了」。",
+        "cheap 意为「便宜的」，与 500 元的高价相反。",
+        "nice 和 pretty 都是「好看」，不能表达嫌贵。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "expensive",
+        "购物评价",
+        "too"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_6_05",
+      "kp_id": "cnm_p_yingyu_4b_6_2",
+      "type": "fill",
+      "stem": "补全对话：— Can I help you? — Yes, I want a ____.（我想要一条围巾）",
+      "options": [],
+      "answer": [
+        "scarf",
+        "scarf."
+      ],
+      "explanation": [
+        "Can I help you? 是售货员的招呼语，意为「需要帮忙吗」。",
+        "scarf 意为「围巾」，复数是 scarves。",
+        "回答可直接说出想买的物品，如 Yes, I want a scarf."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Can I help you",
+        "scarf",
+        "购物对话"
+      ]
+    },
+    {
+      "id": "q_yingyu_4b_6_06",
+      "kp_id": "cnm_p_yingyu_4b_6_2",
+      "type": "judge",
+      "stem": "判断：句子 The sunglasses are very cheap. 中 cheap 的意思是「昂贵的」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "cheap 意为「便宜的」，与 expensive（昂贵的）意思相反。",
+        "sunglasses 意为「太阳镜」，常用复数形式。",
+        "句子意思是「这副太阳镜很便宜」，不是「很贵」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "cheap",
+        "词义",
+        "反义词"
+      ]
+    }
+  ]
+}

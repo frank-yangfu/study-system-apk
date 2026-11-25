@@ -1,0 +1,1413 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "8a",
+    "stage": "初中",
+    "grade": "八年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_yingyu_8a_1_1",
+      "name": "一般过去时与一般现在时的区别",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 1,
+      "chapter": "第一单元 Where did you go on vacation",
+      "section": "Unit 1 语法·时态对比",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_9_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·时态辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时表示过去某时发生的动作，常与 yesterday、last week 连用",
+        "一般现在时表示经常性动作或客观事实，常与 every day、usually 连用",
+        "过去时的疑问句和否定句借助 did",
+        "看到 ago、last、in 2008 等标志词用一般过去时"
+      ],
+      "confusions": [
+        "把 every day 与过去时连用",
+        "在 did 后误用动词过去式",
+        "把 I was go to Beijing 这类杂糅句式当正确"
+      ],
+      "typical_types": [
+        "选择正确时态",
+        "改错",
+        "根据时间状语补全句子"
+      ],
+      "mastery_signs": [
+        "能凭标志词判断时态",
+        "能叙述暑假的经历"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_1_2",
+      "name": "不定代词的用法",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 1,
+      "chapter": "第一单元 Where did you go on vacation",
+      "section": "Unit 1 语法·不定代词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·不定代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "some- 类不定代词用于肯定句，any- 类用于否定句和疑问句",
+        "不定代词作主语时谓语动词用单数，如 Everyone is here",
+        "形容词修饰不定代词要后置，如 something interesting",
+        "no one 意为没有人，none 表示三者或以上都不"
+      ],
+      "confusions": [
+        "把形容词放在不定代词前，写成 interesting something",
+        "把 Everyone are 当正确",
+        "把 anyone 用在肯定句中表示「某人」"
+      ],
+      "typical_types": [
+        "选择 some- 或 any-",
+        "形容词后置改错",
+        "主谓一致判断"
+      ],
+      "mastery_signs": [
+        "能正确使用 4 组不定代词",
+        "能说出形容词后置的规则"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_2_1",
+      "name": "频度副词与 how often 的答语",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 2,
+      "chapter": "第二单元 How often do you exercise",
+      "section": "Unit 2 语法·频率表达",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·频率表达",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "how often 提问频率，答语用 once、twice、three times a week",
+        "always、usually、often、sometimes、hardly ever、never 按频率排列",
+        "hardly ever 意为几乎不，不是从不",
+        "对频度副词提问也用 how often"
+      ],
+      "confusions": [
+        "把 hardly ever 理解成 never",
+        "把 How often 的答语写成 for a week",
+        "把 twice 写成 two times 以外的错误形式"
+      ],
+      "typical_types": [
+        "选择频度副词",
+        "回答 how often",
+        "判断频率高低"
+      ],
+      "mastery_signs": [
+        "能说出 6 个频度副词并排序",
+        "能正确表达一周三次"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_2_2",
+      "name": "形容词与副词的比较级（一）",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 2,
+      "chapter": "第二单元 How often do you exercise",
+      "section": "Unit 2 语法·比较级构成",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·比较级",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "单音节形容词比较级一般加 -er，如 tall→taller",
+        "以 e 结尾只加 -r，如 nice→nicer",
+        "重读闭音节双写末尾字母再加 -er，如 big→bigger",
+        "多音节词前加 more，如 more beautiful"
+      ],
+      "confusions": [
+        "把 big 写成 biger，忘记双写",
+        "把 beautiful 写成 beautifuler",
+        "把 good 的比较级写成 gooder"
+      ],
+      "typical_types": [
+        "写出比较级",
+        "选择正确的比较级形式",
+        "用比较级造句"
+      ],
+      "mastery_signs": [
+        "能按规则写出 10 个比较级",
+        "能说出 good、bad 的不规则比较级"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_3_1",
+      "name": "形容词与副词的比较级（二）：than 与 as...as",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 3,
+      "chapter": "第三单元 I'm more outgoing than my sister",
+      "section": "Unit 3 语法·比较级句型",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·比较级句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "比较级常与 than 连用，如 taller than me",
+        "同级比较用 as + 原级 + as，表示「和……一样」",
+        "否定形式 not as...as 表示「不如」",
+        "much、a lot、even 可修饰比较级，very 不能"
+      ],
+      "confusions": [
+        "用 very 修饰比较级，写成 very taller",
+        "than 后用主格 I 而非宾格 me 的口语习惯混淆",
+        "把 as taller as 当正确"
+      ],
+      "typical_types": [
+        "完成比较级句子",
+        "改同义句",
+        "判断比较级修饰词"
+      ],
+      "mastery_signs": [
+        "能正确使用 than 和 as...as",
+        "能说出 3 个修饰比较级的词"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_3_2",
+      "name": "形容词最高级",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 3,
+      "chapter": "第三单元 I'm more outgoing than my sister",
+      "section": "Unit 3 语法·最高级",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·最高级",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "三者或以上比较用最高级，前面通常加 the",
+        "单音节词加 -est，多音节词前加 most",
+        "最高级常与 in、of 短语连用表示范围",
+        "good→best、bad→worst 是不规则变化"
+      ],
+      "confusions": [
+        "最高级前漏掉 the",
+        "把 careful 写成 carefullest",
+        "把 in our class 与 of our class 混用"
+      ],
+      "typical_types": [
+        "写出最高级",
+        "选择 the 是否必需",
+        "用最高级描述"
+      ],
+      "mastery_signs": [
+        "能写出 10 个最高级形式",
+        "能说出 one of the + 最高级 + 复数的结构"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_4_1",
+      "name": "一般将来时 will 与 be going to",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 4,
+      "chapter": "第四单元 What's the best movie theater",
+      "section": "Unit 4 语法·一般将来时",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·一般将来时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "will 加动词原形表示将来，没有人称变化",
+        "be going to 表示计划或根据迹象推测",
+        "there be 句型的将来时是 there will be",
+        "常见时间状语有 tomorrow、next week、in the future"
+      ],
+      "confusions": [
+        "把 there will have 当正确",
+        "will 后接动词过去式",
+        "把 be going to 写成 be going to do 时漏掉 be"
+      ],
+      "typical_types": [
+        "选择 will 或 be going to",
+        "改否定句",
+        "预测未来"
+      ],
+      "mastery_signs": [
+        "能表达对未来的计划和预测",
+        "能正确使用 there will be"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_5_1",
+      "name": "动词不定式作宾语",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Do you want to watch a game show",
+      "section": "Unit 5 语法·不定式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·动词不定式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "want、hope、decide、plan 等动词后接 to do",
+        "不定式的否定形式是 not to do",
+        "有些动词后接 do 或 doing 意思不同，如 stop to do 与 stop doing",
+        "不定式可作目的状语，如 to catch the bus"
+      ],
+      "confusions": [
+        "把 want doing 当正确",
+        "把 decide 后接 doing",
+        "否定不定式写成 don't to do"
+      ],
+      "typical_types": [
+        "选择 to do 或 doing",
+        "改否定形式",
+        "翻译带不定式的句子"
+      ],
+      "mastery_signs": [
+        "能列举 4 个接 to do 的动词",
+        "能区分 stop to do 与 stop doing"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_6_1",
+      "name": "动词不定式作目的状语与宾语补足语",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 6,
+      "chapter": "第六单元 I'm going to study computer science",
+      "section": "Unit 6 语法·不定式功能",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·不定式功能",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "不定式作目的状语可放在句首或句末，如 To be a doctor, ...",
+        "ask sb. to do sth. 中不定式作宾语补足语",
+        "tell sb. to do sth. 的否定是 tell sb. not to do sth.",
+        "why not 后接动词原形，相当于 why don't you"
+      ],
+      "confusions": [
+        "把 ask sb. do 当正确",
+        "把 tell sb. not do 当正确",
+        "把 in order to 后接 doing"
+      ],
+      "typical_types": [
+        "补全目的状语",
+        "改否定宾语补足语",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能用不定式表达目的",
+        "能正确使用 ask sb. to do 结构"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_7_1",
+      "name": "被动语态（一）：一般现在时的被动",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 7,
+      "chapter": "第七单元 Will people have robots",
+      "section": "Unit 7 语法·被动语态",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·被动语态",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "被动语态结构是 be + 过去分词",
+        "一般现在时被动是 am/is/are + 过去分词",
+        "动作执行者用 by 引出，不明显时可省略",
+        "只有及物动词才有被动语态"
+      ],
+      "confusions": [
+        "漏掉 be 动词，只写 The book written by Lu Xun",
+        "把不及物动词用于被动，如 happen 无被动",
+        "过去分词与过去式混用，如 is wrote"
+      ],
+      "typical_types": [
+        "选择被动结构",
+        "主动改被动",
+        "判断能否用被动"
+      ],
+      "mastery_signs": [
+        "能正确构成一般现在时被动句",
+        "能说出 3 类常见被动句型"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_8_1",
+      "name": "被动语态（二）：一般过去时的被动",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 8,
+      "chapter": "第八单元 How do you make a banana milk shake",
+      "section": "Unit 8 语法·过去时被动",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·过去时被动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时被动是 was/were + 过去分词",
+        "主语是单数用 was，复数和 you 用 were",
+        "被动语态的一般疑问句把 be 动词提前",
+        "by 短语用于说明执行者"
+      ],
+      "confusions": [
+        "把 The cake was make 当正确",
+        "忘记 were 与复数的配合",
+        "把被动疑问句写成 Did the cake made"
+      ],
+      "typical_types": [
+        "改被动句",
+        "选择 was 或 were",
+        "根据语境填空"
+      ],
+      "mastery_signs": [
+        "能正确使用过去时被动",
+        "能说出一件物品的制作过程"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8a_9_1",
+      "name": "宾语从句（一）：that 与 whether/if",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 9,
+      "chapter": "第九单元 Can you come to my party",
+      "section": "Unit 9 语法·宾语从句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8a_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·宾语从句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宾语从句用陈述语序，不能用疑问语序",
+        "that 引导陈述句宾语从句，口语中可省略",
+        "whether 或 if 引导一般疑问句宾语从句，意为「是否」",
+        "主句是过去时，从句一般也用过去时"
+      ],
+      "confusions": [
+        "把宾语从句写成疑问语序，如 I don't know where is he",
+        "把 if 与 that 混用",
+        "主句过去时而从句仍用现在时"
+      ],
+      "typical_types": [
+        "合并为宾语从句",
+        "选择引导词",
+        "判断语序正误"
+      ],
+      "mastery_signs": [
+        "能正确使用 that 与 if 引导的宾语从句",
+        "能识别从句的陈述语序"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_8a_1_1_1",
+      "kp_id": "cnm_j_yingyu_8a_1_1",
+      "type": "single",
+      "stem": "I ___ to the Great Wall with my family last summer, and we ___ many photos there.",
+      "options": [
+        "went; took",
+        "go; take",
+        "went; take",
+        "go; took"
+      ],
+      "answer": [
+        "went; took"
+      ],
+      "explanation": [
+        "last summer 表示过去时间，动词要用过去式。",
+        "go 的过去式是 went，take 的过去式是 took。",
+        "本句不能用 every year 之类的时间状语。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "不规则动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_1_1_2",
+      "kp_id": "cnm_j_yingyu_8a_1_1",
+      "type": "single",
+      "stem": "My father ___ to work by bus every day, but yesterday he ___ a taxi.",
+      "options": [
+        "goes; took",
+        "went; takes",
+        "goes; takes",
+        "went; took"
+      ],
+      "answer": [
+        "goes; took"
+      ],
+      "explanation": [
+        "every day 表示经常性，用一般现在时，主语单数用 goes。",
+        "yesterday 表示过去，用过去式 took。",
+        "同一句中不同时间状语对应不同时态，要分开判断。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "时态辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_1_1_3",
+      "kp_id": "cnm_j_yingyu_8a_1_1",
+      "type": "judge",
+      "stem": "在一般过去时的疑问句中，助动词 did 后面的实义动词要用原形。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 Did you visit the museum? 中 visit 用原形，不用 visited。",
+        "因为 did 已经承担了过去时的语法功能。",
+        "否定句同理：I didn't visit the museum.。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "did"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_1_2_1",
+      "kp_id": "cnm_j_yingyu_8a_1_2",
+      "type": "single",
+      "stem": "— Is there ___ interesting in today's newspaper? — Yes, there is ___ about AI.",
+      "options": [
+        "anything; something",
+        "something; anything",
+        "anything; anything",
+        "something; something"
+      ],
+      "answer": [
+        "anything; something"
+      ],
+      "explanation": [
+        "疑问句用 anything，写成 Is there anything interesting。",
+        "肯定回答中用 something，表示确实有内容。",
+        "形容词 interesting 修饰不定代词时要后置。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_1_2_2",
+      "kp_id": "cnm_j_yingyu_8a_1_2",
+      "type": "single",
+      "stem": "We had a wonderful time. We did ___ interesting and ate ___ delicious.",
+      "options": [
+        "something; something",
+        "anything; anything",
+        "something; anything",
+        "anything; something"
+      ],
+      "answer": [
+        "something; something"
+      ],
+      "explanation": [
+        "肯定句中用 something 表示「某事物」。",
+        "形容词 interesting、delicious 都放在不定代词之后。",
+        "否定句和疑问句才通常用 anything。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定代词",
+        "形容词后置"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_1_2_3",
+      "kp_id": "cnm_j_yingyu_8a_1_2",
+      "type": "judge",
+      "stem": "不定代词 anything、something、nothing 作主语时，谓语动词要用单数形式。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 Nothing is impossible. 中谓语用 is。",
+        "Something is wrong with my bike. 同样用 is。",
+        "不定代词虽然指物，但语法上按单数处理。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定代词",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_2_1_1",
+      "kp_id": "cnm_j_yingyu_8a_2_1",
+      "type": "single",
+      "stem": "— How often do you play computer games? — ___. I think it's a waste of time.",
+      "options": [
+        "Never",
+        "Always",
+        "Usually",
+        "Often"
+      ],
+      "answer": [
+        "Never"
+      ],
+      "explanation": [
+        "后半句说起玩游戏是浪费时间，说明从不玩。",
+        "never 表示零频率，符合语境。",
+        "always、usually 与后半句的态度矛盾。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "频度副词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_2_1_2",
+      "kp_id": "cnm_j_yingyu_8a_2_1",
+      "type": "single",
+      "stem": "— How often does your mother go shopping? — She goes shopping ___.",
+      "options": [
+        "twice a week",
+        "for two hours",
+        "at eight o'clock",
+        "by car"
+      ],
+      "answer": [
+        "twice a week"
+      ],
+      "explanation": [
+        "how often 提问频率，答语要给出次数。",
+        "twice a week 表示每周两次，符合提问要求。",
+        "for two hours 回答 how long，at eight 回答 what time。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "频度副词",
+        "how often"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_2_1_3",
+      "kp_id": "cnm_j_yingyu_8a_2_1",
+      "type": "fill",
+      "stem": "用英语表达「一周三次」：three ___ a week.（填表示次数的词）",
+      "options": [],
+      "answer": [
+        "times"
+      ],
+      "explanation": [
+        "「一次」是 once，「两次」是 twice，三次及以上用 times。",
+        "所以「一周三次」写作 three times a week。",
+        "注意不能写成 three time a week，次数要加复数 -s。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "频度副词",
+        "次数表达"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_2_2_1",
+      "kp_id": "cnm_j_yingyu_8a_2_2",
+      "type": "single",
+      "stem": "Tina is ___ than her twin sister, but her sister is ___.",
+      "options": [
+        "taller; heavier",
+        "taller; more heavy",
+        "more tall; heavier",
+        "tallest; heaviest"
+      ],
+      "answer": [
+        "taller; heavier"
+      ],
+      "explanation": [
+        "tall 是单音节词，比较级加 -er，得 taller。",
+        "heavy 以辅音字母加 y 结尾，变 y 为 i 再加 -er，得 heavier。",
+        "两者都是单音节或双音节形容词，不加 more。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "比较级"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_2_2_2",
+      "kp_id": "cnm_j_yingyu_8a_2_2",
+      "type": "single",
+      "stem": "This box is much ___ than that one, so I can't carry it alone.",
+      "options": [
+        "heavier",
+        "heavy",
+        "heaviest",
+        "more heavy"
+      ],
+      "answer": [
+        "heavier"
+      ],
+      "explanation": [
+        "than 提示要用比较级，heavy 的比较级是 heavier。",
+        "much 可以修饰比较级，表示「重得多」。",
+        "very 不能修饰比较级，不能说 very heavier。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比较级"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_2_2_3",
+      "kp_id": "cnm_j_yingyu_8a_2_2",
+      "type": "fill",
+      "stem": "写出形容词 good 的比较级：___",
+      "options": [],
+      "answer": [
+        "better"
+      ],
+      "explanation": [
+        "good 和 well 的比较级都是 better，属于不规则变化。",
+        "最高级是 best，如 She is the best student.。",
+        "类似的不规则变化还有 bad→worse→worst。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "比较级",
+        "不规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_3_1_1",
+      "kp_id": "cnm_j_yingyu_8a_3_1",
+      "type": "single",
+      "stem": "My best friend is ___ outgoing than me, and she has ___ friends than I do.",
+      "options": [
+        "more; more",
+        "much; many",
+        "more; many",
+        "most; more"
+      ],
+      "answer": [
+        "more; more"
+      ],
+      "explanation": [
+        "outgoing 是多音节形容词，比较级前加 more。",
+        "friends 是可数名词复数，数量比较也用 more。",
+        "注意 little 的比较级是 less，修饰不可数名词。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比较级",
+        "more"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_3_1_2",
+      "kp_id": "cnm_j_yingyu_8a_3_1",
+      "type": "single",
+      "stem": "Lucy is as ___ as her brother, so they often fight over toys.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "answer": [
+        "tall"
+      ],
+      "explanation": [
+        "as...as 中间要用形容词原级，不能比较级。",
+        "所以写成 as tall as，意思是「和……一样高」。",
+        "否定形式 not as tall as 表示「不如……高」。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "as...as"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_3_1_3",
+      "kp_id": "cnm_j_yingyu_8a_3_1",
+      "type": "judge",
+      "stem": "比较级可以用 much、a lot、even 修饰，但不能用 very 修饰。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "可以说 much taller、a lot better、even more beautiful。",
+        "但不能说 very taller，very 只能修饰原级，如 very tall。",
+        "这一区别是考试中的常见陷阱。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比较级",
+        "修饰词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_3_2_1",
+      "kp_id": "cnm_j_yingyu_8a_3_2",
+      "type": "single",
+      "stem": "Of all the students in our class, Li Ming runs ___.",
+      "options": [
+        "fastest",
+        "faster",
+        "fast",
+        "most fast"
+      ],
+      "answer": [
+        "fastest"
+      ],
+      "explanation": [
+        "三者以上比较用最高级，of all the students 表示范围。",
+        "fast 是单音节副词，最高级加 -est，得 fastest。",
+        "副词最高级前的 the 常可省略。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "最高级"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_3_2_2",
+      "kp_id": "cnm_j_yingyu_8a_3_2",
+      "type": "single",
+      "stem": "The Nile is the ___ river in the world, and the Yangtze is the third ___ one.",
+      "options": [
+        "longest; longest",
+        "longer; longest",
+        "longest; longer",
+        "most long; longest"
+      ],
+      "answer": [
+        "longest; longest"
+      ],
+      "explanation": [
+        "三者以上比较用最高级，long 的最高级是 longest。",
+        "序数词 third 后也可接最高级，表示「第三长的」。",
+        "最高级前有 the，且 long 直接加 -est，不加 most。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "最高级"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_3_2_3",
+      "kp_id": "cnm_j_yingyu_8a_3_2",
+      "type": "fill",
+      "stem": "用括号内词的适当形式填空：This is one of the ___ (good) films I have ever seen.",
+      "options": [],
+      "answer": [
+        "best"
+      ],
+      "explanation": [
+        "one of the + 最高级 + 名词复数，是固定结构。",
+        "good 的最高级是 best，属于不规则变化。",
+        "所以填 best，即 one of the best films。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "最高级",
+        "one of"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_4_1_1",
+      "kp_id": "cnm_j_yingyu_8a_4_1",
+      "type": "single",
+      "stem": "There ___ a heavy rain tomorrow, so remember to take an umbrella.",
+      "options": [
+        "will be",
+        "will have",
+        "is going to have",
+        "are going to be"
+      ],
+      "answer": [
+        "will be"
+      ],
+      "explanation": [
+        "tomorrow 表示将来，用一般将来时。",
+        "there be 句型的将来时是 there will be，不能用 there will have。",
+        "rain 在这里是不可数名词，用 a heavy rain 表示一场大雨。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "there be"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_4_1_2",
+      "kp_id": "cnm_j_yingyu_8a_4_1",
+      "type": "single",
+      "stem": "Look at those dark clouds! It ___ rain soon.",
+      "options": [
+        "is going to",
+        "was going to",
+        "will not",
+        "is used to"
+      ],
+      "answer": [
+        "is going to"
+      ],
+      "explanation": [
+        "dark clouds 是明显的迹象，用 be going to 表示推测。",
+        "be going to 除了表示计划，还可表示根据迹象的预测。",
+        "主语 It 用 is，所以是 is going to rain。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "一般将来时",
+        "be going to"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_4_1_3",
+      "kp_id": "cnm_j_yingyu_8a_4_1",
+      "type": "fill",
+      "stem": "用括号内词的正确形式填空：There ___ (be) more robots in our homes in the future.",
+      "options": [],
+      "answer": [
+        "will be"
+      ],
+      "explanation": [
+        "in the future 表示将来，用一般将来时。",
+        "there be 结构将来时为 there will be，后面接复数名词 more robots。",
+        "不写成 there will have，have 不能与 there 搭配。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "there be"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_5_1_1",
+      "kp_id": "cnm_j_yingyu_8a_5_1",
+      "type": "single",
+      "stem": "We plan ___ a movie this weekend, so we practice ___ English every day.",
+      "options": [
+        "to watch; speaking",
+        "watching; to speak",
+        "to watch; to speak",
+        "watching; speaking"
+      ],
+      "answer": [
+        "to watch; speaking"
+      ],
+      "explanation": [
+        "plan 后接不定式 to do，写成 plan to watch。",
+        "practice 后接动名词 doing，写成 practice speaking。",
+        "这类动词的固定搭配要单独记，不能互换。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动词不定式",
+        "动名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_5_1_2",
+      "kp_id": "cnm_j_yingyu_8a_5_1",
+      "type": "single",
+      "stem": "I want ___ a doctor when I grow up, so I decide ___ harder.",
+      "options": [
+        "to be; to study",
+        "being; studying",
+        "to be; studying",
+        "being; to study"
+      ],
+      "answer": [
+        "to be; to study"
+      ],
+      "explanation": [
+        "want 后接不定式 to be，写成 want to be a doctor。",
+        "decide 后也接不定式，写成 decide to study harder。",
+        "hope、plan、would like 同样后接 to do。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动词不定式"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_5_1_3",
+      "kp_id": "cnm_j_yingyu_8a_5_1",
+      "type": "judge",
+      "stem": "「He wants to not go there.」是正确的不定式否定形式。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "不定式的否定形式要把 not 放在 to 之前，写成 not to do。",
+        "正确说法是 He wants not to go there.。",
+        "同样的结构还有 asked me not to be late。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动词不定式",
+        "否定式"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_6_1_1",
+      "kp_id": "cnm_j_yingyu_8a_6_1",
+      "type": "single",
+      "stem": "The teacher asked us ___ in the hallway, because it's dangerous.",
+      "options": [
+        "not to run",
+        "to not run",
+        "not run",
+        "don't run"
+      ],
+      "answer": [
+        "not to run"
+      ],
+      "explanation": [
+        "ask sb. to do sth. 表示要求某人做某事。",
+        "否定形式是 ask sb. not to do sth.，not 放在 to 之前。",
+        "所以填 not to run，不能写成 to not run。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定式",
+        "宾语补足语"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_6_1_2",
+      "kp_id": "cnm_j_yingyu_8a_6_1",
+      "type": "single",
+      "stem": "___ a good English learner, you should read more and speak more.",
+      "options": [
+        "To be",
+        "Being",
+        "Be",
+        "To being"
+      ],
+      "answer": [
+        "To be"
+      ],
+      "explanation": [
+        "不定式放在句首可作目的状语，意为「为了成为」。",
+        "所以填 To be，写成 To be a good English learner。",
+        "也可说 In order to be a good English learner。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "不定式",
+        "目的状语"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_6_1_3",
+      "kp_id": "cnm_j_yingyu_8a_6_1",
+      "type": "fill",
+      "stem": "完成句子：It's raining hard. Let's stay at home ___ ___ TV.（为了看电视）",
+      "options": [],
+      "answer": [
+        "instead of watching",
+        "to watch"
+      ],
+      "explanation": [
+        "to watch TV 用作目的状语，表示待在家里的目的。",
+        "也可以说 instead of watching TV，表示「而不是看电视」。",
+        "注意 watch 前不能用带 to 的形式与 instead of 搭配。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "不定式",
+        "目的状语"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_7_1_1",
+      "kp_id": "cnm_j_yingyu_8a_7_1",
+      "type": "single",
+      "stem": "English ___ in more than 70 countries, and it is also a working language of the UN.",
+      "options": [
+        "is spoken",
+        "speaks",
+        "is speaking",
+        "was spoken"
+      ],
+      "answer": [
+        "is spoken"
+      ],
+      "explanation": [
+        "English 是被说的对象，主语与动词是被动关系。",
+        "一般现在时被动结构是 am/is/are + 过去分词。",
+        "speak 的过去分词是 spoken，所以填 is spoken。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_7_1_2",
+      "kp_id": "cnm_j_yingyu_8a_7_1",
+      "type": "single",
+      "stem": "The classroom ___ every day, so it looks very clean.",
+      "options": [
+        "is cleaned",
+        "cleans",
+        "is cleaning",
+        "clean"
+      ],
+      "answer": [
+        "is cleaned"
+      ],
+      "explanation": [
+        "classroom 是被打扫的对象，用被动语态。",
+        "every day 表示经常性，用一般现在时被动 is cleaned。",
+        "cleaned 是 clean 的过去分词，与 is 搭配构成被动。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_7_1_3",
+      "kp_id": "cnm_j_yingyu_8a_7_1",
+      "type": "judge",
+      "stem": "不及物动词如 happen、appear 没有被动语态，不能说「The accident was happened」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "happen 是不及物动词，没有宾语，因此没有被动形式。",
+        "正确说法是 The accident happened yesterday.。",
+        "只有及物动词的宾语才能变成被动句的主语。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "及物动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_8_1_1",
+      "kp_id": "cnm_j_yingyu_8a_8_1",
+      "type": "single",
+      "stem": "The bridge ___ in 1998, and now it is a famous place in our city.",
+      "options": [
+        "was built",
+        "is built",
+        "built",
+        "was building"
+      ],
+      "answer": [
+        "was built"
+      ],
+      "explanation": [
+        "in 1998 表示过去时间，用一般过去时被动。",
+        "主语 The bridge 是单数，be 动词用 was。",
+        "build 的过去分词是 built，所以填 was built。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "一般过去时"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_8_1_2",
+      "kp_id": "cnm_j_yingyu_8a_8_1",
+      "type": "single",
+      "stem": "These trees ___ by the students last spring, and they grow well now.",
+      "options": [
+        "were planted",
+        "was planted",
+        "are planted",
+        "were planting"
+      ],
+      "answer": [
+        "were planted"
+      ],
+      "explanation": [
+        "last spring 表示过去，用一般过去时被动。",
+        "主语 These trees 是复数，be 动词用 were。",
+        "plant 的过去分词是 planted，所以填 were planted。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "被动语态",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_8_1_3",
+      "kp_id": "cnm_j_yingyu_8a_8_1",
+      "type": "fill",
+      "stem": "把「They built the school in 2010.」改为被动语态：The school ___ ___ in 2010.",
+      "options": [],
+      "answer": [
+        "was built"
+      ],
+      "explanation": [
+        "原句宾语 the school 变成被动句的主语，放在句首。",
+        "主语是单数，一般过去时被动的 be 动词用 was。",
+        "build 的过去分词是 built，所以填 was built。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "被动语态",
+        "句型转换"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_9_1_1",
+      "kp_id": "cnm_j_yingyu_8a_9_1",
+      "type": "single",
+      "stem": "I don't know ___ he will come to the party or not. Could you tell me?",
+      "options": [
+        "whether",
+        "that",
+        "what",
+        "which"
+      ],
+      "answer": [
+        "whether"
+      ],
+      "explanation": [
+        "原句是「他来不来」，属于一般疑问句变来的宾语从句。",
+        "whether 可与 or not 连用，构成 whether... or not。",
+        "if 一般不与 or not 直接连用，that 引导陈述句。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "宾语从句",
+        "whether"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_9_1_2",
+      "kp_id": "cnm_j_yingyu_8a_9_1",
+      "type": "single",
+      "stem": "— Could you tell me ___? — Sure. He lives on Green Street.",
+      "options": [
+        "where he lives",
+        "where does he live",
+        "where he live",
+        "he lives where"
+      ],
+      "answer": [
+        "where he lives"
+      ],
+      "explanation": [
+        "宾语从句必须用陈述语序，即「引导词 + 主语 + 谓语」。",
+        "where he lives 是陈述语序，符合要求。",
+        "where does he live 是疑问语序，不能作宾语从句。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "宾语从句",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_8a_9_1_3",
+      "kp_id": "cnm_j_yingyu_8a_9_1",
+      "type": "judge",
+      "stem": "在宾语从句中，即使主句是过去时，从句的时态也一律用现在时。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "主句是过去时，从句一般要用相应的过去时态。",
+        "如 He said he was busy. 中用 was 而不是 is。",
+        "只有从句表示客观真理时才仍用现在时，如 The teacher said the earth moves."
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "宾语从句",
+        "时态一致"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "subject": "化学",
+    "book_id": "11a",
+    "stage": "高中",
+    "grade": "高二上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_huaxue_11a_1_1",
+      "name": "晶体结构与性质",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 晶体结构与性质",
+      "section": "1.1 晶体的常识",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10b_4_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·晶体结构",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "晶体与非晶体最本质的区别是内部微粒排列是否有序",
+        "干冰、水晶、玻璃的熔点不同源于内部结构差异",
+        "NaCl、CsCl 的晶胞中粒子数目不同",
+        "晶胞中粒子数：顶点 8×1/8、棱心 4×1/4、面心 6×1/2、体心 1"
+      ],
+      "confusions": [
+        "把非晶体误认为晶体",
+        "晶胞粒子数计算忘记分摊系数",
+        "把离子晶体与分子晶体的熔点规律弄反"
+      ],
+      "typical_types": [
+        "晶胞粒子数计算",
+        "晶体类型判断",
+        "晶胞密度计算"
+      ],
+      "mastery_signs": [
+        "能由 NaCl 晶胞算出每个晶胞含 4 个 NaCl",
+        "能说明干冰升华是物理变化"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11a_1_2",
+      "name": "分子结构与性质",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 晶体结构与性质",
+      "section": "1.2 分子结构与性质",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·分子结构",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "共价键的键参数包括键能、键长、键角",
+        "σ 键以头碰头方式重叠，π 键以肩并肩方式重叠",
+        "VSEPR 模型可判断分子空间构型",
+        "极性分子与非极性分子由正负电荷中心是否重合决定"
+      ],
+      "confusions": [
+        "把键角大小与键长关系记反",
+        "认为含极性键的分子一定是极性分子",
+        "σ 键与 π 键的形成方式混淆"
+      ],
+      "typical_types": [
+        "分子构型判断",
+        "键参数比较",
+        "极性分子判断"
+      ],
+      "mastery_signs": [
+        "能由 VSEPR 判断 CH₂O 是平面三角形",
+        "能说明 CO₂ 中 C-O 键有极性而分子无极性"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11a_2_1",
+      "name": "化学反应原理与电化学",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 化学反应原理",
+      "section": "2.1 反应热与速率",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·反应热",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "焓变 ΔH = 反应物总能量 - 生成物总能量",
+        "放热反应 ΔH < 0，吸热反应 ΔH > 0",
+        "活化能是反应物分子达到活化状态所需的能量",
+        "催化剂降低活化能但不改变 ΔH"
+      ],
+      "confusions": [
+        "把放热反应的 ΔH 写成正值",
+        "认为催化剂改变反应热",
+        "把焓变与活化能混淆"
+      ],
+      "typical_types": [
+        "反应热计算",
+        "活化能与反应速率关系",
+        "盖斯定律应用"
+      ],
+      "mastery_signs": [
+        "能由 ΔH 判断反应吸放热",
+        "能说明催化剂不改变 ΔH 的原因"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11a_2_2",
+      "name": "电解原理与原电池",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 化学反应原理",
+      "section": "2.2 电化学",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·电化学",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "原电池是化学能转电能，电解池是电能转化学能",
+        "原电池负极发生氧化反应，电解池阴极发生还原反应",
+        "电解饱和食盐水制 Cl₂、H₂ 与 NaOH",
+        "电子在外电路由负极流向正极，溶液内靠离子定向移动导电"
+      ],
+      "confusions": [
+        "原电池与电解池的电极名称弄反",
+        "认为电子能在溶液内传递",
+        "阴极阳极的判断条件记反"
+      ],
+      "typical_types": [
+        "电极反应式书写",
+        "电解产物判断",
+        "原电池设计"
+      ],
+      "mastery_signs": [
+        "能写出电解饱和食盐水的阴极反应 2H₂O + 2e⁻ = H₂↑ + 2OH⁻",
+        "能判断原电池负极是较活泼的金属"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11a_3_1",
+      "name": "有机化学基础",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 3,
+      "chapter": "第三章 有机化学基础",
+      "section": "3.1 烃与烃的衍生物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·有机化学",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "甲烷 CH₄ 是正四面体结构，乙烯 CH₂=CH₂ 是平面结构，苯 C₆H₆ 是平面正六边形",
+        "乙醇与乙酸都能发生酯化反应",
+        "苯的官能团是碳碳双键的等价结构，易取代难加成",
+        "乙烯能发生加成、氧化、聚合反应"
+      ],
+      "confusions": [
+        "把甲烷的空间结构画成平面正方形",
+        "认为苯容易发生加成反应",
+        "官能团名称与结构对不上"
+      ],
+      "typical_types": [
+        "结构与性质对应",
+        "同系物判断",
+        "有机反应类型判断"
+      ],
+      "mastery_signs": [
+        "能说出乙醇与钠反应的化学方程式 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑",
+        "能判断苯与液溴发生取代而与溴水不反应"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11a_3_2",
+      "name": "实验化学与物质结构",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 3,
+      "chapter": "第三章 实验化学",
+      "section": "3.1 综合实验",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·实验化学",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "焰色试验中钠为黄色、钾为紫色（透过蓝色钴玻璃）",
+        "沉淀、气体、显色是检验离子的常见手段",
+        "实验操作顺序遵循由易到难、由简到繁",
+        "定量实验需控制单一变量并平行测定"
+      ],
+      "confusions": [
+        "观察钾的焰色忘记透过蓝色钴玻璃",
+        "检验离子时试剂加入顺序错误",
+        "把除杂与检验混淆"
+      ],
+      "typical_types": [
+        "离子检验方案设计",
+        "实验操作顺序判断",
+        "误差来源分析"
+      ],
+      "mastery_signs": [
+        "能说明透过蓝色钴玻璃观察钾焰色的原因",
+        "能设计检验 SO₄²⁻ 与 Cl⁻ 的完整方案"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_huaxue_11a_1_1_01",
+      "kp_id": "cnm_s_huaxue_11a_1_1",
+      "type": "single",
+      "stem": "NaCl 晶胞中，Na⁺ 位于顶点和面心，Cl⁻ 位于体心，则每个 NaCl 晶胞中含有的 NaCl 单元数为（ ）",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "Na⁺ 在 8 个顶点与 6 个面心",
+        "晶胞中含 Na⁺ 数 = 8×1/8 + 6×1/2 = 4",
+        "Cl⁻ 在体心含 1 个，1∶1 对应所以含 4 个 NaCl，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "晶胞",
+        "粒子数"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_1_1_02",
+      "kp_id": "cnm_s_huaxue_11a_1_1",
+      "type": "fill",
+      "stem": "干冰升华时只克服了分子间作用力，没有破坏化学键，因此干冰升华属于 ____变化。",
+      "options": [],
+      "answer": [
+        "物理"
+      ],
+      "explanation": [
+        "干冰是固态 CO₂，升华是 CO₂ 分子间距离增大",
+        "分子间作用力被克服但 CO₂ 分子内的化学键未断",
+        "所以属于物理变化"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物理变化",
+        "晶体"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_1_1_03",
+      "kp_id": "cnm_s_huaxue_11a_1_1",
+      "type": "judge",
+      "stem": "玻璃和水晶都是晶体，因为它们的熔点都比较高。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "水晶是 SiO₂ 晶体，内部微粒排列有序",
+        "玻璃是非晶体，内部排列无序",
+        "熔点高不是晶体的判据，所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "晶体",
+        "非晶体"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_1_2_01",
+      "kp_id": "cnm_s_huaxue_11a_1_2",
+      "type": "single",
+      "stem": "下列分子中，属于非极性分子的是（ ）",
+      "options": [
+        "CO₂",
+        "H₂O",
+        "NH₃",
+        "CH₄"
+      ],
+      "answer": [
+        "CO₂"
+      ],
+      "explanation": [
+        "CO₂ 中两个 C-O 键的偶极矩大小相等、方向相反",
+        "对称结构使正负电荷中心重合，是非极性分子",
+        "H₂O、NH₃ 弯曲结构不对称，CH₄ 正四面体对称，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "极性分子",
+        "空间构型"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_1_2_02",
+      "kp_id": "cnm_s_huaxue_11a_1_2",
+      "type": "fill",
+      "stem": "CH₄ 分子中 C 原子的杂化方式为 ____ 杂化，H₂C=CH₂ 中 C 原子的杂化方式为 ____ 杂化。",
+      "options": [],
+      "answer": [
+        "sp³",
+        "sp²"
+      ],
+      "explanation": [
+        "CH₄ 是正四面体结构，键角 109°28′，对应 sp³ 杂化",
+        "乙烯是平面结构，C 上 3 个 σ 键对应 sp² 杂化",
+        "所以分别为 sp³ 与 sp²"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "杂化",
+        "分子结构"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_1_2_03",
+      "kp_id": "cnm_s_huaxue_11a_1_2",
+      "type": "judge",
+      "stem": "含有极性共价键的分子一定是极性分子。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "CO₂ 中 C-O 键是极性键，但分子对称",
+        "正负电荷中心重合，分子没有极性",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "极性",
+        "概念辨析"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_2_1_01",
+      "kp_id": "cnm_s_huaxue_11a_2_1",
+      "type": "single",
+      "stem": "对于反应 2H₂(g) + O₂(g) = 2H₂O(l) ΔH = -572 kJ/mol，下列说法正确的是（ ）",
+      "options": [
+        "该反应为放热反应",
+        "该反应为吸热反应",
+        "催化剂能改变 ΔH 的值",
+        "ΔH 与反应物用量无关"
+      ],
+      "answer": [
+        "该反应为放热反应"
+      ],
+      "explanation": [
+        "ΔH 为负值，按焓变符号约定表示放热",
+        "催化剂只改变活化能，不改变 ΔH",
+        "D 项错误，因为 ΔH 随反应物用量成比例变化，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "焓变",
+        "放热反应"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_2_1_02",
+      "kp_id": "cnm_s_huaxue_11a_2_1",
+      "type": "fill",
+      "stem": "升高温度能加快化学反应速率，主要原因是降低了反应的 ____能。",
+      "options": [],
+      "answer": [
+        "活化"
+      ],
+      "explanation": [
+        "温度升高使分子平均动能增大",
+        "更多分子达到活化状态，反应加快",
+        "本质是降低了有效碰撞需要的活化能门槛，所以填「活化」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "活化能",
+        "反应速率"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_2_1_03",
+      "kp_id": "cnm_s_huaxue_11a_2_1",
+      "type": "judge",
+      "stem": "使用催化剂可以改变某反应的焓变 ΔH。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "催化剂提供了一条新反应路径，降低了活化能",
+        "但反应物与生成物的能量差不变",
+        "所以 ΔH 不变，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "催化剂",
+        "焓变"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_2_2_01",
+      "kp_id": "cnm_s_huaxue_11a_2_2",
+      "type": "single",
+      "stem": "电解饱和食盐水制取氢气，氢气在（ ）极生成，该电极反应式是（ ）",
+      "options": [
+        "阴极，2H₂O + 2e⁻ = H₂↑ + 2OH⁻",
+        "阳极，2Cl⁻ - 2e⁻ = Cl₂↑",
+        "阴极，2Cl⁻ - 2e⁻ = Cl₂↑",
+        "阳极，2H⁺ + 2e⁻ = H₂↑"
+      ],
+      "answer": [
+        "阴极，2H₂O + 2e⁻ = H₂↑ + 2OH⁻"
+      ],
+      "explanation": [
+        "电解池阴极发生还原反应，H⁺ 或 H₂O 得电子生成 H₂",
+        "饱和食盐水中阳极是 Cl⁻ 放电生成 Cl₂",
+        "所以氢气在阴极生成，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "电解",
+        "电极反应"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_2_2_02",
+      "kp_id": "cnm_s_huaxue_11a_2_2",
+      "type": "fill",
+      "stem": "在原电池中，电子经外电路由 ____ 极流向 ____ 极。",
+      "options": [],
+      "answer": [
+        "负",
+        "正"
+      ],
+      "explanation": [
+        "原电池负极发生氧化反应，失去电子",
+        "电子经导线流向正极并被还原反应消耗",
+        "所以电子由负极流向正极"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "原电池",
+        "电子流向"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_2_2_03",
+      "kp_id": "cnm_s_huaxue_11a_2_2",
+      "type": "judge",
+      "stem": "电解池中，阳极与电源的正极相连，阴极与电源的负极相连。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "阳极接电源正极才提供电子使阳极发生氧化反应",
+        "阴极接电源负极才得到电子发生还原反应",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电解",
+        "电极连接"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_3_1_01",
+      "kp_id": "cnm_s_huaxue_11a_3_1",
+      "type": "single",
+      "stem": "下列有机物中，能发生加成反应而较难发生取代反应的是（ ）",
+      "options": [
+        "乙烯",
+        "甲烷",
+        "苯",
+        "乙醇"
+      ],
+      "answer": [
+        "乙烯"
+      ],
+      "explanation": [
+        "乙烯含碳碳双键，双键断裂能与 H₂、Br₂ 等发生加成",
+        "甲烷、乙醇主要发生取代，苯易取代难加成",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "有机反应",
+        "加成"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_3_1_02",
+      "kp_id": "cnm_s_huaxue_11a_3_1",
+      "type": "fill",
+      "stem": "乙醇与钠反应的化学方程式为 2C₂H₅OH + 2Na → ____ + H₂↑。",
+      "options": [],
+      "answer": [
+        "2C₂H₅ONa",
+        "2C2H5ONa"
+      ],
+      "explanation": [
+        "乙醇羟基上的氢被钠置换，生成乙醇钠 C₂H₅ONa 和氢气",
+        "配平后为 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑",
+        "所以填 2C₂H₅ONa"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "乙醇",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_3_1_03",
+      "kp_id": "cnm_s_huaxue_11a_3_1",
+      "type": "judge",
+      "stem": "苯与液溴在铁粉催化下发生取代反应，与溴水混合则分层且不反应。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "苯环结构稳定，取代反应需要催化剂",
+        "溴水中的 Br₂ 不足以进攻苯环，故不反应",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "苯",
+        "取代反应"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_3_2_01",
+      "kp_id": "cnm_s_huaxue_11a_3_2",
+      "type": "single",
+      "stem": "检验 Na⁺ 的焰色反应时，观察到的是（ ）",
+      "options": [
+        "黄色",
+        "紫色",
+        "红色",
+        "无色"
+      ],
+      "answer": [
+        "黄色"
+      ],
+      "explanation": [
+        "钠元素的焰色为黄色，是最常考的焰色",
+        "钾为紫色需透过蓝色钴玻璃观察",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "焰色试验",
+        "钠"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_3_2_02",
+      "kp_id": "cnm_s_huaxue_11a_3_2",
+      "type": "fill",
+      "stem": "检验 SO₄²⁻ 时，先加稀盐酸酸化，再加 BaCl₂ 溶液，产生 ____ 沉淀。",
+      "options": [],
+      "answer": [
+        "白色",
+        "白色沉淀"
+      ],
+      "explanation": [
+        "酸化可排除 CO₃²⁻、Ag⁺ 等离子的干扰",
+        "SO₄²⁻ 与 Ba²⁺ 结合生成 BaSO₄ 白色沉淀",
+        "BaSO₄ 不溶于稀盐酸，所以填「白色」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "离子检验",
+        "硫酸根"
+      ]
+    },
+    {
+      "id": "q_huaxue_11a_3_2_03",
+      "kp_id": "cnm_s_huaxue_11a_3_2",
+      "type": "judge",
+      "stem": "观察钾的焰色时需要透过蓝色钴玻璃，以滤去钠的黄光。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "钠的黄色焰光强烈，会掩盖钾的紫色",
+        "蓝色钴玻璃可滤去黄光",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "焰色试验",
+        "钾"
+      ]
+    }
+  ]
+}

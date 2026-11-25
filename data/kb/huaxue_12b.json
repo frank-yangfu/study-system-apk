@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "subject": "化学",
+    "book_id": "12b",
+    "stage": "高中",
+    "grade": "高三下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_huaxue_12b_1_1",
+      "name": "化学基本概念与晶体结构",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一章 化学基本概念",
+      "section": "1.1 晶体与物质的量",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·晶体与物质的量",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "晶体中微粒按一定规则排列，晶体的结构特征是内部微粒有序",
+        "晶胞是描述晶体结构的基本单元",
+        "物质三态变化中凝固是放热、汽化是吸热",
+        "绿色化学是化学工业的发展方向"
+      ],
+      "confusions": [
+        "把玻璃误认为晶体",
+        "晶胞体积计算时把粒子数算错",
+        "认为汽化放热"
+      ],
+      "typical_types": [
+        "晶体类型判断",
+        "晶胞计算",
+        "三态变化能量转化"
+      ],
+      "mastery_signs": [
+        "能判断金刚石与石墨硬度差异的原因",
+        "能计算晶胞中粒子数目"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12b_1_2",
+      "name": "化学反应原理与能量",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第二章 化学反应原理",
+      "section": "2.1 反应速率与平衡",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·反应原理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "影响化学反应速率的因素有浓度、温度、压强、催化剂、接触面积",
+        "化学平衡常数只随温度变化",
+        "催化剂同等程度改变正逆反应速率",
+        "平衡常数表达式中纯固体与纯液体不写入"
+      ],
+      "confusions": [
+        "认为增加固体浓度能加快反应速率",
+        "认为催化剂改变平衡转化率",
+        "平衡常数表达式中误写入纯固体"
+      ],
+      "typical_types": [
+        "反应速率影响因素分析",
+        "平衡常数表达式书写",
+        "平衡移动判断"
+      ],
+      "mastery_signs": [
+        "能写出指定反应的平衡常数表达式",
+        "能判断升温对平衡的影响"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12b_2_1",
+      "name": "元素化合物综合",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第三章 元素化合物",
+      "section": "3.1 常见元素及其化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·元素化合物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "铝与 NaOH 溶液反应生成偏铝酸钠和氢气",
+        "铁离子的检验可用 KSCN 溶液显红色",
+        "二氧化硫等氮氧化物排放会形成酸雨",
+        "硫酸的吸水性、脱水性、强氧化性是重要性质"
+      ],
+      "confusions": [
+        "把铝与酸反应和与碱反应混淆",
+        "检验铁离子用错试剂",
+        "认为浓硫酸稀释时把水倒入浓硫酸"
+      ],
+      "typical_types": [
+        "方程式书写",
+        "离子检验",
+        "性质用途对应"
+      ],
+      "mastery_signs": [
+        "能写出铝与 NaOH 反应的离子方程式",
+        "能说明浓硫酸稀释的操作顺序"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12b_2_2",
+      "name": "有机化学与实验探究",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第四章 有机化学",
+      "section": "4.1 有机化学基础",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·有机化学",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "加聚反应的单体含不饱和键且不生成小分子，缩聚反应生成小分子",
+        "酯、醛、羧酸、酚是常考官能团",
+        "卤代烃的水解是取代反应",
+        "同系物结构相似、组成相差若干个 CH₂"
+      ],
+      "confusions": [
+        "把加成反应写成取代反应",
+        "官能团名称与结构对应错误",
+        "同系物判断忽略官能团种类"
+      ],
+      "typical_types": [
+        "有机反应类型判断",
+        "同系物判断",
+        "合成路线分析"
+      ],
+      "mastery_signs": [
+        "能由单体判断加聚或缩聚",
+        "能识别常见官能团结构"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_huaxue_12b_1_1_01",
+      "kp_id": "cnm_s_huaxue_12b_1_1",
+      "type": "single",
+      "stem": "下列物质中属于晶体的是（ ）",
+      "options": [
+        "金刚石",
+        "玻璃",
+        "石蜡",
+        "沥青"
+      ],
+      "answer": [
+        "金刚石"
+      ],
+      "explanation": [
+        "金刚石内部碳原子按一定规则有序排列",
+        "玻璃与沥青是非晶体，石蜡是混合物",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "晶体",
+        "非晶体"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_1_1_02",
+      "kp_id": "cnm_s_huaxue_12b_1_1",
+      "type": "fill",
+      "stem": "某晶胞中含 Na⁺ 位于 8 个顶点和 6 个面心，Cl⁻ 位于体心，则每个晶胞含有的 NaCl 数为 ____。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "顶点的 Na⁺ 每个贡献 1/8，面心的每个贡献 1/2",
+        "所以晶胞中 Na⁺ 数 = 8×1/8 + 6×1/2 = 4",
+        "Cl⁻ 在体心有 1 个，1:1 对应所以含 4 个 NaCl"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "晶胞",
+        "粒子数"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_1_1_03",
+      "kp_id": "cnm_s_huaxue_12b_1_1",
+      "type": "judge",
+      "stem": "物质由液态变为气态的过程是吸热过程。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "汽化时分子间距离增大、分子势能增加",
+        "需要吸收热量来破坏分子间作用力",
+        "所以汽化是吸热过程，命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "三态变化",
+        "吸放热"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_1_2_01",
+      "kp_id": "cnm_s_huaxue_12b_1_2",
+      "type": "single",
+      "stem": "下列措施中，能加快化学反应速率的是（ ）",
+      "options": [
+        "升高温度",
+        "增大固体反应物的接触面积",
+        "加入催化剂",
+        "增大气体压强"
+      ],
+      "answer": [
+        "升高温度"
+      ],
+      "explanation": [
+        "升高温度使活化分子百分数增大，对任何反应都能加快",
+        "增大固体接触面积对某些反应影响有限",
+        "增大压强只对有气体参与的反应有效，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "反应速率",
+        "影响因素"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_1_2_02",
+      "kp_id": "cnm_s_huaxue_12b_1_2",
+      "type": "fill",
+      "stem": "对于反应 H₂(g) + Cl₂(g) ⇌ 2HCl(g)，其平衡常数表达式 K = ____。",
+      "options": [],
+      "answer": [
+        "c(HCl)²/(c(H₂)·c(Cl₂))"
+      ],
+      "explanation": [
+        "平衡常数等于生成物浓度幂之积除以反应物浓度幂之积",
+        "各物质浓度幂次等于化学计量数",
+        "所以 K = c(HCl)²/(c(H₂)·c(Cl₂))"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "平衡常数",
+        "表达式"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_1_2_03",
+      "kp_id": "cnm_s_huaxue_12b_1_2",
+      "type": "judge",
+      "stem": "加入催化剂后，可逆反应达到平衡时各物质的浓度与原平衡相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "催化剂只缩短达到平衡的时间，不改变平衡位置",
+        "平衡时各物质浓度与原平衡相同，但达到平衡的时刻不同",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "催化剂",
+        "化学平衡"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_2_1_01",
+      "kp_id": "cnm_s_huaxue_12b_2_1",
+      "type": "single",
+      "stem": "检验溶液中的 Fe³⁺，可选用的试剂是（ ）",
+      "options": [
+        "KSCN 溶液",
+        "NaOH 溶液",
+        "稀盐酸",
+        "Na₂CO₃ 溶液"
+      ],
+      "answer": [
+        "KSCN 溶液"
+      ],
+      "explanation": [
+        "Fe³⁺ 与 SCN⁻ 反应生成血红色络合物，现象明显",
+        "NaOH 与 Fe³⁺ 生成红褐色沉淀但干扰较多",
+        "所以标准答案是 KSCN 溶液"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "离子检验",
+        "铁离子"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_2_1_02",
+      "kp_id": "cnm_s_huaxue_12b_2_1",
+      "type": "fill",
+      "stem": "铝与 NaOH 溶液反应的离子方程式是 2Al + 2OH⁻ + 2H₂O = 2____ + H₂↑。",
+      "options": [],
+      "answer": [
+        "AlO₂⁻",
+        "偏铝酸根"
+      ],
+      "explanation": [
+        "铝与强碱反应生成偏铝酸根和氢气",
+        "配平后 Al 与 AlO₂⁻ 的系数均为 2",
+        "所以填 AlO₂⁻"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "铝",
+        "离子方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_2_1_03",
+      "kp_id": "cnm_s_huaxue_12b_2_1",
+      "type": "judge",
+      "stem": "稀释浓硫酸时，应把浓硫酸沿器壁缓缓注入水中并不断搅拌。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "浓硫酸溶于水放出大量热",
+        "若把水倒入浓硫酸，少量水会迅速沸腾飞溅",
+        "所以必须把浓硫酸注入水中并搅拌，命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "浓硫酸",
+        "实验安全"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_2_2_01",
+      "kp_id": "cnm_s_huaxue_12b_2_2",
+      "type": "single",
+      "stem": "下列反应中属于加聚反应的是（ ）",
+      "options": [
+        "nCH₂=CH₂ → (CH₂-CH₂)ₙ",
+        "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O",
+        "C₂H₅OH → CH₂=CH₂ + H₂O",
+        "C₂H₄ + H₂O → C₂H₅OH"
+      ],
+      "answer": [
+        "nCH₂=CH₂ → (CH₂-CH₂)ₙ"
+      ],
+      "explanation": [
+        "加聚反应是含不饱和键的单体直接聚合且不生成小分子",
+        "B 是酯化缩聚，C 是消去，D 是加成",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "加聚反应",
+        "聚合方式"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_2_2_02",
+      "kp_id": "cnm_s_huaxue_12b_2_2",
+      "type": "fill",
+      "stem": "卤代烃在碱性条件下水解生成醇，该反应属于 ____ 反应。",
+      "options": [],
+      "answer": [
+        "取代"
+      ],
+      "explanation": [
+        "卤原子被羟基取代，生成醇和卤化钠",
+        "有机物分子中的原子被其他原子或原子团替代的反应叫取代",
+        "所以填「取代」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "卤代烃",
+        "水解"
+      ]
+    },
+    {
+      "id": "q_huaxue_12b_2_2_03",
+      "kp_id": "cnm_s_huaxue_12b_2_2",
+      "type": "judge",
+      "stem": "两个有机物互为同系物，则它们的官能团种类和数目一定相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "同系物的结构相似",
+        "结构相似即指官能团种类和数目相同、碳原子数相差若干",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "同系物",
+        "结构相似"
+      ]
+    }
+  ]
+}

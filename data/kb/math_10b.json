@@ -1,0 +1,1385 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "10b",
+    "stage": "高中",
+    "grade": "高一下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_math_10b_1_1",
+      "name": "平面向量的概念与线性运算",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一章 平面向量及其应用",
+      "section": "1.1 向量的概念 1.2 向量的加法与数乘运算",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·向量线性运算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "向量是既有大小又有方向的量，可用有向线段表示",
+        "相等向量方向相同且模相等；零向量方向任意、模为 0",
+        "加法满足平行四边形法则与三角形法则：a+b",
+        "数乘 λa 的模为 |λ||a|，λ>0 同向、λ<0 反向"
+      ],
+      "confusions": [
+        "把向量相等误认为只需模相等",
+        "混淆向量加法与减法的几何意义",
+        "数乘时忘记 λ 的符号影响方向"
+      ],
+      "typical_types": [
+        "判断向量关系",
+        "向量的加减法化简",
+        "用基底表示向量"
+      ],
+      "mastery_signs": [
+        "能化简 AB+BC+CA=0",
+        "能判断模相等但方向相反的向量不是相等向量"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_1_2",
+      "name": "平面向量基本定理与坐标表示",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一章 平面向量及其应用",
+      "section": "1.3 平面向量基本定理 1.4 向量的坐标表示",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·向量坐标",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "平面内任一向量可唯一表示为 λ₁e₁+λ₂e₂（e₁、e₂ 不共线）",
+        "坐标形式下 a+b=(x₁+x₂, y₁+y₂)",
+        "数乘 λa=(λx, λy)",
+        "两点间向量 AB=(x_B-x_A, y_B-y_A)"
+      ],
+      "confusions": [
+        "计算 AB 时终点减起点方向弄反",
+        "混淆向量坐标与点坐标",
+        "加减法坐标对应分量出错"
+      ],
+      "typical_types": [
+        "向量的坐标运算",
+        "求两点确定的向量坐标",
+        "共线向量的坐标判定"
+      ],
+      "mastery_signs": [
+        "能求 A(1,2)、B(4,6) 时 AB=(3,4)",
+        "能算 (1,2)+(3,-4)=(4,-2)"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_1_3",
+      "name": "平面向量的数量积",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一章 平面向量及其应用",
+      "section": "1.5 平面向量数量积",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·数量积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "a·b=|a||b|cos θ（θ 为两向量夹角，0≤θ≤π）",
+        "坐标形式 a·b=x₁x₂+y₁y₂",
+        "a·b=0 ⇔ a⊥b（a、b 非零向量）",
+        "夹角余弦 cos θ=(x₁x₂+y₁y₂)/(|a||b|)"
+      ],
+      "confusions": [
+        "把数量积结果误当成向量",
+        "求夹角时忘记除以模的乘积",
+        "垂直条件误写为 x₁x₂-y₁y₂=0"
+      ],
+      "typical_types": [
+        "计算数量积",
+        "求两向量夹角",
+        "用数量积判断垂直与求模"
+      ],
+      "mastery_signs": [
+        "能算 a=(1,2)、b=(3,-1) 时 a·b=1",
+        "能由 a·b=0 判断 a 与 b 垂直"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_1_4",
+      "name": "正弦定理与余弦定理",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一章 平面向量及其应用",
+      "section": "1.6 余弦定理 1.7 正弦定理",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·解三角形",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "正弦定理：a/sin A=b/sin B=c/sin C=2R",
+        "余弦定理：c²=a²+b²-2ab cos C",
+        "变形 cos C=(a²+b²-c²)/(2ab)",
+        "三角形面积 S=(1/2)ab sin C"
+      ],
+      "confusions": [
+        "正弦定理与余弦定理用混",
+        "余弦定理符号写错",
+        "已知两边及夹角时用正弦定理"
+      ],
+      "typical_types": [
+        "已知两角一边解三角形",
+        "已知两边及夹角求第三边",
+        "判断三角形形状"
+      ],
+      "mastery_signs": [
+        "能由 a=2、b=3、C=60° 求 c=√7",
+        "能由 b=2、sin B=1/2、sin A=√3/2 求 a=2√3"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_2_1",
+      "name": "复数的概念与四则运算",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第二章 复数",
+      "section": "2.1 复数的概念 2.2 复数的四则运算",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_1_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·复数运算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "i²=-1；复数 z=a+bi（a、b∈R），a 为实部，b 为虚部",
+        "b=0 时为实数，b≠0 时为虚数，a=0 且 b≠0 时为纯虚数",
+        "加减法：(a+bi)±(c+di)=(a±c)+(b±d)i",
+        "乘法 (a+bi)(c+di)=(ac-bd)+(ad+bc)i，分母实数化用共轭复数"
+      ],
+      "confusions": [
+        "把 i² 算成 1",
+        "混淆虚数与纯虚数",
+        "除法中分子分母同乘共轭复数时出错"
+      ],
+      "typical_types": [
+        "复数的分类判断",
+        "复数乘法与除法",
+        "求共轭复数与复数相等"
+      ],
+      "mastery_signs": [
+        "能算 (1+i)(1-i)=2",
+        "能算 (1+i)/(1-i)=i"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_3_1",
+      "name": "空间点直线平面的位置关系",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三章 立体几何初步",
+      "section": "3.1 空间点、直线、平面之间的位置关系",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·空间位置关系",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "公理：不在一条直线上的三点确定一个平面",
+        "公理：两点确定一条直线",
+        "空间中两条直线的位置关系：相交、平行、异面",
+        "基本事实：过直线外一点有且只有一条直线与已知直线平行"
+      ],
+      "confusions": [
+        "把异面直线误判为平行",
+        "认为两两相交的三条直线必共面",
+        "忽略公理中三点不共线的条件"
+      ],
+      "typical_types": [
+        "判断直线与平面的位置关系",
+        "判定异面直线",
+        "用公理确定平面"
+      ],
+      "mastery_signs": [
+        "能判断正方体中相邻侧面的两条不平行棱为异面或相交",
+        "能说出过不共线三点有且只有一个平面"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_3_2",
+      "name": "空间直线平面的平行与垂直",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三章 立体几何初步",
+      "section": "3.2 直线、平面平行的判定与性质 3.3 直线、平面垂直的判定与性质",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·线面平行垂直",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "线面平行判定：平面外一条直线与平面内一条直线平行，则该直线与此平面平行",
+        "线面垂直判定：一条直线与平面内两条相交直线都垂直，则该直线与此平面垂直",
+        "面面平行判定：一平面内两条相交直线分别平行于另一平面",
+        "性质：若两平面垂直，则在一个平面内垂直于交线的直线垂直于另一平面"
+      ],
+      "confusions": [
+        "线面平行判定缺少平面内直线条件",
+        "线面垂直判定缺少两直线相交条件",
+        "混淆性质定理的线面平行与面面平行"
+      ],
+      "typical_types": [
+        "证明线面平行",
+        "证明线面垂直",
+        "综合判断空间位置关系"
+      ],
+      "mastery_signs": [
+        "能说出线面垂直需垂直于平面内两条相交直线",
+        "能应用中位线证明线面平行"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_3_3",
+      "name": "空间几何体的结构与体积表面积",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三章 立体几何初步",
+      "section": "3.4 基本立体图形 3.5 几何体的表面积与体积",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·体积表面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "棱柱体积 V=Sh，棱锥体积 V=(1/3)Sh",
+        "圆柱体积 V=πr²h、侧面积 2πrh；圆锥体积 V=(1/3)πr²h",
+        "球的表面积 4πR²、体积 (4/3)πR³",
+        "长方体体积等于长乘宽乘高"
+      ],
+      "confusions": [
+        "棱锥体积忘记乘 1/3",
+        "混淆圆锥体积与圆柱体积公式",
+        "球体积与表面积公式中的系数弄反"
+      ],
+      "typical_types": [
+        "求柱锥的体积",
+        "求组合体表面积",
+        "球的表面积与体积计算"
+      ],
+      "mastery_signs": [
+        "能求底面积 6、高 4 的棱锥体积为 8",
+        "能求半径为 3 的球表面积为 36π"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_4_1",
+      "name": "抽样方法与用样本估计总体",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 4,
+      "chapter": "第四章 统计",
+      "section": "4.1 随机抽样 4.2 用样本估计总体",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·统计抽样",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "简单随机抽样每个个体被抽到的机会相等",
+        "分层随机抽样按各层所占比例抽取",
+        "频率分布直方图中每个小矩形面积等于该组频率",
+        "众数是最频繁数据、中位数居中、平均数反映平均水平"
+      ],
+      "confusions": [
+        "把频率分布直方图高度当成频率",
+        "分层抽样时不按比例分配样本量",
+        "平均数受极端值影响时仍仅用平均数评价"
+      ],
+      "typical_types": [
+        "判断抽样方法",
+        "分层抽样样本量计算",
+        "由频率分布直方图求频率"
+      ],
+      "mastery_signs": [
+        "能由总体 600 人按 3:2 分层抽 100 人得各层 60、40",
+        "能说出直方图中频率等于组距乘纵轴高度"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_4_2",
+      "name": "样本的数字特征：方差与标准差",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 4,
+      "chapter": "第四章 统计",
+      "section": "4.2 用样本估计总体（数字特征）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·方差标准差",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "平均数 x̄=(x₁+x₂+…+xₙ)/n",
+        "方差 s²=(1/n)Σ(xᵢ-x̄)²",
+        "标准差 s 是方差的算术平方根",
+        "方差越大，数据波动越大、越不稳定"
+      ],
+      "confusions": [
+        "求方差时忘记减去平均数",
+        "把方差与标准差混淆",
+        "方差公式中除以 n-1 而非 n（与教材约定有关）"
+      ],
+      "typical_types": [
+        "计算一组数据的方差",
+        "比较两组数据的稳定性",
+        "由平均数与方差反推数据"
+      ],
+      "mastery_signs": [
+        "能求 1、2、3 的方差为 2/3",
+        "能说明方差小的数据更稳定"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_5_1",
+      "name": "随机事件与概率",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 5,
+      "chapter": "第五章 概率",
+      "section": "5.1 随机事件与概率 5.2 事件的相互独立性",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·古典概型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "必然事件概率为 1，不可能事件概率为 0，随机事件概率在 0 与 1 之间",
+        "古典概型概率 P(A)=事件 A 包含的基本事件数/总基本事件数",
+        "互斥事件满足 P(A∪B)=P(A)+P(B)",
+        "相互独立事件满足 P(AB)=P(A)P(B)"
+      ],
+      "confusions": [
+        "把互斥与相互独立混为一谈",
+        "古典概型中基本事件数数错",
+        "对立事件概率漏写 1-P(A)"
+      ],
+      "typical_types": [
+        "求古典概型概率",
+        "互斥与对立事件概率",
+        "判断事件独立性"
+      ],
+      "mastery_signs": [
+        "能求掷均匀骰子出现偶数点的概率为 1/2",
+        "能求掷两枚硬币都正面向上的概率为 1/4"
+      ]
+    },
+    {
+      "id": "cnm_s_math_10b_5_2",
+      "name": "频率与概率的关系及统计应用",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 5,
+      "chapter": "第五章 概率",
+      "section": "5.3 频率与概率 5.4 用频率估计概率",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·频率估计概率",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "频率是实际试验中事件发生的比例，会随试验变化",
+        "概率是客观常数，大量重复试验时频率稳定于概率附近",
+        "可以用大量重复试验的频率估计概率",
+        "随机数模拟可用于估计复杂事件的概率"
+      ],
+      "confusions": [
+        "把频率当成固定不变的概率",
+        "认为少数几次试验的频率就能准确代表概率",
+        "混淆频率的波动性与概率的确定性"
+      ],
+      "typical_types": [
+        "判断频率与概率的说法",
+        "用频率估计概率",
+        "简单随机模拟"
+      ],
+      "mastery_signs": [
+        "能说出抛硬币次数越多正面频率越接近 0.5",
+        "能由 1000 次中命中 300 次估计命中概率为 0.3"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_10b_1_01",
+      "kp_id": "cnm_s_math_10b_1_1",
+      "type": "single",
+      "stem": "化简向量表达式 AB+BC+CA，结果是（ ）",
+      "options": [
+        "零向量 0",
+        "向量 2AB",
+        "向量 AC",
+        "向量 BA"
+      ],
+      "answer": [
+        "零向量 0"
+      ],
+      "explanation": [
+        "由三角形法则，AB+BC=(1,0)+(0,1)=(1,1)。",
+        "所以 AB+BC+CA=(1,1)+(-1,-1)=(0,0)。",
+        "结果为零向量 (0,0)，即 0，答案为零向量 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "向量加法",
+        "三角形法则"
+      ]
+    },
+    {
+      "id": "q_math_10b_1_02",
+      "kp_id": "cnm_s_math_10b_1_1",
+      "type": "fill",
+      "stem": "已知向量 a=(2,3)，则 2a-（1,1）=____。",
+      "options": [],
+      "answer": [
+        "(3,5)"
+      ],
+      "explanation": [
+        "先算数乘：2a=(2×2,2×3)=(4,6)。",
+        "再逐分量相减：(4-1,6-1)=(3,5)。",
+        "所以 2a-(1,1)=(3,5)。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "向量数乘",
+        "坐标运算"
+      ]
+    },
+    {
+      "id": "q_math_10b_1_03",
+      "kp_id": "cnm_s_math_10b_1_1",
+      "type": "judge",
+      "stem": "若两个向量的模相等，则这两个向量相等。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "相等向量要求方向相同且模相等，二者缺一不可。",
+        "反例：a=(1,0)、b=(-1,0)，模都为 1 但方向相反。",
+        "两向量不相等，答案为错误。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "相等向量",
+        "模与方向"
+      ]
+    },
+    {
+      "id": "q_math_10b_2_01",
+      "kp_id": "cnm_s_math_10b_1_2",
+      "type": "single",
+      "stem": "已知点 A(1,2)、B(4,6)，则向量 AB 的坐标是（ ）",
+      "options": [
+        "(3,4)",
+        "(-3,-4)",
+        "(5,8)",
+        "(4,12)"
+      ],
+      "answer": [
+        "(3,4)"
+      ],
+      "explanation": [
+        "向量坐标等于终点坐标减去起点坐标。",
+        "AB=(x_B-x_A, y_B-y_A)=(4-1, 6-2)。",
+        "所以 AB=(3,4)。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "向量坐标",
+        "终点减起点"
+      ]
+    },
+    {
+      "id": "q_math_10b_2_02",
+      "kp_id": "cnm_s_math_10b_1_2",
+      "type": "fill",
+      "stem": "已知向量 a=(1,2)、b=(3,-4)，则 a+b=____。",
+      "options": [],
+      "answer": [
+        "(4,-2)"
+      ],
+      "explanation": [
+        "向量加法按坐标对应分量相加。",
+        "横坐标 1+3=4，纵坐标 2+(-4)=-2。",
+        "故 a+b=(4,-2)。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "向量加法",
+        "坐标"
+      ]
+    },
+    {
+      "id": "q_math_10b_2_03",
+      "kp_id": "cnm_s_math_10b_1_2",
+      "type": "judge",
+      "stem": "向量 a=(2,4) 与 b=(1,2) 共线。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "向量共线的坐标判定为 x₁y₂-x₂y₁=0。",
+        "验证：2×2-4×1=4-4=0，满足条件。",
+        "也可看出 a=2b，故两向量共线，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "共线向量",
+        "坐标判定"
+      ]
+    },
+    {
+      "id": "q_math_10b_3_01",
+      "kp_id": "cnm_s_math_10b_1_3",
+      "type": "single",
+      "stem": "已知向量 a=(1,2)、b=(3,-1)，则 a·b=（ ）",
+      "options": [
+        "1",
+        "5",
+        "-1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "数量积坐标公式 a·b=x₁x₂+y₁y₂。",
+        "代入得 a·b=1×3+2×(-1)=3-2=1。",
+        "所以 a·b=1，答案为 1。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "数量积",
+        "坐标公式"
+      ]
+    },
+    {
+      "id": "q_math_10b_3_02",
+      "kp_id": "cnm_s_math_10b_1_3",
+      "type": "fill",
+      "stem": "已知向量 a=(1,0)、b=(0,1)，则 a 与 b 的夹角为____。",
+      "options": [],
+      "answer": [
+        "90°",
+        "π/2"
+      ],
+      "explanation": [
+        "计算 a·b=1×0+0×1=0。",
+        "因为 a、b 都是非零向量且数量积为 0，故 a⊥b。",
+        "所以夹角为 90°，即 π/2。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数量积",
+        "垂直判定"
+      ]
+    },
+    {
+      "id": "q_math_10b_3_03",
+      "kp_id": "cnm_s_math_10b_1_3",
+      "type": "judge",
+      "stem": "两个非零向量 a、b 满足 a·b=0，则 a 与 b 垂直。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "由 a·b=|a||b|cos θ，且 |a|>0、|b|>0。",
+        "若 a·b=0 则 cos θ=0。",
+        "因 0≤θ≤π，故 θ=π/2，两向量垂直，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "数量积",
+        "垂直条件"
+      ]
+    },
+    {
+      "id": "q_math_10b_4_01",
+      "kp_id": "cnm_s_math_10b_1_4",
+      "type": "single",
+      "stem": "在三角形 ABC 中，已知 a=2、b=3、C=60°，则边 c=（ ）",
+      "options": [
+        "√7",
+        "7",
+        "√19",
+        "5"
+      ],
+      "answer": [
+        "√7"
+      ],
+      "explanation": [
+        "由余弦定理 c²=a²+b²-2ab cos C。",
+        "代入 c²=2²+3²-2×2×3×cos60°=4+9-12×0.5=7。",
+        "所以 c=√7，答案为 √7。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "余弦定理",
+        "解三角形"
+      ]
+    },
+    {
+      "id": "q_math_10b_4_02",
+      "kp_id": "cnm_s_math_10b_1_4",
+      "type": "fill",
+      "stem": "在三角形 ABC 中，已知 b=2、sin B=1/2、sin A=√3/2，则 a=____。",
+      "options": [],
+      "answer": [
+        "2√3"
+      ],
+      "explanation": [
+        "由正弦定理 a/sin A=b/sin B。",
+        "故 a=b·sin A/sin B=2×(√3/2)÷(1/2)。",
+        "计算得 a=2×√3=2√3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "正弦定理",
+        "求值"
+      ]
+    },
+    {
+      "id": "q_math_10b_4_03",
+      "kp_id": "cnm_s_math_10b_1_4",
+      "type": "judge",
+      "stem": "在三角形 ABC 中，已知 a=3、b=4、C=90°，则 c=5。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "由余弦定理 c²=a²+b²-2ab cos C。",
+        "代入 cos90°=0，得 c²=3²+4²=9+16=25。",
+        "所以 c=5，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "余弦定理",
+        "勾股定理"
+      ]
+    },
+    {
+      "id": "q_math_10b_5_01",
+      "kp_id": "cnm_s_math_10b_2_1",
+      "type": "single",
+      "stem": "计算复数乘积 (1+i)(1-i)，结果是（ ）",
+      "options": [
+        "2",
+        "0",
+        "2i",
+        "1-i"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "展开 (1+i)(1-i)=1-i+i-i²。",
+        "因为 i²=-1，所以 -i²=1。",
+        "故结果为 1+1=2，答案为 2。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "复数乘法",
+        "i²=-1"
+      ]
+    },
+    {
+      "id": "q_math_10b_5_02",
+      "kp_id": "cnm_s_math_10b_2_1",
+      "type": "fill",
+      "stem": "计算复数除法 (1+i)/(1-i)=____。",
+      "options": [],
+      "answer": [
+        "i"
+      ],
+      "explanation": [
+        "分子分母同乘分母的共轭复数 1+i。",
+        "分子 (1+i)²=1+2i+i²=2i；分母 (1-i)(1+i)=1-i²=2。",
+        "故原式=2i/2=i。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "复数除法",
+        "共轭复数"
+      ]
+    },
+    {
+      "id": "q_math_10b_5_03",
+      "kp_id": "cnm_s_math_10b_2_1",
+      "type": "judge",
+      "stem": "若复数 z=a+bi 是纯虚数，则 a=0 且 b≠0。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "纯虚数要求实部为 0 且虚部不为 0。",
+        "例如 z=2i（a=0、b=2）是纯虚数。",
+        "若 b=0 则是实数 0，故条件是 a=0 且 b≠0，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "纯虚数",
+        "复数分类"
+      ]
+    },
+    {
+      "id": "q_math_10b_6_01",
+      "kp_id": "cnm_s_math_10b_3_1",
+      "type": "single",
+      "stem": "在空间中，下面给出的条件中能确定唯一一个平面的是（ ）",
+      "options": [
+        "不在一条直线上的三点",
+        "任意三点",
+        "两条异面直线",
+        "空间中两两相交的三条直线"
+      ],
+      "answer": [
+        "不在一条直线上的三点"
+      ],
+      "explanation": [
+        "公理：不在一条直线上的三点确定唯一一个平面。",
+        "若三点共线，则经过它们的平面有无数个。",
+        "故必须强调三点不共线，答案为不在一条直线上的三点。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平面公理",
+        "不共线三点"
+      ]
+    },
+    {
+      "id": "q_math_10b_6_02",
+      "kp_id": "cnm_s_math_10b_3_1",
+      "type": "fill",
+      "stem": "空间中两条直线的位置关系共有三种，分别是____、____、____。",
+      "options": [],
+      "answer": [
+        "相交、平行、异面",
+        "相交平行异面"
+      ],
+      "explanation": [
+        "在同一平面内的两条直线或相交或平行。",
+        "不同在任何一个平面内的两条直线叫异面直线。",
+        "故空间两条直线的位置关系为相交、平行、异面。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "空间直线",
+        "位置关系"
+      ]
+    },
+    {
+      "id": "q_math_10b_6_03",
+      "kp_id": "cnm_s_math_10b_3_1",
+      "type": "judge",
+      "stem": "空间中两两相交的三条直线一定共面。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "反例：墙角处三条棱两两相交于顶点，却不共面。",
+        "它们分别在三个不同的平面内。",
+        "只有交于同一点或围成三角形的三条直线才共面，故说法错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "共面",
+        "反例"
+      ]
+    },
+    {
+      "id": "q_math_10b_7_01",
+      "kp_id": "cnm_s_math_10b_3_2",
+      "type": "single",
+      "stem": "要证明一条直线与一个平面垂直，需要证明这条直线（ ）",
+      "options": [
+        "与平面内两条相交直线都垂直",
+        "与平面内一条直线垂直",
+        "与平面内两条平行直线都垂直",
+        "与平面内任意一条直线异面"
+      ],
+      "answer": [
+        "与平面内两条相交直线都垂直"
+      ],
+      "explanation": [
+        "线面垂直判定定理要求直线与平面内两条相交直线都垂直。",
+        "若只垂直于一条直线，不能推出垂直于整个平面。",
+        "两条平行直线也不足以判定，故需两条相交直线。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "线面垂直",
+        "判定定理"
+      ]
+    },
+    {
+      "id": "q_math_10b_7_02",
+      "kp_id": "cnm_s_math_10b_3_2",
+      "type": "fill",
+      "stem": "若平面 α⊥平面 β，它们的交线为 l，在 α 内垂直于 l 的直线 a 与平面 β 的位置关系是____。",
+      "options": [],
+      "answer": [
+        "a⊥β",
+        "垂直"
+      ],
+      "explanation": [
+        "面面垂直的性质定理指出：在一个平面内垂直于交线的直线垂直于另一个平面。",
+        "α⊥β 且交线为 l，a⊂α 且 a⊥l。",
+        "由性质定理得 a⊥β，答案为垂直。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "面面垂直",
+        "性质定理"
+      ]
+    },
+    {
+      "id": "q_math_10b_7_03",
+      "kp_id": "cnm_s_math_10b_3_2",
+      "type": "judge",
+      "stem": "若直线 a 平行于平面 α 内的某条直线 b，则 a 平行于平面 α。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "线面平行判定还要求 a 不在平面 α 内。",
+        "反例：取 a=(1,0)、b=(2,0)，有 2a=b 即两直线平行。",
+        "此时 a、b 都在同一平面 α 内，a 与平面不平行，故说法错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "线面平行",
+        "判定条件"
+      ]
+    },
+    {
+      "id": "q_math_10b_8_01",
+      "kp_id": "cnm_s_math_10b_3_3",
+      "type": "single",
+      "stem": "一个棱锥的底面积为 6、高为 4，则它的体积是（ ）",
+      "options": [
+        "8",
+        "24",
+        "12",
+        "48"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "棱锥体积公式为 V=(1/3)Sh。",
+        "代入 S=6、h=4，得 V=(1/3)×6×4。",
+        "计算得 V=8，答案为 8。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "棱锥体积",
+        "1/3Sh"
+      ]
+    },
+    {
+      "id": "q_math_10b_8_02",
+      "kp_id": "cnm_s_math_10b_3_3",
+      "type": "fill",
+      "stem": "半径为 3 的球的表面积是____。",
+      "options": [],
+      "answer": [
+        "36π"
+      ],
+      "explanation": [
+        "球的表面积公式为 S=4πR²。",
+        "代入 R=3，得 S=4π×3²。",
+        "所以 S=4π×9=36π。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "球",
+        "表面积"
+      ]
+    },
+    {
+      "id": "q_math_10b_8_03",
+      "kp_id": "cnm_s_math_10b_3_3",
+      "type": "judge",
+      "stem": "底面半径为 2、高为 3 的圆锥体积等于同底同高圆柱体积的三分之一。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "圆柱体积 V=πr²h，圆锥体积 V=(1/3)πr²h。",
+        "同底同高时圆锥体积是圆柱的 1/3。",
+        "例如 r=2、h=3 时圆锥体积为 4π、圆柱为 12π，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "圆锥体积",
+        "圆柱体积"
+      ]
+    },
+    {
+      "id": "q_math_10b_9_01",
+      "kp_id": "cnm_s_math_10b_4_1",
+      "type": "single",
+      "stem": "某校高一有 600 人，高二有 400 人，按分层抽样抽取 100 人，则高一应抽取（ ）",
+      "options": [
+        "60 人",
+        "40 人",
+        "50 人",
+        "75 人"
+      ],
+      "answer": [
+        "60 人"
+      ],
+      "explanation": [
+        "分层抽样按各层人数比例分配样本。",
+        "高一所占比例为 600/(600+400)=0.6。",
+        "高一应抽 100×0.6=60 人。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分层抽样",
+        "按比例"
+      ]
+    },
+    {
+      "id": "q_math_10b_9_02",
+      "kp_id": "cnm_s_math_10b_4_1",
+      "type": "fill",
+      "stem": "在频率分布直方图中，某组的组距为 5、纵轴高度（频率/组距）为 0.08，则该组的频率是____。",
+      "options": [],
+      "answer": [
+        "0.4"
+      ],
+      "explanation": [
+        "频率分布直方图中每个小矩形的面积等于该组频率。",
+        "频率=组距×(频率/组距)=5×0.08。",
+        "所以该组频率为 0.4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频率分布直方图",
+        "面积"
+      ]
+    },
+    {
+      "id": "q_math_10b_9_03",
+      "kp_id": "cnm_s_math_10b_4_1",
+      "type": "judge",
+      "stem": "简单随机抽样中，每个个体被抽到的机会相等。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "简单随机抽样的每个个体被抽到的概率相同。",
+        "例如从 50 人中抽 5 人，每人被抽到的概率都是 5/50=0.1。",
+        "机会相等正是简单随机抽样的特征，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "简单随机抽样",
+        "等可能性"
+      ]
+    },
+    {
+      "id": "q_math_10b_10_01",
+      "kp_id": "cnm_s_math_10b_4_2",
+      "type": "single",
+      "stem": "数据 1、2、3 的方差是（ ）",
+      "options": [
+        "2/3",
+        "1",
+        "2",
+        "4/3"
+      ],
+      "answer": [
+        "2/3"
+      ],
+      "explanation": [
+        "平均数 x̄=(1+2+3)/3=2。",
+        "方差 s²=[(1-2)²+(2-2)²+(3-2)²]/3=(1+0+1)/3。",
+        "所以 s²=2/3，答案为 2/3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "方差",
+        "计算"
+      ]
+    },
+    {
+      "id": "q_math_10b_10_02",
+      "kp_id": "cnm_s_math_10b_4_2",
+      "type": "fill",
+      "stem": "已知一组数据的方差为 0.04，则它的标准差是____。",
+      "options": [],
+      "answer": [
+        "0.2"
+      ],
+      "explanation": [
+        "标准差是方差的算术平方根。",
+        "s=√(0.04)。",
+        "因为 0.2²=0.04，所以 s=0.2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "标准差",
+        "平方根"
+      ]
+    },
+    {
+      "id": "q_math_10b_10_03",
+      "kp_id": "cnm_s_math_10b_4_2",
+      "type": "judge",
+      "stem": "甲组数据方差为 0.5，乙组方差为 2，则甲组数据比乙组数据更稳定。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "方差反映数据的波动大小，方差越小越稳定。",
+        "因为 0.5<2，甲组方差更小。",
+        "故甲组数据更稳定，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方差",
+        "稳定性"
+      ]
+    },
+    {
+      "id": "q_math_10b_11_01",
+      "kp_id": "cnm_s_math_10b_5_1",
+      "type": "single",
+      "stem": "掷一枚质地均匀的骰子，出现偶数点的概率是（ ）",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answer": [
+        "1/2"
+      ],
+      "explanation": [
+        "骰子的基本事件共 6 个：1、2、3、4、5、6 点。",
+        "偶数点有 2、4、6，共 3 个基本事件。",
+        "由古典概型 P=3/6=1/2，答案为 1/2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "古典概型",
+        "骰子"
+      ]
+    },
+    {
+      "id": "q_math_10b_11_02",
+      "kp_id": "cnm_s_math_10b_5_1",
+      "type": "fill",
+      "stem": "同时掷两枚质地均匀的硬币，两枚都正面向上的概率是____。",
+      "options": [],
+      "answer": [
+        "1/4"
+      ],
+      "explanation": [
+        "两枚硬币的基本事件为 (正,正)、(正,反)、(反,正)、(反,反)，共 4 个。",
+        "两枚都正面向上只有 (正,正) 这 1 个基本事件。",
+        "故概率为 1/4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "古典概型",
+        "硬币"
+      ]
+    },
+    {
+      "id": "q_math_10b_11_03",
+      "kp_id": "cnm_s_math_10b_5_1",
+      "type": "judge",
+      "stem": "若事件 A 与事件 B 互斥，则 A 与 B 一定相互独立。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "互斥指 AB 不可能发生，即 P(AB)=0。",
+        "独立要求 P(AB)=P(A)P(B)。",
+        "如掷骰子 A={1点}、B={2点} 互斥，但 P(A)P(B)=1/36≠0，故错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "互斥",
+        "相互独立"
+      ]
+    },
+    {
+      "id": "q_math_10b_12_01",
+      "kp_id": "cnm_s_math_10b_5_2",
+      "type": "single",
+      "stem": "关于频率与概率的关系，正确的说法是（ ）",
+      "options": [
+        "大量重复试验时频率稳定在概率附近",
+        "频率是固定不变的常数",
+        "少数几次试验的频率就等于概率",
+        "概率会随试验次数改变"
+      ],
+      "answer": [
+        "大量重复试验时频率稳定在概率附近"
+      ],
+      "explanation": [
+        "概率是客观存在的常数，不随试验改变。",
+        "频率是实际试验中的比例，具有波动性。",
+        "大量重复试验时频率才逐渐稳定于概率附近，答案为频率稳定在概率附近。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频率",
+        "概率"
+      ]
+    },
+    {
+      "id": "q_math_10b_12_02",
+      "kp_id": "cnm_s_math_10b_5_2",
+      "type": "fill",
+      "stem": "在 1000 次射击中命中 300 次，用频率估计命中的概率约为____。",
+      "options": [],
+      "answer": [
+        "0.3",
+        "3/10"
+      ],
+      "explanation": [
+        "频率=事件发生次数/试验总次数。",
+        "代入得频率=300/1000=0.3。",
+        "用频率估计概率，故命中概率约为 0.3。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "频率估计概率",
+        "射击"
+      ]
+    },
+    {
+      "id": "q_math_10b_12_03",
+      "kp_id": "cnm_s_math_10b_5_2",
+      "type": "judge",
+      "stem": "抛一枚均匀硬币 10 次，正面恰好出现 5 次，说明正面概率就是 0.5。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "10 次试验中出现 5 次正面只是频率 5/10=0.5。",
+        "概率是大量重复试验频率稳定趋近的值。",
+        "少数几次试验的频率不能等同于概率，故说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频率与概率",
+        "试验次数"
+      ]
+    }
+  ]
+}

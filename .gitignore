@@ -1,0 +1,27 @@
+runtime/
+exports/
+__pycache__/
+*.pyc
+*.db
+tests/ui_check.log
+tests/shots/console.log.txt
+
+# 内置运行时与临时目录（体积大，不纳入版本库）
+Python/
+tmp/
+
+# 生成物 / 临时目录
+tests/shots/
+_build/
+.tmp_gen/
+.tmp_kb/
+_android_build/
+*.zip
+*.apk
+*.keystore
+*.jks
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store

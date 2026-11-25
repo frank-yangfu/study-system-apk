@@ -1,0 +1,1015 @@
+{
+  "6a": [
+    {
+      "ch": 1,
+      "n": 2,
+      "name": "一般现在时的否定句与疑问句",
+      "freq": "high",
+      "tag": "小学高频·一般现在时句型",
+      "chapter": "第一单元 How do you go to school?",
+      "section": "Unit 1 语法·do/does 句型",
+      "must_know": [
+        "主语为 I/you/复数时，否定用 don't + 动词原形，疑问用 Do 提问。",
+        "主语为第三人称单数时，否定用 doesn't + 动词原形。",
+        "一般疑问句 Does he/she...? 的答语是 Yes, he/she does. 或 No, he/she doesn't.",
+        "否定和疑问句中，实义动词一律恢复原形，如 doesn't like。"
+      ],
+      "confusions": [
+        "写成 He doesn't likes music，doesn't 后误用三单。",
+        "把 Do you like...? 答成 Yes, I like，应说 Yes, I do。",
+        "疑问句中忘记把动词恢复原形。"
+      ],
+      "typical_types": [
+        "do/does 选择",
+        "句型转换",
+        "简略回答"
+      ],
+      "mastery_signs": [
+        "能独立完成陈述句到否定、疑问的转换",
+        "能正确使用 Yes, I do 等简略回答"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— ___ your friend like English? — Yes, he ___. He reads it every morning.",
+          "options": [
+            "Does; does",
+            "Do; do",
+            "Does; do",
+            "Do; does"
+          ],
+          "answer": [
+            "Does; does"
+          ],
+          "explanation": [
+            "主语 your friend 是第三人称单数，疑问句用助动词 Does。",
+            "简略回答要与 Does 保持一致，说 Yes, he does.。",
+            "Does 后实义动词 like 要用原形，不能写成 likes。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "strategy_error",
+          "tags": [
+            "一般现在时",
+            "助动词"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：My mother ___ (not like) coffee. She drinks tea.",
+          "options": [],
+          "answer": [
+            "doesn't like",
+            "does not like"
+          ],
+          "explanation": [
+            "主语 My mother 是第三人称单数，否定用 doesn't。",
+            "doesn't 后接动词原形 like，不能写成 doesn't likes。",
+            "后句 She drinks tea 说明她不喜欢咖啡。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般现在时",
+            "否定句"
+          ]
+        },
+        {
+          "type": "single",
+          "stem": "把「I go to school by bus.」改为一般疑问句，正确的是（ ）",
+          "options": [
+            "Do you go to school by bus?",
+            "Are you go to school by bus?",
+            "Does you go to school by bus?",
+            "Do I goes to school by bus?"
+          ],
+          "answer": [
+            "Do you go to school by bus?"
+          ],
+          "explanation": [
+            "主语 I 改为 you，疑问句借助动词 Do 提问。",
+            "Do 后动词用原形 go，不能写成 goes。",
+            "go 是实义动词，不能用 be 动词 Are 来提问。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "一般现在时",
+            "句型转换"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 2,
+      "n": 2,
+      "name": "频率副词在句中的位置",
+      "freq": "mid",
+      "tag": "小学中频·频率副词语序",
+      "chapter": "第二单元 How often do you exercise?",
+      "section": "Unit 2 语法·副词位置",
+      "must_know": [
+        "频率副词通常放在实义动词之前，如 He often plays football.",
+        "句中有 be 动词时，频率副词放在 be 动词之后，如 She is always happy.",
+        "句中有情态动词时，频率副词放在情态动词之后，如 You can always ask me.",
+        "Usually 有时可放句首，如 Usually I get up at six."
+      ],
+      "confusions": [
+        "写成 He plays often football，副词放在实义动词之后。",
+        "写成 She always is late，副词放在 be 动词之前。",
+        "把 never 与 not 重复使用。"
+      ],
+      "typical_types": [
+        "副词位置选择",
+        "判断句子正误",
+        "句子排序"
+      ],
+      "mastery_signs": [
+        "能说出频率副词在三类动词中的位置",
+        "能判断副词位置是否正确"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "描述「他九点上床睡觉」时，频率副词 usually 位置正确的句子是（ ）",
+          "options": [
+            "He usually goes to bed at nine.",
+            "He goes usually to bed at nine.",
+            "He goes to bed usually at nine.",
+            "Usually goes he to bed at nine."
+          ],
+          "answer": [
+            "He usually goes to bed at nine."
+          ],
+          "explanation": [
+            "usually 是频率副词，放在实义动词 goes 之前。",
+            "He usually goes to bed at nine. 是标准语序。",
+            "放在动词之后会造成副词位置错误。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "频率副词",
+            "语序"
+          ]
+        },
+        {
+          "type": "single",
+          "stem": "— My sister is ___ happy. She smiles every day. 选择最合适的频率副词：",
+          "options": [
+            "always",
+            "never",
+            "sometimes",
+            "hardly"
+          ],
+          "answer": [
+            "always"
+          ],
+          "explanation": [
+            "smiles every day 说明她总是很开心。",
+            "频率副词放在 be 动词 is 之后，写成 is always happy。",
+            "never 表示从不，与句意相反。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "careless_reading",
+          "tags": [
+            "频率副词",
+            "be动词"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "在「You can never give up.」中，never 放在情态动词 can 之后，位置正确。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "正确"
+          ],
+          "explanation": [
+            "有情态动词时，频率副词放在情态动词之后。",
+            "can never give up 意为永远不要放弃，语序正确。",
+            "同样可以说 You can always try again."
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "频率副词",
+            "情态动词"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 3,
+      "n": 2,
+      "name": "can 的否定与疑问",
+      "freq": "mid",
+      "tag": "小学中频·can 句型",
+      "chapter": "第三单元 Can you play the guitar?",
+      "section": "Unit 3 语法·can't 与疑问",
+      "must_know": [
+        "can 的否定形式是 can not，通常缩写为 can't。",
+        "一般疑问句把 can 提到主语前，如 Can you swim?",
+        "肯定回答 Yes, 主语 + can；否定回答 No, 主语 + can't。",
+        "can't 后仍接动词原形，如 I can't swim。"
+      ],
+      "confusions": [
+        "写成 cann't，缩写形式错误。",
+        "用 don't can 表示不会，应为 can't。",
+        "回答 Can you...? 时用 Yes, I do。"
+      ],
+      "typical_types": [
+        "否定句填空",
+        "疑问句问答",
+        "缩写形式判断"
+      ],
+      "mastery_signs": [
+        "能写出 can't 并正确造句",
+        "能完成 can 的一般疑问与简略回答"
+      ],
+      "questions": [
+        {
+          "type": "fill",
+          "stem": "— Can you draw a picture? — No, I ___. I'm not good at art.",
+          "options": [],
+          "answer": [
+            "can't",
+            "cannot",
+            "can not"
+          ],
+          "explanation": [
+            "后半句不擅长美术说明不会画画，作否定回答。",
+            "Can 提问用 can 回答，否定形式是 No, I can't.。",
+            "can't 是 can not 的缩写，后面接动词原形。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "strategy_error",
+          "tags": [
+            "情态动词",
+            "简略回答"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "can 的否定缩写形式可以写成 cann't。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "can not 的缩写是 can't，不是 cann't。",
+            "类似缩写还有 don't、doesn't、isn't。",
+            "正确句子：I can't ride a horse."
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "情态动词",
+            "缩写"
+          ]
+        },
+        {
+          "type": "single",
+          "stem": "情景交际：你想请同学帮你搬箱子，应该说（ ）",
+          "options": [
+            "Can you help me carry the box?",
+            "Do you help me carry the box?",
+            "Are you help me carry the box?",
+            "Can you helps me carry the box?"
+          ],
+          "answer": [
+            "Can you help me carry the box?"
+          ],
+          "explanation": [
+            "Can you...? 可用来礼貌地提出请求。",
+            "can 后接动词原形 help，不能写成 helps。",
+            "Do you help me...? 是询问对方是否帮忙，语气不同。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "strategy_error",
+          "tags": [
+            "情态动词",
+            "情景交际"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 4,
+      "n": 2,
+      "name": "现在进行时的疑问与否定",
+      "freq": "mid",
+      "tag": "小学中频·进行时句型",
+      "chapter": "第四单元 What are you doing?",
+      "section": "Unit 4 语法·进行时句型",
+      "must_know": [
+        "现在进行时否定式在 be 后加 not，如 He isn't reading.",
+        "一般疑问句把 be 动词提到句首，如 Are you watching TV?",
+        "简略回答用 Yes, I am. / No, he isn't. 等。",
+        "特殊疑问句 What are you doing? 用来问正在做什么。"
+      ],
+      "confusions": [
+        "写成 He don't reading，用助动词 do 否定。",
+        "疑问句中漏掉 be 动词，如 You watching TV?",
+        "回答 Are you...? 时用 Yes, I do。"
+      ],
+      "typical_types": [
+        "否定句填空",
+        "疑问句转换",
+        "情景问答"
+      ],
+      "mastery_signs": [
+        "能完成进行时句子的疑问和否定",
+        "能用 What are you doing? 问答"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— ___ you ___ TV now? — Yes, I am. The show is wonderful.",
+          "options": [
+            "Are; watching",
+            "Do; watch",
+            "Is; watching",
+            "Are; watch"
+          ],
+          "answer": [
+            "Are; watching"
+          ],
+          "explanation": [
+            "now 提示现在进行时，疑问句把 be 动词 Are 提前。",
+            "主语 you 搭配 are，动词用 watching。",
+            "答语 Yes, I am 与 Are you...? 对应。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "现在进行时",
+            "疑问句"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：The baby ___ (not sleep). She is playing with a toy.",
+          "options": [],
+          "answer": [
+            "isn't sleeping",
+            "is not sleeping"
+          ],
+          "explanation": [
+            "后句说在玩玩具，说明婴儿没在睡觉。",
+            "主语 The baby 是单数，be 动词用 is，否定为 isn't。",
+            "sleep 加 -ing 变 sleeping，答案是 isn't sleeping。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "现在进行时",
+            "否定句"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "「What are you doing?」用来询问对方正在做什么，回答可用「I'm reading.」。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "正确"
+          ],
+          "explanation": [
+            "What are you doing? 是现在进行时的特殊疑问句。",
+            "回答用 I am reading.，可缩写为 I'm reading.。",
+            "are 与主语 you 搭配，doing 是 do 的现在分词。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "现在进行时",
+            "特殊疑问句"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 5,
+      "n": 2,
+      "name": "介词 near、next to、in front of",
+      "freq": "low",
+      "tag": "小学低频·方位介词拓展",
+      "chapter": "第五单元 Where is my car?",
+      "section": "Unit 5 语法·方位介词拓展",
+      "must_know": [
+        "near 表示在附近，如 The park is near my home.",
+        "next to 表示紧挨着，如 The bank is next to the shop.",
+        "in front of 表示在……前面，如 A tree is in front of the house.",
+        "between A and B 表示在两者之间，如 between the desk and the door。"
+      ],
+      "confusions": [
+        "把 next to 写成 next，漏掉 to。",
+        "把 in front of 与 in the front of 混用。",
+        "between 用于三者以上。"
+      ],
+      "typical_types": [
+        "介词短语选择",
+        "看图描述位置",
+        "介词填空"
+      ],
+      "mastery_signs": [
+        "能区分 near 与 next to",
+        "能用 between...and... 描述位置"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "The post office is ___ the bank and the hotel, so you can't miss it.",
+          "options": [
+            "between",
+            "among",
+            "next",
+            "near"
+          ],
+          "answer": [
+            "between"
+          ],
+          "explanation": [
+            "句中有 and，且在银行和酒店两者之间，用 between。",
+            "between A and B 是固定搭配。",
+            "among 用于三者或以上，next 后须接 to。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "方位介词",
+            "between"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用适当的介词短语填空：There is a big tree ___ (在……前面) our classroom.",
+          "options": [],
+          "answer": [
+            "in front of"
+          ],
+          "explanation": [
+            "表示在物体外部的前面用 in front of。",
+            "in the front of 表示在物体内部的前部，含义不同。",
+            "如 The teacher stands in front of the blackboard."
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "方位介词",
+            "in front of"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "「The library is next the school.」表示图书馆紧挨着学校，句子正确。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "next to 是固定短语，意为紧挨着，不能漏掉 to。",
+            "正确句子是 The library is next to the school.。",
+            "near 表示在附近，不一定紧挨着。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "careless_reading",
+          "tags": [
+            "方位介词",
+            "固定搭配"
+          ]
+        }
+      ]
+    }
+  ],
+  "6b": [
+    {
+      "ch": 1,
+      "n": 2,
+      "name": "一般过去时的疑问与否定",
+      "freq": "high",
+      "tag": "小学高频·过去时句型",
+      "chapter": "第一单元 How was your weekend?",
+      "section": "Unit 1 语法·did 句型",
+      "must_know": [
+        "一般过去时疑问句借助动词 did，如 Did you watch TV last night?",
+        "did 后面的实义动词要用原形，不能再用过去式。",
+        "否定句用 didn't + 动词原形，如 He didn't play football。",
+        "简略回答用 Yes, I did. 或 No, I didn't."
+      ],
+      "confusions": [
+        "写成 Did you went there?，did 后误用过去式。",
+        "写成 He didn't played，否定句中动词未还原。",
+        "用 Do 提问过去的事情。"
+      ],
+      "typical_types": [
+        "did 疑问句填空",
+        "否定句改写",
+        "简略回答"
+      ],
+      "mastery_signs": [
+        "能用 Did you...? 询问过去活动",
+        "能用 didn't 造否定句"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— ___ you ___ to the cinema last night? — Yes, I did. The film was great.",
+          "options": [
+            "Did; go",
+            "Do; go",
+            "Did; went",
+            "Are; going"
+          ],
+          "answer": [
+            "Did; go"
+          ],
+          "explanation": [
+            "last night 表示过去，疑问句借助动词 Did。",
+            "Did 后实义动词用原形 go，不能写 went。",
+            "答语 Yes, I did 与 Did 提问对应。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般过去时",
+            "疑问句"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：Tom ___ (not do) his homework yesterday.",
+          "options": [],
+          "answer": [
+            "didn't do",
+            "did not do"
+          ],
+          "explanation": [
+            "yesterday 表示过去，否定用 didn't。",
+            "didn't 后接动词原形 do，写成 didn't do。",
+            "不能写成 didn't did 或 doesn't do。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "一般过去时",
+            "否定句"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "句子「Did she visited her teacher last week?」是正确的。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "助动词 Did 已表示过去，后面动词要用原形 visit。",
+            "正确句子是 Did she visit her teacher last week?。",
+            "陈述句才是 She visited her teacher last week."
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般过去时",
+            "疑问句"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 2,
+      "n": 2,
+      "name": "形容词比较级的拼写规则",
+      "freq": "mid",
+      "tag": "小学中频·比较级拼写",
+      "chapter": "第二单元 Did you go shopping?",
+      "section": "Unit 2 语法·比较级构成",
+      "must_know": [
+        "一般单音节词直接加 -er，如 tall→taller、long→longer。",
+        "以不发音 e 结尾只加 -r，如 nice→nicer、large→larger。",
+        "重读闭音节双写末尾辅音加 -er，如 big→bigger、thin→thinner。",
+        "辅音加 y 结尾变 y 为 i 加 -er，如 heavy→heavier。"
+      ],
+      "confusions": [
+        "把 big 的比较级写成 biger，漏掉双写 g。",
+        "把 nice 的比较级写成 niceer。",
+        "把 heavy 写成 heavyer。"
+      ],
+      "typical_types": [
+        "比较级拼写填空",
+        "选择正确形式",
+        "判断拼写正误"
+      ],
+      "mastery_signs": [
+        "能按规则写出常见词的比较级",
+        "能识别不规则比较级"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "选出比较级形式正确的一组：",
+          "options": [
+            "bigger, nicer, heavier",
+            "biger, niceer, heavyer",
+            "bigger, nicer, heavyer",
+            "biger, nicer, heavier"
+          ],
+          "answer": [
+            "bigger, nicer, heavier"
+          ],
+          "explanation": [
+            "big 双写 g 加 -er 变 bigger。",
+            "nice 以 e 结尾只加 -r 变 nicer；heavy 变 y 为 i 加 -er 变 heavier。",
+            "三种拼写规则都要掌握。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "calculation_slip",
+          "tags": [
+            "比较级",
+            "拼写规则"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内形容词的适当形式填空：This box is ___ (heavy) than that one.",
+          "options": [],
+          "answer": [
+            "heavier"
+          ],
+          "explanation": [
+            "heavy 以辅音字母加 y 结尾，变 y 为 i 再加 -er。",
+            "heavier than 意为比……重。",
+            "不能写成 heavyer 或 more heavy。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "比较级",
+            "拼写"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "形容词 thin 的比较级是 thiner。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "thin 是重读闭音节，末尾辅音 n 要双写再加 -er。",
+            "正确形式是 thinner，如 He is thinner than his brother.。",
+            "类似的还有 hot→hotter、fat→fatter。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "careless_reading",
+          "tags": [
+            "比较级",
+            "双写"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 3,
+      "n": 2,
+      "name": "There be 的否定与疑问",
+      "freq": "mid",
+      "tag": "小学中频·there be 句型",
+      "chapter": "第三单元 Where did you go?",
+      "section": "Unit 3 语法·there be 句型",
+      "must_know": [
+        "否定式在 be 后加 not，如 There isn't a book on the desk.",
+        "疑问式把 be 提到 there 前，如 Is there a bank near here?",
+        "肯定回答 Yes, there is.；否定回答 No, there aren't.",
+        "be 动词的形式要看后面的名词，遵循就近原则。"
+      ],
+      "confusions": [
+        "把疑问句写成 There is a bank?，未倒装。",
+        "回答 Is there...? 时用 Yes, it is。",
+        "isn't 与 aren't 混用。"
+      ],
+      "typical_types": [
+        "疑问句转换",
+        "否定句填空",
+        "简略回答"
+      ],
+      "mastery_signs": [
+        "能用 Is there...? 问路",
+        "能正确回答 there be 疑问句"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— ___ there a hospital near here? — Yes, ___.",
+          "options": [
+            "Is; there is",
+            "Are; there are",
+            "Is; it is",
+            "Do; there do"
+          ],
+          "answer": [
+            "Is; there is"
+          ],
+          "explanation": [
+            "a hospital 是单数，be 动词用 Is 提问。",
+            "There be 疑问句的回答仍用 there，即 Yes, there is.。",
+            "不能用 it 回答，也不能用助动词 Do。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "strategy_error",
+          "tags": [
+            "there be",
+            "疑问句"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用 be 动词的适当形式填空：There ___ (not) any students in the classroom now.",
+          "options": [],
+          "answer": [
+            "aren't",
+            "are not"
+          ],
+          "explanation": [
+            "students 是复数，be 动词用 are。",
+            "否定式在 are 后加 not，写成 There aren't any students.。",
+            "否定句中 some 通常改为 any。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "there be",
+            "否定句"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "「There are a pen and two books on the desk.」句子正确。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "There be 遵循就近原则，靠近 be 的是 a pen。",
+            "a pen 是单数，应用 There is a pen and two books.。",
+            "若先说 two books，才用 There are。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "strategy_error",
+          "tags": [
+            "there be",
+            "就近原则"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 4,
+      "n": 2,
+      "name": "will 与 be going to 表示将来",
+      "freq": "mid",
+      "tag": "小学中频·一般将来时拓展",
+      "chapter": "第四单元 It's time to travel",
+      "section": "Unit 4 语法·will 与 be going to",
+      "must_know": [
+        "will + 动词原形表示将来，如 I will call you tomorrow.",
+        "be going to 多表示打算、计划，如 We are going to travel.",
+        "will not 缩写为 won't，如 It won't rain tomorrow.",
+        "一般疑问句把 will 提前，如 Will you come? 答语 Yes, I will."
+      ],
+      "confusions": [
+        "写成 I will to go，will 后误加 to。",
+        "写成 I will goes，will 后用三单。",
+        "把 won't 写成 willn't。"
+      ],
+      "typical_types": [
+        "will 填空",
+        "将来时句型转换",
+        "will 与 be going to 辨析"
+      ],
+      "mastery_signs": [
+        "能用 will 表达将来的动作",
+        "能区分 will 与 be going to 的基本用法"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— It may rain tomorrow. — Don't worry. I ___ take an umbrella with me.",
+          "options": [
+            "will",
+            "will to",
+            "am will",
+            "wills"
+          ],
+          "answer": [
+            "will"
+          ],
+          "explanation": [
+            "说话时临时决定带伞，用 will + 动词原形。",
+            "will 没有人称变化，不能写成 wills 或 am will。",
+            "will 后直接接 take，不加 to。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般将来时",
+            "will"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：It ___ (not) be easy, but I will try my best.",
+          "options": [],
+          "answer": [
+            "won't",
+            "will not"
+          ],
+          "explanation": [
+            "will not 的缩写形式是 won't，不是 willn't。",
+            "won't 后接动词原形 be，写成 It won't be easy.。",
+            "后半句 will try 也是将来时。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "一般将来时",
+            "否定"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "句子「We are going to having a party tonight.」是正确的。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "be going to 后必须接动词原形 have。",
+            "正确句子是 We are going to have a party tonight.。",
+            "不能写成 having 或 has。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般将来时",
+            "动词原形"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 5,
+      "n": 1,
+      "name": "情景交际：问路与指路",
+      "freq": "high",
+      "tag": "小学高频·情景交际",
+      "chapter": "第五单元 How can I get there?",
+      "section": "Unit 5 情景交际·问路",
+      "must_know": [
+        "问路常用 Excuse me. Where is the...? 或 How can I get to...?",
+        "指路常用 Go straight、Turn left/right、It's next to...。",
+        "向陌生人问路先说 Excuse me 表示礼貌。",
+        "对方指路后要说 Thank you. 表示感谢。"
+      ],
+      "confusions": [
+        "问路时直接说 Where is...? 不加 Excuse me，显得不礼貌。",
+        "把 Turn left 写成 Turn to left。",
+        "把 How can I get to there 中的 to 保留（there 前不用 to）。"
+      ],
+      "typical_types": [
+        "情景对话选择",
+        "指路用语填空",
+        "交际礼貌判断"
+      ],
+      "mastery_signs": [
+        "能用英语问路和指路",
+        "能在交际中使用礼貌用语"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "你在街上想问邮局在哪里，最合适的开头是（ ）",
+          "options": [
+            "Excuse me. Where is the post office?",
+            "Hey! Where is the post office?",
+            "Where the post office is?",
+            "Tell me the post office."
+          ],
+          "answer": [
+            "Excuse me. Where is the post office?"
+          ],
+          "explanation": [
+            "向陌生人问路先用 Excuse me 表示礼貌。",
+            "特殊疑问句语序是 Where is the post office?。",
+            "Hey 过于随意，Tell me 显得命令，均不合适。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "strategy_error",
+          "tags": [
+            "情景交际",
+            "问路"
+          ]
+        },
+        {
+          "type": "single",
+          "stem": "别人问路时，你想说「直走，然后在书店右转」，应该说（ ）",
+          "options": [
+            "Go straight, then turn right at the bookstore.",
+            "Go straight, then turn to right at the bookstore.",
+            "Go straight, then turn the right at the bookstore.",
+            "Go straightly, then turn right at the bookstore."
+          ],
+          "answer": [
+            "Go straight, then turn right at the bookstore."
+          ],
+          "explanation": [
+            "Go straight 意为直走，straight 是副词不用 straightly。",
+            "turn right 是固定搭配，right 前不加 to 或 the。",
+            "在书店处用介词 at，即 at the bookstore。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "情景交际",
+            "指路"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "别人为你指路后，应该说「Thank you.」表示感谢。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "正确"
+          ],
+          "explanation": [
+            "得到别人帮助后说 Thank you 是基本礼貌。",
+            "也可以说 Thanks a lot. 或 Thank you very much.。",
+            "问路前说 Excuse me，得到帮助后说 Thank you。"
+          ],
+          "difficulty": 1,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "情景交际",
+            "礼貌用语"
+          ]
+        }
+      ]
+    }
+  ]
+}

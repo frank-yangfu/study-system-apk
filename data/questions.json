@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "merged_from": [
+      "_ch1.json",
+      "_ch2.json",
+      "_ch3.json",
+      "_ch4_5.json",
+      "_ch6.json"
+    ],
+    "question_count": 100,
+    "note": "题目已按学科拆到 data/kb/<学科slug>_<册次>.json"
+  },
+  "questions": []
+}

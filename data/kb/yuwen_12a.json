@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高三上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yuwen_12a_1_1",
+      "name": "中华优秀传统文化与经典",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一单元 文化传承",
+      "section": "1.1 中华优秀传统文化",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11b_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·文化传承",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《诗经》四言句式与重章叠句是其显著特征",
+        "《屈原列传》出自《史记·屈原贾生列传》",
+        "《登高》写杜甫漂泊孤城的悲愁",
+        "《永遇乐·京口北固亭怀古》用典寄托收复失地之志"
+      ],
+      "confusions": [
+        "记错《登高》作者",
+        "把《永遇乐》词牌与题目混淆",
+        "忽略《屈原列传》的文体"
+      ],
+      "typical_types": [
+        "名篇名句默写",
+        "文化常识与作品理解",
+        "鉴赏要点"
+      ],
+      "mastery_signs": [
+        "能默写「无边落木萧萧下，不尽长江滚滚来」",
+        "能说出《屈原列传》的出处"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_12a_1_2",
+      "name": "文学常识与名著阅读",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第二单元 经典博览",
+      "section": "2.1 中外文学常识",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·文学常识",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《左传》《国语》《战国策》合称先秦散文三事",
+        "《史记》与《资治通鉴》分别是纪传体与编年体通史",
+        "老舍《茶馆》写清末民初的社会变迁",
+        "莎士比亚四大悲剧与四大喜剧各有定数"
+      ],
+      "confusions": [
+        "记错先秦散文三事的作者",
+        "把《左传》当作编年体通史",
+        "记错四大喜剧的名字"
+      ],
+      "typical_types": [
+        "作家作品常识",
+        "体裁沿革梳理",
+        "名著内容概括"
+      ],
+      "mastery_signs": [
+        "能说出四大喜剧的具体作品",
+        "能说明《茶馆》的结构特点"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_12a_2_1",
+      "name": "古诗词鉴赏与语言运用",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第三单元 古诗鉴赏与语言",
+      "section": "3.1 古诗鉴赏要点",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·古诗鉴赏",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "鉴赏古典诗词要抓住意象意境与情感主旨",
+        "用典、化用、虚实相生是常见手法",
+        "炼字炼句要结合全句与全篇",
+        "语言表达要注意衔接与得体"
+      ],
+      "confusions": [
+        "赏析脱离全篇语境",
+        "忽略情感类别的多样",
+        "把联想与想象混为一谈"
+      ],
+      "typical_types": [
+        "鉴赏手法辨识",
+        "炼字效果分析",
+        "语言表达得体性"
+      ],
+      "mastery_signs": [
+        "能分析某句中某个字的具体表达效果",
+        "能指出某处衔接的逻辑关系"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_12a_2_2",
+      "name": "写作：思辨与表达",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第四单元 写作",
+      "section": "4.1 思辨写作",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·思辨写作",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "思辨写作要求观点明确、论证严密",
+        "要学会用事实支撑观点",
+        "要辩证地看问题",
+        "修改文章要检查逻辑链条是否完整"
+      ],
+      "confusions": [
+        "观点模棱两可",
+        "论据与论点脱节",
+        "把辩证思维写成折中主义"
+      ],
+      "typical_types": [
+        "观点提炼",
+        "论证方法运用",
+        "文章修改要点"
+      ],
+      "mastery_signs": [
+        "能指出某段论证的逻辑漏洞",
+        "能为一则材料拟定明确的观点"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_12a_3_1",
+      "name": "语言文字运用与综合复习",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第五单元 综合复习",
+      "section": "5.1 语言与默写",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_12a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·语言与默写",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "默写要准确理解题干提示语境",
+        "要按主题梳理易错字词",
+        "成语使用要恰当不能望文生义",
+        "病句辨析要抓主干与枝叶"
+      ],
+      "confusions": [
+        "望文生义误用成语",
+        "语境审察不到位致默写错",
+        "只记答案不理解语境"
+      ],
+      "typical_types": [
+        "语境化默写",
+        "成语使用判断",
+        "病句精准辨析"
+      ],
+      "mastery_signs": [
+        "能说出自己积累中易错的成语",
+        "能针对具体语境正确补写名句"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_12a_3_2",
+      "name": "高考真题与综合训练",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第六单元 综合训练",
+      "section": "6.1 真题训练",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_12a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·综合训练",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "高考语文试卷一般包括基础积累、阅读、语言运用与作文",
+        "现代文阅读分论述类、文学类与实用类",
+        "作文分材料作文与任务作文",
+        "答题要规范：分点、简洁、有依据"
+      ],
+      "confusions": [
+        "答题不分点",
+        "阅读题脱离文本主观发挥",
+        "作文不扣材料"
+      ],
+      "typical_types": [
+        "答题规范检查",
+        "材料作文审题",
+        "综合题策略"
+      ],
+      "mastery_signs": [
+        "能列出高考语文试卷的常见板块",
+        "能指出自己答题中最常失分的环节"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_12a_1_1_01",
+      "kp_id": "cnm_s_yuwen_12a_1_1",
+      "type": "single",
+      "stem": "「无边落木萧萧下，不尽长江滚滚来」的作者是（ ）",
+      "options": [
+        "杜甫",
+        "李白",
+        "王维",
+        "白居易"
+      ],
+      "answer": [
+        "杜甫"
+      ],
+      "explanation": [
+        "这两句出自杜甫的《登高》",
+        "写夔州秋景与漂泊孤城的悲愁",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "登高|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_1_1_02",
+      "kp_id": "cnm_s_yuwen_12a_1_1",
+      "type": "fill",
+      "stem": "《屈原列传》选自司马迁的《 ____ 》。",
+      "options": [],
+      "answer": [
+        "史记"
+      ],
+      "explanation": [
+        "《屈原列传》选自《史记·屈原贾生列传》",
+        "记述屈原的生平与遭遇",
+        "所以填「史记」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "屈原列传|出处"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_1_1_03",
+      "kp_id": "cnm_s_yuwen_12a_1_1",
+      "type": "judge",
+      "stem": "《永遇乐》是词牌名，「京口北固亭怀古」是题目。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "词牌规定词的格律与字数",
+        "题目另加说明写作缘起与地点",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "永遇乐|词牌与题目"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_1_2_01",
+      "kp_id": "cnm_s_yuwen_12a_1_2",
+      "type": "single",
+      "stem": "《茶馆》的作者是（ ）",
+      "options": [
+        "老舍",
+        "巴金",
+        "郭沫若",
+        "田汉"
+      ],
+      "answer": [
+        "老舍"
+      ],
+      "explanation": [
+        "《茶馆》作者老舍，写于1957年",
+        "通过裕泰茶馆一天的变迁展现清末民初社会",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "茶馆|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_1_2_02",
+      "kp_id": "cnm_s_yuwen_12a_1_2",
+      "type": "fill",
+      "stem": "《资治通鉴》是中国第一部 ____ 体通史。",
+      "options": [],
+      "answer": [
+        "编年"
+      ],
+      "explanation": [
+        "《资治通鉴》由司马光主持编纂",
+        "是我国第一部编年体通史",
+        "与纪传体的《史记》并列，填「编年」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "资治通鉴|体裁"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_1_2_03",
+      "kp_id": "cnm_s_yuwen_12a_1_2",
+      "type": "judge",
+      "stem": "莎士比亚的四大悲剧包括《哈姆雷特》《威尼斯商人》《李尔王》《麦克白》。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《威尼斯商人》属于喜剧",
+        "四大悲剧是《哈姆雷特》《奥赛罗》《李尔王》《麦克白》",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "莎士比亚|四大悲剧"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_2_1_01",
+      "kp_id": "cnm_s_yuwen_12a_2_1",
+      "type": "single",
+      "stem": "赏析某句中某个字的表达效果时，最恰当的做法是（ ）",
+      "options": [
+        "结合全句语境与全篇情感分析该字的作用",
+        "单独解释这个字的意思",
+        "罗列该字的所有义项",
+        "看这个字笔画是否繁复"
+      ],
+      "answer": [
+        "结合全句语境与全篇情感分析该字的作用"
+      ],
+      "explanation": [
+        "炼字赏析必须结合具体语境",
+        "孤立地解释字义不能说明表达效果",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "炼字|赏析方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_2_1_02",
+      "kp_id": "cnm_s_yuwen_12a_2_1",
+      "type": "fill",
+      "stem": "古典诗词鉴赏中，把前人诗词的语句化用到自己的作品中，这叫做 ____。",
+      "options": [],
+      "answer": [
+        "用典"
+      ],
+      "explanation": [
+        "用典是古典诗词常见手法",
+        "借前人语句表达自己的情感与志向",
+        "所以填「用典」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "用典|手法"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_2_1_03",
+      "kp_id": "cnm_s_yuwen_12a_2_1",
+      "type": "judge",
+      "stem": "使用成语时只要意思大致接近即可，不必考虑感情色彩与适用对象。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "成语使用要恰当，注意感情色彩与适用对象",
+        "如「无所不为」不能用于褒义场合",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "成语|使用"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_2_2_01",
+      "kp_id": "cnm_s_yuwen_12a_2_2",
+      "type": "single",
+      "stem": "思辨类作文中，下列做法最恰当的是（ ）",
+      "options": [
+        "提出明确观点并用事实支撑，论证逻辑严密",
+        "模糊表述以免出错",
+        "堆砌材料不给结论",
+        "只讲道理不举例"
+      ],
+      "answer": [
+        "提出明确观点并用事实支撑，论证逻辑严密"
+      ],
+      "explanation": [
+        "思辨写作要求观点明确、论据支撑、论证严密",
+        "B、C、D 都削弱了论证力量",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "思辨写作|要点"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_2_2_02",
+      "kp_id": "cnm_s_yuwen_12a_2_2",
+      "type": "fill",
+      "stem": "修改文章时，要重点检查各段之间的逻辑 ____ 是否成立。",
+      "options": [],
+      "answer": [
+        "链条"
+      ],
+      "explanation": [
+        "文章修改要检查论点与论据、段落之间的逻辑链条",
+        "链条断裂会导致论证不严密",
+        "所以填「链条」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "文章修改|逻辑"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_2_2_03",
+      "kp_id": "cnm_s_yuwen_12a_2_2",
+      "type": "judge",
+      "stem": "辩证地看问题就等于对所有矛盾都不表态、折中调和。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "辩证思维要求在对立统一中把握事物的本质",
+        "不是不分是非的折中主义",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "辩证思维|理解"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_3_1_01",
+      "kp_id": "cnm_s_yuwen_12a_3_1",
+      "type": "single",
+      "stem": "语境化默写题的关键是（ ）",
+      "options": [
+        "准确理解题干提供的语境提示",
+        "凭记忆随意写",
+        "只记名句不管语境",
+        "抄写整篇课文"
+      ],
+      "answer": [
+        "准确理解题干提供的语境提示"
+      ],
+      "explanation": [
+        "理解性默写要抓住题干的提示词与情境",
+        "语境对应才可能写对",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "默写|理解性默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_3_1_02",
+      "kp_id": "cnm_s_yuwen_12a_3_1",
+      "type": "fill",
+      "stem": "病句辨析要抓住句子的 ____ 与枝叶。",
+      "options": [],
+      "answer": [
+        "主干"
+      ],
+      "explanation": [
+        "先查主干成分搭配与结构，再看枝叶关联",
+        "主干正常者多为枝叶出错",
+        "所以填「主干」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "病句|辨析方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_3_1_03",
+      "kp_id": "cnm_s_yuwen_12a_3_1",
+      "type": "judge",
+      "stem": "成语「无所不为」可以用来形容一个人能力很强、什么都做。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "「无所不为」指什么坏事都干，含贬义",
+        "形容能力应用「无所不能」",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "成语|望文生义"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_3_2_01",
+      "kp_id": "cnm_s_yuwen_12a_3_2",
+      "type": "single",
+      "stem": "高考现代文阅读一般包括（ ）",
+      "options": [
+        "论述类、文学类和实用类文本阅读",
+        "只有小说阅读",
+        "只有说明文阅读",
+        "只有文言文阅读"
+      ],
+      "answer": [
+        "论述类、文学类和实用类文本阅读"
+      ],
+      "explanation": [
+        "现代文阅读分论述类、文学类与实用类三种",
+        "各有不同的考查重点",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "高考语文|阅读板块"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_3_2_02",
+      "kp_id": "cnm_s_yuwen_12a_3_2",
+      "type": "fill",
+      "stem": "高考阅读题的答题规范要求分点、简洁，并且必须有 ____ 依据。",
+      "options": [],
+      "answer": [
+        "文本"
+      ],
+      "explanation": [
+        "阅读题答案要回到文本找依据",
+        "不能凭主观臆断",
+        "所以填「文本」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "阅读题|答题规范"
+      ]
+    },
+    {
+      "id": "q_yuwen_12a_3_2_03",
+      "kp_id": "cnm_s_yuwen_12a_3_2",
+      "type": "judge",
+      "stem": "作文只要文采优美，即使偏离材料要求也能获得高分。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "作文首先看是否切合题意与中心明确",
+        "文采只占评分的一部分",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "作文|评分要点"
+      ]
+    }
+  ]
+}

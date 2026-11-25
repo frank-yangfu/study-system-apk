@@ -1,0 +1,1922 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高三上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_math_12a_1_1",
+      "name": "三角函数的图象与性质",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 三角函数与解三角形",
+      "section": "1.1 三角函数图象与性质",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_7",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·三角函数图象与性质",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "正弦型函数 y = A sin(ωx + φ) 的图象由 A、ω、φ 三个参数决定",
+        "振幅 A 决定图象高低，最大值 A、最小值 -A（当 A > 0）",
+        "周期 T = 2π/ω，相邻两个最高点之间的距离就是一个周期",
+        "对称轴 x = (kπ - φ)/ω，对称中心为 ((kπ - φ)/ω, 0)"
+      ],
+      "confusions": [
+        "把周期算成 π/ω，漏掉系数 2",
+        "由对称轴求 φ 时忘记讨论 k 的取值",
+        "认为振幅 A 取负值后图象不变"
+      ],
+      "typical_types": [
+        "由图象求解析式",
+        "求周期与对称轴",
+        "比较两图象的变换关系"
+      ],
+      "mastery_signs": [
+        "能由 y = sin 2x 求出周期 π",
+        "能写出 y = 2sin(x + π/6) 的最大值 2 与最小值 -2"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_1_2",
+      "name": "三角恒等变换与辅助角公式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 三角函数与解三角形",
+      "section": "1.2 三角恒等变换",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·三角恒等变换",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "二倍角公式 sin2α = 2sinαcosα，cos2α = cos²α - sin²α",
+        "降幂公式 sin²α = (1 - cos2α)/2，cos²α = (1 + cos2α)/2",
+        "辅助角公式 a sinx + b cosx = √(a²+b²) sin(x + φ)，其中 tanφ = b/a",
+        "特殊式子 sinx + cosx = √2 sin(x + π/4)"
+      ],
+      "confusions": [
+        "把 cos2α 写成 2cos²α - 1 时符号出错",
+        "辅助角公式中 tanφ = b/a 与 tanφ = a/b 记反",
+        "化简后忘记考虑角的取值范围"
+      ],
+      "typical_types": [
+        "化简求值",
+        "辅助角求最值",
+        "证明三角恒等式"
+      ],
+      "mastery_signs": [
+        "能化简 sin²α - cos²α 得 -cos2α",
+        "能求 y = sinx + √3cosx 的最大值为 2"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_1_3",
+      "name": "解三角形与正弦定理余弦定理",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 三角函数与解三角形",
+      "section": "1.3 解三角形",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·解三角形",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "正弦定理 a/sinA = b/sinB = c/sinC = 2R",
+        "余弦定理 a² = b² + c² - 2bc·cosA",
+        "由 a² + b² = c² 可判定角 C 是直角",
+        "已知两边及夹角用余弦定理，已知两角一边用正弦定理"
+      ],
+      "confusions": [
+        "已知两边及对角时用余弦定理，产生增根未取舍",
+        "余弦定理中 cosA 前的系数符号写反",
+        "解出 sinB 后直接取 arcsin 而不讨论 B 的两种可能"
+      ],
+      "typical_types": [
+        "已知两边及夹角求第三边",
+        "判定三角形形状",
+        "求三角形面积"
+      ],
+      "mastery_signs": [
+        "能在 a = 3, b = 4, C = 60° 时求出 c = √13",
+        "能由 a² + b² = c² 判定 C 是直角"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_1_4",
+      "name": "实际情境中的解三角形应用",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 三角函数与解三角形",
+      "section": "1.4 解三角形的实际应用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·解三角形应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "测量身高、楼高等问题可建立直角三角形模型",
+        "仰角、俯角与视线、目标的水平距离构成锐角三角形",
+        "在航线、河道测量中常需两个三角形联立求解",
+        "实际问题的答案要符合真实意义，如角度为正、距离为正"
+      ],
+      "confusions": [
+        "把仰角与俯角的正负弄反，导致距离算成负数",
+        "选错对边，误把非直角边当作斜边",
+        "求得两个可能解时不根据实际情境取舍"
+      ],
+      "typical_types": [
+        "测距与测高",
+        "角度转换与方位",
+        "最值型实际应用"
+      ],
+      "mastery_signs": [
+        "能由仰角 30°、水平距离 20 m 求出高度 20√3/3 m",
+        "能说明求得的长度为负数说明建模选错了三角形"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_2_1",
+      "name": "随机抽样与用样本估计总体",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 概率与统计",
+      "section": "2.1 随机抽样",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_1_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·随机抽样",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "简单随机抽样要求总体中的每个个体被抽到的机会均等",
+        "分层抽样的步骤：按特征分层、确定各层比例、在层内随机抽样",
+        "分层抽样中第 i 层应抽取 n×Nᵢ/N 个个体",
+        "当总体差异大时，分层抽样的代表性优于简单随机抽样"
+      ],
+      "confusions": [
+        "分层抽样时按层平均分配而不是按比例分配",
+        "计算各层抽取人数时忘记取整",
+        "把简单随机抽样的「随机」误解成随意挑选"
+      ],
+      "typical_types": [
+        "分层抽样人数计算",
+        "抽样方法选择与评价",
+        "样本容量确定"
+      ],
+      "mastery_signs": [
+        "能按 4:3:2 的比例把 180 人分成三组并算出各组人数",
+        "能说明为何总体差异大时优先用分层抽样"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_2_2",
+      "name": "样本的数字特征与统计推断",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 概率与统计",
+      "section": "2.2 统计推断",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·统计推断",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "样本平均数反映数据的集中位置，样本方差衡量波动大小",
+        "标准差 s = √(1/n·Σ(xᵢ - x̄)²)，反映数据离平均数的程度",
+        "正态分布曲线关于 x̄ 对称，68.3% 的数据落在 x̄ ± σ 内",
+        "用样本频率分布估计总体分布是统计推断的基本思想"
+      ],
+      "confusions": [
+        "计算方差时忘记除以 n",
+        "把标准差与方差混淆，标准差要再开方",
+        "认为样本均值一定等于总体均值，只是估计而非恒等"
+      ],
+      "typical_types": [
+        "均值方差计算",
+        "正态分布性质应用",
+        "由样本估计总体"
+      ],
+      "mastery_signs": [
+        "能算出数据 2, 4, 6, 8, 10 的平均数 6 与方差 8",
+        "能说出正态分布中约 95.4% 的数据落在 x̄ ± 2σ 内"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_2_3",
+      "name": "古典概型与计数原理",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 概率与统计",
+      "section": "2.3 计数原理与概率",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·古典概型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分类加法原理：做一件事有 m 类办法、n 类办法，分开做则用加法",
+        "分步乘法原理：分 m 步完成、第 i 步有 nᵢ 种办法，用乘法",
+        "古典概型 P(A) = A 包含的基本事件数 / 基本事件总数",
+        "互斥事件概率相加，对立事件概率之和为 1"
+      ],
+      "confusions": [
+        "该用乘法原理时误用加法原理",
+        "古典概型中基本事件总数算错，重复或遗漏",
+        "把互斥事件当作独立事件做概率相乘"
+      ],
+      "typical_types": [
+        "排列组合基础",
+        "古典概型概率计算",
+        "互斥与对立事件"
+      ],
+      "mastery_signs": [
+        "能算出掷两枚骰子点数和为 7 的概率是 1/6",
+        "能区分排队买票问题用加法与分配问题用乘法"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_2_4",
+      "name": "条件概率与独立性",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 概率与统计",
+      "section": "2.4 条件概率",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·条件概率",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "条件概率 P(B|A) = P(AB)/P(A)，要求 P(A) > 0",
+        "乘法公式 P(AB) = P(A)·P(B|A)",
+        "独立事件满足 P(AB) = P(A)P(B)，此时 P(B|A) = P(B)",
+        "全概率公式 P(B) = ΣP(Aᵢ)P(B|Aᵢ)，Aᵢ 构成完备事件组"
+      ],
+      "confusions": [
+        "把条件概率 P(B|A) 与 P(A|B) 混用",
+        "认为独立事件必然互斥",
+        "求全概率时遗漏某个分支，导致概率和小于 1"
+      ],
+      "typical_types": [
+        "条件概率计算",
+        "独立性与相关性判断",
+        "全概率公式"
+      ],
+      "mastery_signs": [
+        "能算出 P(B|A) = 0.3/0.6 = 0.5 这类条件概率",
+        "能说明独立事件与互斥事件的区别"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_3_1",
+      "name": "数列与求和技巧",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三章 数列与导数综合",
+      "section": "3.1 数列求和",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_2_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·数列求和",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "由递推关系构造数列是高考压轴题的常见模型",
+        "求数列和常用错位相减、裂项相消、分组数列三种方法",
+        "裂项相消需把分式拆成相邻两项之差",
+        "构造辅助函数求数列通项是常用技巧"
+      ],
+      "confusions": [
+        "错位相减时漏乘系数导致结果错误",
+        "裂项相消后残留项未处理",
+        "求通项时只验证前几项就断定成立"
+      ],
+      "typical_types": [
+        "递推数列求通项",
+        "错位相减求和",
+        "裂项相消求和"
+      ],
+      "mastery_signs": [
+        "能对 aₙ = n·2ⁿ 用错位相减求出前 n 项和",
+        "能用裂项相消求出 1/(n(n+1)) 型数列的前 n 项和"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_3_2",
+      "name": "导数与函数单调性、极值最值",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三章 数列与导数综合",
+      "section": "3.2 导数的应用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·导数的应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "含参函数的单调性讨论要按临界点分类",
+        "极值是局部概念，最值是整体概念",
+        "证明不等式常用「作差求导判单调」或「构造函数取最值」",
+        "切线放缩是处理 eˣ、lnx 与 x 关系的常用技巧"
+      ],
+      "confusions": [
+        "分类讨论时临界点漏掉端点",
+        "把极值点当成最值点使用",
+        "作差后忘记讨论差函数在定义域上的单调区间"
+      ],
+      "typical_types": [
+        "含参单调性讨论",
+        "极值最值求法",
+        "不等式证明"
+      ],
+      "mastery_signs": [
+        "能讨论 f(x) = x³ - 3ax² 的单调性并给出临界值 a = 1",
+        "能用求导法证明 x ≥ 1 + lnx"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_4_1",
+      "name": "空间向量与立体几何综合",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 4,
+      "chapter": "第四章 立体几何与向量",
+      "section": "4.1 空间向量与立体几何",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·空间向量",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "空间向量数量积用于求夹角与距离",
+        "法向量法用于判断平面垂直或求点到平面的距离",
+        "线面垂直的判定：线垂直于平面内两条相交直线",
+        "空间角（线线角、线面角、二面角）都要转化为平面角求解"
+      ],
+      "confusions": [
+        "求二面角时把平面角找错",
+        "法向量的数量积计算出错",
+        "线面角与二面角概念混淆"
+      ],
+      "typical_types": [
+        "求线线角与线面角",
+        "求二面角",
+        "空间距离计算"
+      ],
+      "mastery_signs": [
+        "能求出正方体体对角线与面对角线的夹角 60°",
+        "能用坐标法求出点到平面的距离"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_4_2",
+      "name": "立体几何体积与表面积",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 4,
+      "chapter": "第四章 立体几何与向量",
+      "section": "4.2 几何体的体积与表面积",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·立体几何体积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "柱体体积 V = Sh，锥体体积 V = (1/3)Sh",
+        "球的体积 V = (4/3)πR³，表面积 S = 4πR²",
+        "组合体体积常用「加减法」「割补法」「等积变形」",
+        "球的截面圆半径 r 满足 r² = R² - d²（d 为球心到截面的距离）"
+      ],
+      "confusions": [
+        "锥体体积漏乘 1/3",
+        "球的表面积与体积公式混用",
+        "组合体体积相减时把重叠部分算重"
+      ],
+      "typical_types": [
+        "体积表面积计算",
+        "组合体体积",
+        "球与其他几何体组合"
+      ],
+      "mastery_signs": [
+        "能算出半径 3 的球体积 36π",
+        "能求出半径 2 的球内距球心 1 的截面圆半径 √3"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_5_1",
+      "name": "圆锥曲线方程与性质",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 5,
+      "chapter": "第五章 解析几何",
+      "section": "5.1 圆锥曲线",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·圆锥曲线",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "椭圆定义：到两定点距离之和为常数 2a 的点的轨迹",
+        "椭圆标准方程 x²/a² + y²/b² = 1，c² = a² - b²，离心率 e = c/a",
+        "双曲线标准方程 x²/a² - y²/b² = 1，c² = a² + b²",
+        "抛物线 y² = 2px，顶点 (0,0)，焦点 (p/2, 0)，准线 x = -p/2"
+      ],
+      "confusions": [
+        "椭圆中把 b² 写成 c² - a²",
+        "抛物线焦点坐标写成 (p, 0)",
+        "求离心率时把 a、c 的对应关系弄反"
+      ],
+      "typical_types": [
+        "求离心率与方程",
+        "焦点弦长计算",
+        "轨迹方程求参"
+      ],
+      "mastery_signs": [
+        "能由 a = 5, c = 3 求出 b = 4 与离心率 0.6",
+        "能求出抛物线 y² = 8x 的焦点 (2, 0)"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_5_2",
+      "name": "直线与圆锥曲线的位置关系",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 5,
+      "chapter": "第五章 解析几何",
+      "section": "5.2 直线与圆锥曲线",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·直线与圆锥曲线",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "直线与椭圆联立后代入消元，得到关于 x(或 y) 的二次方程",
+        "判别式 Δ > 0 相交，Δ = 0 相切，Δ < 0 相离",
+        "设点法：设直线上的点 (x₀ + t, y₀ + kt)，代入曲线求 t",
+        "韦达定理用于求弦长与中点坐标"
+      ],
+      "confusions": [
+        "消元后代数运算出错",
+        "弦长公式 |AB| = √(1+k²)|x₁ - x₂| 漏掉根号系数",
+        "直线斜率不存在时仍用 k 表达式导致漏解"
+      ],
+      "typical_types": [
+        "求弦长",
+        "求切线方程",
+        "定点定值问题"
+      ],
+      "mastery_signs": [
+        "能求出直线与椭圆联立后的二次方程",
+        "能求出圆 x² + y² = 1 上过点 (1, 0) 的切线方程"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_5_3",
+      "name": "解析几何综合与参数范围",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 5,
+      "chapter": "第五章 解析几何",
+      "section": "5.3 解析几何综合",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·解析几何综合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "含参问题中把参数转化为直线斜率或截距的线性关系",
+        "利用导数可以证明焦点弦长等切线性质",
+        "定点问题通常先把曲线化为标准形式再观察恒成立",
+        "取值范围问题需结合定义域与判别式同时限制"
+      ],
+      "confusions": [
+        "参数范围只考虑判别式而漏掉定义域",
+        "联立后二次项系数为 0 的特殊情况未单独讨论",
+        "证明定点时只验证了一个点就下结论"
+      ],
+      "typical_types": [
+        "定值定点问题",
+        "取值范围求参",
+        "切线性质证明"
+      ],
+      "mastery_signs": [
+        "能求出椭圆离心率与 a、b 的比例关系",
+        "能求出椭圆 x²/25 + y²/16 = 1 的焦距 6"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_6_1",
+      "name": "数学建模与实际问题的最值",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 6,
+      "chapter": "第六章 数学建模与不等式",
+      "section": "6.1 数学建模",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_5_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·数学建模",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "建模流程：分析问题—建立模型—求解—检验—应用",
+        "最值问题常用导数求函数在区间上的最值",
+        "实际问题要写清自变量范围，范围决定最值",
+        "模型结果要回到实际情境检验合理性"
+      ],
+      "confusions": [
+        "求最值时忘记自变量的实际取值范围",
+        "建立的模型与问题不符，如线性关系误设为指数关系",
+        "算出结果后不做合理性检验"
+      ],
+      "typical_types": [
+        "实际情境建模",
+        "最值优化",
+        "结果合理性检验"
+      ],
+      "mastery_signs": [
+        "能由利润 = 单价×销量 - 成本建立函数模型",
+        "能在给定区间上用导数求出最大利润"
+      ]
+    },
+    {
+      "id": "cnm_s_math_12a_6_2",
+      "name": "基本不等式与不等式证明",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 6,
+      "chapter": "第六章 数学建模与不等式",
+      "section": "6.2 基本不等式",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_12a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·基本不等式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "基本不等式 √(ab) ≤ (a+b)/2，当且仅当 a = b 时取等",
+        "使用基本不等式需满足 a > 0、b > 0 两个条件",
+        "变形后 a、b 不一定为正时不能直接用基本不等式",
+        "求最值时要检查等号成立条件是否满足"
+      ],
+      "confusions": [
+        "忽略 a、b 为正的条件直接套用基本不等式",
+        "等号成立条件没检验，导致最值取不到",
+        "变形过程中把 √(ab) 错写成 ab"
+      ],
+      "typical_types": [
+        "基本不等式求最值",
+        "变形后应用",
+        "等号成立条件检验"
+      ],
+      "mastery_signs": [
+        "能求出 x + 4/x (x > 0) 的最小值 4",
+        "能指出 y = 1/x + x² 不适用基本不等式的理由"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_12a_1_1_01",
+      "kp_id": "cnm_s_math_12a_1_1",
+      "type": "single",
+      "stem": "函数 y = 2sin(3x + π/6) 的最小正周期是（ ）",
+      "options": [
+        "2π/3",
+        "π/3",
+        "2π",
+        "π"
+      ],
+      "answer": [
+        "2π/3"
+      ],
+      "explanation": [
+        "正弦型函数 y = A sin(ωx + φ) 的周期 T = 2π/ω。",
+        "本题 ω = 3，所以 T = 2π/3。",
+        "注意周期是 2π/ω 而不是 π/ω，漏掉系数 2 是常见错误。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "三角函数周期"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_1_02",
+      "kp_id": "cnm_s_math_12a_1_1",
+      "type": "fill",
+      "stem": "函数 y = sin(2x) 的图象的一条对称轴方程是 x = ____（取 k = 0 那一条）。",
+      "options": [],
+      "answer": [
+        "π/4",
+        "π/4。"
+      ],
+      "explanation": [
+        "对称轴满足 2x + φ = kπ + π/2，其中 φ = 0。",
+        "即 2x = kπ + π/2，得 x = kπ/2 + π/4。",
+        "取 k = 0 得 x = π/4，这就是所求的一条对称轴。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "对称轴"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_1_03",
+      "kp_id": "cnm_s_math_12a_1_1",
+      "type": "judge",
+      "stem": "函数 y = sin(2x) 的最大值是 1，最小值是 -1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "正弦函数 sinx 的值域是 [-1, 1]。",
+        "y = sin(2x) 只是把 sinx 的横坐标压缩为原来的 1/2。",
+        "纵坐标不变，所以最大值仍是 1，最小值仍是 -1。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "函数值域"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_2_01",
+      "kp_id": "cnm_s_math_12a_1_2",
+      "type": "single",
+      "stem": "sin²α - cos²α 的值是（ ）",
+      "options": [
+        "-cos2α",
+        "cos2α",
+        "sin2α",
+        "1"
+      ],
+      "answer": [
+        "-cos2α"
+      ],
+      "explanation": [
+        "降幂公式 cos²α = (1 + cos2α)/2，sin²α = (1 - cos2α)/2。",
+        "两式相减得 sin²α - cos²α = (1 - cos2α - 1 - cos2α)/2。",
+        "合并得 (-2cos2α)/2 = -cos2α，所以选 A。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "降幂公式"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_2_02",
+      "kp_id": "cnm_s_math_12a_1_2",
+      "type": "fill",
+      "stem": "函数 y = sinx + √3cosx 的最大值是 ____。",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "辅助角公式 a sinx + b cosx = √(a²+b²) sin(x + φ)。",
+        "这里 a = 1，b = √3，所以 √(a²+b²) = √(1+3) = 2。",
+        "因此最大值为 2，在 x + φ = π/2 时取得。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "辅助角公式",
+        "最值"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_2_03",
+      "kp_id": "cnm_s_math_12a_1_2",
+      "type": "judge",
+      "stem": "已知 a = 3, b = 4, C = 60°，由余弦定理得 c = √13。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "余弦定理公式是 c² = a² + b² - 2ab·cosC。",
+        "代入得 c² = 9 + 16 - 2×3×4×(1/2) = 25 - 12 = 13。",
+        "所以 c = √13，命题正确。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "余弦定理"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_3_01",
+      "kp_id": "cnm_s_math_12a_1_3",
+      "type": "single",
+      "stem": "在 △ABC 中，若 a = 3, b = 4, C = 60°，则 c = （ ）",
+      "options": [
+        "√13",
+        "√7",
+        "5",
+        "√37"
+      ],
+      "answer": [
+        "√13"
+      ],
+      "explanation": [
+        "余弦定理：c² = a² + b² - 2ab·cosC。",
+        "代入得 c² = 9 + 16 - 2×3×4×cos60° = 25 - 12 = 13。",
+        "所以 c = √13。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "余弦定理",
+        "解三角形"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_3_02",
+      "kp_id": "cnm_s_math_12a_1_3",
+      "type": "fill",
+      "stem": "在 △ABC 中，已知 a = 5, b = 12, c = 13，则角 C 的余弦值是 ____。",
+      "options": [],
+      "answer": [
+        "0"
+      ],
+      "explanation": [
+        "因为 5² + 12² = 25 + 144 = 169 = 13²。",
+        "由勾股定理的逆定理可知该三角形是直角三角形。",
+        "13 是最长边对应角 C，所以 C = 90°，cosC = 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "三角形形状判定"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_3_03",
+      "kp_id": "cnm_s_math_12a_1_3",
+      "type": "judge",
+      "stem": "在 △ABC 中，若 a² + b² = c²，则角 C 是直角。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "由余弦定理 c² = a² + b² - 2ab·cosC。",
+        "把 a² + b² = c² 代入，得 2ab·cosC = 0。",
+        "因 a、b 均为正数，所以 cosC = 0，即 C = 90°。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "余弦定理",
+        "形状判定"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_4_01",
+      "kp_id": "cnm_s_math_12a_1_4",
+      "type": "single",
+      "stem": "从楼顶测得某物体与楼顶的连线与水平面的夹角（仰角）为 30°，已知物体到楼底的水平距离为 20 m，则楼高为（ ）",
+      "options": [
+        "20√3/3 m",
+        "10√3 m",
+        "20 m",
+        "40 m"
+      ],
+      "answer": [
+        "20√3/3 m"
+      ],
+      "explanation": [
+        "设楼高为 h，楼顶与物体构成直角三角形。",
+        "tan30° = 对边/邻边 = h/20。",
+        "所以 h = 20×tan30° = 20×(√3/3) = 20√3/3 米。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "解三角形应用",
+        "测高"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_4_02",
+      "kp_id": "cnm_s_math_12a_1_4",
+      "type": "fill",
+      "stem": "测量中若仰角为 45°，水平距离为 30 m，则被测目标的高度是 ____ m。",
+      "options": [],
+      "answer": [
+        "30"
+      ],
+      "explanation": [
+        "直角三角形中 tan45° = 1。",
+        "所以 h = 30×tan45° = 30×1 = 30 米。",
+        "这类题只需用 h = 水平距离×tan仰角。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "解三角形应用"
+      ]
+    },
+    {
+      "id": "q_math_12a_1_4_03",
+      "kp_id": "cnm_s_math_12a_1_4",
+      "type": "judge",
+      "stem": "在测量应用中，如果求出的目标长度为负数，说明建模时选错了三角形。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "实际情境中的长度、角度都必须是正数。",
+        "出现负值说明所建三角形的对应关系或角的选择有误。",
+        "所以应回头检查建模过程，故命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "实际应用",
+        "合理性检验"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_1_01",
+      "kp_id": "cnm_s_math_12a_2_1",
+      "type": "single",
+      "stem": "某校高一有 360 人，高二有 540 人，若按年级分层抽样抽取 90 人，则应从高一抽取（ ）",
+      "options": [
+        "24 人",
+        "18 人",
+        "36 人",
+        "30 人"
+      ],
+      "answer": [
+        "24 人"
+      ],
+      "explanation": [
+        "分层抽样按各层在总体中的比例分配样本。",
+        "高一占总体 360/(360+540) = 360/900 = 0.4。",
+        "所以高一应抽 90×0.4 = 24 人。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "分层抽样"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_1_02",
+      "kp_id": "cnm_s_math_12a_2_1",
+      "type": "fill",
+      "stem": "某总体分三层，人数分别为 200、300、100，按 2:3:1 的比例分层抽取 60 人，第三层应抽 ____ 人。",
+      "options": [],
+      "answer": [
+        "10"
+      ],
+      "explanation": [
+        "题设给的是抽取比例 2:3:1，总份数为 2+3+1 = 6 份。",
+        "第三层占 1 份，所以应抽 60×(1/6) = 10 人。",
+        "若按人数比例 100/600 计算，结果同样是 10 人。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分层抽样"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_1_03",
+      "kp_id": "cnm_s_math_12a_2_1",
+      "type": "judge",
+      "stem": "当总体中各部分差异较大时，分层抽样的样本比简单随机抽样更具代表性。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "分层抽样保证各层在样本中都有对应比例的代表。",
+        "它能同时反映总体各层的特征，避免某层被抽空。",
+        "因此总体差异大时分层抽样更合适，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "抽样方法选择"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_2_01",
+      "kp_id": "cnm_s_math_12a_2_2",
+      "type": "single",
+      "stem": "一组数据 2, 4, 6, 8, 10 的方差是（ ）",
+      "options": [
+        "8",
+        "40",
+        "4",
+        "2"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "平均数 x̄ = (2+4+6+8+10)/5 = 30/5 = 6。",
+        "方差 s² = [(2-6)²+(4-6)²+(6-6)²+(8-6)²+(10-6)²]/5。",
+        "= (16+4+0+4+16)/5 = 40/5 = 8，所以选 A。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "方差计算"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_2_02",
+      "kp_id": "cnm_s_math_12a_2_2",
+      "type": "fill",
+      "stem": "数据 1, 2, 3, 4, 5 的标准差是 ____。",
+      "options": [],
+      "answer": [
+        "√2",
+        "1.414"
+      ],
+      "explanation": [
+        "平均数 x̄ = (1+2+3+4+5)/5 = 3。",
+        "方差 s² = (4+1+0+1+4)/5 = 10/5 = 2。",
+        "标准差 s = √2 ≈ 1.414。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "标准差"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_2_03",
+      "kp_id": "cnm_s_math_12a_2_2",
+      "type": "judge",
+      "stem": "正态分布中约有 95.4% 的数据落在平均数 x̄ 与 2 倍标准差 σ 之间。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "正态分布曲线关于平均数 x̄ 对称，且呈单峰形。",
+        "落在 x̄ ± 1σ 内的约占 68.3%，x̄ ± 2σ 内约占 95.4%。",
+        "因此 95.4% 是 2σ 的范围，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "正态分布"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_3_01",
+      "kp_id": "cnm_s_math_12a_2_3",
+      "type": "single",
+      "stem": "同时掷两枚质地均匀的骰子，两个点数之和为 7 的概率是（ ）",
+      "options": [
+        "1/6",
+        "1/12",
+        "5/36",
+        "1/9"
+      ],
+      "answer": [
+        "1/6"
+      ],
+      "explanation": [
+        "基本事件总数是 6×6 = 36 种。",
+        "点数和为 7 的有 (1,6)(2,5)(3,4)(4,3)(5,2)(6,1) 共 6 种。",
+        "古典概型 P = 6/36 = 1/6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "古典概型"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_3_02",
+      "kp_id": "cnm_s_math_12a_2_3",
+      "type": "fill",
+      "stem": "从 5 名学生中任选 2 名参加比赛，共有 ____ 种不同的选法。",
+      "options": [],
+      "answer": [
+        "10"
+      ],
+      "explanation": [
+        "这是组合问题，选出的人不区分顺序。",
+        "选法数 C(5,2) = 5×4/(2×1) = 10。",
+        "若区分顺序则为排列 A(5,2) = 20 种。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "组合"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_3_03",
+      "kp_id": "cnm_s_math_12a_2_3",
+      "type": "judge",
+      "stem": "做一件事，若第一步有 m 种方法、第二步有 n 种方法且必须依次完成，则共有 m×n 种方法。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "这是分步乘法原理的表述，题目给出 m 与 n 两个数。",
+        "第一步的每一种方法都能与第二步的每一种方法搭配。",
+        "故方法总数为 m×n，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "计数原理"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_4_01",
+      "kp_id": "cnm_s_math_12a_2_4",
+      "type": "single",
+      "stem": "设 A、B 是两个事件，若 P(A) = 0.6，P(B) = 0.5，P(A∩B) = 0.3，则 P(B|A) = （ ）",
+      "options": [
+        "0.5",
+        "0.6",
+        "0.75",
+        "0.3"
+      ],
+      "answer": [
+        "0.5"
+      ],
+      "explanation": [
+        "条件概率公式 P(B|A) = P(A∩B)/P(A)。",
+        "代入得 P(B|A) = 0.3/0.6 = 0.5。",
+        "也可验证 A 与 B 独立，因为 P(A)P(B) = 0.6×0.5 = 0.3 = P(A∩B)。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "条件概率",
+        "独立性"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_4_02",
+      "kp_id": "cnm_s_math_12a_2_4",
+      "type": "fill",
+      "stem": "若事件 A 与 B 相互独立，P(A) = 0.4，P(B) = 0.5，则 P(A∩B) = ____。",
+      "options": [],
+      "answer": [
+        "0.2"
+      ],
+      "explanation": [
+        "独立事件的乘法公式是 P(A∩B) = P(A)·P(B)。",
+        "代入得 0.4×0.5 = 0.2。",
+        "注意独立不等于互斥，不要套用加法公式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "独立性"
+      ]
+    },
+    {
+      "id": "q_math_12a_2_4_03",
+      "kp_id": "cnm_s_math_12a_2_4",
+      "type": "judge",
+      "stem": "若事件 A 与 B 相互独立，则 A 与 B 一定互斥。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "互斥指 A∩B = ∅，此时 P(A∩B) = 0。",
+        "而独立只要求 P(A∩B) = P(A)P(B)，二者可以同时成立。",
+        "例如掷一枚骰子，点数为 1 与点数为 2 既互斥又独立，但两枚不同骰子的对应事件可独立而不互斥。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "独立与互斥"
+      ]
+    },
+    {
+      "id": "q_math_12a_3_1_01",
+      "kp_id": "cnm_s_math_12a_3_1",
+      "type": "single",
+      "stem": "数列 aₙ = n·2ⁿ 的前 3 项之和是（ ）",
+      "options": [
+        "34",
+        "14",
+        "22",
+        "26"
+      ],
+      "answer": [
+        "34"
+      ],
+      "explanation": [
+        "a₁ = 1×2 = 2，a₂ = 2×4 = 8，a₃ = 3×8 = 24。",
+        "前 3 项和 = 2 + 8 + 24 = 34。",
+        "注意 n·2ⁿ 中 2ⁿ 是 2 的 n 次方，不能算成 2n，否则会算成 18。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "错位相减"
+      ]
+    },
+    {
+      "id": "q_math_12a_3_1_02",
+      "kp_id": "cnm_s_math_12a_3_1",
+      "type": "fill",
+      "stem": "已知数列满足 a₁ = 1，aₙ₊₁ = 2aₙ + 1，则 a₄ = ____。",
+      "options": [],
+      "answer": [
+        "15"
+      ],
+      "explanation": [
+        "逐项递推：a₂ = 2×1 + 1 = 3。",
+        "a₃ = 2×3 + 1 = 7，a₄ = 2×7 + 1 = 15。",
+        "所以 a₄ = 15。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "递推数列"
+      ]
+    },
+    {
+      "id": "q_math_12a_3_1_03",
+      "kp_id": "cnm_s_math_12a_3_1",
+      "type": "judge",
+      "stem": "求数列 n·2ⁿ 的前 n 项和，常用错位相减法。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "n·2ⁿ 中 n 与 2ⁿ 不是同类项，无法直接用等比数列求和。",
+        "错位相减正是处理这种「一次项×等比项」的标准方法。",
+        "所以命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "错位相减",
+        "求和技巧"
+      ]
+    },
+    {
+      "id": "q_math_12a_3_2_01",
+      "kp_id": "cnm_s_math_12a_3_2",
+      "type": "single",
+      "stem": "函数 f(x) = x³ - 3x² 的极小值点是（ ）",
+      "options": [
+        "x = 2",
+        "x = 0",
+        "x = 1",
+        "x = 3"
+      ],
+      "answer": [
+        "x = 2"
+      ],
+      "explanation": [
+        "求导 f'(x) = 3x² - 6x = 3x(x - 2)。",
+        "令 f'(x) = 0，得 x = 0 或 x = 2。",
+        "x = 2 附近导数由负变正，所以极小值点是 x = 2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "导数极值"
+      ]
+    },
+    {
+      "id": "q_math_12a_3_2_02",
+      "kp_id": "cnm_s_math_12a_3_2",
+      "type": "fill",
+      "stem": "函数 f(x) = x³ - 3x² 在 x = 2 处的极小值是 ____。",
+      "options": [],
+      "answer": [
+        "-4"
+      ],
+      "explanation": [
+        "把 x = 2 代入 f(x) = x³ - 3x²。",
+        "得 f(2) = 8 - 3×4 = 8 - 12 = -4。",
+        "所以极小值为 -4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "极值计算"
+      ]
+    },
+    {
+      "id": "q_math_12a_3_2_03",
+      "kp_id": "cnm_s_math_12a_3_2",
+      "type": "judge",
+      "stem": "用导数证明不等式时，若作差后的函数在定义域上单调递增，则差恒大于等于 0。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "作差法：设 F(x) = 大式 - 小式。",
+        "若 F'(x) ≥ 0，则 F 在定义域上单调不减。",
+        "配合 F 在某点的取值即可得到 F(x) ≥ 0，故命题正确。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "不等式证明"
+      ]
+    },
+    {
+      "id": "q_math_12a_4_1_01",
+      "kp_id": "cnm_s_math_12a_4_1",
+      "type": "single",
+      "stem": "在正方体中，体对角线与面对角线所成的角为（ ）",
+      "options": [
+        "60°",
+        "45°",
+        "90°",
+        "30°"
+      ],
+      "answer": [
+        "60°"
+      ],
+      "explanation": [
+        "设正方体棱长为 1，建立空间直角坐标系。",
+        "算得体对角线方向与面对角线方向夹角的余弦为 1/2。",
+        "由 cosθ = 1/2 得 θ = 60°。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "空间向量",
+        "异面直线夹角"
+      ]
+    },
+    {
+      "id": "q_math_12a_4_1_02",
+      "kp_id": "cnm_s_math_12a_4_1",
+      "type": "fill",
+      "stem": "正方体的体对角线长为 √3，则正方体的棱长是 ____。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "正方体体对角线长 d = a√3，其中 a 为棱长。",
+        "代入 √3 = a√3，得 a = 1。",
+        "所以棱长为 1。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "空间向量",
+        "正方体"
+      ]
+    },
+    {
+      "id": "q_math_12a_4_1_03",
+      "kp_id": "cnm_s_math_12a_4_1",
+      "type": "judge",
+      "stem": "求二面角的大小时，必须把二面角转化为平面角来计算。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "二面角是两个半平面的交线所成的角，一般不能直接测量。",
+        "在棱上取点，作两个半平面内的射线，垂线所成的角即平面角。",
+        "所以必须转化为平面角，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "二面角"
+      ]
+    },
+    {
+      "id": "q_math_12a_4_2_01",
+      "kp_id": "cnm_s_math_12a_4_2",
+      "type": "single",
+      "stem": "一个球的半径为 3，则它的体积是（ ）",
+      "options": [
+        "36π",
+        "12π",
+        "108π",
+        "27π"
+      ],
+      "answer": [
+        "36π"
+      ],
+      "explanation": [
+        "球的体积公式 V = (4/3)πR³。",
+        "代入 R = 3，得 V = (4/3)π×27 = 36π。",
+        "注意别把体积公式与表面积 S = 4πR² 混用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "球体积"
+      ]
+    },
+    {
+      "id": "q_math_12a_4_2_02",
+      "kp_id": "cnm_s_math_12a_4_2",
+      "type": "fill",
+      "stem": "半径为 2 的球被距球心 1 处的平面所截，截面圆的半径是 ____。",
+      "options": [],
+      "answer": [
+        "√3",
+        "1.732"
+      ],
+      "explanation": [
+        "设球心到截面圆心的距离为 d = 1，球半径 R = 2。",
+        "截面圆半径 r 满足 r² = R² - d² = 4 - 1 = 3。",
+        "所以 r = √3。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "球的截面"
+      ]
+    },
+    {
+      "id": "q_math_12a_4_2_03",
+      "kp_id": "cnm_s_math_12a_4_2",
+      "type": "judge",
+      "stem": "圆锥的体积等于同底等高圆柱体积的三分之一。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "圆柱体积 V柱 = Sh，圆锥体积 V锥 = (1/3)Sh。",
+        "两者底面积与高都相同时，V锥 = (1/3)V柱。",
+        "所以命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "锥体体积"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_1_01",
+      "kp_id": "cnm_s_math_12a_5_1",
+      "type": "single",
+      "stem": "椭圆 x²/25 + y²/16 = 1 的离心率是（ ）",
+      "options": [
+        "0.6",
+        "0.8",
+        "0.4",
+        "1.25"
+      ],
+      "answer": [
+        "0.6"
+      ],
+      "explanation": [
+        "标准式中 a² = 25，b² = 16，所以 a = 5，b = 4。",
+        "椭圆中 c² = a² - b² = 25 - 16 = 9，故 c = 3。",
+        "离心率 e = c/a = 3/5 = 0.6，所以选 A。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "椭圆",
+        "离心率"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_1_02",
+      "kp_id": "cnm_s_math_12a_5_1",
+      "type": "fill",
+      "stem": "双曲线 x²/9 - y²/16 = 1 的离心率是 ____。",
+      "options": [],
+      "answer": [
+        "5/3",
+        "1.667"
+      ],
+      "explanation": [
+        "双曲线中 a² = 9，b² = 16，故 a = 3，b = 4。",
+        "双曲线满足 c² = a² + b² = 9 + 16 = 25，所以 c = 5。",
+        "离心率 e = c/a = 5/3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "双曲线",
+        "离心率"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_1_03",
+      "kp_id": "cnm_s_math_12a_5_1",
+      "type": "judge",
+      "stem": "抛物线 y² = 8x 的焦点坐标是 (2, 0)。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "抛物线标准式 y² = 2px，其中 p = 4。",
+        "焦点为 (p/2, 0) = (2, 0)，准线为 x = -p/2 = -2。",
+        "所以命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "抛物线"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_2_01",
+      "kp_id": "cnm_s_math_12a_5_2",
+      "type": "single",
+      "stem": "直线 y = x + 1 与椭圆 x²/4 + y²/3 = 1 联立后，关于 x 的方程是（ ）",
+      "options": [
+        "7x² + 8x - 8 = 0",
+        "x² + 4x - 5 = 0",
+        "7x² + 8x + 8 = 0",
+        "3x² + 8x - 8 = 0"
+      ],
+      "answer": [
+        "7x² + 8x - 8 = 0"
+      ],
+      "explanation": [
+        "把 y = x + 1 代入 x²/4 + y²/3 = 1，两边乘 12。",
+        "得 3x² + 4(x+1)² = 12。",
+        "展开得 3x² + 4x² + 8x + 4 = 12，即 7x² + 8x - 8 = 0。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "直线与椭圆"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_2_02",
+      "kp_id": "cnm_s_math_12a_5_2",
+      "type": "fill",
+      "stem": "圆 x² + y² = 1 上过点 (1, 0) 的切线方程是 ____。",
+      "options": [],
+      "answer": [
+        "x = 1",
+        "x=1"
+      ],
+      "explanation": [
+        "圆心为 (0,0)，半径为 1，点 (1,0) 在圆上。",
+        "半径 O(1,0) 垂直于切线，所以切线是过 (1,0) 的竖直线。",
+        "故切线方程为 x = 1。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "圆的切线"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_2_03",
+      "kp_id": "cnm_s_math_12a_5_2",
+      "type": "judge",
+      "stem": "直线与圆锥曲线联立消元后，判别式 Δ < 0 说明直线与曲线相离。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "消元得到关于 x 的二次方程，其判别式反映交点个数。",
+        "Δ > 0 有两个不同交点（相交），Δ = 0 有一个交点（相切）。",
+        "Δ < 0 无交点（相离），所以命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "位置关系"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_3_01",
+      "kp_id": "cnm_s_math_12a_5_3",
+      "type": "single",
+      "stem": "已知椭圆 x²/a² + y²/b² = 1（a > b > 0）的离心率为 1/2，则 a : b 等于（ ）",
+      "options": [
+        "2 : √3",
+        "√3 : 2",
+        "1 : 1",
+        "2 : 1"
+      ],
+      "answer": [
+        "2 : √3"
+      ],
+      "explanation": [
+        "e = c/a = 1/2，所以 c = a/2。",
+        "椭圆中 b² = a² - c² = a² - a²/4 = 3a²/4。",
+        "故 b = (√3/2)a，a : b = 2 : √3。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "离心率",
+        "求参"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_3_02",
+      "kp_id": "cnm_s_math_12a_5_3",
+      "type": "fill",
+      "stem": "椭圆 x²/25 + y²/16 = 1 的焦距是 ____（即两焦点之间的距离）。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "a = 5，b = 4，c = √(25-16) = 3。",
+        "焦距 2c = 6。",
+        "注意焦距是 2c 而非 c，c = 3 是半焦距。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "椭圆",
+        "焦距"
+      ]
+    },
+    {
+      "id": "q_math_12a_5_3_03",
+      "kp_id": "cnm_s_math_12a_5_3",
+      "type": "judge",
+      "stem": "求圆锥曲线中参数取值范围时，只需考虑二次方程的判别式。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "除了判别式条件，还必须考虑曲线定义域的限制。",
+        "如椭圆上点的坐标需满足 x 的取值范围。",
+        "只考虑判别式会得到偏大的参数范围，命题错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "取值范围"
+      ]
+    },
+    {
+      "id": "q_math_12a_6_1_01",
+      "kp_id": "cnm_s_math_12a_6_1",
+      "type": "single",
+      "stem": "某商品成本为 40 元，售价为 50 元时每天可卖 100 件。若售价每涨 1 元则少卖 2 件，则日利润最大时的售价是（ ）",
+      "options": [
+        "55 元",
+        "58 元",
+        "60 元",
+        "52 元"
+      ],
+      "answer": [
+        "55 元"
+      ],
+      "explanation": [
+        "设涨价 x 元，则售价 50+x，销量 100-2x。",
+        "利润 P = (50+x-40)(100-2x) = 1000 + 80x - 2x²。",
+        "对称轴 x = 80/4 = 5，此时售价 50+5 = 55 元，最大利润 1200 元。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "数学建模",
+        "最值"
+      ]
+    },
+    {
+      "id": "q_math_12a_6_1_02",
+      "kp_id": "cnm_s_math_12a_6_1",
+      "type": "fill",
+      "stem": "已知 x ∈ [1, 3]，则函数 y = x + 2/x 的最小值是 ____。",
+      "options": [],
+      "answer": [
+        "2√2",
+        "2.828"
+      ],
+      "explanation": [
+        "求导 y' = 1 - 2/x²。",
+        "令 y' = 0 得 x = √2（负值舍去），落在区间 [1, 3] 内。",
+        "此时 y = √2 + 2/√2 = 2√2 ≈ 2.828，小于端点值 y(1) = 3，所以最小值为 2√2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "最值",
+        "定义域"
+      ]
+    },
+    {
+      "id": "q_math_12a_6_1_03",
+      "kp_id": "cnm_s_math_12a_6_1",
+      "type": "judge",
+      "stem": "数学建模求出结果后，还必须回到实际情境检验其合理性。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "建模是一个假设与近似的过程，可能出现与现实不符的结果。",
+        "检验能发现建模中的疏漏，如变量设错、约束遗漏。",
+        "所以命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数学建模"
+      ]
+    },
+    {
+      "id": "q_math_12a_6_2_01",
+      "kp_id": "cnm_s_math_12a_6_2",
+      "type": "single",
+      "stem": "当 x > 0 时，x + 4/x 的最小值是（ ）",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "基本不等式 √(ab) ≤ (a+b)/2，取 a = x，b = 4/x。",
+        "因 x > 0、4/x > 0，满足使用条件。",
+        "所以 x + 4/x ≥ 2√4 = 4，当且仅当 x = 4/x 即 x = 2 时取等。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "基本不等式"
+      ]
+    },
+    {
+      "id": "q_math_12a_6_2_02",
+      "kp_id": "cnm_s_math_12a_6_2",
+      "type": "fill",
+      "stem": "当 x > 0 时，x + 16/x 的最小值是 ____。",
+      "options": [],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "基本不等式：x + 16/x ≥ 2√(x×16/x) = 2√16 = 8。",
+        "等号成立条件是 x = 16/x，即 x = 4。",
+        "所以最小值为 8。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "基本不等式"
+      ]
+    },
+    {
+      "id": "q_math_12a_6_2_03",
+      "kp_id": "cnm_s_math_12a_6_2",
+      "type": "judge",
+      "stem": "对任意实数 x，x + 4/x ≥ 4 恒成立。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "基本不等式要求两个数都为正，这里 4/x 要求 x > 0。",
+        "当 x < 0 时，4/x 为负，x + 4/x 为负数，不满足 ≥ 4。",
+        "例如 x = -2 时 x + 4/x = -2 - 2 = -4，所以命题错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基本不等式",
+        "适用条件"
+      ]
+    }
+  ]
+}

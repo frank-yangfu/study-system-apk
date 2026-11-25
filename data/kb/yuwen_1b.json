@@ -1,0 +1,1043 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "1b",
+    "stage": "小学",
+    "grade": "一年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yuwen_1b_1_1",
+      "name": "汉语拼音字母表与音序",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 1,
+      "chapter": "第一单元 识字（一）",
+      "section": "语文园地一 汉语拼音字母表",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_6_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·汉语拼音字母表",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "汉语拼音字母表共 26 个大写字母，与 26 个小写字母一一对应",
+        "字母表按 a b c d e f g 的顺序排列，大写字母要会认会写",
+        "大写字母 A、B、C、D 的小写分别是 a、b、c、d",
+        "音序是音节第一个字母的大写形式，「春」的音序是 C"
+      ],
+      "confusions": [
+        "把大写字母 B 和 D 的小写写成 d 和 b，左右颠倒",
+        "把「zh」的音序写成 Z 以外的字母，忽略取音节首字母",
+        "认为字母表只有 23 个字母，漏掉一部分"
+      ],
+      "typical_types": [
+        "认读并书写大写字母",
+        "写出汉字的音序",
+        "按字母表顺序排列字母"
+      ],
+      "mastery_signs": [
+        "能按顺序背出 26 个字母",
+        "能写出「树」的音序是 S"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_1_2",
+      "name": "音序查字法",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 1,
+      "chapter": "第一单元 识字（一）",
+      "section": "语文园地一 查字典",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·查字典",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "音序查字法分三步：找音序、找音节、按页码翻字典",
+        "查「妈」先找音序 M，再在 M 下找音节 ma，最后按页码找到「妈」",
+        "只有知道字的读音、不会写字时才用音序查字法",
+        "字典的「汉语拼音音节索引」按字母表顺序排列"
+      ],
+      "confusions": [
+        "查字时把音序写成小写字母 m，音序必须用大写",
+        "知道字形不会读音时仍用音序查字法，应改用部首查字法",
+        "找到音节后忘记看后面的页码，直接乱翻"
+      ],
+      "typical_types": [
+        "按步骤用音序查字法查字",
+        "判断该用音序还是部首查字法",
+        "填写音序和音节"
+      ],
+      "mastery_signs": [
+        "能按三步查出「晴」字",
+        "能说出不会读的字要用部首查字法"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_2_1",
+      "name": "识字方法：加一加·减一减·换一换",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 2,
+      "chapter": "第二单元 识字（二）",
+      "section": "识字 小青蛙·猜字谜",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_1_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·识字方法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "加一加：熟字加偏旁，如「青」加三点水成「清」",
+        "减一减：熟字去掉偏旁，如「清」去掉三点水还是「青」",
+        "换一换：换掉偏旁，如「清」换成日字旁成「晴」",
+        "形声字形旁表义、声旁表音，「清」的三点水表示与水有关"
+      ],
+      "confusions": [
+        "把「晴」写成目字旁，晴天与太阳有关应用日字旁",
+        "认为「清」「晴」「情」是同一个字的不同写法",
+        "换偏旁时把整个字都换掉，没有保留声旁"
+      ],
+      "typical_types": [
+        "给熟字加偏旁组新字",
+        "辨认形近字并组词",
+        "按形旁推断字义"
+      ],
+      "mastery_signs": [
+        "能写出「青」加不同偏旁组成的清、晴、情、请",
+        "能说出「晴」是日字旁与太阳有关"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_3_1",
+      "name": "古诗诵读：春晓·赠汪伦·寻隐者不遇",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 3,
+      "chapter": "第三单元 课文（一）",
+      "section": "语文园地 日积月累",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·古诗积累",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少",
+        "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声。桃花潭水深千尺，不及汪伦送我情",
+        "《寻隐者不遇》贾岛：松下问童子，言师采药去。只在此山中，云深不知处",
+        "《春晓》写春天早晨睡醒后的所见所闻，表达惜春之情"
+      ],
+      "confusions": [
+        "把「处处闻啼鸟」写成「处处闻鸟啼」",
+        "把《赠汪伦》的「桃花潭水深千尺」记成「三千尺」",
+        "把《寻隐者不遇》的「云深不知处」理解成不知道云有多深"
+      ],
+      "typical_types": [
+        "补写诗句",
+        "诗句与作者对应",
+        "理解诗句大意"
+      ],
+      "mastery_signs": [
+        "能完整背诵三首古诗",
+        "能说出「不及汪伦送我情」表达朋友情深"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_4_1",
+      "name": "古诗诵读：静夜思·池上·小池",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文（二）",
+      "section": "课文 静夜思·古诗二首",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·古诗默写",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "《静夜思》李白：床前明月光，疑是地上霜。举头望明月，低头思故乡",
+        "《池上》白居易：小娃撑小艇，偷采白莲回。不解藏踪迹，浮萍一道开",
+        "《小池》杨万里：泉眼无声惜细流，树阴照水爱晴柔。小荷才露尖尖角，早有蜻蜓立上头",
+        "「疑是地上霜」的「疑」是「好像」的意思，不是怀疑"
+      ],
+      "confusions": [
+        "把「举头望明月」写成「举头望明天」",
+        "把「疑是地上霜」的「疑」解释成「怀疑」",
+        "把《池上》的「小娃」理解为小孩在池塘边玩，实际是撑船采莲"
+      ],
+      "typical_types": [
+        "补写诗句",
+        "解释诗句中关键字的意思",
+        "体会诗人表达的感情"
+      ],
+      "mastery_signs": [
+        "能默写《静夜思》全诗",
+        "能说出「小荷才露尖尖角」写的是初夏荷花"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_4_2",
+      "name": "课文理解：荷叶圆圆·要下雨了",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文（二）",
+      "section": "课文 荷叶圆圆·要下雨了",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_4_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课文理解",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "《荷叶圆圆》中荷叶是小水珠的摇篮、小蜻蜓的停机坪、小青蛙的歌台、小鱼儿的凉伞",
+        "《要下雨了》中燕子低飞、小鱼游到水面、蚂蚁搬家都是下雨前的现象",
+        "「摇篮」把小水珠在荷叶上滚动的样子写得很可爱",
+        "课文用「荷叶圆圆的，绿绿的」开头，先写样子再写作用"
+      ],
+      "confusions": [
+        "把荷叶是小蜻蜓的「停机坪」记成「飞机场」",
+        "认为燕子低飞是因为饿了找虫子吃，其实是气压低虫子飞不高",
+        "把下雨前的现象与晴天现象混淆"
+      ],
+      "typical_types": [
+        "搭配谁把荷叶当作什么",
+        "判断下雨前的自然现象",
+        "找出文中的比喻"
+      ],
+      "mastery_signs": [
+        "能说出四种小动物把荷叶当成了什么",
+        "能举出两个下雨前的现象"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_5_1",
+      "name": "课文理解：小公鸡和小鸭子·小猴子下山",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 5,
+      "chapter": "第五单元 课文（三）",
+      "section": "课文 小公鸡和小鸭子·小猴子下山",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_4_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课文道理",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "《小公鸡和小鸭子》告诉我们朋友之间要互相帮助",
+        "小鸭子会游泳，小公鸡不会游泳，小公鸡下水差点淹死，被小鸭子救起",
+        "《小猴子下山》中小猴子掰玉米、摘桃子、抱西瓜、追兔子，最后两手空空",
+        "《小猴子下山》的道理：做事要一心一意，不能三心二意"
+      ],
+      "confusions": [
+        "认为《小猴子下山》中小猴子最后得到了兔子",
+        "把《小公鸡和小鸭子》的道理说成「要各自管好自己」",
+        "记错小猴子下山的顺序：先掰玉米，再摘桃子，再抱西瓜"
+      ],
+      "typical_types": [
+        "概括课文告诉我们的道理",
+        "按顺序排列故事情节",
+        "判断人物做法对错"
+      ],
+      "mastery_signs": [
+        "能说出小猴子为什么最后两手空空",
+        "能用一句话说出两篇课文的道理"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_6_1",
+      "name": "词语搭配与「的」字短语",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 6,
+      "chapter": "第六单元 识字（三）",
+      "section": "语文园地 词语积累",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·词语搭配",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "「的」字短语：形容词加「的」加名词，如「红红的太阳」",
+        "「地」字短语：修饰动作，如「飞快地跑」",
+        "ABB 式词语：红彤彤、绿油油、亮晶晶",
+        "AABB 式词语：高高兴兴、干干净净、明明白白"
+      ],
+      "confusions": [
+        "把「飞快地跑」写成「飞快的跑」，修饰动作要用「地」",
+        "把「红红的苹果」写成「红红地苹果」",
+        "认为 ABB 与 AABB 是同一种构词方式"
+      ],
+      "typical_types": [
+        "填写「的」「地」「得」",
+        "照样子写 ABB、AABB 式词语",
+        "搭配形容词与名词"
+      ],
+      "mastery_signs": [
+        "能正确写出「蓝蓝的天空」「慢慢地走」",
+        "能各举两个 ABB、AABB 式词语"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1b_6_2",
+      "name": "把句子写完整与对话标点",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级下册",
+      "book_id": "1b",
+      "chapter_no": 6,
+      "chapter": "第六单元 识字（三）",
+      "section": "句子与标点",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·句子与标点",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "完整的句子一般包括「谁」「做什么」，如「小明在教室里读书」",
+        "写话时句子要完整，不能只写「在教室里读书」而漏掉「谁」",
+        "人物说的话要用冒号和引号，如「老师说：『同学们好！』」",
+        "引号里的话说完，句末标点放在后引号里面"
+      ],
+      "confusions": [
+        "写句子时漏掉主语，只写动作",
+        "把冒号或引号漏写，人物对话分不清是谁说的",
+        "把句末标点写在后引号外面"
+      ],
+      "typical_types": [
+        "补全句子",
+        "给对话加冒号和引号",
+        "判断句子是否完整"
+      ],
+      "mastery_signs": [
+        "能把「在操场上跑步」补成完整句子",
+        "能给人物对话正确加上冒号引号"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_p_1b_1_1_1",
+      "kp_id": "cnm_p_yuwen_1b_1_1",
+      "type": "single",
+      "stem": "汉语拼音字母表按顺序排列。大写字母「B」前面的字母和后面的字母分别是（ ）",
+      "options": [
+        "A 和 C",
+        "C 和 A",
+        "A 和 D",
+        "D 和 E"
+      ],
+      "answer": [
+        "A 和 C"
+      ],
+      "explanation": [
+        "字母表顺序是「a b c d e f g」，B 前面是 A，后面是 C。",
+        "大写字母 A、B、C、D 对应的小写是 a、b、c、d。",
+        "字母表一共 26 个字母，要从头到尾按顺序记熟。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "字母表"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_1_1_2",
+      "kp_id": "cnm_p_yuwen_1b_1_1",
+      "type": "fill",
+      "stem": "音序是音节第一个字母的大写形式。请写出「春」（chūn）这个字的音序。",
+      "options": [],
+      "answer": [
+        "C",
+        "c"
+      ],
+      "explanation": [
+        "「春」的音节是「chūn」，第一个字母是 c。",
+        "音序要用大写字母，所以写成「C」，不是小写「c」。",
+        "查字典时先在「汉语拼音音节索引」里找音序 C。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "音序"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_1_1_3",
+      "kp_id": "cnm_p_yuwen_1b_1_1",
+      "type": "judge",
+      "stem": "大写字母「D」的小写是「b」，大写字母「B」的小写是「d」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "大写字母「D」的小写是「d」，不是「b」。",
+        "大写字母「B」的小写是「b」，两个字母不能对调。",
+        "「b」和「d」只是左右方向不同，写的时候要分清。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "大小写字母"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_1_2_1",
+      "kp_id": "cnm_p_yuwen_1b_1_2",
+      "type": "single",
+      "stem": "用音序查字法查「晴」字，第一步应该在「汉语拼音音节索引」里找到（ ）",
+      "options": [
+        "音序 Q",
+        "音序 P",
+        "音节 qing",
+        "部首日"
+      ],
+      "answer": [
+        "音序 Q"
+      ],
+      "explanation": [
+        "音序查字法第一步是找音序，「晴」读 qíng，音序是「Q」。",
+        "第二步在 Q 下找到音节「qing」，第三步按页码翻到「晴」。",
+        "「部首日」是部首查字法的第一步，不是音序查字法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "音序查字法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_1_2_2",
+      "kp_id": "cnm_p_yuwen_1b_1_2",
+      "type": "single",
+      "stem": "遇到一个只会写、不会读的字，比如看到路牌上的「圩」字不知道念什么，应该用（ ）",
+      "options": [
+        "部首查字法",
+        "音序查字法",
+        "数笔画查字法",
+        "问同学"
+      ],
+      "answer": [
+        "部首查字法"
+      ],
+      "explanation": [
+        "音序查字法必须先知道「圩」的读音，不会读就查不了。",
+        "部首查字法先找部首「土」，再数除去部首后的「3」画。",
+        "会读不会写的字用音序查字法，会写不会读的字用部首查字法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "查字典方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_1_2_3",
+      "kp_id": "cnm_p_yuwen_1b_1_2",
+      "type": "fill",
+      "stem": "用音序查字法查「妈」字，先找音序 M，再在 M 下找到音节 mā，最后按字典上的页码翻到正文。这个音节是「ma」，请写出它的音序。",
+      "options": [],
+      "answer": [
+        "M",
+        "m"
+      ],
+      "explanation": [
+        "「妈」读「mā」，音节第一个字母是 m，音序写作大写「M」。",
+        "在音节索引的 M 部分按顺序找到「ma」，后面标着页码。",
+        "查到页码后翻到正文，就能看到「妈」字和它的意思。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "音序查字法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_2_1_1",
+      "kp_id": "cnm_p_yuwen_1b_2_1",
+      "type": "single",
+      "stem": "「青」加上三点水组成「清」，表示水很干净。如果用「青」做声旁，加上日字旁组成的字是（ ）",
+      "options": [
+        "晴",
+        "情",
+        "请",
+        "睛"
+      ],
+      "answer": [
+        "晴"
+      ],
+      "explanation": [
+        "「青」加日字旁成「晴」，与太阳、天气有关，如「晴天」。",
+        "「情」是竖心旁，与心情有关；「请」是言字旁，与说话有关。",
+        "形声字的形旁表示意思，声旁「青」提示读音都是 qing。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "形声字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_2_1_2",
+      "kp_id": "cnm_p_yuwen_1b_2_1",
+      "type": "fill",
+      "stem": "用「减一减」的方法识字：「清」去掉三点水，剩下的字读「qīng」，请写出这个字。",
+      "options": [],
+      "answer": [
+        "青"
+      ],
+      "explanation": [
+        "「清」去掉三点水就是「青」，这种方法叫「减一减」。",
+        "「青」加上不同偏旁可以组成「清、晴、情、请、睛」等字。",
+        "这些字的读音都和「青」相近，说明「青」是声旁。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "识字方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_2_1_3",
+      "kp_id": "cnm_p_yuwen_1b_2_1",
+      "type": "judge",
+      "stem": "「睛」是目字旁，因为眼睛的「睛」与眼睛有关，形旁能提示字义。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「睛」的偏旁是「目」，目表示眼睛，所以「眼睛」用目字旁。",
+        "「晴」是日字旁，与太阳有关；两个字形近但偏旁不同。",
+        "形声字的形旁提示字义，这是区别形近字的好办法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "形近字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_3_1_1",
+      "kp_id": "cnm_p_yuwen_1b_3_1",
+      "type": "single",
+      "stem": "《春晓》中「夜来风雨声」的下一句是（ ）",
+      "options": [
+        "花落知多少",
+        "处处闻啼鸟",
+        "春眠不觉晓",
+        "不及汪伦送我情"
+      ],
+      "answer": [
+        "花落知多少"
+      ],
+      "explanation": [
+        "《春晓》全诗是「春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少」。",
+        "「花落知多少」写诗人猜想夜里的风雨打落了多少花。",
+        "这首诗的作者是唐代诗人孟浩然，写春天早晨的感受。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "春晓"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_3_1_2",
+      "kp_id": "cnm_p_yuwen_1b_3_1",
+      "type": "fill",
+      "stem": "补写《赠汪伦》中的诗句：「桃花潭水深千尺，____。」",
+      "options": [],
+      "answer": [
+        "不及汪伦送我情"
+      ],
+      "explanation": [
+        "《赠汪伦》后两句是「桃花潭水深千尺，不及汪伦送我情」。",
+        "「不及」是比不上，用潭水之深反衬朋友情谊更深。",
+        "前两句是「李白乘舟将欲行，忽闻岸上踏歌声」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "赠汪伦",
+        "默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_3_1_3",
+      "kp_id": "cnm_p_yuwen_1b_3_1",
+      "type": "single",
+      "stem": "《寻隐者不遇》中「松下问童子」的下一句是（ ）",
+      "options": [
+        "言师采药去",
+        "只在此山中",
+        "云深不知处",
+        "花落知多少"
+      ],
+      "answer": [
+        "言师采药去"
+      ],
+      "explanation": [
+        "《寻隐者不遇》全诗是「松下问童子，言师采药去。只在此山中，云深不知处」。",
+        "「言师采药去」是童子回答：师父采药去了。",
+        "最后一句「云深不知处」说山中云雾太深，不知人在哪里。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "寻隐者不遇"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_4_1_1",
+      "kp_id": "cnm_p_yuwen_1b_4_1",
+      "type": "single",
+      "stem": "《静夜思》中「床前明月光」的下一句是（ ）",
+      "options": [
+        "疑是地上霜",
+        "举头望明月",
+        "低头思故乡",
+        "处处闻啼鸟"
+      ],
+      "answer": [
+        "疑是地上霜"
+      ],
+      "explanation": [
+        "《静夜思》前两句是「床前明月光，疑是地上霜」。",
+        "「疑是」是「好像是」，把月光错看成地上的白霜。",
+        "后两句「举头望明月，低头思故乡」写诗人思念家乡。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "静夜思"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_4_1_2",
+      "kp_id": "cnm_p_yuwen_1b_4_1",
+      "type": "single",
+      "stem": "《小池》中「小荷才露尖尖角」的下一句是（ ）",
+      "options": [
+        "早有蜻蜓立上头",
+        "树阴照水爱晴柔",
+        "泉眼无声惜细流",
+        "映日荷花别样红"
+      ],
+      "answer": [
+        "早有蜻蜓立上头"
+      ],
+      "explanation": [
+        "《小池》后两句是「小荷才露尖尖角，早有蜻蜓立上头」。",
+        "「尖尖角」写刚露出水面的荷叶嫩芽，卷成尖角的样子。",
+        "前两句是「泉眼无声惜细流，树阴照水爱晴柔」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "小池"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_4_1_3",
+      "kp_id": "cnm_p_yuwen_1b_4_1",
+      "type": "judge",
+      "stem": "《池上》中「不解藏踪迹」的「不解」是「不懂得」的意思，写小娃不知道隐藏自己留下的痕迹。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「不解」在这里是「不懂得、不知道」，不是「不理解」。",
+        "小娃「偷采白莲回」，浮萍被小船分开，留下一道水路。",
+        "后一句「浮萍一道开」就是被人发现踪迹的原因。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "池上",
+        "字义"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_4_2_1",
+      "kp_id": "cnm_p_yuwen_1b_4_2",
+      "type": "single",
+      "stem": "《荷叶圆圆》中，小青蛙把圆圆的荷叶当作（ ）",
+      "options": [
+        "歌台",
+        "摇篮",
+        "停机坪",
+        "凉伞"
+      ],
+      "answer": [
+        "歌台"
+      ],
+      "explanation": [
+        "课文中写「小青蛙说：荷叶是我的歌台」，它在荷叶上呱呱地放声歌唱。",
+        "小水珠把荷叶当作「摇篮」，小蜻蜓当作「停机坪」。",
+        "小鱼儿把荷叶当作「凉伞」，四种小动物各有各的说法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "荷叶圆圆"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_4_2_2",
+      "kp_id": "cnm_p_yuwen_1b_4_2",
+      "type": "single",
+      "stem": "《要下雨了》中，燕子低飞、小鱼游到水面上来、蚂蚁搬家，这些都说明（ ）",
+      "options": [
+        "要下雨了",
+        "天要放晴",
+        "春天来了",
+        "起风了"
+      ],
+      "answer": [
+        "要下雨了"
+      ],
+      "explanation": [
+        "下雨前空气潮湿，虫子翅膀沾水飞不高，燕子就低飞捉虫。",
+        "水里闷得很，小鱼游到水面上来透气，课文里写「小鱼游到水面上来了」。",
+        "蚂蚁忙着往高处搬东西，也是「要下雨了」的信号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "要下雨了"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_4_2_3",
+      "kp_id": "cnm_p_yuwen_1b_4_2",
+      "type": "fill",
+      "stem": "《荷叶圆圆》中「荷叶圆圆的，绿绿的」，小水珠把荷叶当作摇篮。小蜻蜓把荷叶当作什么？请写出这个词。",
+      "options": [],
+      "answer": [
+        "停机坪"
+      ],
+      "explanation": [
+        "课文写「小蜻蜓说：荷叶是我的停机坪」，它立在荷叶上展开翅膀。",
+        "「停机坪」是飞机停靠的地方，用来比喻小蜻蜓停在荷叶上。",
+        "小青蛙把荷叶当作「歌台」，小鱼儿当作「凉伞」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "荷叶圆圆",
+        "比喻"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_5_1_1",
+      "kp_id": "cnm_p_yuwen_1b_5_1",
+      "type": "single",
+      "stem": "《小猴子下山》中，小猴子最后为什么两手空空（ ）",
+      "options": [
+        "它见一样丢一样，三心二意",
+        "它把东西都送给了别人",
+        "它下山时把东西弄丢了",
+        "它只摘了一个桃子"
+      ],
+      "answer": [
+        "它见一样丢一样，三心二意"
+      ],
+      "explanation": [
+        "小猴子先掰玉米，看见桃子就「扔了玉米去摘桃子」。",
+        "后来又扔了桃子去抱西瓜，最后追小兔子，兔子跑进树林不见了。",
+        "这个故事告诉我们做事要「一心一意」，不能三心二意。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "小猴子下山",
+        "道理"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_5_1_2",
+      "kp_id": "cnm_p_yuwen_1b_5_1",
+      "type": "single",
+      "stem": "《小公鸡和小鸭子》中，小公鸡不听小鸭子劝告下了水，结果（ ）",
+      "options": [
+        "差点淹死，被小鸭子救起",
+        "学会了游泳",
+        "捉到了很多鱼",
+        "和小鸭子一起上岸"
+      ],
+      "answer": [
+        "差点淹死，被小鸭子救起"
+      ],
+      "explanation": [
+        "小公鸡不会游泳，下水后直喊「救命」，小鸭子飞快地游过去救它。",
+        "小鸭子会游泳，还捉鱼给小公鸡吃，体现「朋友之间要互相帮助」。",
+        "课文告诉我们：要听朋友的劝告，也要学习别人的长处。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "小公鸡和小鸭子"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_5_1_3",
+      "kp_id": "cnm_p_yuwen_1b_5_1",
+      "type": "judge",
+      "stem": "《小公鸡和小鸭子》告诉我们，朋友之间应该互相帮助、取长补短。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "小鸭子帮小公鸡捉鱼、救小公鸡上岸，体现了「互相帮助」。",
+        "小公鸡会捉虫，也捉虫子给小鸭子吃，各有各的长处。",
+        "所以课文的道理是朋友要「互相帮助、取长补短」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "课文道理"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_6_1_1",
+      "kp_id": "cnm_p_yuwen_1b_6_1",
+      "type": "single",
+      "stem": "「红红的苹果」中「的」用得正确。下面哪个短语中的「de」也应该用「的」（ ）",
+      "options": [
+        "蓝蓝的天空",
+        "慢慢地走",
+        "跑得快",
+        "高兴地说"
+      ],
+      "answer": [
+        "蓝蓝的天空"
+      ],
+      "explanation": [
+        "「蓝蓝的天空」是形容词加「的」加名词，与「红红的苹果」结构相同。",
+        "「慢慢地走」「高兴地说」修饰的是动作，要用「地」。",
+        "「跑得快」后面补充说明程度，要用「得」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "的、地、得"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_6_1_2",
+      "kp_id": "cnm_p_yuwen_1b_6_1",
+      "type": "fill",
+      "stem": "照样子写词语：红彤彤、绿油油、亮晶晶，这样的词语叫 ABB 式。请写一个 ABB 式词语，如「白____」。",
+      "options": [],
+      "answer": [
+        "白茫茫",
+        "白花花",
+        "白胖胖"
+      ],
+      "explanation": [
+        "「红彤彤」「绿油油」都是 ABB 式，后两个字相同。",
+        "常用的 ABB 式还有「白茫茫」「白花花」「金灿灿」「黑乎乎」。",
+        "AABB 式则是「高高兴兴」「干干净净」，两种构词方式不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "词语积累"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_6_1_3",
+      "kp_id": "cnm_p_yuwen_1b_6_1",
+      "type": "single",
+      "stem": "「高高兴兴、干干净净、明明白白」这一类词语的构词方式是（ ）",
+      "options": [
+        "AABB 式",
+        "ABB 式",
+        "ABAB 式",
+        "AABC 式"
+      ],
+      "answer": [
+        "AABB 式"
+      ],
+      "explanation": [
+        "「高高兴兴」由「高兴」重叠而成，前后两字各自重叠，是 AABB 式。",
+        "ABB 式是「红彤彤」「绿油油」，只有后两个字相同。",
+        "ABAB 式是「商量商量」「研究研究」，重叠方式又不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "词语积累"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_6_2_1",
+      "kp_id": "cnm_p_yuwen_1b_6_2",
+      "type": "single",
+      "stem": "下面哪一句是完整的句子，说出了「谁」和「做什么」（ ）",
+      "options": [
+        "小明在教室里读书。",
+        "在教室里读书。",
+        "教室里读书的。",
+        "读书在教室里。"
+      ],
+      "answer": [
+        "小明在教室里读书。"
+      ],
+      "explanation": [
+        "完整的句子要说清「谁」和「做什么」，「小明」是谁，「读书」是做什么。",
+        "「在教室里读书」只有动作，没说清是谁，句子不完整。",
+        "写话时先想清楚谁、做什么、在哪里，句子就完整了。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "句子完整"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_6_2_2",
+      "kp_id": "cnm_p_yuwen_1b_6_2",
+      "type": "single",
+      "stem": "人物说的话要用冒号和引号。下面标点使用正确的是（ ）",
+      "options": [
+        "老师说：「同学们好！」",
+        "老师说，同学们好！",
+        "老师说：同学们好！",
+        "老师说「同学们好！」。"
+      ],
+      "answer": [
+        "老师说：「同学们好！」"
+      ],
+      "explanation": [
+        "提示语「老师说」后面用冒号，人物的话用引号括起来。",
+        "引号里的话说完，感叹号放在后引号里面，如「同学们好！」。",
+        "如果提示语在后，则写成「同学们好！」老师说。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "冒号引号"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1b_6_2_3",
+      "kp_id": "cnm_p_yuwen_1b_6_2",
+      "type": "judge",
+      "stem": "「公园里的花开了」这句话缺主语，不能算完整的句子。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "「公园里的花」就是这句话的主语，说了「谁（什么）」。",
+        "「开了」是谓语，说明花怎么样，所以句子是完整的。",
+        "真正缺主语的是「在公园里看花」这样的句子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "句子完整"
+      ]
+    }
+  ]
+}

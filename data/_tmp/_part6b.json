@@ -1,0 +1,407 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "6b",
+    "stage": "小学",
+    "grade": "六年级下册",
+    "version": "2.0.0"
+  },
+  "kps": [
+    {
+      "ch": 1,
+      "n": 1,
+      "name": "一般过去时：规则与不规则动词过去式",
+      "freq": "high",
+      "tag": "小学高频·一般过去时",
+      "chapter": "第一单元 How was your weekend?",
+      "section": "Unit 1 语法·一般过去时",
+      "must_know": [
+        "一般过去时表示过去发生的动作，常与 yesterday、last week 连用。",
+        "规则动词加 -ed，如 play→played、visit→visited。",
+        "不规则动词需单独记，如 go→went、do→did、have→had、see→saw。",
+        "否定句用 didn't + 动词原形，如 I didn't go to school yesterday."
+      ],
+      "confusions": [
+        "把 go 的过去式写成 goed，应为 went。",
+        "写成 I didn't went，didn't 后动词要用原形 go。",
+        "看到 yesterday 仍用一般现在时。"
+      ],
+      "typical_types": [
+        "动词过去式填空",
+        "选择正确时态",
+        "否定句改写"
+      ],
+      "mastery_signs": [
+        "能写出常见不规则动词的过去式",
+        "能用过去时描述上周末活动"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— What ___ you do last Sunday? — I ___ to the park with my friends.",
+          "options": [
+            "did; went",
+            "do; go",
+            "did; go",
+            "do; went"
+          ],
+          "answer": [
+            "did; went"
+          ],
+          "explanation": [
+            "last Sunday 表示过去，疑问句用助动词 did。",
+            "go 的过去式是不规则变化 went，不能用 goed。",
+            "正确句子是 What did you do? I went to the park."
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "knowledge_gap",
+          "tags": [
+            "一般过去时",
+            "不规则动词"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：Lily ___ (visit) her grandparents last weekend.",
+          "options": [],
+          "answer": [
+            "visited"
+          ],
+          "explanation": [
+            "last weekend 表示过去，动词用一般过去时。",
+            "visit 是规则动词，直接加 -ed 变成 visited。",
+            "同类还有 play→played、watch→watched。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "calculation_slip",
+          "tags": [
+            "一般过去时",
+            "规则动词"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "句子「I didn't saw a film yesterday.」是正确的，因为 saw 是 see 的过去式。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "助动词 didn't 后面必须接动词原形 see。",
+            "正确写法是 I didn't see a film yesterday.。",
+            "肯定句才用过去式 saw，如 I saw a film."
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般过去时",
+            "否定句"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 2,
+      "n": 1,
+      "name": "形容词比较级：-er 与 more 的用法",
+      "freq": "high",
+      "tag": "小学高频·形容词比较级",
+      "chapter": "第二单元 Did you go shopping?",
+      "section": "Unit 2 语法·形容词比较级",
+      "must_know": [
+        "比较级用于两者比较，常与 than 连用，如 taller than me。",
+        "单音节词一般加 -er，如 tall→taller、short→shorter。",
+        "以辅音加 y 结尾变 y 为 i 加 -er，如 happy→happier。",
+        "多音节词前加 more，如 beautiful→more beautiful；不规则 good→better。"
+      ],
+      "confusions": [
+        "写成 more taller，双重比较级。",
+        "把 happy 的比较级写成 happyer。",
+        "比较级后漏掉 than，如 This box is heavier that one。"
+      ],
+      "typical_types": [
+        "比较级形式填空",
+        "选择正确比较级",
+        "两者比较造句"
+      ],
+      "mastery_signs": [
+        "能写出 tall、happy、good 的比较级",
+        "能用 than 完成两者比较"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "My brother is ___ than me, but I am ___ at English than him.",
+          "options": [
+            "taller; better",
+            "taller; gooder",
+            "tall; better",
+            "more taller; better"
+          ],
+          "answer": [
+            "taller; better"
+          ],
+          "explanation": [
+            "tall 是单音节词，比较级加 -er 变 taller。",
+            "good 是不规则变化，比较级是 better，不能写 gooder。",
+            "句中两处都有 than，必须用比较级形式。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "比较级",
+            "不规则变化"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内形容词的适当形式填空：This flower is ___ (beautiful) than that one.",
+          "options": [],
+          "answer": [
+            "more beautiful"
+          ],
+          "explanation": [
+            "beautiful 是多音节形容词，比较级前加 more。",
+            "句中出现 than，说明要用比较级而非原级。",
+            "不能写成 more beautifuler，这是双重比较级。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "比较级",
+            "多音节词"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "形容词 happy 的比较级是 happyer。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "happy 以辅音字母加 y 结尾，要变 y 为 i 再加 -er。",
+            "正确形式是 happier，如 She is happier today.。",
+            "同类变化还有 easy→easier、heavy→heavier。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "calculation_slip",
+          "tags": [
+            "比较级",
+            "拼写规则"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 3,
+      "n": 1,
+      "name": "There be 句型及其一般过去时",
+      "freq": "mid",
+      "tag": "小学中频·there be 句型",
+      "chapter": "第三单元 Where did you go?",
+      "section": "Unit 3 语法·There be",
+      "must_know": [
+        "There be 表示「某地有某物」，be 动词与后面名词单复数一致。",
+        "There is a book on the desk. 桌上有本书。",
+        "一般过去时用 There was（单数）和 There were（复数）。",
+        "There be 句型遵循就近原则，如 There is some milk and two eggs."
+      ],
+      "confusions": [
+        "写成 There have a book，误用 have。",
+        "把 There were 与单数名词搭配，如 There were a cat。",
+        "忽略就近原则，写成 There are some milk。"
+      ],
+      "typical_types": [
+        "be 动词选择",
+        "过去式填空",
+        "就近原则判断"
+      ],
+      "mastery_signs": [
+        "能区分 There is 与 There are",
+        "能用 There was/were 描述过去"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "There ___ a small village near the river ten years ago, but now there ___ a big town.",
+          "options": [
+            "was; is",
+            "is; was",
+            "were; is",
+            "was; are"
+          ],
+          "answer": [
+            "was; is"
+          ],
+          "explanation": [
+            "ten years ago 表示过去，a small village 是单数，用 was。",
+            "now 表示现在，a big town 是单数，用 is。",
+            "There be 句型不能用 have 或 has 代替。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "there be",
+            "时态"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用 be 动词的适当形式填空：There ___ some students on the playground just now.",
+          "options": [],
+          "answer": [
+            "were"
+          ],
+          "explanation": [
+            "just now 表示刚才，句子用一般过去时。",
+            "some students 是复数，be 动词用 were。",
+            "若主语是 a student，则要用 was。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "careless_reading",
+          "tags": [
+            "there be",
+            "过去时"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "在句子「There is some milk and two eggs in the fridge.」中，be 动词应该用 are，因为有两样东西。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "There be 句型遵循就近原则，看靠近 be 的名词。",
+            "靠近 be 的是不可数名词 some milk，视为单数，用 is。",
+            "若改写为 There are two eggs and some milk，才用 are。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "strategy_error",
+          "tags": [
+            "there be",
+            "就近原则"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 4,
+      "n": 1,
+      "name": "一般将来时 be going to 结构",
+      "freq": "high",
+      "tag": "小学高频·一般将来时",
+      "chapter": "第四单元 It's time to travel",
+      "section": "Unit 4 语法·be going to",
+      "must_know": [
+        "be going to + 动词原形表示打算或将要做某事。",
+        "主语 I 用 am going to，he/she/it 用 is going to，复数用 are going to。",
+        "常与 tomorrow、next week、this afternoon 等时间状语连用。",
+        "否定式在 be 后加 not，疑问式把 be 提前，如 Are you going to...?"
+      ],
+      "confusions": [
+        "写成 I am going to goes，to 后用三单。",
+        "漏掉 be 动词，写成 I going to visit。",
+        "把 be going to 后接动词-ing 形式。"
+      ],
+      "typical_types": [
+        "be going to 填空",
+        "计划描述",
+        "疑问否定转换"
+      ],
+      "mastery_signs": [
+        "能用 be going to 说出周末计划",
+        "能正确完成否定和疑问形式"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— What are you going to do tomorrow? — I ___ visit my uncle in Beijing.",
+          "options": [
+            "am going to",
+            "is going to",
+            "are going to",
+            "going to"
+          ],
+          "answer": [
+            "am going to"
+          ],
+          "explanation": [
+            "主语 I 搭配 be 动词 am，写成 am going to。",
+            "be going to 后接动词原形 visit，不加 -s。",
+            "tomorrow 表示将来，正好用 be going to 结构。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般将来时",
+            "be going to"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：We are going to ___ (have) a picnic next Sunday.",
+          "options": [],
+          "answer": [
+            "have"
+          ],
+          "explanation": [
+            "be going to 后面必须接动词原形，填 have。",
+            "不能写成 are going to has 或 are going to having。",
+            "next Sunday 表示将来，用一般将来时。"
+          ],
+          "difficulty": 1,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "一般将来时",
+            "动词原形"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "句子「She is going to swims tomorrow.」是正确的，因为 she 是第三人称单数。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "be going to 后的动词一律用原形，不受主语人称影响。",
+            "正确写法是 She is going to swim tomorrow.。",
+            "三单变化只出现在一般现在时的实义动词上。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般将来时",
+            "动词原形"
+          ]
+        }
+      ]
+    }
+  ]
+}

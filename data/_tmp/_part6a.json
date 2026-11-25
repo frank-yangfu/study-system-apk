@@ -1,0 +1,507 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "6a",
+    "stage": "小学",
+    "grade": "六年级上册",
+    "version": "2.0.0"
+  },
+  "kps": [
+    {
+      "ch": 1,
+      "n": 1,
+      "name": "一般现在时的用法与第三人称单数",
+      "freq": "high",
+      "tag": "小学高频·一般现在时三单",
+      "chapter": "第一单元 How do you go to school?",
+      "section": "Unit 1 语法·一般现在时",
+      "must_know": [
+        "一般现在时表示经常发生的动作或习惯，如 I go to school by bike.",
+        "主语是 he、she、it 或单数人名时，行为动词要加 -s 或 -es。",
+        "go 以 o 结尾加 -es 变 goes，watch 以 ch 结尾加 -es 变 watches。",
+        "常与 everyday、usually、on Mondays 等时间状语连用。"
+      ],
+      "confusions": [
+        "He go to school by bus 漏掉动词三单的 -es。",
+        "My sister watch TV 中 watch 未变成 watches。",
+        "把 does 后面的动词也加 -s，写成 Does he likes…。"
+      ],
+      "typical_types": [
+        "动词三单形式填空",
+        "选择正确动词形式",
+        "判断三单变化正误"
+      ],
+      "mastery_signs": [
+        "能写出 go、watch、study 的三单形式",
+        "能用一般现在时描述日常习惯"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "My brother ___ to school by bike every day, but I ___ on foot.",
+          "options": [
+            "goes; go",
+            "go; goes",
+            "goes; goes",
+            "go; go"
+          ],
+          "answer": [
+            "goes; go"
+          ],
+          "explanation": [
+            "主语 My brother 是第三人称单数，go 加 -es 写成 goes。",
+            "主语 I 不是三单，动词用原形 go，即 I go on foot。",
+            "every day 表示每天，说明句子用一般现在时。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般现在时",
+            "三单"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：Lily ___ (watch) TV after dinner every evening.",
+          "options": [],
+          "answer": [
+            "watches"
+          ],
+          "explanation": [
+            "主语 Lily 是第三人称单数，动词要用三单形式。",
+            "watch 以 ch 结尾，加 -es 变成 watches。",
+            "every evening 表示经常性动作，用一般现在时。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "calculation_slip",
+          "tags": [
+            "一般现在时",
+            "三单"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "在句子「Does your father work in a hospital?」中，实义动词 work 要加 -s 写成 works。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "助动词 Does 已经体现三单，后面实义动词必须用原形 work。",
+            "正确句子是 Does your father work in a hospital?。",
+            "陈述句才是 My father works in a hospital.，三单加 -s。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "一般现在时",
+            "疑问句"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 2,
+      "n": 1,
+      "name": "频率副词 always、usually、often、sometimes、never",
+      "freq": "mid",
+      "tag": "小学中频·频率副词",
+      "chapter": "第二单元 How often do you exercise?",
+      "section": "Unit 2 语法·频率副词",
+      "must_know": [
+        "频率高低顺序是 always > usually > often > sometimes > never。",
+        "频率副词放在实义动词前、be 动词后，如 He always gets up early.",
+        "never 表示「从不」，本身含否定意义，不能再与 not 连用。",
+        "How often 提问频率，答语用 once a week、twice a month 等。"
+      ],
+      "confusions": [
+        "把 always 放在实义动词后面，写成 He gets always up early。",
+        "写成 I don't never eat junk food，not 与 never 重复。",
+        "把 How often 的答语写成 For two hours。"
+      ],
+      "typical_types": [
+        "频率副词排序",
+        "频率副词位置判断",
+        "How often 答语选择"
+      ],
+      "mastery_signs": [
+        "能按频率高低排列五个副词",
+        "能正确回答 How often 的提问"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— How often do you play basketball? — ___. I play it every Saturday.",
+          "options": [
+            "Once a week",
+            "For two hours",
+            "At six o'clock",
+            "By bus"
+          ],
+          "answer": [
+            "Once a week"
+          ],
+          "explanation": [
+            "every Saturday 说明每周一次，答语用 Once a week。",
+            "How often 提问频率，要用次数作答。",
+            "For two hours 回答 How long，At six 回答 When。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "careless_reading",
+          "tags": [
+            "频率副词",
+            "情景交际"
+          ]
+        },
+        {
+          "type": "single",
+          "stem": "选出频率副词排序正确的一项（从高到低）：",
+          "options": [
+            "always, usually, often, sometimes, never",
+            "never, sometimes, often, usually, always",
+            "usually, always, often, never, sometimes",
+            "often, always, sometimes, never, usually"
+          ],
+          "answer": [
+            "always, usually, often, sometimes, never"
+          ],
+          "explanation": [
+            "always 意为总是，频率最高，接近百分之百。",
+            "sometimes 意为有时，never 意从不，频率为百分之零。",
+            "正确顺序为 always > usually > often > sometimes > never。"
+          ],
+          "difficulty": 1,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "频率副词"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用适当的频率副词填空：Tom is ___ late for school. He always arrives on time.（他从不迟到）",
+          "options": [],
+          "answer": [
+            "never"
+          ],
+          "explanation": [
+            "后半句 always arrives on time 说明他从不迟到。",
+            "never 放在 be 动词 is 之后，写成 is never late。",
+            "never 已含否定意义，不能再写成 isn't never late。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "strategy_error",
+          "tags": [
+            "频率副词",
+            "否定意义"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 3,
+      "n": 1,
+      "name": "情态动词 can 表示能力与请求",
+      "freq": "high",
+      "tag": "小学高频·情态动词 can",
+      "chapter": "第三单元 Can you play the guitar?",
+      "section": "Unit 3 语法·情态动词 can",
+      "must_know": [
+        "can 表示能力，意为「能、会」，如 I can swim.",
+        "can 没有人称变化，he can 不能写成 he cans。",
+        "can 后接动词原形，如 She can sing，不能写 can to sing。",
+        "Can you...? 用来提出请求，肯定回答 Yes, I can，否定 No, I can't。"
+      ],
+      "confusions": [
+        "把 He can plays basketball 写成三单形式。",
+        "在 can 后加 to，如 I can to dance。",
+        "用 Yes, I do 回答 Can you...?。"
+      ],
+      "typical_types": [
+        "can 后动词形式填空",
+        "情景交际问答",
+        "判断 can 用法正误"
+      ],
+      "mastery_signs": [
+        "能用 can 说出自己会的技能",
+        "能正确回答 Can you...? 问句"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— Can your sister play the piano? — ___. She takes piano lessons every week.",
+          "options": [
+            "Yes, she can",
+            "No, she can't",
+            "Yes, she does",
+            "No, she isn't"
+          ],
+          "answer": [
+            "Yes, she can"
+          ],
+          "explanation": [
+            "每周上钢琴课说明她会弹钢琴，作肯定回答。",
+            "Can 提问要用 can 回答，即 Yes, she can.。",
+            "Yes, she does 回答的是 Does she...? 句型。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "strategy_error",
+          "tags": [
+            "情态动词",
+            "情景交际"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内词的适当形式填空：My little brother can ___ (ride) a bike now.",
+          "options": [],
+          "answer": [
+            "ride"
+          ],
+          "explanation": [
+            "情态动词 can 后必须接动词原形，填 ride。",
+            "不能写成 can rides 或 can to ride。",
+            "同理 I can swim、She can draw 都用原形。"
+          ],
+          "difficulty": 1,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "情态动词",
+            "动词原形"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "句子「Lucy can sings English songs.」是正确的，因为 Lucy 是第三人称单数。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "can 没有人称和数的变化，不能加 -s。",
+            "正确写法是 Lucy can sing English songs.。",
+            "只有主语是三单且没有情态动词时，实义动词才加 -s。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "情态动词",
+            "三单"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 4,
+      "n": 1,
+      "name": "现在进行时入门：be + 动词-ing",
+      "freq": "high",
+      "tag": "小学高频·现在进行时",
+      "chapter": "第四单元 What are you doing?",
+      "section": "Unit 4 语法·现在进行时",
+      "must_know": [
+        "现在进行时表示此刻正在发生，结构是 am/is/are + 动词-ing。",
+        "I 用 am，he/she/it 用 is，you/we/they 用 are。",
+        "动词加 -ing：read→reading、run→running、write→writing。",
+        "常与 now、Look!、Listen! 等提示词连用。"
+      ],
+      "confusions": [
+        "漏掉 be 动词，写成 He reading a book。",
+        "把 run 的现在分词写成 runing，漏掉双写 n。",
+        "把 write 的现在分词写成 writeing，没去 e。"
+      ],
+      "typical_types": [
+        "be 动词选择",
+        "动词-ing 形式拼写",
+        "看图描述正在做的事"
+      ],
+      "mastery_signs": [
+        "能写出常见动词的-ing形式",
+        "能用现在进行时描述正在发生的动作"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "Look! The children ___ football on the playground now.",
+          "options": [
+            "are playing",
+            "is playing",
+            "play",
+            "plays"
+          ],
+          "answer": [
+            "are playing"
+          ],
+          "explanation": [
+            "Look! 和 now 提示动作正在发生，用现在进行时。",
+            "主语 The children 是复数，be 动词用 are。",
+            "play 直接加 -ing 变 playing，写成 are playing。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "concept_confusion",
+          "tags": [
+            "现在进行时",
+            "be动词"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用括号内动词的适当形式填空：Listen! My sister ___ (sing) in her room.",
+          "options": [],
+          "answer": [
+            "is singing"
+          ],
+          "explanation": [
+            "Listen! 提示动作正在发生，要用现在进行时。",
+            "主语 My sister 是第三人称单数，be 动词用 is。",
+            "sing 加 -ing 变 singing，答案是 is singing。"
+          ],
+          "difficulty": 2,
+          "diagnostic": false,
+          "focus": "strategy_error",
+          "tags": [
+            "现在进行时"
+          ]
+        },
+        {
+          "type": "judge",
+          "stem": "动词 run 的现在分词形式是 runing。",
+          "options": [
+            "正确",
+            "错误"
+          ],
+          "answer": [
+            "错误"
+          ],
+          "explanation": [
+            "run 是重读闭音节，末尾辅音 n 要双写再加 -ing。",
+            "正确形式是 running，如 The boy is running.。",
+            "类似的还有 swim→swimming、sit→sitting。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "calculation_slip",
+          "tags": [
+            "现在进行时",
+            "动词-ing"
+          ]
+        }
+      ]
+    },
+    {
+      "ch": 5,
+      "n": 1,
+      "name": "方位介词 in、on、under、behind、near",
+      "freq": "high",
+      "tag": "小学高频·方位介词",
+      "chapter": "第五单元 Where is my car?",
+      "section": "Unit 5 语法·方位介词",
+      "must_know": [
+        "in 表示在内部，如 in the box；on 表示在表面，如 on the desk。",
+        "under 表示在正下方，如 under the chair。",
+        "behind 表示在后面，near 表示在附近。",
+        "There is/are 可用来描述某处有某物，如 There is a cat under the bed."
+      ],
+      "confusions": [
+        "把「在树上（果实）」on the tree 写成 in the tree。",
+        "把 under the desk 误写成 below the desk 表示正下方。",
+        "写成 There are a book on the desk，be 动词未就近一致。"
+      ],
+      "typical_types": [
+        "介词填空",
+        "看图选介词",
+        "描述物品位置"
+      ],
+      "mastery_signs": [
+        "能用五个介词描述物品位置",
+        "能听懂 Where is...? 的问句"
+      ],
+      "questions": [
+        {
+          "type": "single",
+          "stem": "— Where is my schoolbag? — It's ___ the desk. I put it on the chair just now.",
+          "options": [
+            "on",
+            "in",
+            "under",
+            "near"
+          ],
+          "answer": [
+            "on"
+          ],
+          "explanation": [
+            "后半句说放在椅子上，说明书包在椅子表面。",
+            "表示接触表面用介词 on，如 on the chair。",
+            "in 表示内部，under 表示下方，均不合语境。"
+          ],
+          "difficulty": 2,
+          "diagnostic": true,
+          "focus": "careless_reading",
+          "tags": [
+            "方位介词",
+            "情景交际"
+          ]
+        },
+        {
+          "type": "single",
+          "stem": "There ___ a football and two books ___ the floor.",
+          "options": [
+            "is; on",
+            "are; on",
+            "is; in",
+            "are; in"
+          ],
+          "answer": [
+            "is; on"
+          ],
+          "explanation": [
+            "There be 句型就近一致，靠近 be 的是 a football，用 is。",
+            "足球和书放在地板表面，介词用 on the floor。",
+            "若先说 two books，则 be 动词要改为 are。"
+          ],
+          "difficulty": 3,
+          "diagnostic": false,
+          "focus": "concept_confusion",
+          "tags": [
+            "方位介词",
+            "there be"
+          ]
+        },
+        {
+          "type": "fill",
+          "stem": "用适当的介词填空：The cat is hiding ___ the bed, so you can't see it.（在床下面）",
+          "options": [],
+          "answer": [
+            "under"
+          ],
+          "explanation": [
+            "猫藏在床下，应用 under the bed。",
+            "under 强调在物体的正下方并与物体有垂直关系。",
+            "on 表示在表面，behind 表示在后面，都不合句意。"
+          ],
+          "difficulty": 1,
+          "diagnostic": false,
+          "focus": "knowledge_gap",
+          "tags": [
+            "方位介词"
+          ]
+        }
+      ]
+    }
+  ]
+}

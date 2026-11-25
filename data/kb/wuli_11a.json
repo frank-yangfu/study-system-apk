@@ -1,0 +1,2105 @@
+{
+  "meta": {
+    "subject": "物理",
+    "book_id": "11a",
+    "stage": "高中",
+    "grade": "高二上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_wuli_11a_1_1",
+      "name": "电磁感应现象与感应电流的产生条件",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 电磁感应",
+      "section": "1.1 电磁感应现象",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·感应电流条件与磁通量",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "产生感应电流的条件是闭合电路中磁通量发生变化",
+        "磁通量 Φ = BS cosθ，θ 为磁场方向与线框法线的夹角",
+        "磁通量的单位是韦伯 Wb，1 Wb = 1 T·m²",
+        "导体切割磁感线和闭合电路磁通量变化是同一原理的两种情形"
+      ],
+      "confusions": [
+        "认为只要空间中存在磁场就会产生感应电流",
+        "把磁感应强度 B 与磁通量 Φ 混为一谈",
+        "计算磁通量时忘记乘以面积或用错角度",
+        "认为线圈不动就没有感应电流，忽略磁铁运动引起的磁通量变化"
+      ],
+      "typical_types": [
+        "感应电流产生条件的判断",
+        "磁通量的计算与比较",
+        "磁通量变化快慢的判断"
+      ],
+      "mastery_signs": [
+        "能判断磁铁插入线圈时哪一段有感应电流",
+        "能算出 B = 0.5 T、S = 0.02 m² 时磁通量为 0.01 Wb"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_1_2",
+      "name": "楞次定律与感应电流方向",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 电磁感应",
+      "section": "1.2 感应电流的方向",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·楞次定律应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "楞次定律：感应电流的磁场总要阻碍引起感应电流的磁通量的变化",
+        "磁通量增大时感应磁场与原磁场反向，磁通量减小时同向",
+        "右手定则用于判断切割磁感线产生的感应电流方向",
+        "安培定则（右手螺旋定则）判断通电螺线管和通电直导线的磁场方向"
+      ],
+      "confusions": [
+        "把楞次定律误读为感应磁场总要与原磁场反向",
+        "忽略\"阻碍变化\"四个字，把阻碍磁通量存在当成阻碍变化",
+        "右手定则与安培定则混用",
+        "认为感应电流方向只由磁铁方向决定，与磁通量增减无关"
+      ],
+      "typical_types": [
+        "感应电流方向的判断",
+        "线圈中电流方向的判定",
+        "楞次定律与能量观点的解释"
+      ],
+      "mastery_signs": [
+        "能判断磁铁插入和抽出时感应磁场的不同方向",
+        "能用楞次定律说明感应电流总是阻碍原磁通量的变化"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_1_3",
+      "name": "法拉第电磁感应定律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 电磁感应",
+      "section": "1.3 法拉第电磁感应定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·感应电动势计算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "感应电动势大小 E = nΔΦ/Δt，n 为线圈匝数",
+        "感应电动势由磁通量的变化率决定，与线圈匝数、面积、转速都有关",
+        "闭合回路中的感应电流 I = E/R",
+        "增大线圈匝数、增大线框面积、加快磁铁运动都会增大感应电动势"
+      ],
+      "confusions": [
+        "把磁通量变化量 ΔΦ 与变化率 ΔΦ/Δt 混为一谈",
+        "计算时漏掉线圈匝数 n",
+        "在只有一根导体切割磁感线时也乘以匝数",
+        "认为线框面积越大感应电动势越小"
+      ],
+      "typical_types": [
+        "感应电动势的定量计算",
+        "感应电流的计算",
+        "感应电动势大小的比较"
+      ],
+      "mastery_signs": [
+        "能算出 1000 匝线圈磁通量 0.1 s 内增加 0.01 Wb 时 E = 100 V",
+        "能说明转速越快感应电动势越大"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_1_4",
+      "name": "自感、涡流与电磁阻尼",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 电磁感应",
+      "section": "1.4 自感与涡流",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中高频·自感与电磁阻尼",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "线圈中电流变化时会产生阻碍电流变化的自感电动势",
+        "自感系数 L 与线圈匝数、形状、尺寸有关，匝数越多 L 越大",
+        "自感线圈储存的能量 E_L = ½LI²",
+        "块状导体在变化的磁场中产生涡流；电磁阻尼和电磁驱动都是涡流的应用"
+      ],
+      "confusions": [
+        "把自感电动势当作能提供能量的额外电源",
+        "认为自感总是阻碍电流增大，忽略也阻碍电流减小",
+        "混淆电磁阻尼（阻碍相对运动）与电磁驱动（带动运动）",
+        "认为开关断开的瞬间灯泡不亮，忽略自感维持电流的作用"
+      ],
+      "typical_types": [
+        "自感现象的分析",
+        "涡流热效应的应用",
+        "电磁阻尼与电磁驱动的判断"
+      ],
+      "mastery_signs": [
+        "能说明断开开关时灯泡闪亮是自感维持电流的结果",
+        "能算出 L = 0.5 H、I = 2 A 时线圈储存能量为 1 J"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_2_1",
+      "name": "交变电流与正弦式交变电流",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 交变电流",
+      "section": "2.1 交变电流",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_1_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·交变电流有效值",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "大小和方向都随时间做周期性变化的电流叫做交变电流",
+        "正弦式交变电流 i = I_m sinωt，e = E_m sinωt",
+        "周期 T、频率 f 与角频率 ω 的关系 ω = 2πf = 2π/T",
+        "正弦式交变电流的有效值 I = I_m/√2 ≈ 0.707I_m"
+      ],
+      "confusions": [
+        "把有效值与峰值混用",
+        "认为家庭电路 220 V 是峰值电压",
+        "把周期 T 与频率 f 混为一谈",
+        "认为交变电流每半个周期方向就改变一次"
+      ],
+      "typical_types": [
+        "有效值与峰值的换算",
+        "周期、频率与角频率的计算",
+        "交变电流图像的分析"
+      ],
+      "mastery_signs": [
+        "能算出 220 V 对应的峰值为 220√2 V 约为 311 V",
+        "能算出 50 Hz 交流电的周期为 0.02 s"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_2_2",
+      "name": "变压器与远距离输电",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 交变电流",
+      "section": "2.2 变压器、远距离输电",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·变压器与输电",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "理想变压器电压比 U1/U2 = n1/n2，电流比 I1/I2 = n2/n1",
+        "理想变压器输入功率等于输出功率，U1I1 = U2I2",
+        "远距离输电时提高输电电压可减小输电电流，从而减小损耗 I2r",
+        "电压互感器并联使用，电流互感器串联使用"
+      ],
+      "confusions": [
+        "把电压比与匝数比的关系记反",
+        "认为变压器可以创造能量，输出功率大于输入功率",
+        "高压输电只提高电压而不减小电流",
+        "把互感器当成可以放大电流的仪器"
+      ],
+      "typical_types": [
+        "变压器变压与变流计算",
+        "输电损耗的计算",
+        "互感器接法的判断"
+      ],
+      "mastery_signs": [
+        "能算出 1100 匝与 220 匝的变压器把 220 V 降为 44 V",
+        "能说明高压输电使损耗功率降为原来的 1/100"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_2_3",
+      "name": "电磁振荡与电磁波",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 交变电流",
+      "section": "2.3 电磁振荡与电磁波",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中高频·电磁波性质",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "麦克斯韦从数学上预言了电磁波的存在，赫兹用实验证实",
+        "电磁波可以在真空中传播，传播速度 c = 3.0×10^8 m/s",
+        "电磁波是横波，电场和磁场方向都垂直于传播方向",
+        "真空中 c = 1/√(ε0μ0)，波长 λ = c/f"
+      ],
+      "confusions": [
+        "认为电磁波传播必须有介质",
+        "把电磁波当成纵波",
+        "认为电磁波传播速度可以大于光速",
+        "混淆电磁波与机械波的传播条件"
+      ],
+      "typical_types": [
+        "电磁波速度、频率与波长的计算",
+        "电磁波性质的判断",
+        "电磁波应用的定性分析"
+      ],
+      "mastery_signs": [
+        "能算出 100 MHz 电磁波的波长为 3 m",
+        "能说明电磁波是横波且可以在真空中传播"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_3_1",
+      "name": "原子结构与卢瑟福核式结构模型",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 3,
+      "chapter": "第三章 原子结构与性质",
+      "section": "3.1 原子结构",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_10b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·原子结构模型演变",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "汤姆孙发现电子并提出枣糕模型，认定正电荷均匀分布在球体内",
+        "卢瑟福用 α 粒子散射实验否定枣糕模型，提出核式结构模型",
+        "原子半径约 10^-10 m，原子核半径约 10^-15 m",
+        "原子核集中了几乎全部质量，原子核的密度非常大"
+      ],
+      "confusions": [
+        "认为电子不带电或电子质量大于原子核",
+        "认为原子核占原子体积的大部分",
+        "混淆原子半径与原子核半径的数量级",
+        "认为 α 粒子散射实验的结果只能由电子偏转造成"
+      ],
+      "typical_types": [
+        "散射实验现象与结论的对应",
+        "原子与原子核大小的数量级",
+        "结构模型演变顺序的判断"
+      ],
+      "mastery_signs": [
+        "能解释绝大多数 α 粒子穿过金箔方向几乎不变的原因",
+        "能算出原子核体积约占原子体积的 10^-15"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_3_2",
+      "name": "氢原子光谱与玻尔理论",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 3,
+      "chapter": "第三章 原子结构与性质",
+      "section": "3.2 氢原子光谱、玻尔理论",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·能级跃迁与光子能量",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "氢原子光谱是分立的线状光谱，巴耳末公式 1/λ = R(1/n12 - 1/n22)",
+        "玻尔定态假设：电子只能处于一系列分立的稳定状态，原子能量量子化",
+        "频率条件 hν = E_m - E_n",
+        "氢原子能级 E_n = -13.6/n² eV，n = 1 为基态"
+      ],
+      "confusions": [
+        "把原子光谱当成连续光谱",
+        "忘记跃迁时吸收或放出能量，判断不出能量正负",
+        "把能级公式 E_n = -13.6/n² eV 的负号漏掉",
+        "认为低能级跃迁到高能级要放出能量"
+      ],
+      "typical_types": [
+        "光子能量的计算",
+        "能级跃迁方向与吸收放出的判断",
+        "光谱类型的识别"
+      ],
+      "mastery_signs": [
+        "能算出从 n = 1 跃迁到 n = 2 需要 10.2 eV 的能量",
+        "能由分立谱线推出原子能量是量子化的"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_4_1",
+      "name": "原子核与放射性",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 4,
+      "chapter": "第四章 原子核与核反应",
+      "section": "4.1 原子核与放射性",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·原子核与半衰期",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "原子核由质子和中子组成，质量数 A = 质子数 Z + 中子数 N",
+        "放射性是原子核自发地发生某种核变化并放出射线的性质",
+        "α 射线是氦核，β 射线是电子流或正电子流，γ 射线是光子",
+        "半衰期是原子核衰变一半所需的时间，由原子核本身性质决定"
+      ],
+      "confusions": [
+        "把 β 射线说成质子流",
+        "认为半衰期与原子核的种类无关",
+        "把质量数 A 与核电荷数 Z 混为一谈",
+        "认为 γ 射线穿透能力最弱"
+      ],
+      "typical_types": [
+        "原子核符号的书写与解读",
+        "三种射线的性质比较",
+        "半衰期的计算"
+      ],
+      "mastery_signs": [
+        "能由半衰期算出 15 天后剩余质量为原来的 1/8",
+        "能比较 α、β、γ 三种射线的电离能力和穿透能力"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_4_2",
+      "name": "核裂变与链式反应",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 4,
+      "chapter": "第四章 原子核与核反应",
+      "section": "4.2 核裂变与链式反应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·核裂变与链式反应",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "重核俘获中子后裂变成两个较轻的原子核，同时放出中子和能量",
+        "裂变释放的中子继续轰击其他重核，形成链式反应",
+        "原子弹利用不可控链式反应，核反应堆利用可控链式反应",
+        "一个铀-235 原子核完全裂变约释放 200 MeV 能量"
+      ],
+      "confusions": [
+        "认为裂变生成的 2 至 3 个中子其实是质子",
+        "混淆裂变与聚变的能量与条件",
+        "认为核反应堆不需要控制棒也能自动稳定",
+        "认为裂变反应前后质量数不守恒"
+      ],
+      "typical_types": [
+        "核裂变反应方程式的书写",
+        "链式反应条件的分析",
+        "裂变释放能量的计算"
+      ],
+      "mastery_signs": [
+        "能由质量数守恒算出铀-235 裂变放出 3 个中子",
+        "能算出 1 g 铀-235 完全裂变约释放 8.2×10^10 J 能量"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_4_3",
+      "name": "核聚变与质量亏损",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 4,
+      "chapter": "第四章 原子核与核反应",
+      "section": "4.3 核聚变与质量亏损",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_4_2",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_wuli_10b_2_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·核聚变与质能方程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "轻核结合成较重核叫核聚变，如氘与氚聚变成氦-4 并放出中子",
+        "聚变需要极高温度，物质处于等离子体状态",
+        "太阳内部的能量主要来自氢核聚变",
+        "质量亏损 Δm = m反应前 - m反应后，由 E = Δmc² 释放能量"
+      ],
+      "confusions": [
+        "认为质量亏损是质量真的消失了",
+        "把聚变所需的低温条件记反",
+        "混淆裂变与聚变的能量释放特点",
+        "认为质量亏损只在化学反应中存在"
+      ],
+      "typical_types": [
+        "聚变反应方程式的书写",
+        "质量亏损与释放能量的计算",
+        "太阳能量来源的判断"
+      ],
+      "mastery_signs": [
+        "能算出 0.02 u 的质量亏损对应约 18.6 MeV 的能量",
+        "能说明太阳每秒把约 4×10^9 kg 的质量转化为能量"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_5_1",
+      "name": "核武器与核辐射防护",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 5,
+      "chapter": "第五章 核能与核武器",
+      "section": "5.1 核武器与核辐射防护",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_4_2",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_wuli_11a_4_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中高频·核武器原理与核防护",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "原子弹利用重核不可控链式反应，瞬间释放巨大能量",
+        "氢弹利用轻核聚变，需要原子弹提供高温高压条件来引发",
+        "γ 射线穿透能力最强，需用足够厚的铅板或混凝土屏蔽",
+        "核电站是可控链式反应的和平利用，核技术还用于医疗与示踪"
+      ],
+      "confusions": [
+        "把原子弹与氢弹的原理弄混",
+        "认为薄铅板就能完全屏蔽 γ 射线",
+        "把核辐射与电磁辐射混为一谈",
+        "认为核技术只能用于军事目的"
+      ],
+      "typical_types": [
+        "核武器原理的比较",
+        "核辐射防护措施的选择",
+        "核技术应用的定性判断"
+      ],
+      "mastery_signs": [
+        "能说出原子弹靠裂变、氢弹靠聚变",
+        "能选择厚铅板来屏蔽 γ 射线"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_6_1",
+      "name": "传感器的基本原理与类型",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 6,
+      "chapter": "第六章 传感器",
+      "section": "6.1 传感器的基本原理",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·传感器原理与应变片",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "传感器能把力、温度、光、磁等非电学量转化为便于测量的电学量",
+        "电阻应变片利用金属丝形变引起电阻 R = ρL/S 变化的原理",
+        "光敏电阻、压敏电阻、热敏电阻的阻值都随相应物理量变化",
+        "传感器一般需要电源供电，与电路配合完成测量与自动控制"
+      ],
+      "confusions": [
+        "认为传感器输出的就是被测物理量本身",
+        "把应变片电阻的变化方向与长度变化方向弄反",
+        "认为传感器不需要任何电源就能工作",
+        "认为传感器只能测量电学量"
+      ],
+      "typical_types": [
+        "传感器类型的判断",
+        "应变片电阻变化的计算",
+        "传感器应用场景的分析"
+      ],
+      "mastery_signs": [
+        "能算出金属丝拉长 1% 后电阻变为原来的 1.0201 倍",
+        "能说出光敏电阻在自动门中的应用原理"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_11a_6_2",
+      "name": "霍尔传感器与传感器的应用",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 6,
+      "chapter": "第六章 传感器",
+      "section": "6.2 传感器的应用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·霍尔电压与传感器应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "霍尔元件置于磁场中通电时，两侧会产生霍尔电压 U_H = kIB/d",
+        "霍尔电压与电流 I、磁感应强度 B 成正比，与导体厚度 d 成反比",
+        "霍尔传感器可测电流、测磁场，实现非接触测量",
+        "传感器使远距离监测和自动控制成为可能"
+      ],
+      "confusions": [
+        "认为霍尔电压与磁感应强度无关",
+        "把霍尔传感器当作只能测电流的仪器",
+        "忽略传感器量程与精度的限制",
+        "混淆霍尔传感器与光敏电阻的功能"
+      ],
+      "typical_types": [
+        "霍尔电压的定量计算",
+        "传感器选型与功能判断",
+        "自动控制系统的分析"
+      ],
+      "mastery_signs": [
+        "能算出电流增大 2 倍时霍尔电压也增大 2 倍",
+        "能说明大电流测量中霍尔探头可钳住导线而不串联进电路"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_wuli_11a_1_1_01",
+      "kp_id": "cnm_s_wuli_11a_1_1",
+      "type": "single",
+      "stem": "把条形磁铁的 N 极竖直向下插入一个闭合的铝环，铝环中产生了感应电流。产生感应电流的直接原因是（ ）",
+      "options": [
+        "穿过铝环的磁通量发生了变化",
+        "铝环所在的空间存在磁场",
+        "磁铁本身具有磁性",
+        "铝环中原来没有电流"
+      ],
+      "answer": [
+        "穿过铝环的磁通量发生了变化"
+      ],
+      "explanation": [
+        "产生感应电流的条件是闭合电路中磁通量 ΔΦ ≠ 0。",
+        "磁铁插入后 Φ = BS > 0，即 ΔΦ ≠ 0。",
+        "磁通量不变时即使存在磁场 B，也不产生感应电流。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感应电流条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_1_02",
+      "kp_id": "cnm_s_wuli_11a_1_1",
+      "type": "single",
+      "stem": "匀强磁场的磁感应强度 B = 0.5 T，方向与面积为 0.02 m² 的线框平面垂直，则穿过线框的磁通量是（ ）",
+      "options": [
+        "0.01 Wb",
+        "25 Wb",
+        "0.025 Wb",
+        "0.5 Wb"
+      ],
+      "answer": [
+        "0.01 Wb"
+      ],
+      "explanation": [
+        "磁通量 Φ = BS = 0.5 T × 0.02 m² = 0.01 Wb。",
+        "磁场与平面垂直时，磁感线与线框平面也垂直。",
+        "若磁场与线框平面平行，则 Φ = BS cos90° = 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "磁通量计算"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_1_03",
+      "kp_id": "cnm_s_wuli_11a_1_1",
+      "type": "fill",
+      "stem": "匀强磁场 B = 0.5 T 垂直于面积为 0.02 m² 的线框，若把线框转过 60°，使磁场方向与线框法线成 60° 角，则穿过线框的磁通量变为____Wb。",
+      "options": [],
+      "answer": [
+        "0.005"
+      ],
+      "explanation": [
+        "磁通量 Φ = BS cosθ，θ 是磁场方向与线框法线的夹角。",
+        "Φ = 0.5 T × 0.02 m² × cos60° = 0.01 Wb × 0.5 = 0.005 Wb。",
+        "1 Wb = 1 T·m²，磁通量的单位是韦伯。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "磁通量计算"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_1_04",
+      "kp_id": "cnm_s_wuli_11a_1_1",
+      "type": "judge",
+      "stem": "用同一根磁铁从线圈中快速抽出和缓慢抽出，磁通量的变化量相同，所以两次产生的感应电动势也相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "两种情况下磁通量变化量 ΔΦ = 0.02 Wb 相同，但 Δt 不同。",
+        "由 E = nΔΦ/Δt 知快速抽出时感应电动势更大。",
+        "E 取决于 ΔΦ/Δt 变化率，而不是 ΔΦ 变化量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感应电动势"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_2_01",
+      "kp_id": "cnm_s_wuli_11a_1_2",
+      "type": "single",
+      "stem": "把条形磁铁的 N 极向下插入闭合线圈，根据楞次定律，线圈中感应电流产生的磁场方向是（ ）",
+      "options": [
+        "与原磁场方向相反，因为要阻碍磁通量增大",
+        "与原磁场方向相同",
+        "与原磁场方向垂直",
+        "因线圈不闭合而没有感应电流"
+      ],
+      "answer": [
+        "与原磁场方向相反，因为要阻碍磁通量增大"
+      ],
+      "explanation": [
+        "楞次定律：感应电流的磁场阻碍磁通量变化 ΔΦ ≠ 0。",
+        "插入时 ΔΦ > 0，感应磁场方向与原磁场 B 相反。",
+        "感应磁场只是阻碍变化，并非把原磁场 B 完全抵消。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "楞次定律"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_2_02",
+      "kp_id": "cnm_s_wuli_11a_1_2",
+      "type": "single",
+      "stem": "把条形磁铁的 N 极从闭合线圈中缓慢抽出时，线圈中感应电流产生的磁场方向与原磁场方向的关系是（ ）",
+      "options": [
+        "与原磁场方向相同",
+        "与原磁场方向相反",
+        "与原磁场方向垂直",
+        "感应电流为零，不存在感应磁场"
+      ],
+      "answer": [
+        "与原磁场方向相同"
+      ],
+      "explanation": [
+        "磁铁被抽出时穿过线圈的磁通量 Φ 减小，即 ΔΦ < 0。",
+        "感应磁场要阻碍 Φ 的减小（ΔΦ < 0），故与原磁场同向。",
+        "插入与抽出结果相反，正体现阻碍的是变化 ΔΦ。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "楞次定律"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_2_03",
+      "kp_id": "cnm_s_wuli_11a_1_2",
+      "type": "fill",
+      "stem": "在\"阻碍变化\"的意义上，当磁铁插入线圈使穿过线圈的磁通量增大时，线圈中感应电流产生的磁场方向与原磁场方向____（填\"相同\"或\"相反\"）。",
+      "options": [],
+      "answer": [
+        "相反"
+      ],
+      "explanation": [
+        "磁通量增大即 ΔΦ > 0，感应磁场方向与原磁场相反。",
+        "若磁通量减小 ΔΦ < 0，感应磁场则与原磁场同向。",
+        "这是楞次定律阻碍 ΔΦ 变化的直接应用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "楞次定律"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_2_04",
+      "kp_id": "cnm_s_wuli_11a_1_2",
+      "type": "judge",
+      "stem": "根据楞次定律，感应电流产生的磁场总要与引起感应电流的原磁场方向相反。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "楞次定律说的是阻碍变化 ΔΦ ≠ 0，而非阻碍 Φ 存在。",
+        "磁通量减小时 ΔΦ < 0，感应磁场与原磁场方向相同。",
+        "把阻碍变化误读为总是反向，是最常见的错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "楞次定律"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_3_01",
+      "kp_id": "cnm_s_wuli_11a_1_3",
+      "type": "single",
+      "stem": "一个 1000 匝的闭合线圈，若在 0.1 s 内磁通量由 0 增大到 0.01 Wb，则线圈中的感应电动势是（ ）",
+      "options": [
+        "100 V",
+        "10 V",
+        "0.01 V",
+        "1 V"
+      ],
+      "answer": [
+        "100 V"
+      ],
+      "explanation": [
+        "法拉第电磁感应定律 E = nΔΦ/Δt。",
+        "E = 1000 × 0.01 Wb ÷ 0.1 s = 10 Wb ÷ 0.1 s = 100 V。",
+        "漏掉匝数会错算成 0.1 V，漏掉时间会错算成 10 V。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "感应电动势"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_3_02",
+      "kp_id": "cnm_s_wuli_11a_1_3",
+      "type": "single",
+      "stem": "同一根磁铁以不同速度插入同一闭合线圈，磁通量变化量都是 0.02 Wb，慢速插入用时 2 s，快速插入用时 0.5 s，则快速插入时的感应电动势是慢速时的（ ）",
+      "options": [
+        "4 倍",
+        "2 倍",
+        "1/4 倍",
+        "0.25 倍"
+      ],
+      "answer": [
+        "4 倍"
+      ],
+      "explanation": [
+        "由 E = nΔΦ/Δt，磁通量变化量相同只需比较时间。",
+        "快慢之比为 (2 s ÷ 0.5 s) = 4，故电动势为 4 倍。",
+        "若换成匝数更多的线圈，两者电动势都按同样比例增大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感应电动势比较"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_3_03",
+      "kp_id": "cnm_s_wuli_11a_1_3",
+      "type": "fill",
+      "stem": "若某闭合线圈匝数 n = 500，磁通量在 0.2 s 内增加了 0.04 Wb，则线圈中的感应电动势为____V。",
+      "options": [],
+      "answer": [
+        "100"
+      ],
+      "explanation": [
+        "由 E = nΔΦ/Δt = 500 × 0.04 Wb ÷ 0.2 s。",
+        "分子为 20 Wb，除以 0.2 s 得 E = 100 V。",
+        "磁通量的变化率 ΔΦ/Δt = 0.2 Wb/s。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "感应电动势"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_3_04",
+      "kp_id": "cnm_s_wuli_11a_1_3",
+      "type": "judge",
+      "stem": "根据法拉第电磁感应定律，感应电动势的大小只与穿过线圈的磁通量变化量有关，与变化所用的时间无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "公式 E = nΔΦ/Δt 中含有 Δt，变化越快电动势越大。",
+        "磁通量变化量 ΔΦ 相同而 Δt 不同，E = nΔΦ/Δt 就不同。",
+        "正确表述是电动势 E 与 ΔΦ/Δt 有关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感应电动势"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_4_01",
+      "kp_id": "cnm_s_wuli_11a_1_4",
+      "type": "single",
+      "stem": "把线圈、灯泡、开关和电源串联成闭合电路，闭合开关的瞬间灯泡不亮，随后逐渐变亮，这一现象说明（ ）",
+      "options": [
+        "线圈产生的自感电动势阻碍电流增大",
+        "灯泡的电阻随电流增大而减小",
+        "线圈中的电流一开始就达到最大值",
+        "电源的电动势随电流增大而减小"
+      ],
+      "answer": [
+        "线圈产生的自感电动势阻碍电流增大"
+      ],
+      "explanation": [
+        "闭合瞬间电流由 0 开始变化，线圈产生 E = -LΔI/Δt。",
+        "自感电动势 E_L = -LΔI/Δt 阻碍电流增大，灯泡渐亮。",
+        "断开开关时自感电动势反而维持电流，灯泡会闪亮一下。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "自感现象"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_4_02",
+      "kp_id": "cnm_s_wuli_11a_1_4",
+      "type": "single",
+      "stem": "把一个铜环用细线悬挂在条形磁铁上方，当磁铁快速靠近铜环时，铜环的运动情况是（ ）",
+      "options": [
+        "被推开而远离磁铁",
+        "被吸向磁铁",
+        "保持静止不动",
+        "先靠近后远离"
+      ],
+      "answer": [
+        "被推开而远离磁铁"
+      ],
+      "explanation": [
+        "铜环中产生感应电流，其磁场阻碍磁通量 Φ 增加（ΔΦ > 0）。",
+        "磁通量增加即 ΔΦ > 0，感应电流产生反向磁场抵抗靠近。",
+        "这就是电磁阻尼现象，等效于同名磁极相互排斥。",
+        "若磁铁远离铜环，铜环反而会被吸向磁铁。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电磁阻尼"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_4_03",
+      "kp_id": "cnm_s_wuli_11a_1_4",
+      "type": "fill",
+      "stem": "一个自感系数 L = 0.5 H 的线圈中电流由 0 增大到 2 A，则线圈储存的能量为____J。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "自感线圈储存的能量 E_L = ½LI²。",
+        "E_L = ½ × 0.5 H × (2 A)² = 0.25 × 4 = 1 J。",
+        "断开开关时这部分能量转化为灯泡的闪亮和内能。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "自感能量"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_1_4_04",
+      "kp_id": "cnm_s_wuli_11a_1_4",
+      "type": "judge",
+      "stem": "电磁炉是利用涡流的热效应使锅体直接发热的加热装置。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "交变电流的磁场在锅底金属中产生涡流 I，涡流发热 Q = I²Rt。",
+        "铁质锅体中 Q = I²Rt 效率高，故电磁炉要求用铁质锅。",
+        "涡流的热效应还用于变压器铁芯发热等场合。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "涡流应用"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_1_01",
+      "kp_id": "cnm_s_wuli_11a_2_1",
+      "type": "single",
+      "stem": "我国家庭电路的交变电压为 220 V，则这个电压的峰值是（ ）",
+      "options": [
+        "220√2 V ≈ 311 V",
+        "220 V",
+        "110 V",
+        "220/√2 V ≈ 156 V"
+      ],
+      "answer": [
+        "220√2 V ≈ 311 V"
+      ],
+      "explanation": [
+        "正弦式交变电压的有效值 U 与峰值 U_m 满足 U = U_m/√2。",
+        "U_m = 220 V × √2 ≈ 311 V。",
+        "220 V 是有效值，峰值比它大 √2 倍，两者不能混用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "有效值"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_1_02",
+      "kp_id": "cnm_s_wuli_11a_2_1",
+      "type": "single",
+      "stem": "一正弦式交变电流的频率为 50 Hz，则它的周期和角频率分别是（ ）",
+      "options": [
+        "0.02 s，100π rad/s",
+        "50 s，2π rad/s",
+        "0.02 s，2π rad/s",
+        "2 s，20π rad/s"
+      ],
+      "answer": [
+        "0.02 s，100π rad/s"
+      ],
+      "explanation": [
+        "周期 T = 1/f = 1/50 Hz = 0.02 s。",
+        "角频率 ω = 2πf = 2π × 50 = 100π rad/s。",
+        "T 与 f 互为倒数，不要把 50 s 误当成周期。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "周期与角频率"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_1_03",
+      "kp_id": "cnm_s_wuli_11a_2_1",
+      "type": "fill",
+      "stem": "某正弦式交变电流的峰值为 10 A，则它的有效值约为____A。",
+      "options": [],
+      "answer": [
+        "7.07",
+        "7.1",
+        "7"
+      ],
+      "explanation": [
+        "有效值 I = I_m/√2 = 10 A ÷ 1.414 ≈ 7.07 A。",
+        "用有效值 I 计算电阻发热功率与直流情形完全相同。",
+        "直接用峰值 I_m = 10 A 代入会得到偏大的电流值。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "有效值"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_1_04",
+      "kp_id": "cnm_s_wuli_11a_2_1",
+      "type": "judge",
+      "stem": "若正弦式交变电流的峰值增大为原来的 2 倍，则它的有效值也增大为原来的 2 倍。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "有效值与峰值之间有固定比例关系 I = I_m/√2。",
+        "两者都变为原来的 2 倍，I = I_m/√2 仍成立。",
+        "这一比例关系只对正弦式交变电流成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "有效值"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_2_01",
+      "kp_id": "cnm_s_wuli_11a_2_2",
+      "type": "single",
+      "stem": "一台理想变压器原线圈 1100 匝、副线圈 220 匝，原线圈接在 220 V 交流电源上，则副线圈输出的电压是（ ）",
+      "options": [
+        "44 V",
+        "110 V",
+        "220 V",
+        "1100 V"
+      ],
+      "answer": [
+        "44 V"
+      ],
+      "explanation": [
+        "理想变压器电压比 U1/U2 = n1/n2 = 1100/220 = 5。",
+        "U2 = U1 × n2/n1 = 220 V × 220/1100 = 44 V。",
+        "匝数多的那一侧电压高，电压比与匝数比方向要一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "变压器变压"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_2_02",
+      "kp_id": "cnm_s_wuli_11a_2_2",
+      "type": "single",
+      "stem": "理想变压器原线圈接 220 V，副线圈接一个阻值 11 Ω 的电阻线圈，副线圈中电流为 4 A，则原线圈中的电流是（ ）",
+      "options": [
+        "0.8 A",
+        "4 A",
+        "0.2 A",
+        "20 A"
+      ],
+      "answer": [
+        "0.8 A"
+      ],
+      "explanation": [
+        "理想变压器 U1I1 = U2I2，输入功率等于输出功率。",
+        "U2 = I2R = 4 A × 11 Ω = 44 V。",
+        "I1 = U2I2/U1 = 44×4/220 = 0.8 A。",
+        "也可由 I1/I2 = n2/n1 = 220/1100 = 1/5 直接求出。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "变压器变流"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_2_03",
+      "kp_id": "cnm_s_wuli_11a_2_2",
+      "type": "fill",
+      "stem": "远距离输电时，若输送功率不变而把输电电压提高 10 倍，则输电电流变为原来的____分之一。",
+      "options": [],
+      "answer": [
+        "1/10",
+        "十分之一",
+        "0.1"
+      ],
+      "explanation": [
+        "输送功率 P = UI 保持不变，电压提高 10 倍则电流变为 1/10。",
+        "输电线的损耗功率 P损 = I²r 也随之减小为原来的 1/100。",
+        "这正是远距离输电要采用高压的原因。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "远距离输电"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_2_04",
+      "kp_id": "cnm_s_wuli_11a_2_2",
+      "type": "judge",
+      "stem": "理想变压器在工作时原线圈输入的功率等于副线圈输出的功率，因此变压器可以不断放大能量。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "理想变压器只传递能量：U1I1 = U2I2，既不创造也不增加。",
+        "理想时 U1I1 = U2I2，实际有损时 U1I1 > U2I2。",
+        "所谓的变压器增能违背能量守恒定律。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "能量守恒"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_3_01",
+      "kp_id": "cnm_s_wuli_11a_2_3",
+      "type": "single",
+      "stem": "某电磁波的频率为 100 MHz，在真空中的传播速度为 3.0×10^8 m/s，则该电磁波的波长是（ ）",
+      "options": [
+        "3 m",
+        "30 m",
+        "0.3 m",
+        "3000 m"
+      ],
+      "answer": [
+        "3 m"
+      ],
+      "explanation": [
+        "由 λ = c/f 得 λ = 3.0×10^8 m/s ÷ 1.0×10^8 Hz。",
+        "λ = 3 m。",
+        "频率越大波长越短，二者的乘积恒为波速 c。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "电磁波波长"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_3_02",
+      "kp_id": "cnm_s_wuli_11a_2_3",
+      "type": "single",
+      "stem": "关于电磁波，下列说法正确的是（ ）",
+      "options": [
+        "电磁波能在真空中传播，且是横波",
+        "电磁波只能在固体介质中传播",
+        "电磁波是纵波",
+        "电磁波的传播速度大于光速"
+      ],
+      "answer": [
+        "电磁波能在真空中传播，且是横波"
+      ],
+      "explanation": [
+        "电磁波的传播速度 c = 3.0×10^8 m/s，可在真空中传播。",
+        "电磁波的电场 E 和磁场 B 都垂直于传播方向，属横波。",
+        "光也是电磁波，c = 3.0×10^8 m/s 是速度极限。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电磁波性质"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_3_03",
+      "kp_id": "cnm_s_wuli_11a_2_3",
+      "type": "fill",
+      "stem": "电磁波在真空中的传播速度为 3.0×10^8 m/s，某无线电波的频率为 1.5×10^10 Hz，则其波长为____m。",
+      "options": [],
+      "answer": [
+        "20"
+      ],
+      "explanation": [
+        "由 λ = c/f 得 λ = 3.0×10^8 m/s ÷ 1.5×10^10 Hz = 20 m。",
+        "λ = 20 m 越长越容易绕过障碍物发生衍射。",
+        "无线电波、红外线、可见光、紫外线都是电磁波。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "电磁波波长"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_2_3_04",
+      "kp_id": "cnm_s_wuli_11a_2_3",
+      "type": "judge",
+      "stem": "电磁波在真空中的传播速度 c = 1/√(ε0μ0)，它由麦克斯韦预言并由赫兹实验证实。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "c = 1/√(ε0μ0) ≈ 3.0×10^8 m/s，与光速相同。",
+        "麦克斯韦预言了 c = 3.0×10^8 m/s 对应电磁波的存在。",
+        "赫兹用实验证实了这一预言，完成了物理学史上的重要预言。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "电磁波预言"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_1_01",
+      "kp_id": "cnm_s_wuli_11a_3_1",
+      "type": "single",
+      "stem": "卢瑟福用 α 粒子轰击金箔的散射实验中，绝大多数 α 粒子穿过金箔后方向几乎不变，少量发生较大偏转，个别被反弹回来。产生这种差异的原因是（ ）",
+      "options": [
+        "原子内部绝大部分空间是空的，原子核很小且带正电",
+        "金箔中的原子之间存在强大引力",
+        "α 粒子被原子中的电子强烈偏转",
+        "金箔太薄导致实验失败"
+      ],
+      "answer": [
+        "原子内部绝大部分空间是空的，原子核很小且带正电"
+      ],
+      "explanation": [
+        "绝大多数 α 粒子直穿，说明原子内部空间大半是空的（r ≈ 10^-10 m）。",
+        "个别反弹说明原子核质量大、电量大且带正电，F = kqQ/r²。",
+        "这正是卢瑟福提出核式结构模型的实验依据。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "散射实验"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_1_02",
+      "kp_id": "cnm_s_wuli_11a_3_1",
+      "type": "single",
+      "stem": "原子半径约为 1.0×10^-10 m，原子核半径约为 1.0×10^-15 m，则原子核体积占原子体积的比重约为（ ）",
+      "options": [
+        "10^-15",
+        "10^-5",
+        "10^-10",
+        "10^-3"
+      ],
+      "answer": [
+        "10^-15"
+      ],
+      "explanation": [
+        "体积之比 = (r核/r原)³ = (10^-15/10^-10)³ = (10^-5)³ = 10^-15。",
+        "原子核虽小，却集中了几乎全部质量 m。",
+        "原子核密度 ρ = m/V 可达 10^17 kg/m³ 的数量级。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "原子核大小"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_1_03",
+      "kp_id": "cnm_s_wuli_11a_3_1",
+      "type": "fill",
+      "stem": "在卢瑟福的 α 粒子散射实验中，能使极少数 α 粒子发生较大角度偏转甚至被反弹回来的粒子是____。",
+      "options": [],
+      "answer": [
+        "原子核",
+        "金原子核",
+        "金核"
+      ],
+      "explanation": [
+        "原子核对 α 粒子产生库仑斥力，F = kqQ/r²。",
+        "α 粒子质量约为电子的 7300 倍，才能与原子核相撞反弹。",
+        "原子序数 Z 越大时 F = kqQ/r² 越强，散射角越大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "散射实验"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_1_04",
+      "kp_id": "cnm_s_wuli_11a_3_1",
+      "type": "judge",
+      "stem": "汤姆孙提出的枣糕模型认为正电荷均匀分布在整个球体内，电子嵌在其中，这个模型后来被 α 粒子散射实验否定。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "汤姆孙 1897 年发现电子，1904 年提出枣糕模型。",
+        "若电荷均匀分布，α 粒子受力 F = kqQ/r² 各向同性，偏射应很小。",
+        "实测出现 180° 反冲，说明 F ≠ 0 的强斥力来自原子核。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "原子结构模型"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_2_01",
+      "kp_id": "cnm_s_wuli_11a_3_2",
+      "type": "single",
+      "stem": "氢原子从基态 n = 1 跃迁到 n = 2 能级，需要吸收光子的能量约为（ ）",
+      "options": [
+        "10.2 eV",
+        "13.6 eV",
+        "3.4 eV",
+        "3.8 eV"
+      ],
+      "answer": [
+        "10.2 eV"
+      ],
+      "explanation": [
+        "氢原子能级 E_n = -13.6/n² eV，E_1 = -13.6 eV，E_2 = -3.4 eV。",
+        "ΔE = E_2 - E_1 = -3.4 - (-13.6) = 10.2 eV。",
+        "由 hν = ΔE 得 ν = 2.46×10^15 Hz，对应紫外光。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "能级跃迁"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_2_02",
+      "kp_id": "cnm_s_wuli_11a_3_2",
+      "type": "single",
+      "stem": "氢原子从 n = 3 能级跃迁到 n = 1 能级时，放出的光子最接近下列哪个波段（ ）",
+      "options": [
+        "紫外区",
+        "可见光的红光区",
+        "红外区",
+        "无线电波区"
+      ],
+      "answer": [
+        "紫外区"
+      ],
+      "explanation": [
+        "ΔE = E_1 - E_3 = -13.6 - (-13.6/9) = 12.09 eV。",
+        "由 hν = ΔE 得 ν = 2.92×10^15 Hz，波长约 103 nm。",
+        "103 nm 属于紫外线波段，不是可见光。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "原子光谱"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_2_03",
+      "kp_id": "cnm_s_wuli_11a_3_2",
+      "type": "fill",
+      "stem": "氢原子从基态跃迁到 n = 2 能级吸收的光子能量为 10.2 eV，则该光子的频率约为____×10^15 Hz（普朗克常量取 6.63×10^-34 J·s，1 eV = 1.6×10^-19 J）。",
+      "options": [],
+      "answer": [
+        "2.46",
+        "2.5"
+      ],
+      "explanation": [
+        "先把能量换算成焦耳，E = 10.2 × 1.6×10^-19 = 1.632×10^-18 J。",
+        "由 hν = E 得 ν = 1.632×10^-18 ÷ 6.63×10^-34 ≈ 2.46×10^15 Hz。",
+        "对应波长约 122 nm，处于紫外区。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "光子能量"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_3_2_04",
+      "kp_id": "cnm_s_wuli_11a_3_2",
+      "type": "judge",
+      "stem": "原子光谱是分立的线状光谱，这说明原子只能处于一系列分立的能量状态，原子能量是量子化的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "分立的谱线对应分立的能级差 ΔE = hν。",
+        "若原子能量是连续的，谱线也会连续而成为连续光谱。",
+        "这是玻尔定态假设 E = -13.6/n² eV 的实验依据。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "原子光谱"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_1_01",
+      "kp_id": "cnm_s_wuli_11a_4_1",
+      "type": "single",
+      "stem": "某原子核的符号为 26_12Mg，质量数 A = 26，核电荷数 Z = 12，则该原子核中的中子数为（ ）",
+      "options": [
+        "14",
+        "12",
+        "26",
+        "2"
+      ],
+      "answer": [
+        "14"
+      ],
+      "explanation": [
+        "中子数 N = A - Z = 26 - 12 = 14。",
+        "质子数 Z = 12 与原子序数 12 相符，该元素是镁。",
+        "质量数 A 是核子总数，不能与质子数混淆。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "原子核组成"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_1_02",
+      "kp_id": "cnm_s_wuli_11a_4_1",
+      "type": "single",
+      "stem": "关于 α、β、γ 三种射线，下列说法正确的是（ ）",
+      "options": [
+        "γ 射线穿透能力最强，α 射线电离能力最强",
+        "α 射线的穿透能力最强",
+        "β 射线是质子流",
+        "三种射线都带正电"
+      ],
+      "answer": [
+        "γ 射线穿透能力最强，α 射线电离能力最强"
+      ],
+      "explanation": [
+        "α 粒子是 4_2 的氦核，β 射线是 0_-1 的电子流，γ 射线是光子 hν。",
+        "α 粒子的电荷量 = 2e，质量约为电子的 7300 倍。",
+        "α 电离能力最强但穿透最弱；γ 不带电，穿透最强。",
+        "β 射线是电子流或正电子流，速度 v ≈ c。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "三种射线"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_1_03",
+      "kp_id": "cnm_s_wuli_11a_4_1",
+      "type": "fill",
+      "stem": "某放射性元素的半衰期为 5 d，某样品初始质量为 32 g，则经过 15 d 后剩余的质量是____g。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "15 d 恰好是 3 个半衰期，剩余质量 32 g × (1/2)³ = 32/8 = 4 g。",
+        "半衰期 T = 5 d 是衰变一半所需时间，随时间推移变短。",
+        "半衰期由原子核本身决定，与温度、压强等无关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "半衰期"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_1_04",
+      "kp_id": "cnm_s_wuli_11a_4_1",
+      "type": "judge",
+      "stem": "放射性元素的半衰期是指放射性原子核总数衰变到原来一半所需要的时间，它与原子核的种类有关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "每种原子核的半衰期 T = 5 d，由核本身性质决定。",
+        "剩余质量 m = m0 × (1/2)ⁿ，n = 3 时只剩原来的 1/8。",
+        "半衰期与温度、压强、化学状态等外界条件无关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "半衰期"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_2_01",
+      "kp_id": "cnm_s_wuli_11a_4_2",
+      "type": "single",
+      "stem": "已知铀-235 俘获一个中子后发生裂变，生成的两种产物为钡-144 和氪-89，则该裂变反应中放出的中子数是（ ）",
+      "options": [
+        "3 个",
+        "1 个",
+        "2 个",
+        "4 个"
+      ],
+      "answer": [
+        "3 个"
+      ],
+      "explanation": [
+        "由质量数守恒 235 + 1 = 144 + 89 + x，得 x = 3。",
+        "电荷数也守恒 92 + 0 = 56 + 36 + 0，方程自洽。",
+        "这些中子继续去轰击其他铀核，形成链式反应。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "核裂变方程式"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_2_02",
+      "kp_id": "cnm_s_wuli_11a_4_2",
+      "type": "single",
+      "stem": "关于原子弹和核反应堆，下列说法正确的是（ ）",
+      "options": [
+        "原子弹利用不可控链式反应，核反应堆利用可控链式反应",
+        "原子弹利用可控的链式反应",
+        "核反应堆不需要控制棒",
+        "两者都利用轻核聚变"
+      ],
+      "answer": [
+        "原子弹利用不可控链式反应，核反应堆利用可控链式反应"
+      ],
+      "explanation": [
+        "原子弹中链式反应在极短时间内失控，1 个中子引发 > 1 个中子。",
+        "核反应堆用控制棒吸收中子，使反应速率保持稳定。",
+        "两者都靠 F = Gm1m2/r² 的重核裂变，不是轻核聚变。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "链式反应"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_2_03",
+      "kp_id": "cnm_s_wuli_11a_4_2",
+      "type": "fill",
+      "stem": "一个铀-235 原子核完全裂变释放的能量约为 200 MeV，若 1 MeV = 1.6×10^-13 J，则释放的能量约为____×10^-11 J。",
+      "options": [],
+      "answer": [
+        "3.2"
+      ],
+      "explanation": [
+        "E = 200 MeV × 1.6×10^-13 J/MeV = 3.2×10^-11 J。",
+        "1 g 铀-235 完全裂变约释放 8.2×10^10 J 能量。",
+        "裂变释放的能量主要转化为中子动能和 γ 射线能量。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "裂变能"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_2_04",
+      "kp_id": "cnm_s_wuli_11a_4_2",
+      "type": "judge",
+      "stem": "核电站中控制棒的作用是吸收中子从而控制链式反应速率，使反应堆保持稳定输出。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "控制棒材料如镉、硼能吸收中子，使倍增系数 k < 1。",
+        "插入控制棒使中子数减少，链式反应速率随之下降。",
+        "拔出控制棒则 k > 1，反应增强，实现了可控进行。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "核反应堆"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_3_01",
+      "kp_id": "cnm_s_wuli_11a_4_3",
+      "type": "single",
+      "stem": "太阳内部持续释放巨大能量，其主要来源是（ ）",
+      "options": [
+        "氢核聚变成氦核的核反应",
+        "氢核裂变成更小原子核的核反应",
+        "氢气与氧气的化学反应",
+        "太阳与地球之间的相互作用"
+      ],
+      "answer": [
+        "氢核聚变成氦核的核反应"
+      ],
+      "explanation": [
+        "太阳核心温度约 1.5×10^7 K，氢核可以发生聚变反应。",
+        "反应式 21H + 3_1H → 4_2He + 1_0n，同时释放能量。",
+        "太阳每秒把约 4×10^9 kg 的质量转化为能量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "太阳能量来源"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_3_02",
+      "kp_id": "cnm_s_wuli_11a_4_3",
+      "type": "single",
+      "stem": "关于核聚变，下列说法正确的是（ ）",
+      "options": [
+        "聚变反应需要高温高压条件，反应后体系总质量减小",
+        "聚变只能在低温条件下进行",
+        "聚变反应不释放能量",
+        "聚变与太阳内部的过程无关"
+      ],
+      "answer": [
+        "聚变反应需要高温高压条件，反应后体系总质量减小"
+      ],
+      "explanation": [
+        "原子核要克服库仑斥力彼此接近，需要 T ≈ 10^8 K 的高温。",
+        "反应后总质量减小，亏损质量按 E = Δmc² 转化为能量。",
+        "可控核聚变即人造太阳，目前仍处在研究阶段。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核聚变条件"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_3_03",
+      "kp_id": "cnm_s_wuli_11a_4_3",
+      "type": "fill",
+      "stem": "两个氘核 21H 融合成一个氦-4 核时，若质量亏损为 0.02 u，则释放的能量约为____MeV（取 1 u·c² ≈ 931.5 MeV）。",
+      "options": [],
+      "answer": [
+        "18.6",
+        "18.63",
+        "19"
+      ],
+      "explanation": [
+        "由 E = Δmc²，质量亏损 0.02 u 对应能量 0.02 × 931.5 MeV。",
+        "E = 18.63 MeV ≈ 18.6 MeV。",
+        "聚变单次释放能量比裂变小，但单位质量释放的能量更大。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "质量亏损"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_4_3_04",
+      "kp_id": "cnm_s_wuli_11a_4_3",
+      "type": "judge",
+      "stem": "核反应中出现的质量亏损并不是质量真的消失了，而是转化成了能量。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "质量亏损 Δm 按质能关系转化为能量 E = Δmc²。",
+        "例如 0.02 u 的质量亏损约对应 18.6 MeV 的能量。",
+        "核裂变与核聚变都遵循 ΔE = Δmc² 的等价关系。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "质量亏损"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_5_1_01",
+      "kp_id": "cnm_s_wuli_11a_5_1",
+      "type": "single",
+      "stem": "氢弹与原子弹在释放能量方面的根本区别是（ ）",
+      "options": [
+        "氢弹利用轻核聚变，原子弹利用重核裂变",
+        "氢弹利用重核裂变，原子弹利用轻核聚变",
+        "两者都利用重核聚变",
+        "两者都只是普通化学爆炸物的威力放大"
+      ],
+      "answer": [
+        "氢弹利用轻核聚变，原子弹利用重核裂变"
+      ],
+      "explanation": [
+        "原子弹靠 E = Δmc² 的重核不可控裂变，氢弹靠轻核聚变。",
+        "氢弹先由原子弹提供高温高压（T ≈ 10^8 K），再引发氘氚聚变。",
+        "聚变单位质量释放的能量比裂变大，威力也更大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核武器原理"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_5_1_02",
+      "kp_id": "cnm_s_wuli_11a_5_1",
+      "type": "single",
+      "stem": "在核辐射防护中，要屏蔽穿透能力最强的 γ 射线，最有效的措施是（ ）",
+      "options": [
+        "用足够厚的铅板或混凝土屏蔽",
+        "穿一件普通工作服即可",
+        "只要保持一定距离就不需要任何屏蔽",
+        "戴上普通口罩即可"
+      ],
+      "answer": [
+        "用足够厚的铅板或混凝土屏蔽"
+      ],
+      "explanation": [
+        "γ 光子能量 E = hν 最高，必须用厚铅板等高密度材料吸收。",
+        "γ 的穿透本领最强，屏蔽层厚度 d = 10 cm 左右即可。",
+        "中子的防护则需要含氢多的水、蜡等材料。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "核辐射防护"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_5_1_03",
+      "kp_id": "cnm_s_wuli_11a_5_1",
+      "type": "fill",
+      "stem": "核电站中发生的是____（填\"裂变\"或\"聚变\"）反应，通过控制链式反应的速度实现稳定发电。",
+      "options": [],
+      "answer": [
+        "裂变"
+      ],
+      "explanation": [
+        "反应堆内是重核裂变链式反应，控制棒吸收中子使 k < 1。",
+        "核电站反应堆内发生可控的重核裂变链式反应，k ≈ 1。",
+        "可控核聚变装置被称为人造太阳，目前尚未商业运行。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核能利用"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_5_1_04",
+      "kp_id": "cnm_s_wuli_11a_5_1",
+      "type": "judge",
+      "stem": "核技术只用于军事目的，在医疗诊断、示踪和工农业生产等民用领域没有应用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "核技术已广泛用于医疗诊断、示踪、育种、测井等民用领域。",
+        "PET 断层扫描用放射性同位素 ¹⁸F 示踪，半衰期 T = 110 min。",
+        "核电站更是用 E = Δmc² 把核能转化为电能的典型代表。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "核技术应用"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_1_01",
+      "kp_id": "cnm_s_wuli_11a_6_1",
+      "type": "single",
+      "stem": "电阻应变片粘贴在桥梁的钢梁上，当桥梁受压使应变片被压缩时，应变片的电阻（ ）",
+      "options": [
+        "变小",
+        "变大",
+        "不变",
+        "先变大后变小"
+      ],
+      "answer": [
+        "变小"
+      ],
+      "explanation": [
+        "金属丝被压缩时长度 L 变小，横截面积 S 变大。",
+        "由 R = ρL/S 可知电阻变小，这就是电阻应变效应。",
+        "应变片把微小形变 ΔL 转化为电信号 ΔU = kΔR。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电阻应变片"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_1_02",
+      "kp_id": "cnm_s_wuli_11a_6_1",
+      "type": "single",
+      "stem": "关于传感器，下列说法正确的是（ ）",
+      "options": [
+        "传感器能把力、温度、光等非电学量转化为电学量",
+        "传感器输出的就是被测物理量本身",
+        "传感器不需要任何电源就能独立工作",
+        "传感器只能用于测量电学量"
+      ],
+      "answer": [
+        "传感器能把力、温度、光等非电学量转化为电学量"
+      ],
+      "explanation": [
+        "传感器的功能是把非电学量转化为电学量 U = f(被测量)。",
+        "例如热敏电阻把温度变化转化为 R = ρL/S 的变化。",
+        "传感器需要电源供电，并与测量电路配合使用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "传感器原理"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_1_03",
+      "kp_id": "cnm_s_wuli_11a_6_1",
+      "type": "fill",
+      "stem": "某电阻丝原长 L = 1 m，电阻 R = 10 Ω。若保持电阻率和体积不变，把它拉长到 1.01 m，则它的电阻变为____Ω。",
+      "options": [],
+      "answer": [
+        "10.2",
+        "10.20"
+      ],
+      "explanation": [
+        "体积不变时横截面积变为 S′ = S × L/L′ = S/1.01。",
+        "R′ = ρL′/S′ = R × (L′/L)² = 10 × 1.01² ≈ 10.2 Ω。",
+        "金属丝被拉长时电阻变大，这正是电阻应变片的原理。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "电阻应变片计算"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_1_04",
+      "kp_id": "cnm_s_wuli_11a_6_1",
+      "type": "judge",
+      "stem": "光敏电阻的阻值会随光照强度变化，因此可以用在自动门、光控路灯等装置中。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "光敏电阻受光越强阻值 R 越小，可作自动触发开关。",
+        "自动门靠光敏电阻检测亮度变化，ΔR ≠ 0 即触发。",
+        "传感器把光信号转成电阻信号，ΔR ≠ 0 时由电路放大处理。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "光敏电阻"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_2_01",
+      "kp_id": "cnm_s_wuli_11a_6_2",
+      "type": "single",
+      "stem": "把霍尔元件放在磁感应强度为 0.5 T 的磁场中，通过元件的电流为 2 A 时产生霍尔电压。若电流增大为 4 A 而磁场不变，则霍尔电压（ ）",
+      "options": [
+        "增大为原来的 2 倍",
+        "增大为原来的 4 倍",
+        "保持不变",
+        "减小为原来的一半"
+      ],
+      "answer": [
+        "增大为原来的 2 倍"
+      ],
+      "explanation": [
+        "霍尔电压 U_H = kIB/d，与电流 I 和磁感应强度 B 都成正比。",
+        "I 增大为 2 倍而 B 不变，故 U_H = kIB/d 增大为 2 倍。",
+        "若 I 与 B 同时变为 2 倍，U_H 则变为原来的 4 倍。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "霍尔电压"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_2_02",
+      "kp_id": "cnm_s_wuli_11a_6_2",
+      "type": "single",
+      "stem": "霍尔传感器可以应用于下列哪个场景（ ）",
+      "options": [
+        "测量电流并检测磁体的位置",
+        "给蓄电池充电",
+        "测量水中的温度",
+        "测定纸张的厚度"
+      ],
+      "answer": [
+        "测量电流并检测磁体的位置"
+      ],
+      "explanation": [
+        "霍尔电压 U_H = kIB/d，可同时测电流 I 与磁场 B。",
+        "测大电流时探头钳住导线，I 不变时 U_H = kIB/d 也不变。",
+        "测温度用热敏电阻，测厚度可用电容式传感器。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "霍尔传感器应用"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_2_03",
+      "kp_id": "cnm_s_wuli_11a_6_2",
+      "type": "fill",
+      "stem": "霍尔电压公式 U_H = kIB/d，若磁感应强度 B 增大为原来的 3 倍而电流 I 和导体厚度 d 不变，则霍尔电压变为原来的____倍。",
+      "options": [],
+      "answer": [
+        "3",
+        "3倍"
+      ],
+      "explanation": [
+        "U_H = kIB/d 中霍尔电压 U_H 与磁感应强度 B 成正比。",
+        "B 变为 3B 时 U_H = 3kIB/d 也变为 3U_H。",
+        "若导体厚度 d 增大，U_H 反而减小，因为电荷层变薄。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "霍尔电压"
+      ]
+    },
+    {
+      "id": "q_wuli_11a_6_2_04",
+      "kp_id": "cnm_s_wuli_11a_6_2",
+      "type": "judge",
+      "stem": "利用传感器可以实现非接触测量和远程自动监测，这是传感器在生产生活中越来越重要的原因。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "传感器把物理量转成电信号 U = kP，便于远距离传输。",
+        "红外探测器的输出电压 U = kP，与辐射功率 P 成正比。",
+        "非接触测量还避免了测量过程对被测对象的干扰。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "传感器应用"
+      ]
+    }
+  ]
+}

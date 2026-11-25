@@ -1,0 +1,1272 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "6b",
+    "stage": "小学",
+    "grade": "六年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_math_6b_1_1",
+      "name": "负数的认识与读写",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 1,
+      "chapter": "第一章 负数",
+      "section": "1.1 负数的意义",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_7_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·负数意义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "为了表示相反意义的量，出现了负数，如零上 3℃ 记作 +3℃，零下 3℃ 记作 -3℃",
+        "0 既不是正数也不是负数，是正数和负数的分界",
+        "正数前面的 + 号可以省略，负数的 - 号不能省略",
+        "收入记为正、支出记为负；向东记为正则向西记为负"
+      ],
+      "confusions": [
+        "把 0 当成负数",
+        "认为 -5 比 -3 大",
+        "忘记相反意义的量必须一个记正一个记负"
+      ],
+      "typical_types": [
+        "用正负数表示相反意义的量",
+        "正负数的读写",
+        "0 的特殊性判断"
+      ],
+      "mastery_signs": [
+        "能用 -3℃ 表示零下 3℃",
+        "能判断 0 既不是正数也不是负数"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_1_2",
+      "name": "数轴与正负数大小比较",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 1,
+      "chapter": "第一章 负数",
+      "section": "1.2 数轴 1.3 比较正负数大小",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·数轴与大小",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "数轴上，0 右边的点表示正数，0 左边的点表示负数",
+        "数轴上的数从左到右越来越大，越往左越小",
+        "所有负数都小于 0，所有正数都大于 0，负数小于一切正数",
+        "两个负数比较，离 0 越远（绝对值越大）反而越小，如 -5 < -3"
+      ],
+      "confusions": [
+        "认为 -5 比 -3 大，忽略数轴上左小右大",
+        "把负数当成比 0 小的正数去比较绝对值",
+        "数轴上把 -4 标到 0 的右边"
+      ],
+      "typical_types": [
+        "在数轴上表示正负数",
+        "比较正负数大小",
+        "两个负数的大小比较"
+      ],
+      "mastery_signs": [
+        "能把 -2、0、1.5 标在数轴上",
+        "能判断 -5 < -3 < 0 < 2"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_2_1",
+      "name": "折扣、成数与税率",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 2,
+      "chapter": "第二章 百分数（二）",
+      "section": "2.1 折扣 2.2 成数 2.3 税率",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·折扣成数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "几折表示十分之几，八折就是原价的 80%，即 80%",
+        "几成表示十分之几，三成就是 30%",
+        "现价=原价×折扣，原价=现价÷折扣",
+        "应纳税额=收入额×税率"
+      ],
+      "confusions": [
+        "把八折当成原价的 8 倍或 8%",
+        "求原价时用乘法而不该用除法",
+        "成数与折扣换算错，如三成当成 3%"
+      ],
+      "typical_types": [
+        "已知原价和折扣求现价",
+        "已知现价和折扣求原价",
+        "成数与百分数互化、应纳税额"
+      ],
+      "mastery_signs": [
+        "能算出 100 元的商品打八折卖 80 元",
+        "能算出比去年增收两成即增产 20%"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_2_2",
+      "name": "利率与利息",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 2,
+      "chapter": "第二章 百分数（二）",
+      "section": "2.4 利率",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·利息",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "存入银行的钱叫本金，取款时多给的钱叫利息",
+        "利息=本金×利率×存期",
+        "单位时间内的利息与本金的比率叫利率",
+        "利率是百分数，常按年利率给出"
+      ],
+      "confusions": [
+        "忘记乘存期，把利息算成本金×利率",
+        "利率和时间单位不对应，如年利率配月数没换算",
+        "把利息当成取回的总钱数，忘记加本金"
+      ],
+      "typical_types": [
+        "计算利息",
+        "本金、利率、存期三者关系",
+        "取回总钱数=本金+利息"
+      ],
+      "mastery_signs": [
+        "能算出 1000 元存 2 年、年利率 2.5% 的利息 50 元",
+        "能算出取回的钱 1000+50=1050 元"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_3_1",
+      "name": "圆柱的认识与表面积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 3,
+      "chapter": "第三章 圆柱与圆锥",
+      "section": "3.1 圆柱的认识 3.2 圆柱的表面积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·圆柱表面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "圆柱由 3 个面围成：两个完全相同的圆（底面）和一个侧面",
+        "圆柱侧面沿高展开是长方形（或正方形），长等于底面周长，宽等于高",
+        "圆柱表面积=侧面积+2 个底面积，即 S=2πrh+2πr²",
+        "只求侧面面积叫侧面积，S 侧=2πrh=ch"
+      ],
+      "confusions": [
+        "把侧面积当成表面积",
+        "展开后长方形的长当成高而不是底面周长",
+        "计算表面积漏加 2 个底面"
+      ],
+      "typical_types": [
+        "圆柱侧面积计算",
+        "圆柱表面积计算",
+        "无盖水桶等只算部分面的实际问题"
+      ],
+      "mastery_signs": [
+        "能算出 r=2、h=5 的圆柱侧面积 62.8",
+        "能算出同一圆柱表面积 87.92"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_3_2",
+      "name": "圆柱的体积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 3,
+      "chapter": "第三章 圆柱与圆锥",
+      "section": "3.3 圆柱的体积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·圆柱体积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "圆柱体积=底面积×高，V=Sh=πr²h",
+        "把圆柱切拼成近似长方体，体积不变，推出 V=Sh",
+        "容积计算用同一公式，但要量容器里面",
+        "1 立方分米=1 升，1 立方厘米=1 毫升"
+      ],
+      "confusions": [
+        "用 πr² 求出底面积后忘记乘高",
+        "把 πr²h 算成 πrh² 或漏掉平方",
+        "容积与体积混淆"
+      ],
+      "typical_types": [
+        "圆柱体积计算",
+        "已知底面半径和高求容积",
+        "圆柱体积单位换算"
+      ],
+      "mastery_signs": [
+        "能算出 r=2、h=5 的圆柱体积 62.8 立方厘米",
+        "能算出底面积 15 平方厘米、高 4 厘米的圆柱体积 60 立方厘米"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_3_3",
+      "name": "圆锥的体积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 3,
+      "chapter": "第三章 圆柱与圆锥",
+      "section": "3.4 圆锥的体积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·圆锥体积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "圆锥的体积=1/3×底面积×高，V=1/3 Sh=1/3 πr²h",
+        "圆锥体积是与它等底等高的圆柱体积的 1/3",
+        "圆柱体积是等底等高圆锥体积的 3 倍",
+        "求圆锥体积千万不要漏乘 1/3"
+      ],
+      "confusions": [
+        "忘记乘 1/3，把圆锥体积算成圆柱体积",
+        "把 1/3 乘到圆柱体积公式之外的地方",
+        "等底等高这一前提被忽略"
+      ],
+      "typical_types": [
+        "圆锥体积计算",
+        "圆锥与圆柱体积关系",
+        "圆锥容积问题"
+      ],
+      "mastery_signs": [
+        "能算出 r=3、h=5 的圆锥体积 47.1",
+        "能说明圆锥体积是等底等高圆柱的 1/3"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_4_1",
+      "name": "比例的意义与基本性质",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 4,
+      "chapter": "第四章 比例",
+      "section": "4.1 比例的意义 4.2 比例的基本性质",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·比例意义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "表示两个比相等的式子叫比例，如 3:4=9:12",
+        "在比例里，两个外项的积等于两个内项的积，这是比例的基本性质",
+        "判断两个比能否组成比例，看比值是否相等",
+        "由比例可以解出未知项：内项之积=外项之积"
+      ],
+      "confusions": [
+        "把比例当成化简比",
+        "内项外项位置认错导致乘积配对错误",
+        "认为比值相等的两个比一定包含相同的数"
+      ],
+      "typical_types": [
+        "判断两个比能否组成比例",
+        "利用基本性质解比例",
+        "写出比值相等的比例"
+      ],
+      "mastery_signs": [
+        "能判断 3:4 与 9:12 能组成比例（比值都 3/4）",
+        "能由 3:8=x:16 解出 x=6"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_4_2",
+      "name": "正比例与反比例",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 4,
+      "chapter": "第四章 比例",
+      "section": "4.3 正比例 4.4 反比例",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·正反比例",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两种相关联的量，比值一定时成正比例，如速度一定，路程与时间成正比",
+        "两种相关联的量，乘积一定时成反比例，如总价一定，单价与数量成反比",
+        "正比例 y:x=k（一定），反比例 xy=k（一定）",
+        "圆的面积与半径不成比例（S÷r=πr 随 r 变化）"
+      ],
+      "confusions": [
+        "比值一定与乘积一定分不清",
+        "把不成比例的量判成正比例",
+        "忘了两个量必须相关联"
+      ],
+      "typical_types": [
+        "判断成正比例还是反比例",
+        "说明判断理由",
+        "不成比例的判断"
+      ],
+      "mastery_signs": [
+        "能判断速度一定时路程与时间成正比例",
+        "能判断长方形面积一定时长与宽成反比例"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_4_3",
+      "name": "比例尺与图形放大缩小",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 4,
+      "chapter": "第四章 比例",
+      "section": "4.5 比例尺 4.6 图形的放大与缩小",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·比例尺",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "比例尺=图上距离:实际距离，常写成前项或后项为 1 的比",
+        "图上距离=实际距离×比例尺，实际距离=图上距离÷比例尺",
+        "放大或缩小后的图形与原图形形状相同，大小变化",
+        "按 n:1 放大，边长变为原来的 n 倍，面积变为 n² 倍"
+      ],
+      "confusions": [
+        "比例尺单位换算错误，米和厘米混淆",
+        "把比例尺当成度量工具而非比",
+        "放大后认为面积也变成 n 倍"
+      ],
+      "typical_types": [
+        "已知比例尺求图上或实际距离",
+        "比例尺的改写",
+        "图形放大缩小后周长面积变化"
+      ],
+      "mastery_signs": [
+        "能用 1:100000 的比例尺算出图上 3cm 对应实际 3km",
+        "能说明按 2:1 放大后面积变为 4 倍"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6b_5_1",
+      "name": "鸽巢问题（抽屉原理）",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "book_id": "6b",
+      "chapter_no": 5,
+      "chapter": "第五章 数学广角——鸽巢问题",
+      "section": "5.1 数学广角——鸽巢问题",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6b_4_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "low",
+      "xining_tag": "低频·鸽巢原理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "把 n+1 个物体放进 n 个鸽巢，总有一个鸽巢至少放进 2 个物体",
+        "「至少」的含义：存在一个鸽巢，物体数不少于给定值",
+        "用平均分思想：物体数÷鸽巢数，商+1 就是至少数（有余数时）",
+        "鸽巢问题研究的是必然性，与怎么放无关"
+      ],
+      "confusions": [
+        "把「至少 2 个」理解成「恰好 2 个」",
+        "有余数时忘记加 1，如 7÷3=2……1 误认为至少 2 支",
+        "认为通过摆放可以避免结论出现"
+      ],
+      "typical_types": [
+        "鸽巢问题的判断",
+        "求至少数（商+1）",
+        "用鸽巢原理解释生活现象"
+      ],
+      "mastery_signs": [
+        "能说明 4 支铅笔放进 3 个笔盒，总有一个盒至少放 2 支",
+        "能算出 7 只鸽子进 3 个巢，总有一个巢至少 3 只（2+1）"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_6b_1_1_01",
+      "kp_id": "cnm_p_math_6b_1_1",
+      "type": "single",
+      "stem": "气温是零下 3℃，用正负数表示应记作（ ）",
+      "options": [
+        "-3℃",
+        "+3℃",
+        "3℃",
+        "0℃"
+      ],
+      "answer": [
+        "-3℃"
+      ],
+      "explanation": [
+        "零上与零下是相反意义的量。",
+        "零上记为正，零下记为负。",
+        "所以零下 3℃ 记作 -3℃。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "相反意义的量",
+        "零下温度"
+      ]
+    },
+    {
+      "id": "q_math_6b_1_1_02",
+      "kp_id": "cnm_p_math_6b_1_1",
+      "type": "judge",
+      "stem": "在 0、-2、+7、-8 这四个数中，下面说法正确的是哪一个？",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "0 是正数和负数的分界，0 既不是正数也不是负数。",
+        "0 大于一切负数，如 0 > -2、0 > -8。",
+        "所以「0 是正数」的说法错误，答案为错误。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "0 的归属",
+        "正负分界"
+      ]
+    },
+    {
+      "id": "q_math_6b_1_1_03",
+      "kp_id": "cnm_p_math_6b_1_1",
+      "type": "fill",
+      "stem": "如果收入 500 元记作 +500 元，那么支出 300 元应记作____元。",
+      "options": [],
+      "answer": [
+        "-300"
+      ],
+      "explanation": [
+        "收入与支出是相反意义的量。",
+        "收入记为正，支出就记为负。",
+        "支出 300 元记作 -300 元。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正负数",
+        "收入支出"
+      ]
+    },
+    {
+      "id": "q_math_6b_1_2_01",
+      "kp_id": "cnm_p_math_6b_1_2",
+      "type": "single",
+      "stem": "在 -5、-3、0、2 这四个数中，最小的数是（ ）",
+      "options": [
+        "-5",
+        "-3",
+        "0",
+        "2"
+      ],
+      "answer": [
+        "-5"
+      ],
+      "explanation": [
+        "数轴上从左到右越来越大。",
+        "-5 在 -3 的左边。",
+        "负数都比 0 和正数小，所以最小是 -5。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数轴",
+        "负数大小"
+      ]
+    },
+    {
+      "id": "q_math_6b_1_2_02",
+      "kp_id": "cnm_p_math_6b_1_2",
+      "type": "fill",
+      "stem": "把 -2、1.5、0、-4 按从大到小的顺序排列：____。",
+      "options": [],
+      "answer": [
+        "1.5 > 0 > -2 > -4",
+        "1.5＞0＞-2＞-4"
+      ],
+      "explanation": [
+        "正数 1.5 最大。",
+        "0 大于一切负数。",
+        "两个负数离 0 越远越小，所以 -2 > -4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "大小排序",
+        "负数比较"
+      ]
+    },
+    {
+      "id": "q_math_6b_1_2_03",
+      "kp_id": "cnm_p_math_6b_1_2",
+      "type": "judge",
+      "stem": "比 -3 大的负数中，最大的一个是 -2。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "负数离 0 越近越大。",
+        "-2 比 -3 靠近 0，所以 -2 > -3。",
+        "比 -3 大的负数中 -2 最大（相邻情形），说法正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "负数大小",
+        "接近 0"
+      ]
+    },
+    {
+      "id": "q_math_6b_2_1_01",
+      "kp_id": "cnm_p_math_6b_2_1",
+      "type": "single",
+      "stem": "一件原价 100 元的外套打八折出售，现价是多少元？",
+      "options": [
+        "80 元",
+        "8 元",
+        "108 元",
+        "88 元"
+      ],
+      "answer": [
+        "80 元"
+      ],
+      "explanation": [
+        "八折=原价的 80%。",
+        "100×80%=100×0.8。",
+        "=80 元。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "折扣",
+        "八折"
+      ]
+    },
+    {
+      "id": "q_math_6b_2_1_02",
+      "kp_id": "cnm_p_math_6b_2_1",
+      "type": "fill",
+      "stem": "一台电风扇打七五折后售价 150 元，它的原价是____元。",
+      "options": [],
+      "answer": [
+        "200"
+      ],
+      "explanation": [
+        "七五折=原价的 75%。",
+        "原价=现价÷折扣=150÷0.75。",
+        "=200 元。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "折扣",
+        "求原价"
+      ]
+    },
+    {
+      "id": "q_math_6b_2_1_03",
+      "kp_id": "cnm_p_math_6b_2_1",
+      "type": "fill",
+      "stem": "小明家去年小麦产量 2500 千克，今年比去年增产二成，今年产量是____千克。",
+      "options": [],
+      "answer": [
+        "3000"
+      ],
+      "explanation": [
+        "二成=20%。",
+        "增产部分 2500×20%=500 千克。",
+        "今年 2500+500=3000 千克。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "成数",
+        "增产二成"
+      ]
+    },
+    {
+      "id": "q_math_6b_2_2_01",
+      "kp_id": "cnm_p_math_6b_2_2",
+      "type": "fill",
+      "stem": "王阿姨把 1000 元存入银行，存期 2 年，年利率 2.5%，到期后利息是____元。",
+      "options": [],
+      "answer": [
+        "50"
+      ],
+      "explanation": [
+        "利息=本金×利率×存期。",
+        "1000×2.5%×2=25×2。",
+        "=50 元。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "利息",
+        "本金×利率×存期"
+      ]
+    },
+    {
+      "id": "q_math_6b_2_2_02",
+      "kp_id": "cnm_p_math_6b_2_2",
+      "type": "single",
+      "stem": "爸爸存了 2000 元定期 1 年，年利率 3%，到期时爸爸一共能取回多少元？",
+      "options": [
+        "2060 元",
+        "60 元",
+        "2030 元",
+        "2003 元"
+      ],
+      "answer": [
+        "2060 元"
+      ],
+      "explanation": [
+        "利息=2000×3%×1=60 元。",
+        "取回的钱=本金+利息。",
+        "2000+60=2060 元。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "本息和",
+        "本金加利息"
+      ]
+    },
+    {
+      "id": "q_math_6b_2_2_03",
+      "kp_id": "cnm_p_math_6b_2_2",
+      "type": "judge",
+      "stem": "计算利息时，如果存期是 2 年而年利率是 2.5%，那么利息=本金×2.5% 就可以了。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "利息=本金×利率×存期。",
+        "存 2 年要再乘 2。",
+        "少乘存期结果会算少一半，说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "存期",
+        "利息公式"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_1_01",
+      "kp_id": "cnm_p_math_6b_3_1",
+      "type": "single",
+      "stem": "一个圆柱的底面半径是 2cm，高是 5cm，它的侧面积是多少平方厘米？（π 取 3.14）",
+      "options": [
+        "62.8",
+        "31.4",
+        "87.92",
+        "20"
+      ],
+      "answer": [
+        "62.8"
+      ],
+      "explanation": [
+        "侧面积=底面周长×高。",
+        "底面周长=2πr=2×3.14×2=12.56cm。",
+        "12.56×5=62.8 平方厘米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆柱侧面积",
+        "2πrh"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_1_02",
+      "kp_id": "cnm_p_math_6b_3_1",
+      "type": "fill",
+      "stem": "一个圆柱的底面半径 2cm、高 5cm，它的表面积是____平方厘米（π 取 3.14）。",
+      "options": [],
+      "answer": [
+        "87.92"
+      ],
+      "explanation": [
+        "侧面积 2πrh=62.8。",
+        "两个底面 2πr²=2×3.14×4=25.12。",
+        "62.8+25.12=87.92 平方厘米。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆柱表面积",
+        "侧面积加两底"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_1_03",
+      "kp_id": "cnm_p_math_6b_3_1",
+      "type": "single",
+      "stem": "一个无盖圆柱形铁皮水桶，底面半径 2 分米，高 5 分米，做这个水桶至少需要铁皮多少平方分米？（π 取 3.14）",
+      "options": [
+        "75.36",
+        "62.8",
+        "87.92",
+        "69.08"
+      ],
+      "answer": [
+        "75.36"
+      ],
+      "explanation": [
+        "无盖水桶只有侧面+1 个底面。",
+        "侧面 2×3.14×2×5=62.8。",
+        "底面 3.14×2²=12.56，共 62.8+12.56=75.36。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "无盖水桶",
+        "一个底面"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_2_01",
+      "kp_id": "cnm_p_math_6b_3_2",
+      "type": "fill",
+      "stem": "一个圆柱的底面积是 15 平方厘米，高是 4 厘米，它的体积是____立方厘米。",
+      "options": [],
+      "answer": [
+        "60"
+      ],
+      "explanation": [
+        "V=Sh。",
+        "V=15×4。",
+        "=60 立方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆柱体积",
+        "V=Sh"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_2_02",
+      "kp_id": "cnm_p_math_6b_3_2",
+      "type": "single",
+      "stem": "一个圆柱的底面半径是 2cm，高是 5cm，它的体积是多少立方厘米？（π 取 3.14）",
+      "options": [
+        "62.8",
+        "31.4",
+        "15.7",
+        "125.6"
+      ],
+      "answer": [
+        "62.8"
+      ],
+      "explanation": [
+        "V=πr²h。",
+        "底面积 3.14×2²=12.56。",
+        "V=12.56×5=62.8 立方厘米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆柱体积",
+        "πr²h"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_2_03",
+      "kp_id": "cnm_p_math_6b_3_2",
+      "type": "judge",
+      "stem": "求一个圆柱形水杯能装多少水，就是求它的容积，公式与体积相同但要量杯子里面。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "容积是容纳物体的体积。",
+        "公式同为 V=Sh。",
+        "但要从容器里面量，所以说法正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "容积",
+        "从里面量"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_3_01",
+      "kp_id": "cnm_p_math_6b_3_3",
+      "type": "single",
+      "stem": "一个圆锥的底面半径是 3cm，高是 5cm，它的体积是多少立方厘米？（π 取 3.14）",
+      "options": [
+        "47.1",
+        "141.3",
+        "15.7",
+        "78.5"
+      ],
+      "answer": [
+        "47.1"
+      ],
+      "explanation": [
+        "V=1/3πr²h。",
+        "3.14×9×5=141.3。",
+        "141.3×1/3=47.1 立方厘米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆锥体积",
+        "乘 1/3"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_3_02",
+      "kp_id": "cnm_p_math_6b_3_3",
+      "type": "fill",
+      "stem": "一个圆柱和一个圆锥等底等高，圆柱体积是 30 立方厘米，圆锥体积是____立方厘米。",
+      "options": [],
+      "answer": [
+        "10"
+      ],
+      "explanation": [
+        "等底等高时，圆锥体积是圆柱的 1/3。",
+        "30×1/3=10。",
+        "所以圆锥体积是 10 立方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "圆锥圆柱关系",
+        "1/3"
+      ]
+    },
+    {
+      "id": "q_math_6b_3_3_03",
+      "kp_id": "cnm_p_math_6b_3_3",
+      "type": "judge",
+      "stem": "圆锥体积一定是圆柱体积的 1/3。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "只有在等底等高时，圆锥体积才是圆柱的 1/3。",
+        "如 r=3、h=5 的圆锥体积 47.1，r=1、h=5 的圆柱体积 15.7。",
+        "47.1 不是 15.7 的 1/3，底和高不同结论不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "等底等高前提",
+        "1/3"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_1_01",
+      "kp_id": "cnm_p_math_6b_4_1",
+      "type": "single",
+      "stem": "下面两个比能组成比例的是（ ）",
+      "options": [
+        "3:4 和 9:12",
+        "2:3 和 3:2",
+        "1:2 和 2:1",
+        "5:6 和 6:5"
+      ],
+      "answer": [
+        "3:4 和 9:12"
+      ],
+      "explanation": [
+        "组成比例要比值相等。",
+        "3:4 的比值是 3/4，9:12 化简后也是 3:4。",
+        "其余各组比值互为倒数，不相等。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比例的意义",
+        "比值相等"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_1_02",
+      "kp_id": "cnm_p_math_6b_4_1",
+      "type": "fill",
+      "stem": "在比例 3:8=x:16 中，x=____。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "内项之积=外项之积。",
+        "8x=3×16=48。",
+        "x=48÷8=6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "解比例",
+        "内项外项"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_1_03",
+      "kp_id": "cnm_p_math_6b_4_1",
+      "type": "judge",
+      "stem": "在比例里，两个外项的积等于两个内项的积。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "这是比例的基本性质：外项积=内项积。",
+        "如 3:4=9:12，外项积 3×12=36，内项积 4×9=36。",
+        "36=36 相等，所以答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "比例基本性质",
+        "外项内项"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_2_01",
+      "kp_id": "cnm_p_math_6b_4_2",
+      "type": "single",
+      "stem": "速度一定时，路程和时间的关系是（ ）",
+      "options": [
+        "成正比例",
+        "成反比例",
+        "不成比例",
+        "无法确定"
+      ],
+      "answer": [
+        "成正比例"
+      ],
+      "explanation": [
+        "路程÷时间=速度，速度一定即比值一定。",
+        "如速度 60 米/分：2 分行 120 米，3 分行 180 米。",
+        "120÷2=60，180÷3=60，比值一定，成正比例。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正比例",
+        "比值一定"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_2_02",
+      "kp_id": "cnm_p_math_6b_4_2",
+      "type": "single",
+      "stem": "长方形面积一定时，长和宽的关系是（ ）",
+      "options": [
+        "成反比例",
+        "成正比例",
+        "不成比例",
+        "无法确定"
+      ],
+      "answer": [
+        "成反比例"
+      ],
+      "explanation": [
+        "长×宽=面积，面积一定即乘积一定。",
+        "如面积 12：长 6 宽 2（6×2=12），长 4 宽 3（4×3=12）。",
+        "乘积一定，所以长和宽成反比例。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反比例",
+        "乘积一定"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_2_03",
+      "kp_id": "cnm_p_math_6b_4_2",
+      "type": "judge",
+      "stem": "一个人的年龄和身高成正比例。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "成正比例要求年龄与身高的比值一定。",
+        "如 6 岁身高 120cm（比值 20），10 岁身高 140cm（比值 14）。",
+        "20 不等于 14，比值不固定，所以不成正比例。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不成比例",
+        "比值不一定"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_3_01",
+      "kp_id": "cnm_p_math_6b_4_3",
+      "type": "fill",
+      "stem": "在一幅比例尺为 1:100000 的地图上，量得两地距离是 3cm，两地的实际距离是____千米。",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "实际距离=图上距离÷比例尺。",
+        "3÷(1/100000)=300000cm。",
+        "300000cm=3km。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "比例尺",
+        "单位换算"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_3_02",
+      "kp_id": "cnm_p_math_6b_4_3",
+      "type": "single",
+      "stem": "一个长 4cm、宽 2cm 的长方形按 2:1 放大后，面积是多少平方厘米？",
+      "options": [
+        "16",
+        "8",
+        "4",
+        "32"
+      ],
+      "answer": [
+        "16"
+      ],
+      "explanation": [
+        "按 2:1 放大，边长变为 2 倍。",
+        "长 8cm、宽 4cm。",
+        "面积 8×4=16 平方厘米（是原来的 4 倍）。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "图形放大",
+        "面积 4 倍"
+      ]
+    },
+    {
+      "id": "q_math_6b_4_3_03",
+      "kp_id": "cnm_p_math_6b_4_3",
+      "type": "judge",
+      "stem": "比例尺 1:500 表示图上 1cm 代表实际 500 米。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "500 后面的单位是厘米。",
+        "500cm=5m。",
+        "图上 1cm 实际只代表 5 米，不是 500 米，说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "比例尺单位",
+        "厘米换米"
+      ]
+    },
+    {
+      "id": "q_math_6b_5_1_01",
+      "kp_id": "cnm_p_math_6b_5_1",
+      "type": "single",
+      "stem": "把 4 支铅笔放进 3 个笔盒里，总有一个笔盒至少放进几支铅笔？",
+      "options": [
+        "2 支",
+        "1 支",
+        "3 支",
+        "4 支"
+      ],
+      "answer": [
+        "2 支"
+      ],
+      "explanation": [
+        "4÷3=1……1。",
+        "平均每个盒子 1 支，余 1 支。",
+        "商+1=2，总有一个盒至少 2 支。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "鸽巢问题",
+        "商加 1"
+      ]
+    },
+    {
+      "id": "q_math_6b_5_1_02",
+      "kp_id": "cnm_p_math_6b_5_1",
+      "type": "fill",
+      "stem": "7 只鸽子飞进 3 个鸽巢，总有一个鸽巢里至少飞进____只鸽子。",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "7÷3=2……1。",
+        "平均分后有剩余，至少数=商+1。",
+        "2+1=3 只。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "鸽巢问题",
+        "商加 1"
+      ]
+    },
+    {
+      "id": "q_math_6b_5_1_03",
+      "kp_id": "cnm_p_math_6b_5_1",
+      "type": "judge",
+      "stem": "把 4 支铅笔放进 3 个笔盒，「总有一个笔盒至少放 2 支」的意思是每个笔盒都必须有 2 支铅笔。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "「总有一个」表示存在性。",
+        "只需至少有一个盒子放 2 支或更多。",
+        "不是每个盒子都达到 2 支，说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "至少的含义",
+        "存在性"
+      ]
+    }
+  ]
+}

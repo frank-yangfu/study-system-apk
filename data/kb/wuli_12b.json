@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "subject": "物理",
+    "book_id": "12b",
+    "stage": "高中",
+    "grade": "高三下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_wuli_12b_1_1",
+      "name": "热力学定律与理想气体",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一章 热学",
+      "section": "1.1 热力学定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12a_4_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·热力学定律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "热力学第一定律 ΔU = Q + W，Q 为吸收的热量，W 为气体对外做的功",
+        "气体对外做功则气体内能增加",
+        "理想气体的内能只与温度有关",
+        "一定质量理想气体 pV/T 为常量"
+      ],
+      "confusions": [
+        "把 ΔU = Q + W 记成 ΔU = Q - W",
+        "符号约定混乱，功的正负搞反",
+        "认为内能还与体积有关"
+      ],
+      "typical_types": [
+        "热力学第一定律计算",
+        "气体做功与内能变化判断",
+        "理想气体状态方程应用"
+      ],
+      "mastery_signs": [
+        "能由 ΔU = Q + W 计算气体吸收热量",
+        "能说明一定质量理想气体内能只由温度决定"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12b_1_2",
+      "name": "气体实验定律与图像",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一章 热学",
+      "section": "1.2 气体实验定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·气体实验定律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一定质量气体压强与体积成反比，与温度成正比",
+        "玻意耳定律 pV = C，等温过程",
+        "查理定律 p/T = C，等容过程",
+        "盖-吕萨克定律 V/T = C，等压过程"
+      ],
+      "confusions": [
+        "查理定律与盖-吕萨克定律用反",
+        "等容与等压过程混淆",
+        "忘记「一定质量」这一前提"
+      ],
+      "typical_types": [
+        "气体状态参量计算",
+        "等温等容等压过程判断",
+        "p-V 与 p-T 图像分析"
+      ],
+      "mastery_signs": [
+        "能判断 p-T 图像中过原点直线表示等容过程",
+        "能由玻意耳定律计算压强变化"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12b_2_1",
+      "name": "电场与电势能",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第二章 电磁场",
+      "section": "2.1 电场与电势",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·电场与电势能",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "电场强度 E = F/q，与试探电荷无关",
+        "电势差 U = W/q，1 V = 1 J/C",
+        "沿电场线方向电势降低",
+        "电势能 Ep = qφ，Ep 与 q、φ 符号有关"
+      ],
+      "confusions": [
+        "认为电场强度与试探电荷的正负有关",
+        "把电势与电势能混为一谈",
+        "漏掉电势能变化中重力做功"
+      ],
+      "typical_types": [
+        "电场强度与电势差计算",
+        "电势能变化与做功关系",
+        "带电粒子在电场中的运动"
+      ],
+      "mastery_signs": [
+        "能由 U = W/q 计算电势差",
+        "能判断正电荷由高电势到低电势电势能减少"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12b_2_2",
+      "name": "电路与闭合电路欧姆定律",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第二章 电磁场",
+      "section": "2.2 电路与欧姆定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·闭合电路欧姆定律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "闭合电路欧姆定律 I = E/(R + r)，r 为电源内阻",
+        "路端电压 U = E - Ir，随外电阻增大而增大",
+        "串并联电路中电流按电阻反比分配",
+        "电源电动势等于开路时两端电压"
+      ],
+      "confusions": [
+        "路端电压写成 E + Ir",
+        "把内阻漏掉",
+        "串并联电流分配用错"
+      ],
+      "typical_types": [
+        "闭合电路欧姆定律计算",
+        "路端电压与电流关系",
+        "电路动态分析"
+      ],
+      "mastery_signs": [
+        "能由 I = E/(R+r) 求电路电流",
+        "能说明外电阻增大时路端电压增大"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12b_3_1",
+      "name": "磁场与带电粒子运动",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 3,
+      "chapter": "第三章 磁场",
+      "section": "3.1 磁场与粒子运动",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·带电粒子运动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "洛伦兹力 F = qvB，方向由左手定则判断",
+        "带电粒子垂直进入匀强磁场做匀速圆周运动",
+        "半径 r = mv/(qB)，周期 T = 2πm/(qB)",
+        "在匀强磁场中洛伦兹力不做功"
+      ],
+      "confusions": [
+        "左手定则用反",
+        "把 qvB 写成 qvBsinθ 后漏掉条件",
+        "粒子在磁场中做圆周运动时误认为速度变"
+      ],
+      "typical_types": [
+        "洛伦兹力方向判断",
+        "半径与周期计算",
+        "带电粒子在磁场中的轨迹"
+      ],
+      "mastery_signs": [
+        "能由 r = mv/(qB) 计算轨道半径",
+        "能说明粒子在磁场中速率不变"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12b_3_2",
+      "name": "电磁感应与自感",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 3,
+      "chapter": "第三章 磁场",
+      "section": "3.2 电磁感应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·电磁感应",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "感应电动势 E = nΔΦ/Δt",
+        "楞次定律：感应电流的磁场总要阻碍引起它的磁通量变化",
+        "自感现象中自感电动势阻碍电流变化",
+        "能量守恒：外力做功转化为电能与内能"
+      ],
+      "confusions": [
+        "楞次定律判断方向时只记「阻碍变化」而忽略「阻碍的是变化」",
+        "自感系数单位与电感单位混淆",
+        "感应电流方向判断错误"
+      ],
+      "typical_types": [
+        "感应电动势计算",
+        "楞次定律判断方向",
+        "自感系数与能量计算"
+      ],
+      "mastery_signs": [
+        "能由 E = nΔΦ/Δt 计算感应电动势",
+        "能用楞次定律判断感应电流方向"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12b_4_1",
+      "name": "近代物理与高考命题趋势",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 4,
+      "chapter": "第四章 近代物理",
+      "section": "4.1 近代物理",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·近代物理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "光电效应方程 Ek = hν - W₀",
+        "原子能级跃迁时光子能量等于能级差",
+        "核反应中质量数与电荷数守恒",
+        "爱因斯坦质能关系 E = mc²"
+      ],
+      "confusions": [
+        "核反应方程式不守恒",
+        "把原子核能级跃迁与光电效应混为一谈",
+        "质能关系中漏掉 c²"
+      ],
+      "typical_types": [
+        "光电效应与能级跃迁计算",
+        "核反应方程式书写",
+        "质能关系应用"
+      ],
+      "mastery_signs": [
+        "能写出某核衰变方程式",
+        "能计算原子跃迁发出的光子波长"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_wuli_12b_1_1_01",
+      "kp_id": "cnm_s_wuli_12b_1_1",
+      "type": "single",
+      "stem": "一定质量的理想气体经历一循环过程吸收热量 500 J，对外做功 300 J，则气体内能的变化量是（ ）",
+      "options": [
+        "+200 J",
+        "-200 J",
+        "+800 J",
+        "-800 J"
+      ],
+      "answer": [
+        "+200 J"
+      ],
+      "explanation": [
+        "热力学第一定律是 ΔU = Q + W，这里 Q = 500 J",
+        "气体对外做功 W = 300 J 计入内能",
+        "所以 ΔU = 500 + 300 = 800 J，答案选 C"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "热力学第一定律"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_1_1_02",
+      "kp_id": "cnm_s_wuli_12b_1_1",
+      "type": "fill",
+      "stem": "一定质量的理想气体，温度为 300 K 时压强为 p，若体积不变压强变为 1.5p，则此时温度为 ____ K。",
+      "options": [],
+      "answer": [
+        "450"
+      ],
+      "explanation": [
+        "等容过程满足查理定律 p/T 为常量",
+        "所以 T₂ = T₁×p₂/p₁ = 300×1.5",
+        "计算得 450 K"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "查理定律",
+        "等容过程"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_1_1_03",
+      "kp_id": "cnm_s_wuli_12b_1_1",
+      "type": "judge",
+      "stem": "一定质量的理想气体内能只与温度有关，与体积无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "理想气体的分子间作用力可以忽略",
+        "内能是所有分子动能与分子势能之和",
+        "分子势能忽略后内能只由温度决定，命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "理想气体",
+        "内能"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_1_2_01",
+      "kp_id": "cnm_s_wuli_12b_1_2",
+      "type": "single",
+      "stem": "一定质量的理想气体在 p-T 图像（纵轴 p 横轴 T）上沿一条过原点的直线运动，则气体经历的过程是（ ）",
+      "options": [
+        "等容过程",
+        "等压过程",
+        "等温过程",
+        "绝热过程"
+      ],
+      "answer": [
+        "等容过程"
+      ],
+      "explanation": [
+        "查理定律 p/T = C 说明 p 与 T 成正比",
+        "在 p-T 图上就是过原点的直线",
+        "所以是等容过程，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "气体实验定律",
+        "图像"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_1_2_02",
+      "kp_id": "cnm_s_wuli_12b_1_2",
+      "type": "fill",
+      "stem": "一定质量的理想气体在温度 27 ℃、压强 1.0×10⁵ Pa 时体积为 3 m³，保持温度不变使压强变为 2.0×10⁵ Pa，则体积变为 ____ m³。",
+      "options": [],
+      "answer": [
+        "1.5"
+      ],
+      "explanation": [
+        "等温过程满足玻意耳定律 p₁V₁ = p₂V₂",
+        "所以 V₂ = p₁V₁/p₂ = 1.0×10⁵×3 ÷ (2.0×10⁵)",
+        "计算得 1.5 m³"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "玻意耳定律",
+        "等温过程"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_1_2_03",
+      "kp_id": "cnm_s_wuli_12b_1_2",
+      "type": "judge",
+      "stem": "查理定律适用于一定质量的气体在体积不变时的状态变化。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "查理定律表述为一定质量气体体积不变时 p 与 T 成正比",
+        "即 p/T 为常量",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "查理定律",
+        "适用范围"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_2_1_01",
+      "kp_id": "cnm_s_wuli_12b_2_1",
+      "type": "single",
+      "stem": "在匀强电场中，电场强度 E = 200 N/C，把电量为 4×10⁻⁶ C 的正电荷从 A 点移到 B 点，AB 沿电场线方向，AB = 0.3 m，则电场力做的功是（ ）",
+      "options": [
+        "2.4×10⁻⁴ J",
+        "-2.4×10⁻⁴ J",
+        "6×10⁻⁵ J",
+        "1.2×10⁻⁴ J"
+      ],
+      "answer": [
+        "2.4×10⁻⁴ J"
+      ],
+      "explanation": [
+        "电场力做功 W = qE·d，d 为沿电场线方向的位移",
+        "代入得 4×10⁻⁶×200×0.3",
+        "计算得 2.4×10⁻⁴ J，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "电场力做功"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_2_1_02",
+      "kp_id": "cnm_s_wuli_12b_2_1",
+      "type": "fill",
+      "stem": "1 V = 1 J/C，表示 1 C 正电荷在 1 V 电势差下所做的功是 ____ J。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "电势差 U = W/q，所以 W = Uq",
+        "代入 U = 1 V、q = 1 C 得 W = 1 J",
+        "所以 1 V = 1 J/C"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "电势差",
+        "单位"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_2_1_03",
+      "kp_id": "cnm_s_wuli_12b_2_1",
+      "type": "judge",
+      "stem": "在电场中某点的电场强度与放在该点的试探电荷的正负有关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "电场强度 E = F/q，试探电荷受力方向随之反向，比值不变",
+        "所以 E 由电场本身决定，与试探电荷无关",
+        "命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "电场强度",
+        "概念"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_2_2_01",
+      "kp_id": "cnm_s_wuli_12b_2_2",
+      "type": "single",
+      "stem": "电源电动势 E = 12 V，内阻 r = 1 Ω，外接电阻 R = 5 Ω，则电路中的电流是（ ）",
+      "options": [
+        "2 A",
+        "1.5 A",
+        "12 A",
+        "2.4 A"
+      ],
+      "answer": [
+        "2 A"
+      ],
+      "explanation": [
+        "闭合电路欧姆定律 I = E/(R + r)",
+        "代入得 12/(5+1) = 12/6",
+        "计算得 2 A，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "闭合电路欧姆定律"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_2_2_02",
+      "kp_id": "cnm_s_wuli_12b_2_2",
+      "type": "fill",
+      "stem": "电源电动势为 6 V，内阻为 1 Ω，外电路电阻为 2 Ω，则路端电压为 ____ V。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "电路电流 I = E/(R+r) = 6/(2+1) = 2 A",
+        "路端电压 U = E - Ir = 6 - 2×1",
+        "计算得 4 V"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "路端电压",
+        "内阻"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_2_2_03",
+      "kp_id": "cnm_s_wuli_12b_2_2",
+      "type": "judge",
+      "stem": "在电源电动势一定时，外电路电阻增大，路端电压也增大。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "路端电压 U = E·R/(R+r)，随 R 增大而增大",
+        "极限情形 R → ∞ 时 U → E，即开路电压",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "路端电压",
+        "动态分析"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_3_1_01",
+      "kp_id": "cnm_s_wuli_12b_3_1",
+      "type": "single",
+      "stem": "电子以垂直于磁场的方向射入匀强磁场，下列关于电子运动的说法正确的是（ ）",
+      "options": [
+        "电子做匀速圆周运动，速率不变",
+        "电子做匀加速圆周运动，速率增大",
+        "电子沿直线匀速前进",
+        "电子做螺旋运动但螺距不变"
+      ],
+      "answer": [
+        "电子做匀速圆周运动，速率不变"
+      ],
+      "explanation": [
+        "洛伦兹力始终垂直于速度，只改变速度方向不改大小",
+        "所以电子做匀速圆周运动",
+        "答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "洛伦兹力",
+        "带电粒子运动"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_3_1_02",
+      "kp_id": "cnm_s_wuli_12b_3_1",
+      "type": "fill",
+      "stem": "质子（质量 1.67×10⁻²⁷ kg，电量 1.6×10⁻¹⁹ C）以 2×10⁶ m/s 垂直进入 B = 0.5 T 的匀强磁场，轨道半径为 ____ m。",
+      "options": [],
+      "answer": [
+        "0.0208",
+        "2.08×10⁻²",
+        "约 0.02"
+      ],
+      "explanation": [
+        "半径公式 r = mv/(qB)",
+        "代入得 1.67×10⁻²⁷×2×10⁶ ÷ (1.6×10⁻¹⁹×0.5)",
+        "计算得约 4.2×10⁻²/2 ≈ 2.08×10⁻² m"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "轨道半径",
+        "带电粒子"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_3_1_03",
+      "kp_id": "cnm_s_wuli_12b_3_1",
+      "type": "judge",
+      "stem": "带电粒子在匀强磁场中做圆周运动时，洛伦兹力对粒子做功。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "洛伦兹力 F = qvB 始终垂直于速度方向",
+        "力与速度垂直则不做功",
+        "所以粒子的速率不变，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "洛伦兹力",
+        "做功"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_3_2_01",
+      "kp_id": "cnm_s_wuli_12b_3_2",
+      "type": "single",
+      "stem": "根据楞次定律，感应电流的磁场总是要（ ）",
+      "options": [
+        "阻碍引起感应电流的磁通量变化",
+        "与引起感应电流的磁通量变化方向相同",
+        "阻碍导体运动",
+        "使磁通量保持为零"
+      ],
+      "answer": [
+        "阻碍引起感应电流的磁通量变化"
+      ],
+      "explanation": [
+        "楞次定律规定感应电流的磁场阻碍引起它的磁通量变化",
+        "注意阻碍的是「变化」而不是磁通量本身",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "楞次定律",
+        "方向判断"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_3_2_02",
+      "kp_id": "cnm_s_wuli_12b_3_2",
+      "type": "fill",
+      "stem": "穿过某线圈的磁通量在 0.2 s 内由 0.1 Wb 增加到 0.3 Wb，线圈匝数 n = 100，则感应电动势为 ____ V。",
+      "options": [],
+      "answer": [
+        "100"
+      ],
+      "explanation": [
+        "感应电动势 E = nΔΦ/Δt",
+        "ΔΦ = 0.3 - 0.1 = 0.2 Wb，Δt = 0.2 s",
+        "所以 E = 100×0.2/0.2 = 100 V"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "感应电动势",
+        "法拉第定律"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_3_2_03",
+      "kp_id": "cnm_s_wuli_12b_3_2",
+      "type": "judge",
+      "stem": "自感现象中，自感电动势总是阻碍导体中电流的变化。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "自感电动势的方向总是阻碍电流的变化",
+        "电流增大时它阻碍增大，电流减小时它阻碍减小",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "自感",
+        "电磁感应"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_4_1_01",
+      "kp_id": "cnm_s_wuli_12b_4_1",
+      "type": "single",
+      "stem": "某原子核发生衰变：核内质子数为 84，中子数为 126，衰变后质子数变为 82，则该衰变是（ ）",
+      "options": [
+        "β 衰变",
+        "α 衰变",
+        "γ 跃迁",
+        "β⁺ 衰变"
+      ],
+      "answer": [
+        "β 衰变"
+      ],
+      "explanation": [
+        "质子数由 84 变为 82，减少 2",
+        "中子数相应增加 1，由 126 变为 127",
+        "这是中子放出一个电子变成质子的 β 衰变，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "核衰变",
+        "守恒定律"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_4_1_02",
+      "kp_id": "cnm_s_wuli_12b_4_1",
+      "type": "fill",
+      "stem": "氢原子从能级 -13.6 eV 跃迁到 -3.4 eV，辐射出的光子能量为 ____ eV。",
+      "options": [],
+      "answer": [
+        "10.2"
+      ],
+      "explanation": [
+        "光子能量等于两能级能量差",
+        "ΔE = (-3.4) - (-13.6) = 10.2 eV",
+        "所以光子能量为 10.2 eV"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "能级跃迁",
+        "光子能量"
+      ]
+    },
+    {
+      "id": "q_wuli_12b_4_1_03",
+      "kp_id": "cnm_s_wuli_12b_4_1",
+      "type": "judge",
+      "stem": "核反应过程中，质量数与电荷数都守恒。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "核反应中质子数与中子数总数即质量数保持不变",
+        "电荷数由质子数决定也不变",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "核反应",
+        "守恒"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "10b",
+    "stage": "高中",
+    "grade": "高一下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_shengwu_10b_1_1",
+      "name": "细胞的能量供应和利用",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第二章 生命活动的能量",
+      "section": "2.1 酶与ATP",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_10a_5_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·酶与ATP",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "酶是活细胞产生的具有催化作用的有机物，绝大多数是蛋白质",
+        "酶通过显著降低化学反应的活化能来提高反应速率",
+        "酶具有高效性、专一性，在适宜温度与pH范围内活性最高",
+        "ATP 是细胞的直接能源物质，与ADP的相互转化是能量流通的枢纽"
+      ],
+      "confusions": [
+        "认为酶只能在低温下起作用",
+        "把酶当成反应物消耗掉",
+        "认为酶能降低反应的焓变"
+      ],
+      "typical_types": [
+        "酶特性分析",
+        "影响酶活性的因素",
+        "ATP与能量代谢"
+      ],
+      "mastery_signs": [
+        "能说明过氧化氢酶比Fe³⁺催化效率高",
+        "能画出ATP与ADP的转化关系"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_10b_1_2",
+      "name": "细胞呼吸与光合作用",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第二章 生命活动的能量",
+      "section": "2.2 细胞呼吸与光合作用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_10b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·呼吸与光合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "有氧呼吸第一阶段葡萄糖分解为丙酮酸，第二阶段丙酮酸和水分解为CO₂和[H]，第三阶段[H]与氧结合生成水",
+        "无氧呼吸在细胞质基质中进行，产物是酒精和CO₂或乳酸",
+        "光合作用光反应在类囊体薄膜上，暗反应在叶绿体基质中",
+        "暗反应中C₃的还原需要ATP和[H]，同时释放CO₂"
+      ],
+      "confusions": [
+        "把光反应与暗反应场所弄反",
+        "认为光合作用只在白天进行",
+        "计算光合作用产物时漏掉呼吸作用消耗"
+      ],
+      "typical_types": [
+        "呼吸过程分析",
+        "光合作用过程与场所",
+        "有机物含量变化计算"
+      ],
+      "mastery_signs": [
+        "能说明大棚增产CO₂与适当提高温度的原理",
+        "能判断密闭容器中CO₂浓度变化"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_10b_2_1",
+      "name": "遗传的基本规律",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第三章 遗传的基本规律",
+      "section": "3.1 分离定律与自由组合定律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_10b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·遗传定律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分离定律的实质是等位基因随同源染色体分离而分离",
+        "自由组合定律的实质是非等位基因随非同源染色体自由组合",
+        "测交可以检验被测个体的基因型",
+        "基因型相同的个体叫纯合子，表现型相同的个体不一定同型"
+      ],
+      "confusions": [
+        "把自由组合定律用于有连锁关系的基因",
+        "认为表现型相同就是纯合子",
+        "杂交组合中不讨论显性直接反推子代比例"
+      ],
+      "typical_types": [
+        "遗传图解分析",
+        "概率计算",
+        "育种方案设计"
+      ],
+      "mastery_signs": [
+        "能计算双因子杂交测交后代的四种表现型比例",
+        "能设计杂交实验验证基因独立遗传"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_10b_2_2",
+      "name": "生物的变异与进化",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第四章 生物的进化",
+      "section": "4.1 现代生物进化理论",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_10b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·生物进化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "种群是生物进化的基本单位，生物进化的实质是种群基因频率的改变",
+        "突变和基因重组产生进化的原材料，自然选择决定方向",
+        "隔离是新物种形成的必要条件",
+        "有利变异在种群中积累导致基因频率定向改变"
+      ],
+      "confusions": [
+        "认为个体是进化的基本单位",
+        "把有利变异说成定向产生",
+        "认为隔离是物种形成的充分条件"
+      ],
+      "typical_types": [
+        "基因频率计算",
+        "进化证据分析",
+        "物种形成过程"
+      ],
+      "mastery_signs": [
+        "能由基因型比例计算基因频率",
+        "能说明地理隔离与生殖隔离的关系"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_10b_1_1_01",
+      "kp_id": "cnm_s_shengwu_10b_1_1",
+      "type": "single",
+      "stem": "下列关于酶的叙述，正确的是（ ）",
+      "options": [
+        "酶通过降低化学反应的活化能来提高反应速率",
+        "酶只能在低温条件下起作用",
+        "酶在反应前后自身的性质和数量均发生变化",
+        "一种酶只能催化一种化学反应"
+      ],
+      "answer": [
+        "酶通过降低化学反应的活化能来提高反应速率"
+      ],
+      "explanation": [
+        "酶降低活化能是酶促反应比无机催化剂效率高的根本原因",
+        "高温会使酶变性失活，所以 B 项错误",
+        "酶作为催化剂反应前后性质和数量不变，C 项错误",
+        "酶具有专一性但可催化同一类反应，D 项过于绝对，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "酶",
+        "特性"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_1_1_02",
+      "kp_id": "cnm_s_shengwu_10b_1_1",
+      "type": "fill",
+      "stem": "ATP 的结构简式是 ____，它与 ADP 之间可以相互转化。",
+      "options": [],
+      "answer": [
+        "A-P~P~P"
+      ],
+      "explanation": [
+        "ATP 的结构简式写作 A-P~P~P",
+        "其中 A 代表腺苷",
+        "高能磷酸键断裂时释放大量能量供生命活动使用"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "ATP",
+        "结构"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_1_1_03",
+      "kp_id": "cnm_s_shengwu_10b_1_1",
+      "type": "judge",
+      "stem": "高温能使过氧化氢酶的催化效率提高，因为高温增加了反应物分子的能量。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "高温使酶蛋白变性失活，失活的酶不能催化反应",
+        "适度升温才提高酶活性，超过最适温度反而降低",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "酶",
+        "温度影响"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_1_2_01",
+      "kp_id": "cnm_s_shengwu_10b_1_2",
+      "type": "single",
+      "stem": "在密闭玻璃钟罩内放置一盆绿色植物，光照充足且温度适宜，一昼夜后钟罩内 CO₂ 浓度会（ ）",
+      "options": [
+        "先下降后上升",
+        "一直下降",
+        "一直上升",
+        "先上升后下降"
+      ],
+      "answer": [
+        "先下降后上升"
+      ],
+      "explanation": [
+        "白天光合作用强于呼吸作用，消耗 CO₂ 使其浓度下降",
+        "夜间无光只进行呼吸作用，释放 CO₂ 使其浓度上升",
+        "所以一昼夜后先下降后上升，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "光合作用",
+        "CO₂变化"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_1_2_02",
+      "kp_id": "cnm_s_shengwu_10b_1_2",
+      "type": "fill",
+      "stem": "光合作用的光反应阶段发生在叶绿体的 ____ 上，暗反应阶段发生在叶绿体基质中。",
+      "options": [],
+      "answer": [
+        "类囊体薄膜"
+      ],
+      "explanation": [
+        "光反应需要色素吸收光能",
+        "色素和酶分布在类囊体薄膜上",
+        "所以填「类囊体薄膜」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "光合作用",
+        "场所"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_1_2_03",
+      "kp_id": "cnm_s_shengwu_10b_1_2",
+      "type": "judge",
+      "stem": "有氧呼吸的第三阶段在线粒体基质中进行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "有氧呼吸第一阶段在细胞质基质，第二阶段在线粒体基质",
+        "第三阶段在线粒体内膜上进行，[H] 与氧结合生成水",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "有氧呼吸",
+        "场所"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_2_1_01",
+      "kp_id": "cnm_s_shengwu_10b_2_1",
+      "type": "single",
+      "stem": "基因型为 AaBb（两对基因独立遗传）的个体自交，子代中表现型为双显性的个体所占比例是（ ）",
+      "options": [
+        "9/16",
+        "3/16",
+        "1/4",
+        "1/16"
+      ],
+      "answer": [
+        "9/16"
+      ],
+      "explanation": [
+        "Aa 自交子代 AA:Aa:aa = 1:2:1，显性表型占 3/4",
+        "Bb 同理显性表型占 3/4",
+        "两对独立遗传，双显性比例 = 3/4 × 3/4 = 9/16，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "自由组合定律",
+        "概率计算"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_2_1_02",
+      "kp_id": "cnm_s_shengwu_10b_2_1",
+      "type": "fill",
+      "stem": "测交是指让 F₁ 代个体与 ____ 杂交。",
+      "options": [],
+      "answer": [
+        "隐性纯合子"
+      ],
+      "explanation": [
+        "测交让被测个体与隐性纯合子杂交",
+        "子代表现型比例可直接反映被测个体的基因型",
+        "所以填「隐性纯合子」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "测交",
+        "概念"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_2_1_03",
+      "kp_id": "cnm_s_shengwu_10b_2_1",
+      "type": "judge",
+      "stem": "表现型相同的两个个体，其基因型一定相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "如 Aa 自交的后代中有 AA、Aa、aa 三种基因型",
+        "AA 与 Aa 表现型相同但基因型不同",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基因型",
+        "表现型"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_2_2_01",
+      "kp_id": "cnm_s_shengwu_10b_2_2",
+      "type": "single",
+      "stem": "生物进化的基本单位是（ ）",
+      "options": [
+        "种群",
+        "个体",
+        "物种",
+        "群落"
+      ],
+      "answer": [
+        "种群"
+      ],
+      "explanation": [
+        "种群是一定区域内同种生物的全部个体",
+        "生物进化的实质是种群基因频率的改变",
+        "所以基本单位是种群，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "生物进化",
+        "基本单位"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_2_2_02",
+      "kp_id": "cnm_s_shengwu_10b_2_2",
+      "type": "fill",
+      "stem": "某植物种群中 AA 占 20%，Aa 占 50%，aa 占 30%，则 A 的基因频率为 ____。",
+      "options": [],
+      "answer": [
+        "0.45",
+        "45%"
+      ],
+      "explanation": [
+        "A 基因数 = 2×AA 个数 + Aa 个数",
+        "代入得 2×20% + 50% = 90%",
+        "基因频率 = 90%/200% = 0.45"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基因频率",
+        "计算"
+      ]
+    },
+    {
+      "id": "q_shengwu_10b_2_2_03",
+      "kp_id": "cnm_s_shengwu_10b_2_2",
+      "type": "judge",
+      "stem": "有利变异是定向产生的，自然选择是不定向的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "变异是不定向的，自然选择是定向的",
+        "有利变异只是在环境选择下被保留下来",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "自然选择",
+        "变异"
+      ]
+    }
+  ]
+}

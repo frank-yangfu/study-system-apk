@@ -1,0 +1,586 @@
+{
+  "meta": {
+    "subject": "物理",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高三上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_wuli_12a_1_1",
+      "name": "机械振动与机械波",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 机械振动与机械波",
+      "section": "1.1 机械振动与机械波",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_11b_10_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·机械振动与机械波",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "简谐运动的回复力与位移成正比且方向相反，F = -kx",
+        "振幅是振动物体离开平衡位置的最大距离",
+        "周期 T = 2π√(m/k)，频率 f = 1/T",
+        "机械波是机械振动在介质中的传播，传播速度 v = λf = λ/T"
+      ],
+      "confusions": [
+        "把回复力方向与位移方向弄反，漏掉负号",
+        "认为波传播过程中质点也随波迁移",
+        "把波速公式记成 v = f/λ"
+      ],
+      "typical_types": [
+        "单摆周期计算",
+        "波动图像与振动图像辨析",
+        "波长频率波速关系"
+      ],
+      "mastery_signs": [
+        "能由 T = 2π√(L/g) 计算单摆周期",
+        "能说明质点不随波迁移只是绕平衡位置振动"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12a_1_2",
+      "name": "光学与电磁波",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 机械振动与机械波",
+      "section": "1.2 光学与电磁波",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·光学",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "双缝干涉条纹间距 Δx = Lλ/d，其中 L 为双缝到屏距离",
+        "波长 λ = c/f，c 为真空光速 3×10⁸ m/s",
+        "临界角 C 满足 sinC = n₂/n₁（n₁ 为入射侧折射率）",
+        "光的偏振说明光是横波，电磁波家族包括无线电波、可见光、紫外线、X 射线、γ 射线"
+      ],
+      "confusions": [
+        "把干涉条纹公式记成 Δx = dλ/L",
+        "临界角公式中两折射率的比值取反",
+        "认为光是纵波"
+      ],
+      "typical_types": [
+        "双缝干涉条纹间距计算",
+        "全反射临界角",
+        "电磁波谱与偏振"
+      ],
+      "mastery_signs": [
+        "能由 Δx = Lλ/d 计算条纹间距",
+        "能说明偏振现象证明光是横波"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12a_2_1",
+      "name": "原子物理与核反应",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 原子物理与核反应",
+      "section": "2.1 原子结构与核反应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·原子物理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "光电效应方程 Ek = hν - W₀，ν₀ = W₀/h 是截止频率",
+        "光电效应说明光具有粒子性",
+        "光电子的最大初动能随入射光频率增大而增大",
+        "原子核衰变遵循质量数与电荷数守恒"
+      ],
+      "confusions": [
+        "把光电方程写成 Ek = hν + W₀",
+        "认为频率低于截止频率时光电子仍有动能",
+        "核反应方程式不配平电荷数"
+      ],
+      "typical_types": [
+        "光电效应方程计算",
+        "核衰变方程式书写",
+        "原子能级跃迁"
+      ],
+      "mastery_signs": [
+        "能由 Ek = hν - W₀ 计算光电子最大初动能",
+        "能判断某单核发生衰变时的半衰期变化"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12a_3_1",
+      "name": "物理实验与数据分析",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三章 物理实验",
+      "section": "3.1 实验与数据处理",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·实验与数据",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "实验数据处理常用图像法，图像斜率往往对应关键物理量",
+        "逐差法可减小偶然误差，如测电源电动势",
+        "测量结果必须带单位并保留适当有效数字",
+        "控制变量法是探究实验的基本方法"
+      ],
+      "confusions": [
+        "图像法中把截距误认为斜率对应的物理量",
+        "数据处理时直接用一次测量的结果代替多次测量平均",
+        "有效数字位数随意取"
+      ],
+      "typical_types": [
+        "用图像斜率求物理量",
+        "误差分析",
+        "有效数字处理"
+      ],
+      "mastery_signs": [
+        "能由 v-t 图像的斜率求出加速度",
+        "能说明逐差法减小误差的原理"
+      ]
+    },
+    {
+      "id": "cnm_s_wuli_12a_4_1",
+      "name": "物理思想方法与高考趋势",
+      "subject": "物理",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 4,
+      "chapter": "第四章 物理思想方法",
+      "section": "4.1 物理思想方法",
+      "prerequisites": [
+        {
+          "id": "cnm_s_wuli_12a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·物理思想方法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "等效替代法：用效果相同的物理量代替难测量的物理量",
+        "微元法：把物体分成大量微小部分求和，如求电场强度",
+        "对称性思想：利用几何或物理过程的对称简化问题",
+        "极限思想：把变量推向极端检验结论合理性"
+      ],
+      "confusions": [
+        "等效替代后忘记说明等效条件",
+        "微元法中积分上下限取错",
+        "忽略对称性只凭直觉作图"
+      ],
+      "typical_types": [
+        "用等效法简化问题",
+        "用微元法求场强",
+        "用对称性简化受力分析"
+      ],
+      "mastery_signs": [
+        "能用等效法处理电容器动态分析问题",
+        "能用微元法说明匀强电场场强为 E = kQ/x² 的来源"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_wuli_12a_1_1_01",
+      "kp_id": "cnm_s_wuli_12a_1_1",
+      "type": "single",
+      "stem": "关于机械波，下列说法正确的是（ ）",
+      "options": [
+        "波传播时，介质中各质点只在平衡位置附近振动，并不随波迁移",
+        "波速由介质决定，与波源无关",
+        "波传播过程中能量随质点一起迁移",
+        "两个波源产生的波相遇后一定发生干涉"
+      ],
+      "answer": [
+        "波传播时，介质中各质点只在平衡位置附近振动，并不随波迁移"
+      ],
+      "explanation": [
+        "机械波传播的是振动形式与能量，不是介质质点的迁移",
+        "波速由介质决定，但振动是否发生还取决于波源",
+        "D 项只有频率相同的两列波才会形成稳定干涉条纹"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "机械波",
+        "概念辨析"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_1_1_02",
+      "kp_id": "cnm_s_wuli_12a_1_1",
+      "type": "fill",
+      "stem": "单摆摆长为 1 m，g 取 10 m/s²，则其周期 T = ____ s。（结果保留 2π 与根号）",
+      "options": [],
+      "answer": [
+        "2π/√10",
+        "2π/√10 s",
+        "0.63"
+      ],
+      "explanation": [
+        "单摆周期公式是 T = 2π√(L/g)",
+        "代入 L = 1 m、g = 10 m/s²，得 T = 2π×√(1/10)",
+        "所以 T = 2π/√10 s，约为 0.63 s"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "单摆",
+        "周期公式"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_1_1_03",
+      "kp_id": "cnm_s_wuli_12a_1_1",
+      "type": "judge",
+      "stem": "一列机械波在介质中传播时，介质质点随波一起向前移动。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "质点只在平衡位置附近做振动，不发生迁移",
+        "波传播的是振动形式和能量",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "机械波",
+        "质点振动"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_1_2_01",
+      "kp_id": "cnm_s_wuli_12a_1_2",
+      "type": "single",
+      "stem": "双缝干涉实验中，双缝到屏的距离 L = 2 m，波长 λ = 600 nm，缝间距 d = 0.2 mm，则相邻条纹间距为（ ）",
+      "options": [
+        "6 mm",
+        "3 mm",
+        "12 mm",
+        "1.2 mm"
+      ],
+      "answer": [
+        "6 mm"
+      ],
+      "explanation": [
+        "双缝干涉条纹间距公式是 Δx = Lλ/d",
+        "代入得 2×600×10⁻⁹ ÷ (0.2×10⁻³) = 6×10⁻³ m",
+        "即 6 mm，所以选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "双缝干涉",
+        "条纹间距"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_1_2_02",
+      "kp_id": "cnm_s_wuli_12a_1_2",
+      "type": "fill",
+      "stem": "一束光从玻璃射向空气发生全反射的临界角为 30°，则玻璃的折射率 n 等于 ____。",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "全反射临界角满足 sinC = n₂/n₁，n₁ 是入射侧玻璃的折射率",
+        "所以 n = n₁/n₂ = 1/sin30° = 1/(1/2) = 2",
+        "故玻璃折射率为 2"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "全反射",
+        "临界角"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_1_2_03",
+      "kp_id": "cnm_s_wuli_12a_1_2",
+      "type": "judge",
+      "stem": "光的偏振现象说明光是横波。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "偏振是横波才有的现象，纵波不能发生偏振",
+        "光能发生偏振，说明光是横波",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "偏振",
+        "光的波动性"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_2_1_01",
+      "kp_id": "cnm_s_wuli_12a_2_1",
+      "type": "single",
+      "stem": "某金属的逸出功为 2 eV，用波长 400 nm 的光照射该金属，逸出光电子的最大初动能为（ ）",
+      "options": [
+        "1.1 eV",
+        "3.1 eV",
+        "2.5 eV",
+        "0.5 eV"
+      ],
+      "answer": [
+        "1.1 eV"
+      ],
+      "explanation": [
+        "光子的能量 E = hc/λ，取 h = 6.6×10⁻³⁴ J·s、c = 3×10⁸ m/s",
+        "E = 6.6×10⁻³⁴×3×10⁸ ÷ (400×10⁻⁹) = 4.95×10⁻¹⁹ J ≈ 3.1 eV",
+        "由 Ek = E - W₀ = 3.1 - 2 = 1.1 eV，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "光电效应",
+        "光电方程"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_2_1_02",
+      "kp_id": "cnm_s_wuli_12a_2_1",
+      "type": "fill",
+      "stem": "光电效应方程为 Ek = hν - ____，其中 W₀ 是金属的逸出功。",
+      "options": [],
+      "answer": [
+        "W₀",
+        "W0"
+      ],
+      "explanation": [
+        "光电效应方程是 Ek = hν - W₀",
+        "W₀ 为金属的逸出功，代表逸出光电子所需的最小能量",
+        "所以空格填「W₀」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "光电效应",
+        "方程"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_2_1_03",
+      "kp_id": "cnm_s_wuli_12a_2_1",
+      "type": "judge",
+      "stem": "用频率低于截止频率的光照射金属表面，仍可能发生光电效应。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "截止频率 ν₀ = W₀/h，对应光电子刚好逸出时的频率",
+        "当 ν < ν₀ 时光子能量不足，Ek = hν - W₀ 小于 0",
+        "所以不可能发生光电效应，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光电效应",
+        "截止频率"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_3_1_01",
+      "kp_id": "cnm_s_wuli_12a_3_1",
+      "type": "single",
+      "stem": "在研究匀变速直线运动的实验中，画出小车速度随时间变化的 v-t 图像，图像的斜率表示（ ）",
+      "options": [
+        "加速度",
+        "初速度",
+        "位移",
+        "路程"
+      ],
+      "answer": [
+        "加速度"
+      ],
+      "explanation": [
+        "v-t 图像中纵轴是速度，横轴是时间",
+        "斜率等于 Δv/Δt，正是加速度的定义",
+        "初速度对应纵轴截距，所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "图像法",
+        "斜率含义"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_3_1_02",
+      "kp_id": "cnm_s_wuli_12a_3_1",
+      "type": "fill",
+      "stem": "用打点计时器研究小车运动，测得相邻计数点间距离之差为 0.02 m，相邻计数点时间间隔 T = 0.1 s，则加速度为 ____ m/s²。",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "逐差法中相邻位移差 Δs = aT²",
+        "所以 a = Δs/T² = 0.02 ÷ (0.1×0.1)",
+        "计算得 0.02/0.01 = 2 m/s²"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "逐差法",
+        "加速度"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_3_1_03",
+      "kp_id": "cnm_s_wuli_12a_3_1",
+      "type": "judge",
+      "stem": "在探究性实验中采用控制变量法，可以避免其他因素对实验结果的干扰。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "控制变量法要求每次只改变一个因素，保持其他量不变",
+        "这样才能把该因素的作用单独分离出来",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "控制变量法",
+        "实验方法"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_4_1_01",
+      "kp_id": "cnm_s_wuli_12a_4_1",
+      "type": "single",
+      "stem": "求点电荷电场中某点的电场强度时，把电荷分成许多小电荷再求和，这种方法叫（ ）",
+      "options": [
+        "微元法",
+        "等效替代法",
+        "对称法",
+        "极限法"
+      ],
+      "answer": [
+        "微元法"
+      ],
+      "explanation": [
+        "把电荷分成大量微小部分求和，是微元法的典型应用",
+        "等效替代法是用效果相同的量代替难测量",
+        "所以本题选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "物理方法",
+        "微元法"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_4_1_02",
+      "kp_id": "cnm_s_wuli_12a_4_1",
+      "type": "fill",
+      "stem": "在处理电容器充放电问题时，把电容器等效为一个电源，这种方法叫 ____法。",
+      "options": [],
+      "answer": [
+        "等效替代"
+      ],
+      "explanation": [
+        "等效替代法用效果相同的物理量代替难处理的物理量",
+        "把电容器看成电源便于用闭合电路欧姆定律分析",
+        "所以这种思路叫等效替代法"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物理方法",
+        "等效替代"
+      ]
+    },
+    {
+      "id": "q_wuli_12a_4_1_03",
+      "kp_id": "cnm_s_wuli_12a_4_1",
+      "type": "judge",
+      "stem": "用极限思想检验解析结论时，只需把变量取一个特殊值代入即可。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "极限思想是把变量推向极端，如趋于 0 或无穷",
+        "取一个普通特殊值只能验证个例，不能体现极限的意义",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "极限思想",
+        "检验结论"
+      ]
+    }
+  ]
+}

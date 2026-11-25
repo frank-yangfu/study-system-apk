@@ -1,0 +1,1166 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "10a",
+    "stage": "高中",
+    "grade": "高中必修第一册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yingyu_10a_1_1",
+      "name": "初高中衔接核心词汇：survey、add up、calm down",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一单元 Unit 1 Teenage Life",
+      "section": "Unit 1 词汇·衔接词汇（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_9_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·衔接词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "survey 作名词意为调查，如 carry out a survey 进行一次调查。",
+        "add up 意为合计、加起来，如 Add up these numbers.",
+        "calm down 意为平静下来，如 Calm down and think carefully.",
+        "concern 作动词意为使担忧，be concerned about 意为关心。"
+      ],
+      "confusions": [
+        "把 add up 误理解为加上去而忽略合计含义。",
+        "把 calm down 写成 calmly down。",
+        "把 concerned 后介词写成 with 表示关心（应为 about）。"
+      ],
+      "typical_types": [
+        "词义选择",
+        "短语填空",
+        "词汇辨析"
+      ],
+      "mastery_signs": [
+        "能用 survey、add up、calm down 造句",
+        "能区分 concern 的常用搭配"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_1_2",
+      "name": "初高中衔接核心词汇：动词短语与词形变化",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一单元 Unit 1 Teenage Life",
+      "section": "Unit 1 词汇·衔接词汇（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·衔接词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "suffer from 意为遭受、患（病），如 suffer from headaches。",
+        "recover 意为恢复，名词形式是 recovery。",
+        "ignore 意为忽视，过去式和过去分词都是 ignored。",
+        "power 作名词可表示力量、电力，powerful 是形容词。"
+      ],
+      "confusions": [
+        "把 suffer 后直接加疾病名词而漏掉 from。",
+        "把 recover 的名词写成 recoverment。",
+        "把 ignore 的过去式写成 ignoreed。"
+      ],
+      "typical_types": [
+        "词形变化填空",
+        "短语搭配选择",
+        "词义判断"
+      ],
+      "mastery_signs": [
+        "能写出 recover 的名词形式",
+        "能正确使用 suffer from"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_2_1",
+      "name": "一般现在时与现在进行时的基本区别",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二单元 Unit 2 Travelling Around",
+      "section": "Unit 2 语法·时态辨析（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·时态辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般现在时表示习惯性动作或客观事实，如 The earth moves around the sun.",
+        "现在进行时表示说话时正在发生的动作，结构是 am/is/are + doing。",
+        "一般现在时常与 often、every day 连用；现在进行时常与 now、at present 连用。",
+        "表位置时 be 动词的现在进行时可表示临时状态，如 He is living with his uncle."
+      ],
+      "confusions": [
+        "看到 now 仍用一般现在时。",
+        "把 The earth moves 写成 The earth is moving 表客观事实。",
+        "进行时中漏掉 be 动词。"
+      ],
+      "typical_types": [
+        "时态选择填空",
+        "时间状语判断",
+        "动词适当形式填空"
+      ],
+      "mastery_signs": [
+        "能根据时间状语判断时态",
+        "能说出两种时态的基本区别"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_2_2",
+      "name": "一般现在时的主谓一致与频率表达",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二单元 Unit 2 Travelling Around",
+      "section": "Unit 2 语法·时态辨析（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中中频·时态与主谓一致",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主语为第三人称单数时，谓语动词加 -s 或 -es。",
+        "动词原形结尾为 o、ch、sh、s、x 时加 -es，如 go→goes。",
+        "频率副词的位置是实义动词前、be 动词后。",
+        "every other day 表示每隔一天，如 I go swimming every other day."
+      ],
+      "confusions": [
+        "主语第三人称单数漏加 -s。",
+        "把 always 放在实义动词后面。",
+        "把 every other day 误解为每天。"
+      ],
+      "typical_types": [
+        "动词三单填空",
+        "频率副词位置判断",
+        "时间表达辨析"
+      ],
+      "mastery_signs": [
+        "能正确写出动词三单形式",
+        "能准确使用频率表达"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_3_1",
+      "name": "定语从句关系代词 who、whom、whose",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Unit 3 Sports and Fitness",
+      "section": "Unit 3 语法·关系代词（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·定语从句关系代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "定语从句修饰名词，被修饰的词叫先行词，如 the boy who helped me。",
+        "who 指人，在从句中作主语或宾语；whom 指人，作宾语。",
+        "whose 表示所属关系，既可指人也可指物，如 the boy whose father is a doctor。",
+        "关系代词在限制性定语从句中作宾语时可以省略。"
+      ],
+      "confusions": [
+        "把先行词是人时用 which 引导。",
+        "把 whose 与 who's 混淆。",
+        "从句中已有人称代词又重复关系代词。"
+      ],
+      "typical_types": [
+        "关系代词选择",
+        "合并句子",
+        "关系词正误判断"
+      ],
+      "mastery_signs": [
+        "能根据先行词和从句成分选对关系代词",
+        "能写出 whose 引导的定语从句"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_3_2",
+      "name": "定语从句关系代词 which、that 与介词+which",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Unit 3 Sports and Fitness",
+      "section": "Unit 3 语法·关系代词（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·定语从句关系代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "which 指物，在从句中作主语或宾语，如 the book which I bought。",
+        "that 既可指人也可指物，但不能引导非限制性定语从句。",
+        "介词后可接 which 或 whom，如 the house in which he lives。",
+        "先行词被最高级、序数词或 all、everything 修饰时，常用 that。"
+      ],
+      "confusions": [
+        "在非限制性定语从句中使用 that。",
+        "把介词放在 which 后写成 which in。",
+        "先行词被最高级修饰时用 which。"
+      ],
+      "typical_types": [
+        "关系代词选择",
+        "介词+关系代词填空",
+        "限制性与非限制性判断"
+      ],
+      "mastery_signs": [
+        "能区分 which 与 that 的用法",
+        "能写出介词+which 结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_4_1",
+      "name": "动词不定式作宾语与宾语补足语",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四单元 Unit 4 Natural Disasters",
+      "section": "Unit 4 语法·不定式（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·不定式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "不定式基本形式是 to + 动词原形，如 to learn、to go。",
+        "want、decide、hope、plan 后常接不定式作宾语，如 decide to leave。",
+        "ask、tell、want、advise 后可接宾语 + 不定式作宾补，如 ask me to help。",
+        "make、let、have 以及感官动词后的宾补用不带 to 的不定式，如 let him go。"
+      ],
+      "confusions": [
+        "把 decide to leave 写成 decide leaving。",
+        "把 let him go 写成 let him to go。",
+        "把 ask me help 漏掉 to。"
+      ],
+      "typical_types": [
+        "不定式填空",
+        "宾补结构选择",
+        "动词搭配辨析"
+      ],
+      "mastery_signs": [
+        "能判断动词后接不定式还是动名词",
+        "能正确使用省略 to 的宾补结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_4_2",
+      "name": "动词不定式作目的状语与结果状语",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 4,
+      "chapter": "第四单元 Unit 4 Natural Disasters",
+      "section": "Unit 4 语法·不定式（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中中频·不定式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "不定式作目的状语意为为了，如 He got up early to catch the train.",
+        "so as to 和 in order to 也表示目的，否定式是 in order not to。",
+        "too...to... 结构表示太……而不能，如 too young to drive。",
+        "enough to do 表示足够……可以做，如 old enough to go to school。"
+      ],
+      "confusions": [
+        "把目的状语写成 for catch the train。",
+        "把 too...to... 中的 to 后接动名词。",
+        "否定目的状语写成 in order to not。"
+      ],
+      "typical_types": [
+        "目的状语填空",
+        "too...to... 转换",
+        "结构辨析"
+      ],
+      "mastery_signs": [
+        "能用不定式表达目的",
+        "能正确使用 too...to... 结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_5_1",
+      "name": "简单句基本句型：主谓、主谓宾、主系表",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Unit 5 Languages Around the World",
+      "section": "Unit 5 语法·简单句句型（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·基本句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主谓结构（S+V）：The sun rises. 太阳升起。",
+        "主谓宾结构（S+V+O）：I like English. 我喜欢英语。",
+        "主系表结构（S+V+P）：She is happy. 系动词后接表语。",
+        "常见系动词有 be、look、feel、become、seem，后接形容词作表语。"
+      ],
+      "confusions": [
+        "把系动词后接副词，如 She looks beautifully。",
+        "把不及物动词后直接加宾语，如 happen something。",
+        "混淆主语和谓语。"
+      ],
+      "typical_types": [
+        "划分句子成分",
+        "判断句型",
+        "补全句子"
+      ],
+      "mastery_signs": [
+        "能识别三种基本句型",
+        "能正确使用系动词+形容词"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10a_5_2",
+      "name": "简单句基本句型：双宾语与宾补结构",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "10a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Unit 5 Languages Around the World",
+      "section": "Unit 5 语法·简单句句型（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·基本句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主谓双宾结构（S+V+IO+DO）：She gave me a book.",
+        "间接宾语指人，直接宾语指物，也可改为 gave a book to me。",
+        "主谓宾宾补结构（S+V+O+C）：We made him captain.",
+        "常接宾补的动词有 make、find、call、name、keep，如 keep the room clean。"
+      ],
+      "confusions": [
+        "把双宾语句改写时介词用错，如 give a book for me。",
+        "把宾补误当作宾语，如 We found the book interesting 中 interesting 是宾补。",
+        "把 keep the room cleanly 中的 cleanly 用作宾补。"
+      ],
+      "typical_types": [
+        "句型判断",
+        "双宾语改写",
+        "宾补填空"
+      ],
+      "mastery_signs": [
+        "能区分双宾语和宾补结构",
+        "能完成 give 句型的介词改写"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_10a_1_1_01",
+      "kp_id": "cnm_s_yingyu_10a_1_1",
+      "type": "single",
+      "stem": "The teacher asked us to ___ a survey about students' reading habits last week.",
+      "options": [
+        "carry out",
+        "carry on",
+        "carry off",
+        "carry away"
+      ],
+      "answer": [
+        "carry out"
+      ],
+      "explanation": [
+        "carry out a survey 意为进行一次调查，是固定搭配。",
+        "carry on 意为继续，carry away 意为带走，均不合语境。",
+        "句意为老师让我们做一项关于阅读习惯的调查。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "词汇",
+        "固定搭配"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_1_1_02",
+      "kp_id": "cnm_s_yingyu_10a_1_1",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：Please ___ (calm) down and tell me what happened.",
+      "options": [],
+      "answer": [
+        "calm"
+      ],
+      "explanation": [
+        "calm down 是动词短语，意为平静下来。",
+        "本句是祈使句，please 后接动词原形 calm。",
+        "不能写成 calmly，calmly 是副词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "词汇",
+        "短语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_1_1_03",
+      "kp_id": "cnm_s_yingyu_10a_1_1",
+      "type": "judge",
+      "stem": "短语 be concerned about 意为对……感到担忧或关心。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "be concerned about 是固定搭配，意为关心、担忧。",
+        "如 We are concerned about the environment.。",
+        "concerned 是形容词，由动词 concern 变化而来。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "词汇",
+        "搭配"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_1_2_01",
+      "kp_id": "cnm_s_yingyu_10a_1_2",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：He is still suffering from the illness, but he is making a slow ___ (recover).",
+      "options": [],
+      "answer": [
+        "recovery"
+      ],
+      "explanation": [
+        "空前有不定冠词 a 和形容词 slow，需填名词。",
+        "recover 的名词形式是 recovery。",
+        "make a slow recovery 意为慢慢康复。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "词汇",
+        "词形变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_1_2_02",
+      "kp_id": "cnm_s_yingyu_10a_1_2",
+      "type": "single",
+      "stem": "Many teenagers ___ from stress before important examinations.",
+      "options": [
+        "suffer",
+        "suffers",
+        "suffered from",
+        "suffering"
+      ],
+      "answer": [
+        "suffer"
+      ],
+      "explanation": [
+        "主语 Many teenagers 是复数，动词用原形 suffer。",
+        "suffer from 意为遭受，后接 stress 作宾语。",
+        "陈述一般性事实用一般现在时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "词汇",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_1_2_03",
+      "kp_id": "cnm_s_yingyu_10a_1_2",
+      "type": "judge",
+      "stem": "ignore 的过去式和过去分词都是 ignored。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "ignore 是规则动词，过去式与过去分词加 -d 变 ignored。",
+        "如 He ignored my advice. 他忽视了我的建议。",
+        "现在分词是 ignoring，去 e 加 -ing。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "词汇",
+        "词形变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_2_1_01",
+      "kp_id": "cnm_s_yingyu_10a_2_1",
+      "type": "single",
+      "stem": "— Where is Tom? — He ___ for his trip to Xi'an. He leaves tonight.",
+      "options": [
+        "is packing",
+        "packs",
+        "packed",
+        "will pack"
+      ],
+      "answer": [
+        "is packing"
+      ],
+      "explanation": [
+        "Where is Tom 问的是此刻，回答用现在进行时。",
+        "主语 He 搭配 is，pack 加 -ing 变 packing。",
+        "is packing for his trip 意为正在为旅行收拾行李。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "时态",
+        "现在进行时"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_2_1_02",
+      "kp_id": "cnm_s_yingyu_10a_2_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：The sun ___ (rise) in the east every day.",
+      "options": [],
+      "answer": [
+        "rises"
+      ],
+      "explanation": [
+        "表示客观真理用一般现在时。",
+        "主语 The sun 是第三人称单数，rise 加 -s 变 rises。",
+        "every day 也提示经常性动作，不能用现在进行时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时态",
+        "一般现在时"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_2_1_03",
+      "kp_id": "cnm_s_yingyu_10a_2_1",
+      "type": "judge",
+      "stem": "句子「The earth is moving around the sun.」是描述客观事实的正确表达。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "客观事实要用一般现在时，写成 The earth moves around the sun.。",
+        "现在进行时表示暂时动作，不能用于客观真理。",
+        "类似的还有 Water boils at 100℃.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时态",
+        "客观真理"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_2_2_01",
+      "kp_id": "cnm_s_yingyu_10a_2_2",
+      "type": "single",
+      "stem": "My uncle ___ in Beijing, but he ___ to Shanghai twice a month.",
+      "options": [
+        "lives; travels",
+        "live; travel",
+        "lives; travel",
+        "live; travels"
+      ],
+      "answer": [
+        "lives; travels"
+      ],
+      "explanation": [
+        "主语 My uncle 是第三人称单数，两个谓语动词都加 -s。",
+        "live→lives，travel→travels。",
+        "twice a month 表示频率，用一般现在时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时态",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_2_2_02",
+      "kp_id": "cnm_s_yingyu_10a_2_2",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：She always ___ (carry) an umbrella in case of rain.",
+      "options": [],
+      "answer": [
+        "carries"
+      ],
+      "explanation": [
+        "主语 She 是第三人称单数，动词用三单形式。",
+        "carry 以辅音加 y 结尾，变 y 为 i 加 -es 得 carries。",
+        "频率副词 always 放在实义动词 carries 之前。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "时态",
+        "三单拼写"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_2_2_03",
+      "kp_id": "cnm_s_yingyu_10a_2_2",
+      "type": "judge",
+      "stem": "短语 every other day 的意思是每天。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "every other day 意为每隔一天，而不是每天。",
+        "每天应说 every day 或 every single day。",
+        "如 I visit my grandparents every other week."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "时态",
+        "频率表达"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_3_1_01",
+      "kp_id": "cnm_s_yingyu_10a_3_1",
+      "type": "single",
+      "stem": "The athlete ___ won the gold medal is from our school.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answer": [
+        "who"
+      ],
+      "explanation": [
+        "先行词 The athlete 指人，排除 which。",
+        "关系词在从句中作主语 won the gold medal，用 who。",
+        "whom 只能作宾语，whose 表所属，均不合题意。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "关系代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_3_1_02",
+      "kp_id": "cnm_s_yingyu_10a_3_1",
+      "type": "single",
+      "stem": "I once lived in a house ___ roof was damaged in the storm.",
+      "options": [
+        "whose",
+        "which",
+        "that",
+        "where"
+      ],
+      "answer": [
+        "whose"
+      ],
+      "explanation": [
+        "先行词 a house 与 roof 是所属关系，意为房子的屋顶。",
+        "表示所属用 whose，既可指人也可指物。",
+        "which 和 that 不能在从句中作定语修饰 roof。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "定语从句",
+        "whose"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_3_1_03",
+      "kp_id": "cnm_s_yingyu_10a_3_1",
+      "type": "judge",
+      "stem": "在定语从句「The man whom I met yesterday is a coach.」中，whom 在从句中作宾语。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "从句 I met yesterday 中主语是 I，met 后缺宾语。",
+        "whom 指人且作宾语，也可以省略或换成 who。",
+        "先行词是 The man，指人，不能用 which。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "定语从句",
+        "whom"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_3_2_01",
+      "kp_id": "cnm_s_yingyu_10a_3_2",
+      "type": "single",
+      "stem": "This is the most interesting book ___ I have ever read.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "先行词 book 被最高级 most interesting 修饰，关系代词用 that。",
+        "that 在从句中作 read 的宾语。",
+        "what 不能引导定语从句，who 只能指人。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "定语从句",
+        "that"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_3_2_02",
+      "kp_id": "cnm_s_yingyu_10a_3_2",
+      "type": "fill",
+      "stem": "用适当的关系词填空：The company ___ my father works was founded in 1990.（在……公司工作，用介词 in）",
+      "options": [],
+      "answer": [
+        "in which",
+        "where"
+      ],
+      "explanation": [
+        "先行词 The company 指物，从句中缺地点状语。",
+        "用 in which 引导，相当于 where。",
+        "介词 in 与 works 搭配，work in the company。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "定语从句",
+        "介词+which"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_3_2_03",
+      "kp_id": "cnm_s_yingyu_10a_3_2",
+      "type": "judge",
+      "stem": "非限制性定语从句中可以用 that 引导。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "非限制性定语从句不能用 that 引导。",
+        "指物用 which，指人用 who 或 whom，如 My brother, who lives in Beijin",
+        "that 只能引导限制性定语从句。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "非限制性"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_4_1_01",
+      "kp_id": "cnm_s_yingyu_10a_4_1",
+      "type": "single",
+      "stem": "The teacher told us ___ quiet in the library.",
+      "options": [
+        "to keep",
+        "keep",
+        "keeping",
+        "kept"
+      ],
+      "answer": [
+        "to keep"
+      ],
+      "explanation": [
+        "tell sb. to do sth. 是固定结构，意为告诉某人做某事。",
+        "tell 后接宾语 us，宾补用不定式 to keep。",
+        "不能写成 told us keep 或 told us keeping。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "不定式",
+        "宾语补足语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_4_1_02",
+      "kp_id": "cnm_s_yingyu_10a_4_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：My parents don't let me ___ (stay) out late at night.",
+      "options": [],
+      "answer": [
+        "stay"
+      ],
+      "explanation": [
+        "let sb. do sth. 是固定结构，宾补用不带 to 的不定式。",
+        "let me stay out late 意为让我在外待到很晚。",
+        "同类动词还有 make、have 和感官动词 see、hear。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定式",
+        "省略to"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_4_1_03",
+      "kp_id": "cnm_s_yingyu_10a_4_1",
+      "type": "single",
+      "stem": "We decided ___ a trip to the mountains during the holiday.",
+      "options": [
+        "to take",
+        "take",
+        "taking",
+        "taken"
+      ],
+      "answer": [
+        "to take"
+      ],
+      "explanation": [
+        "decide 后接不定式作宾语，即 decide to do sth.。",
+        "take a trip 意为去旅行，写成 decide to take a trip。",
+        "不能写成 decide taking a trip。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "不定式",
+        "宾语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_4_2_01",
+      "kp_id": "cnm_s_yingyu_10a_4_2",
+      "type": "single",
+      "stem": "She got up very early ___ the first bus to the airport.",
+      "options": [
+        "to catch",
+        "catching",
+        "caught",
+        "for catch"
+      ],
+      "answer": [
+        "to catch"
+      ],
+      "explanation": [
+        "早起的目的是赶首班车，用不定式作目的状语。",
+        "to catch the first bus 意为为了赶上首班车。",
+        "for 后要接名词或动名词，不能直接接动词原形。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定式",
+        "目的状语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_4_2_02",
+      "kp_id": "cnm_s_yingyu_10a_4_2",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：The box is too heavy for the little boy ___ (carry).",
+      "options": [],
+      "answer": [
+        "to carry"
+      ],
+      "explanation": [
+        "too + 形容词 + to do 表示太……而不能做。",
+        "too heavy to carry 意为太重而搬不动。",
+        "to 后接动词原形 carry，不能接 carrying。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "不定式",
+        "too...to"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_4_2_03",
+      "kp_id": "cnm_s_yingyu_10a_4_2",
+      "type": "judge",
+      "stem": "不定式作目的状语的否定形式是 in order to not do sth.。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "in order to 的否定式是 in order not to do sth.。",
+        "not 要放在 to 之前，而不是 to 之后。",
+        "如 He left early in order not to be late."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定式",
+        "否定形式"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_5_1_01",
+      "kp_id": "cnm_s_yingyu_10a_5_1",
+      "type": "single",
+      "stem": "句子「The soup tastes delicious.」属于哪种基本句型？",
+      "options": [
+        "主系表",
+        "主谓",
+        "主谓宾",
+        "主谓双宾"
+      ],
+      "answer": [
+        "主系表"
+      ],
+      "explanation": [
+        "tastes 是系动词，意为尝起来，后接形容词 delicious 作表语。",
+        "主语 The soup + 系动词 tastes + 表语 delicious。",
+        "系动词后不能接副词，如不能说 tastes deliciously。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基本句型",
+        "系动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_5_1_02",
+      "kp_id": "cnm_s_yingyu_10a_5_1",
+      "type": "single",
+      "stem": "句子 \"Tom plays basketball every day.\" 属于哪种基本句型（ ）",
+      "options": [
+        "I bought a new dictionary.",
+        "The baby is sleeping.",
+        "He looks tired.",
+        "The weather became cold."
+      ],
+      "answer": [
+        "I bought a new dictionary."
+      ],
+      "explanation": [
+        "I 是主语，bought 是谓语，a new dictionary 是宾语。",
+        "The baby is sleeping. 是主谓结构，没有宾语。",
+        "He looks tired. 和 The weather became cold. 是主系表结构。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基本句型",
+        "句子成分"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_5_1_03",
+      "kp_id": "cnm_s_yingyu_10a_5_1",
+      "type": "judge",
+      "stem": "在「The flowers smell sweet.」中，smell 是系动词，后接形容词 sweet 作表语。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "smell 意为闻起来，是系动词，后接形容词作表语。",
+        "sweet 是形容词，作表语说明主语的特征。",
+        "同类系动词还有 look、feel、sound、taste。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基本句型",
+        "系动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_5_2_01",
+      "kp_id": "cnm_s_yingyu_10a_5_2",
+      "type": "single",
+      "stem": "句子「My father bought me a bike.」中，me 和 a bike 分别是（ ）",
+      "options": [
+        "间接宾语和直接宾语",
+        "直接宾语和间接宾语",
+        "宾语和宾补",
+        "主语和宾语"
+      ],
+      "answer": [
+        "间接宾语和直接宾语"
+      ],
+      "explanation": [
+        "buy 后可接双宾语，me 指人是间接宾语。",
+        "a bike 指物是直接宾语。",
+        "也可改写为 My father bought a bike for me.，介词用 for。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基本句型",
+        "双宾语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_5_2_02",
+      "kp_id": "cnm_s_yingyu_10a_5_2",
+      "type": "fill",
+      "stem": "用括号内词的适当形式填空：We must keep our classroom ___ (clean).",
+      "options": [],
+      "answer": [
+        "clean"
+      ],
+      "explanation": [
+        "keep + 宾语 + 形容词作宾补，表示使……保持某种状态。",
+        "clean 是形容词，作宾补说明 classroom 的状态。",
+        "不能写成 cleanly，副词不能作宾补。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基本句型",
+        "宾补"
+      ]
+    },
+    {
+      "id": "q_yingyu_10a_5_2_03",
+      "kp_id": "cnm_s_yingyu_10a_5_2",
+      "type": "judge",
+      "stem": "句子「They call him Tom.」属于主谓宾宾补结构。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "They 是主语，call 是谓语，him 是宾语。",
+        "Tom 是宾补，补充说明宾语 him 的名字。",
+        "call、name、make 常接宾语和宾补。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "基本句型",
+        "宾补"
+      ]
+    }
+  ]
+}

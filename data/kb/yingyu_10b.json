@@ -1,0 +1,1170 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "10b",
+    "stage": "高中",
+    "grade": "高中必修第二册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yingyu_10b_1_1",
+      "name": "定语从句关系副词 when、where、why",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一单元 Unit 1 Cultural Heritage",
+      "section": "Unit 1 语法·关系副词",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10a_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·关系副词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "先行词是时间名词且在从句中作时间状语，用 when，如 the day when we met。",
+        "先行词是地点名词且在从句中作地点状语，用 where，如 the place where he lives。",
+        "先行词是 reason 且在从句中作原因状语，用 why，如 the reason why he left。",
+        "关系副词在从句中作状语，相当于介词 + which。"
+      ],
+      "confusions": [
+        "先行词是时间就用 when，忽略从句中缺的是主语还是宾语。",
+        "把 the reason why 写成 the reason because。",
+        "where 从句中又加多余的 there。"
+      ],
+      "typical_types": [
+        "关系词选择",
+        "关系副词与介词+which 转换",
+        "错误判断"
+      ],
+      "mastery_signs": [
+        "能区分 when、where、why 的先行词",
+        "能判断从句缺的是状语还是主宾"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_1_2",
+      "name": "关系副词与关系代词的辨析",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一单元 Unit 1 Cultural Heritage",
+      "section": "Unit 1 语法·关系词辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·关系词辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "判断用关系副词还是关系代词，关键看从句缺什么成分。",
+        "从句缺主语或宾语，用关系代词 which、that、who。",
+        "从句主宾齐全只缺状语，用关系副词 when、where、why。",
+        "如 the house which he bought 中 bought 缺宾语，用 which。"
+      ],
+      "confusions": [
+        "看到地点名词就一律用 where。",
+        "从句缺宾语却填 where。",
+        "把 where 从句中再加一个宾语代词。"
+      ],
+      "typical_types": [
+        "关系词填空",
+        "句子成分分析",
+        "关系词正误判断"
+      ],
+      "mastery_signs": [
+        "能通过从句缺成分判断关系词",
+        "能区分 where 与 which 的用法"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_2_1",
+      "name": "主语从句：that、whether、疑问词引导",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第二单元 Unit 2 Wildlife Protection",
+      "section": "Unit 2 语法·名词性从句（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·主语从句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主语从句在句中作主语，常用 it 作形式主语以避免头重脚轻。",
+        "It is clear that... 中 that 从句是真正的主语。",
+        "whether 引导主语从句表示是否，如 Whether he will come is uncertain.",
+        "主语从句用陈述语序，即主语在前谓语在后。"
+      ],
+      "confusions": [
+        "主语从句中误用疑问句语序。",
+        "把 whether 写成 if 放在句首引导主语从句。",
+        "that 引导主语从句时省略 that 造成句子不完整。"
+      ],
+      "typical_types": [
+        "主语从句填空",
+        "形式主语 it 转换",
+        "语序判断"
+      ],
+      "mastery_signs": [
+        "能用 it 作形式主语改写句子",
+        "能正确使用 whether 引导主语从句"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_2_2",
+      "name": "宾语从句与表语从句",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第二单元 Unit 2 Wildlife Protection",
+      "section": "Unit 2 语法·名词性从句（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·宾语从句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宾语从句常跟在 know、think、say、believe 等动词后，用陈述语序。",
+        "由一般疑问句变来的宾语从句用 if 或 whether 引导，如 I wonder if he will come.",
+        "由特殊疑问句变来的宾语从句保留疑问词，如 I don't know where he lives.",
+        "表语从句位于系动词后，如 The problem is that we lack time."
+      ],
+      "confusions": [
+        "宾语从句中保留疑问语序，如 I don't know where does he live。",
+        "把 if 与 whether 混用于所有场合（如介词后只能用 whether）。",
+        "主句过去时，从句该用相应过去时态却忘记。"
+      ],
+      "typical_types": [
+        "宾语从句填空",
+        "直接引语变间接引语",
+        "语序判断"
+      ],
+      "mastery_signs": [
+        "能正确写出宾语从句的陈述语序",
+        "能用 if/whether 引导宾语从句"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_3_1",
+      "name": "现在完成时与过去时的区别",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Unit 3 Times change!",
+      "section": "Unit 3 语法·时态（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·动词时态",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "现在完成时 have/has done 表示过去动作对现在的影响，如 I have lost my key.",
+        "一般过去时只说明过去发生，与现在无关，如 I lost my key yesterday.",
+        "already、yet、ever、never、just 常与现在完成时连用。",
+        "yesterday、last year、in 2020 等明确过去时间状语不与现在完成时连用。"
+      ],
+      "confusions": [
+        "把 have been 与 have gone 混用。",
+        "现在完成时与 yesterday 连用。",
+        "第三人称单数用 have 而不是 has。"
+      ],
+      "typical_types": [
+        "时态选择填空",
+        "时间状语判断",
+        "have been/gone 辨析"
+      ],
+      "mastery_signs": [
+        "能区分现在完成时与一般过去时",
+        "能正确使用 have been to"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_3_2",
+      "name": "被动语态的基本结构与时态变化",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Unit 3 Times change!",
+      "section": "Unit 3 语法·语态",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·被动语态",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "被动语态结构是 be + 过去分词，如 English is spoken in many countries.",
+        "一般现在时被动：am/is/are done；一般过去时被动：was/were done。",
+        "一般将来时被动：will be done；现在完成时被动：have/has been done。",
+        "主动变被动时，宾语变主语，谓语变 be done，原主语可用 by 引出。"
+      ],
+      "confusions": [
+        "把被动语态写成 is spokened。",
+        "被动语态中漏掉 be 动词。",
+        "把 will be done 写成 will done。"
+      ],
+      "typical_types": [
+        "主动变被动",
+        "被动语态填空",
+        "时态与语态结合"
+      ],
+      "mastery_signs": [
+        "能写出各时态的被动形式",
+        "能完成主动与被动的转换"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_4_1",
+      "name": "主谓一致：and、or、either...or 连接的主语",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Unit 4 Making the news",
+      "section": "Unit 4 语法·主谓一致（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·主谓一致",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "and 连接两个并列主语通常表示复数，谓语用复数，如 Tom and Jerry are friends.",
+        "or、either...or、neither...nor、not only...but also 遵循就近原则。",
+        "Neither you nor he knows the answer. 谓语与靠近的 he 一致。",
+        "and 连接的两个名词指同一人同一物时，谓语用单数。"
+      ],
+      "confusions": [
+        "either...or 结构中谓语与较远主语一致。",
+        "把 The writer and teacher 看作两个人。",
+        "and 连接时谓语仍用单数。"
+      ],
+      "typical_types": [
+        "谓语动词选择",
+        "就近原则判断",
+        "主谓一致改错"
+      ],
+      "mastery_signs": [
+        "能应用就近原则判断谓语",
+        "能区分 and 连接时的单复数"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_4_2",
+      "name": "主谓一致：不可数名词、集合名词与分数修饰",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Unit 4 Making the news",
+      "section": "Unit 4 语法·主谓一致（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中中频·主谓一致",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "不可数名词作主语视为单数，如 Water is important.",
+        "信息 information、建议 advice、进步 progress 都是不可数名词。",
+        "分数或百分数修饰名词时，谓语与所修饰的名词一致。",
+        "Two thirds of the water is polluted. 谓语与 water 一致用单数。"
+      ],
+      "confusions": [
+        "把 information 当作可数名词加 -s。",
+        "分数修饰名词时谓语与分数本身一致。",
+        "把 advice 的复数写成 advices。"
+      ],
+      "typical_types": [
+        "谓语动词选择",
+        "不可数名词判断",
+        "分数主谓一致"
+      ],
+      "mastery_signs": [
+        "能识别常见不可数名词",
+        "能判断分数修饰时的谓语单复数"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_5_1",
+      "name": "时间状语从句与条件状语从句",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 5,
+      "chapter": "第五单元 Unit 5 First aid",
+      "section": "Unit 5 语法·状语从句（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·状语从句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "时间状语从句用 when、while、as、as soon as、until 引导。",
+        "while 后常接延续性动作，when 可接瞬间或延续动作。",
+        "条件状语从句用 if、unless 引导，如 If it rains, we will stay home.",
+        "时间或条件状语从句中用一般现在时表示将来，主句用将来时。"
+      ],
+      "confusions": [
+        "在时间状语从句中用 will 表将来。",
+        "把 unless 理解为 if。",
+        "把 as soon as 后的动词用将来时。"
+      ],
+      "typical_types": [
+        "连词选择",
+        "时态搭配",
+        "状语从句翻译"
+      ],
+      "mastery_signs": [
+        "能正确使用 when 与 while",
+        "能掌握主将从现原则"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_10b_5_2",
+      "name": "原因、结果与让步状语从句",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "10b",
+      "chapter_no": 5,
+      "chapter": "第五单元 Unit 5 First aid",
+      "section": "Unit 5 语法·状语从句（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中中频·状语从句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "原因状语从句用 because、as、since 引导，because 语气最强。",
+        "结果状语从句用 so...that、such...that 引导，如 so tired that...。",
+        "让步状语从句用 although、though、even if 引导。",
+        "though/although 不能与 but 连用，但可与 yet 连用。"
+      ],
+      "confusions": [
+        "写成 Although he is young, but he is brave。",
+        "把 so...that 与 such...that 混用。",
+        "把 because 与 so 连用在同一句中。"
+      ],
+      "typical_types": [
+        "连词选择",
+        "so/such 辨析",
+        "复合句改错"
+      ],
+      "mastery_signs": [
+        "能正确使用 although 引导让步从句",
+        "能区分 so...that 与 such...that"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_10b_1_1_01",
+      "kp_id": "cnm_s_yingyu_10b_1_1",
+      "type": "single",
+      "stem": "I will never forget the day ___ I first visited the Great Wall.",
+      "options": [
+        "when",
+        "which",
+        "that",
+        "what"
+      ],
+      "answer": [
+        "when"
+      ],
+      "explanation": [
+        "先行词 the day 是时间名词。",
+        "从句 I first visited the Great Wall 结构完整，缺时间状语，用 when。",
+        "when 相当于 on which，即 on the day。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "关系副词"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_1_1_02",
+      "kp_id": "cnm_s_yingyu_10b_1_1",
+      "type": "fill",
+      "stem": "用适当的关系词填空：This is the factory ___ my father has worked for twenty years.",
+      "options": [],
+      "answer": [
+        "where",
+        "in which"
+      ],
+      "explanation": [
+        "先行词 the factory 是地点名词，从句结构完整。",
+        "从句缺地点状语，用 where，相当于 in which。",
+        "work in the factory，所以介词用 in。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "定语从句",
+        "where"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_1_1_03",
+      "kp_id": "cnm_s_yingyu_10b_1_1",
+      "type": "judge",
+      "stem": "在「The reason why he was late is clear.」中，why 引导定语从句修饰 reason。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "先行词 reason 表原因，从句 he was late 结构完整。",
+        "从句缺原因状语，用 why 引导，相当于 for which。",
+        "不能写成 the reason because he was late。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "定语从句",
+        "why"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_1_2_01",
+      "kp_id": "cnm_s_yingyu_10b_1_2",
+      "type": "single",
+      "stem": "The museum ___ we visited last week was built in 1920.",
+      "options": [
+        "which",
+        "where",
+        "when",
+        "what"
+      ],
+      "answer": [
+        "which"
+      ],
+      "explanation": [
+        "先行词 The museum 是地点名词，但 visited 后缺宾语。",
+        "从句缺宾语要用关系代词 which 或 that。",
+        "where 在从句中作状语，不能作 visited 的宾语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "定语从句",
+        "关系词辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_1_2_02",
+      "kp_id": "cnm_s_yingyu_10b_1_2",
+      "type": "single",
+      "stem": "The city ___ he was born is famous for its old walls.",
+      "options": [
+        "where",
+        "which",
+        "that",
+        "who"
+      ],
+      "answer": [
+        "where"
+      ],
+      "explanation": [
+        "先行词 The city 是地点名词，从句 he was born 结构完整。",
+        "从句缺地点状语，用 where，相当于 in which。",
+        "be born in the city，所以介词用 in。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "where"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_1_2_03",
+      "kp_id": "cnm_s_yingyu_10b_1_2",
+      "type": "judge",
+      "stem": "在「The year when he graduated was 2010.」中，when 可作关系副词引导定语从句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "先行词 The year 是时间名词，从句 he graduated 结构完整。",
+        "从句缺时间状语，用 when 引导，相当于 in which。",
+        "若从句是 he spent，缺宾语则要用 which 或 that。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "定语从句",
+        "when"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_2_1_01",
+      "kp_id": "cnm_s_yingyu_10b_2_1",
+      "type": "single",
+      "stem": "___ he will attend the meeting is still uncertain.",
+      "options": [
+        "Whether",
+        "If",
+        "That",
+        "What"
+      ],
+      "answer": [
+        "Whether"
+      ],
+      "explanation": [
+        "句首主语从句表示是否，用 Whether 引导。",
+        "if 不能引导置于句首的主语从句。",
+        "whether... is uncertain 意为是否……还不确定。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "名词性从句",
+        "主语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_2_1_02",
+      "kp_id": "cnm_s_yingyu_10b_2_1",
+      "type": "fill",
+      "stem": "用 it 作形式主语改写句子：That he passed the exam surprised us all. → ___ surprised us all that he passed the exam.",
+      "options": [],
+      "answer": [
+        "It"
+      ],
+      "explanation": [
+        "that 从句作主语太长，用形式主语 it 置于句首。",
+        "真正的主语 that he passed the exam 放在句末。",
+        "改写后为 It surprised us all that he passed the exam."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "名词性从句",
+        "形式主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_2_1_03",
+      "kp_id": "cnm_s_yingyu_10b_2_1",
+      "type": "judge",
+      "stem": "主语从句中要用陈述语序，如 What he said is true。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "名词性从句一律用陈述语序，即主语在前谓语在后。",
+        "What he said is true. 中 he said 是陈述语序。",
+        "不能写成 What did he say is true."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词性从句",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_2_2_01",
+      "kp_id": "cnm_s_yingyu_10b_2_2",
+      "type": "single",
+      "stem": "— Do you know ___? — Next Friday afternoon.",
+      "options": [
+        "when the sports meeting will be held",
+        "when will the sports meeting be held",
+        "when the sports meeting is held",
+        "when is the sports meeting held"
+      ],
+      "answer": [
+        "when the sports meeting will be held"
+      ],
+      "explanation": [
+        "答语 Next Friday afternoon 表将来，从句用将来时。",
+        "宾语从句须用陈述语序：when + 主语 + 谓语。",
+        "when will the meeting be held 是疑问语序，不能用于从句。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "名词性从句",
+        "宾语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_2_2_02",
+      "kp_id": "cnm_s_yingyu_10b_2_2",
+      "type": "fill",
+      "stem": "用适当的连接词填空：I wonder ___ you can help me with my English.（是否）",
+      "options": [],
+      "answer": [
+        "if",
+        "whether"
+      ],
+      "explanation": [
+        "表示是否，宾语从句可用 if 或 whether 引导。",
+        "I wonder if you can help me 意为我想知道你能否帮我。",
+        "宾语从句中主语 you 在前，谓语 can help 在后，是陈述语序。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词性从句",
+        "宾语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_2_2_03",
+      "kp_id": "cnm_s_yingyu_10b_2_2",
+      "type": "judge",
+      "stem": "句子「The problem is that we have no enough time.」中，that 引导表语从句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "is 是系动词，后面 that we have no enough time 是表语从句。",
+        "that 引导陈述内容，本身无实义，一般不省略。",
+        "表语从句也用陈述语序。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词性从句",
+        "表语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_3_1_01",
+      "kp_id": "cnm_s_yingyu_10b_3_1",
+      "type": "single",
+      "stem": "— Where is your brother? — He ___ to the library. He will be back soon.",
+      "options": [
+        "has gone",
+        "has been",
+        "went",
+        "goes"
+      ],
+      "answer": [
+        "has gone"
+      ],
+      "explanation": [
+        "has gone to 表示去了某地还没回来，符合 will be back soon。",
+        "has been to 表示去过某地已经回来，不合题意。",
+        "此处强调对现在的影响，用现在完成时。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时态",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_3_1_02",
+      "kp_id": "cnm_s_yingyu_10b_3_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：I ___ (finish) my homework already, so I can go out now.",
+      "options": [],
+      "answer": [
+        "have finished"
+      ],
+      "explanation": [
+        "already 常与现在完成时连用。",
+        "主语 I 搭配 have，finish 的过去分词是 finished。",
+        "have finished 说明作业已完成，对现在有影响。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "时态",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_3_1_03",
+      "kp_id": "cnm_s_yingyu_10b_3_1",
+      "type": "judge",
+      "stem": "句子「I have seen this film last year.」是正确的现在完成时表达。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "last year 是明确的过去时间状语，不能与现在完成时连用。",
+        "正确说法是 I saw this film last year.。",
+        "若用现在完成时应说 I have seen this film."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "时态",
+        "时间状语"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_3_2_01",
+      "kp_id": "cnm_s_yingyu_10b_3_2",
+      "type": "single",
+      "stem": "The Great Wall ___ by millions of tourists every year.",
+      "options": [
+        "is visited",
+        "visits",
+        "visited",
+        "will visit"
+      ],
+      "answer": [
+        "is visited"
+      ],
+      "explanation": [
+        "主语 The Great Wall 是动作 visit 的承受者，用被动语态。",
+        "every year 表示一般现在时，被动形式为 is visited。",
+        "visit 的过去分词是 visited，不是 visiteded。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语态",
+        "被动语态"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_3_2_02",
+      "kp_id": "cnm_s_yingyu_10b_3_2",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：The problem ___ (solve) yesterday afternoon.",
+      "options": [],
+      "answer": [
+        "was solved"
+      ],
+      "explanation": [
+        "主语 The problem 是动作 solve 的承受者，用被动语态。",
+        "yesterday afternoon 表示过去，被动形式为 was solved。",
+        "solve 的过去分词是 solved。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语态",
+        "过去时被动"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_3_2_03",
+      "kp_id": "cnm_s_yingyu_10b_3_2",
+      "type": "judge",
+      "stem": "句子「The work will finish tomorrow.」是一般将来时的正确被动语态。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "一般将来时被动语态结构是 will be + 过去分词。",
+        "正确写法是 The work will be finished tomorrow.。",
+        "The work will finish 是主动形式，主语成了动作执行者。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语态",
+        "将来时被动"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_4_1_01",
+      "kp_id": "cnm_s_yingyu_10b_4_1",
+      "type": "single",
+      "stem": "Neither the students nor the teacher ___ the answer to this question.",
+      "options": [
+        "knows",
+        "know",
+        "are knowing",
+        "have known"
+      ],
+      "answer": [
+        "knows"
+      ],
+      "explanation": [
+        "neither...nor 遵循就近原则，谓语与靠近的 the teacher 一致。",
+        "the teacher 是第三人称单数，谓语用 knows。",
+        "若改为 Neither the teacher nor the students，则用 know。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "主谓一致",
+        "就近原则"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_4_1_02",
+      "kp_id": "cnm_s_yingyu_10b_4_1",
+      "type": "single",
+      "stem": "The writer and teacher ___ coming to our school tomorrow.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "will"
+      ],
+      "answer": [
+        "is"
+      ],
+      "explanation": [
+        "writer and teacher 指同一个人，身兼作家和老师。",
+        "只有一个冠词 The，表示同一人，谓语用单数 is。",
+        "若是 The writer and the teacher，则指两个人，用 are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "主谓一致",
+        "同一人"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_4_1_03",
+      "kp_id": "cnm_s_yingyu_10b_4_1",
+      "type": "judge",
+      "stem": "在「Either you or he is right.」中，谓语与靠近的主语 he 保持一致。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "either...or 遵循就近原则，谓语与 he 一致。",
+        "he 是第三人称单数，所以谓语用 is。",
+        "若改为 Either he or you，则谓语用 are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "主谓一致",
+        "就近原则"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_4_2_01",
+      "kp_id": "cnm_s_yingyu_10b_4_2",
+      "type": "single",
+      "stem": "Two thirds of the water in this river ___ seriously polluted.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answer": [
+        "is"
+      ],
+      "explanation": [
+        "分数修饰名词时，谓语与所修饰名词一致。",
+        "water 是不可数名词，视为单数，谓语用 is。",
+        "若为 Two thirds of the students，则谓语用 are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "主谓一致",
+        "分数"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_4_2_02",
+      "kp_id": "cnm_s_yingyu_10b_4_2",
+      "type": "fill",
+      "stem": "用 be 动词的适当形式填空：The useful information ___ very important for our research.",
+      "options": [],
+      "answer": [
+        "is"
+      ],
+      "explanation": [
+        "information 是不可数名词，没有复数形式。",
+        "不可数名词作主语视为单数，be 动词用 is。",
+        "不能写成 informations are。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "主谓一致",
+        "不可数名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_4_2_03",
+      "kp_id": "cnm_s_yingyu_10b_4_2",
+      "type": "judge",
+      "stem": "句子「Sixty percent of the students are from the countryside.」中，谓语用 are 是正确的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "百分数修饰名词时，谓语与名词 students 一致。",
+        "students 是复数，所以谓语用 are。",
+        "若名词是 water，则要用 is。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "主谓一致",
+        "百分数"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_5_1_01",
+      "kp_id": "cnm_s_yingyu_10b_5_1",
+      "type": "single",
+      "stem": "I will call you as soon as I ___ at the airport.",
+      "options": [
+        "arrive",
+        "will arrive",
+        "arrived",
+        "am arriving"
+      ],
+      "answer": [
+        "arrive"
+      ],
+      "explanation": [
+        "as soon as 引导时间状语从句，遵循主将从现。",
+        "主句 will call 是将来时，从句用一般现在时 arrive。",
+        "不能写成 as soon as I will arrive。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "状语从句",
+        "主将从现"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_5_1_02",
+      "kp_id": "cnm_s_yingyu_10b_5_1",
+      "type": "single",
+      "stem": "___ you don't hurry, you will miss the early train.",
+      "options": [
+        "If",
+        "Unless",
+        "Though",
+        "Before"
+      ],
+      "answer": [
+        "If"
+      ],
+      "explanation": [
+        "如果不快点就会错过早班车，用 If 引导条件状语从句。",
+        "If 意为如果，引导真实条件句。",
+        "Unless 意为除非，本身含否定意义，不合句意。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "状语从句",
+        "条件"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_5_1_03",
+      "kp_id": "cnm_s_yingyu_10b_5_1",
+      "type": "judge",
+      "stem": "在「While I was reading, my brother was playing computer games.」中，while 引导时间状语从句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "while 引导时间状语从句，强调两个动作同时进行。",
+        "从句 was reading 与主句 was playing 都是延续性动作。",
+        "while 后常接进行时或延续性动词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "状语从句",
+        "while"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_5_2_01",
+      "kp_id": "cnm_s_yingyu_10b_5_2",
+      "type": "single",
+      "stem": "___ he is only ten years old, he can speak three languages fluently.",
+      "options": [
+        "Although",
+        "But",
+        "Because",
+        "So"
+      ],
+      "answer": [
+        "Although"
+      ],
+      "explanation": [
+        "前后是让步关系，用 Although 引导让步状语从句。",
+        "Although he is only ten years old 意为虽然他只有十岁。",
+        "Although 不能与 but 连用，但可与 yet 连用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "状语从句",
+        "让步"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_5_2_02",
+      "kp_id": "cnm_s_yingyu_10b_5_2",
+      "type": "fill",
+      "stem": "用 so 或 such 填空：The box is ___ heavy that I can't lift it.",
+      "options": [],
+      "answer": [
+        "so"
+      ],
+      "explanation": [
+        "so + 形容词 + that 表示如此……以至于。",
+        "heavy 是形容词，前面用 so。",
+        "若修饰名词则用 such，如 such a heavy box。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "状语从句",
+        "结果"
+      ]
+    },
+    {
+      "id": "q_yingyu_10b_5_2_03",
+      "kp_id": "cnm_s_yingyu_10b_5_2",
+      "type": "judge",
+      "stem": "句子「Because it was raining, so we stayed at home.」是正确的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "because 和 so 不能同时出现在同一句中。",
+        "正确说法是 Because it was raining, we stayed at home.。",
+        "或 It was raining, so we stayed at home."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "状语从句",
+        "原因"
+      ]
+    }
+  ]
+}

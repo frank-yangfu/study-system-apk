@@ -1,0 +1,935 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "2a",
+    "stage": "小学",
+    "grade": "二年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yuwen_2a_1_1",
+      "name": "多音字与形近字",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 1,
+      "chapter": "第一单元 识字与课文",
+      "section": "识字 场景歌·树之歌",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·多音字",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一个字有两个或更多读音，叫多音字，如「长」读 cháng 和 zhǎng",
+        "读音不同，意思往往也不同：「长处」读 cháng，「长大」读 zhǎng",
+        "形近字字形相近但读音、意思不同，如「己、已、巳」",
+        "「鸟」字旁的字多与鸟有关，「隹」也表示短尾巴鸟"
+      ],
+      "confusions": [
+        "把「长大」的「长」读成 cháng",
+        "把「己、已、巳」三个字写混，分不清开口大小",
+        "把「树」的部首「木」写成「禾」"
+      ],
+      "typical_types": [
+        "给多音字选择正确读音",
+        "辨别形近字并组词",
+        "按偏旁归类识字"
+      ],
+      "mastery_signs": [
+        "能说出「长」的两个读音并各造一个词",
+        "能分辨「己」和「已」"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_1_2",
+      "name": "部首查字法与笔画数",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 1,
+      "chapter": "第一单元 识字与课文",
+      "section": "语文园地一 查字典",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·部首查字法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "部首查字法四步：定部首、数部首笔画、数剩余笔画、查检字表",
+        "查「桥」先找部首「木」4 画，再数剩下「乔」6 画",
+        "独体字本身可以作部首，如「日」「月」",
+        "一个字有几个部首时，按「取上不取下、取左不取右」确定"
+      ],
+      "confusions": [
+        "数笔画时把部首的笔画漏掉或多算",
+        "查「树」时把部首当作「对」，其实部首是「木」",
+        "找部首时不按「取上不取下」的规则，随意挑选"
+      ],
+      "typical_types": [
+        "按步骤用部首查字法查字",
+        "说出某字的部首和笔画数",
+        "判断部首位置"
+      ],
+      "mastery_signs": [
+        "能查出「蹦」的部首是「足」、共 18 画",
+        "能说出「取上不取下」的定部首规则"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_2_1",
+      "name": "古诗诵读：登鹳雀楼·望庐山瀑布",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 2,
+      "chapter": "第二单元 课文（一）",
+      "section": "课文 古诗二首",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·古诗默写",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "《登鹳雀楼》王之涣：白日依山尽，黄河入海流。欲穷千里目，更上一层楼",
+        "《望庐山瀑布》李白：日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天",
+        "「欲穷千里目，更上一层楼」说明站得高才看得远，常用来鼓励人上进",
+        "「疑是银河落九天」的「疑」是好像，把瀑布比作银河"
+      ],
+      "confusions": [
+        "把「白日依山尽」写成「白日依山近」",
+        "把「遥看瀑布挂前川」的「川」理解为河，其实指河流",
+        "把「三千尺」改成「三千丈」"
+      ],
+      "typical_types": [
+        "补写诗句",
+        "解释诗句意思",
+        "诗句与诗人对应"
+      ],
+      "mastery_signs": [
+        "能默写两首诗全诗",
+        "能说出「更上一层楼」的含义"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_2_2",
+      "name": "课文理解：小蝌蚪找妈妈·我是什么",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 2,
+      "chapter": "第二单元 课文（一）",
+      "section": "课文 小蝌蚪找妈妈·我是什么",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课文理解",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "小蝌蚪先长后腿，再长前腿，尾巴变短，最后变成青蛙",
+        "青蛙是捉害虫的能手，一只青蛙一年能吃很多害虫",
+        "《我是什么》中的「我」是水，水能变成汽、云、雨、雹子、雪",
+        "水在池塘里睡觉，在小溪里散步，在江河里奔跑，在海洋里跳舞"
+      ],
+      "confusions": [
+        "认为小蝌蚪先长前腿再长后腿",
+        "认为《我是什么》中的「我」是云",
+        "把青蛙说成是害虫"
+      ],
+      "typical_types": [
+        "按顺序排列小蝌蚪的变化",
+        "判断水的形态变化",
+        "概括课文内容"
+      ],
+      "mastery_signs": [
+        "能按顺序说出小蝌蚪变青蛙的过程",
+        "能说出水的三种形态"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_3_1",
+      "name": "课文理解：曹冲称象·玲玲的画",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 3,
+      "chapter": "第三单元 课文（二）",
+      "section": "课文 曹冲称象·玲玲的画",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课文理解",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "曹冲称象的办法：先把大象赶到船上，沿水面画线，再换成石头称重量",
+        "曹冲称象利用「等量代换」：石头和大象让船沉到同一条线，重量就相等",
+        "《玲玲的画》中玲玲在弄脏的画上画了一只小花狗，坏事变成了好事",
+        "「好多事情并不像我们想象的那么糟」是《玲玲的画》告诉我们的道理"
+      ],
+      "confusions": [
+        "认为曹冲是直接称大象的重量",
+        "把曹冲称象的顺序弄错，先装石头后赶大象",
+        "把《玲玲的画》的道理理解为「画画要小心」"
+      ],
+      "typical_types": [
+        "复述曹冲称象的步骤",
+        "概括课文道理",
+        "判断人物做法"
+      ],
+      "mastery_signs": [
+        "能说出曹冲称象的四步",
+        "能说出「坏事变好事」的道理"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_3_2",
+      "name": "词语积累：四字词语与近反义词",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 3,
+      "chapter": "第三单元 课文（二）",
+      "section": "语文园地 词语积累",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·词语积累",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "四字词语如「五光十色」「四面八方」「一年一度」",
+        "近义词意思相近，如「高兴—快乐」「美丽—漂亮」",
+        "反义词意思相反，如「仔细—马虎」「勤劳—懒惰」",
+        "「五光十色」形容颜色鲜艳、种类繁多，多用来写灯光、花朵"
+      ],
+      "confusions": [
+        "把「五光十色」写成「五光十彩」",
+        "把近义词与反义词混为一谈",
+        "把「四面八方」的「方」理解成方向之外的量词"
+      ],
+      "typical_types": [
+        "填写四字词语",
+        "找近义词或反义词",
+        "按意思搭配词语"
+      ],
+      "mastery_signs": [
+        "能写出「五光十色」并造句",
+        "能举出三组近义词和三组反义词"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_4_1",
+      "name": "句子：比喻句与「把」字句「被」字句",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文（三）",
+      "section": "句子训练",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_6_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·句子训练",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "比喻句把一种事物比作另一种事物，常用「像」「好像」「仿佛」",
+        "比喻要有相似点，如「弯弯的月亮像小船」",
+        "「把」字句：小明把窗户擦干净了",
+        "「被」字句：窗户被小明擦干净了，两者可以互换"
+      ],
+      "confusions": [
+        "把「他长得像他爸爸」当作比喻句，其实只是同类比较",
+        "改写「把」字句为「被」字句时主宾位置颠倒",
+        "比喻句中本体和喻体没有相似点，硬凑成比喻"
+      ],
+      "typical_types": [
+        "判断是不是比喻句",
+        "把「把」字句改成「被」字句",
+        "仿写比喻句"
+      ],
+      "mastery_signs": [
+        "能判断「月亮像小船」是比喻句",
+        "能把「我把书放在桌上」改成「书被我放在桌上」"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2a_4_2",
+      "name": "留言条与标点符号（冒号、引号、顿号）",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级上册",
+      "book_id": "2a",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文（三）",
+      "section": "写话 学写留言条",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_4_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·留言条",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "留言条包括称呼、正文、署名和日期四部分",
+        "称呼顶格写，正文另起一行空两格，署名和日期写在右下方",
+        "并列的词语之间用顿号，如「苹果、香蕉、梨」",
+        "冒号用在称呼后面或提示语后面，如「妈妈：」"
+      ],
+      "confusions": [
+        "留言条忘记写署名和日期",
+        "正文不空两格，与称呼挤在同一行",
+        "把并列词语之间的顿号写成逗号"
+      ],
+      "typical_types": [
+        "按格式补写留言条",
+        "给并列词语加顿号",
+        "判断留言条格式正误"
+      ],
+      "mastery_signs": [
+        "能写出格式完整的留言条",
+        "能在「铅笔□橡皮□尺子」中填上顿号"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_p_2a_1_1_1",
+      "kp_id": "cnm_p_yuwen_2a_1_1",
+      "type": "single",
+      "stem": "「长」是多音字：「长大」的「长」和「长处」的「长」读音不同。下面读音完全正确的一组是（ ）",
+      "options": [
+        "zhǎng dà、cháng chù",
+        "cháng dà、zhǎng chù",
+        "zhǎng dà、zhǎng chù",
+        "cháng dà、cháng chù"
+      ],
+      "answer": [
+        "zhǎng dà、cháng chù"
+      ],
+      "explanation": [
+        "「长大」表示生长、增长，读 zhǎng dà，第三声。",
+        "「长处」表示优点、好处，读 cháng chù，第二声。",
+        "多音字读音不同，意思也不同，要结合词语判断。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "多音字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_1_1_2",
+      "kp_id": "cnm_p_yuwen_2a_1_1",
+      "type": "single",
+      "stem": "「己、已、巳」三个字字形相近。其中表示「自己」的字是（ ）",
+      "options": [
+        "己",
+        "已",
+        "巳",
+        "已和己都行"
+      ],
+      "answer": [
+        "己"
+      ],
+      "explanation": [
+        "「自己」的「己」上面开口最大，竖弯钩不出头。",
+        "「已经」的「已」开口小一些，竖弯钩半出头。",
+        "「巳时」的「巳」完全封口，三个字按开口大小分辨。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "形近字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_1_1_3",
+      "kp_id": "cnm_p_yuwen_2a_1_1",
+      "type": "judge",
+      "stem": "「鸟」字旁的字大多与鸟有关，如「鸡、鸭、鹅」；「隹」也表示短尾巴鸟。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「鸡、鸭、鹅、鸽」都是鸟字旁，字义都与鸟类有关。",
+        "「隹」在古文字中是短尾巴鸟的形象，如「雀」「雁」。",
+        "按偏旁归类识字，能帮我们记住一大批字的意思。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "偏旁识字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_1_2_1",
+      "kp_id": "cnm_p_yuwen_2a_1_2",
+      "type": "single",
+      "stem": "用部首查字法查「桥」字：部首是「木」，共 4 画；除去部首还有「乔」，共 6 画。查检字表时应按（ ）",
+      "options": [
+        "部首「木」4 画、剩余 6 画",
+        "部首「木」6 画、剩余 4 画",
+        "部首「乔」6 画、剩余 4 画",
+        "部首「木」4 画、剩余 2 画"
+      ],
+      "answer": [
+        "部首「木」4 画、剩余 6 画"
+      ],
+      "explanation": [
+        "先数部首「木」的笔画：横、竖、撇、点，共 4 画。",
+        "再数剩下部分「乔」：撇、横、撇、捺、撇、竖，共 6 画。",
+        "查检字表时先翻到「木」部，再找 6 画的字。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "部首查字法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_1_2_2",
+      "kp_id": "cnm_p_yuwen_2a_1_2",
+      "type": "fill",
+      "stem": "「树」字共 9 画，左边的部首是「木」（4 画）。请写出「树」字除去部首后剩下的笔画数（填阿拉伯数字）。",
+      "options": [],
+      "answer": [
+        "5",
+        "五"
+      ],
+      "explanation": [
+        "「树」共 9 画，部首「木」占 4 画。",
+        "9 减去 4 得 5，所以剩下部分「对」是 5 画。",
+        "「对」＝「又」2 画＋「寸」3 画，加起来正是 5 画。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "笔画数"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_1_2_3",
+      "kp_id": "cnm_p_yuwen_2a_1_2",
+      "type": "judge",
+      "stem": "一个字有几个部首时，一般按「取上不取下、取左不取右」的规则确定部首。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如「李」是上下结构，取上面的「木」作部首，不取「子」。",
+        "如「明」是左右结构，取左边的「日」作部首，不取「月」。",
+        "这条规则能帮我们快速找到字典里的部首。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "部首查字法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_2_1_1",
+      "kp_id": "cnm_p_yuwen_2a_2_1",
+      "type": "single",
+      "stem": "《登鹳雀楼》中「白日依山尽」的下一句是（ ）",
+      "options": [
+        "黄河入海流",
+        "欲穷千里目",
+        "更上一层楼",
+        "疑是银河落九天"
+      ],
+      "answer": [
+        "黄河入海流"
+      ],
+      "explanation": [
+        "《登鹳雀楼》前两句是「白日依山尽，黄河入海流」。",
+        "作者是唐代诗人王之涣，鹳雀楼在今山西永济。",
+        "后两句「欲穷千里目，更上一层楼」说站得高看得远。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "登鹳雀楼"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_2_1_2",
+      "kp_id": "cnm_p_yuwen_2a_2_1",
+      "type": "fill",
+      "stem": "补写《望庐山瀑布》中的诗句：「飞流直下三千尺，____。」",
+      "options": [],
+      "answer": [
+        "疑是银河落九天"
+      ],
+      "explanation": [
+        "《望庐山瀑布》后两句是「飞流直下三千尺，疑是银河落九天」。",
+        "「疑是」是「好像是」，把瀑布比作从天上落下的银河。",
+        "前两句是「日照香炉生紫烟，遥看瀑布挂前川」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "望庐山瀑布",
+        "默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_2_1_3",
+      "kp_id": "cnm_p_yuwen_2a_2_1",
+      "type": "single",
+      "stem": "「欲穷千里目，更上一层楼」中「穷」的意思是（ ）",
+      "options": [
+        "尽，看尽",
+        "贫穷",
+        "走到尽头",
+        "用力"
+      ],
+      "answer": [
+        "尽，看尽"
+      ],
+      "explanation": [
+        "「欲穷千里目」是说想要看尽千里之远的风光。",
+        "「穷」在这里是「尽、极」的意思，不是「贫穷」。",
+        "所以要「更上一层楼」，站得高才看得远。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "字义",
+        "登鹳雀楼"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_2_2_1",
+      "kp_id": "cnm_p_yuwen_2a_2_2",
+      "type": "single",
+      "stem": "小蝌蚪变成青蛙的过程中，先长出的腿是（ ）",
+      "options": [
+        "后腿",
+        "前腿",
+        "两条腿同时长",
+        "尾巴先变成腿"
+      ],
+      "answer": [
+        "后腿"
+      ],
+      "explanation": [
+        "课文写小蝌蚪「过了几天，长出了两条后腿」。",
+        "接着「又过了几天，长出了两条前腿」，尾巴慢慢变短。",
+        "最后尾巴不见了，小蝌蚪就变成了小青蛙。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "小蝌蚪找妈妈"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_2_2_2",
+      "kp_id": "cnm_p_yuwen_2a_2_2",
+      "type": "single",
+      "stem": "《我是什么》中的「我」会变成汽、云、雨、雹子和雪。这里的「我」是（ ）",
+      "options": [
+        "水",
+        "云",
+        "空气",
+        "风"
+      ],
+      "answer": [
+        "水"
+      ],
+      "explanation": [
+        "「我」被太阳一晒就变成「汽」，升到天上聚成「云」。",
+        "云里的水珠落下来是「雨」，冷了结成「雹子」和「雪」。",
+        "所以「我是什么」的答案是水，水在自然界不断变换形态。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "我是什么"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_2_2_3",
+      "kp_id": "cnm_p_yuwen_2a_2_2",
+      "type": "judge",
+      "stem": "青蛙是捉害虫的能手，我们应该保护青蛙，不能随意捕捉。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "课文写小青蛙「天天跟着妈妈去捉害虫」，是庄稼的好朋友。",
+        "一只青蛙一天能吃掉上百只害虫，所以我们要保护它。",
+        "保护青蛙就是保护庄稼，也是保护我们生活的环境。",
+        "所以这句话说「不能随意捕捉」，是正确的。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "青蛙"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_3_1_1",
+      "kp_id": "cnm_p_yuwen_2a_3_1",
+      "type": "single",
+      "stem": "曹冲称象时，先把大象赶到船上，在船舷上沿水面画一条线；然后（ ）",
+      "options": [
+        "把大象赶上岸，往船上装石头直到水面到画线处",
+        "直接把船上的大象称一称",
+        "把船划到岸边量一量船有多长",
+        "把大象赶到另一条船上"
+      ],
+      "answer": [
+        "把大象赶上岸，往船上装石头直到水面到画线处"
+      ],
+      "explanation": [
+        "课文中写「在船舷上沿着水面画一条线」，这条线是关键。",
+        "石头装到水面正好到「画线处」，说明石头和大象一样重。",
+        "再把石头一块块搬下来称，总重量就是大象的重量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "曹冲称象"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_3_1_2",
+      "kp_id": "cnm_p_yuwen_2a_3_1",
+      "type": "fill",
+      "stem": "《曹冲称象》中，曹冲让人把石头装上船，装到船舷上的画线处为止，再把石头一块块搬下来称。这样求出的重量是什么的重量？",
+      "options": [],
+      "answer": [
+        "大象",
+        "大象的重量",
+        "象"
+      ],
+      "explanation": [
+        "大象太重，当时的秤「称不了」，所以用石头代替大象。",
+        "石头装到船沉到同一条线，重量就与大象「相等」。",
+        "把每块石头的重量加起来，就是大象的重量。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "曹冲称象"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_3_1_3",
+      "kp_id": "cnm_p_yuwen_2a_3_1",
+      "type": "single",
+      "stem": "《玲玲的画》中，玲玲不小心把画弄脏了，她是怎么解决这个问题的（ ）",
+      "options": [
+        "在弄脏的地方画了一只小花狗",
+        "把画撕掉重新画一张",
+        "用橡皮把脏处擦干净",
+        "请爸爸帮忙修改"
+      ],
+      "answer": [
+        "在弄脏的地方画了一只小花狗"
+      ],
+      "explanation": [
+        "玲玲在弄脏的地方画了「一只小花狗」，画反而更生动了。",
+        "爸爸说「好多事情并不像我们想象的那么糟」。",
+        "这个故事告诉我们：换个角度想，坏事也能变成好事。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "玲玲的画",
+        "课文道理"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_3_2_1",
+      "kp_id": "cnm_p_yuwen_2a_3_2",
+      "type": "single",
+      "stem": "「五光十色」形容颜色鲜艳、种类繁多。下面句中用这个词最恰当的是（ ）",
+      "options": [
+        "节日的夜晚，广场上的花灯五光十色，好看极了。",
+        "这道数学题五光十色，我算了三遍。",
+        "他跑得五光十色，得了第一名。",
+        "教室里的书桌五光十色，摆得很整齐。"
+      ],
+      "answer": [
+        "节日的夜晚，广场上的花灯五光十色，好看极了。"
+      ],
+      "explanation": [
+        "「五光十色」形容颜色鲜艳、样式繁多，用来写花灯最合适。",
+        "「五光十色」不能形容做题、跑步这类动作。",
+        "常与它搭配的还有「五颜六色」「色彩斑斓」等词语。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "四字词语"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_3_2_2",
+      "kp_id": "cnm_p_yuwen_2a_3_2",
+      "type": "fill",
+      "stem": "写出「高兴」的近义词（一个词即可）。",
+      "options": [],
+      "answer": [
+        "快乐",
+        "愉快",
+        "欢喜",
+        "开心"
+      ],
+      "explanation": [
+        "「高兴」和「快乐」「愉快」意思相近，都表示心情好。",
+        "近义词之间意思相近，但用法可能略有不同。",
+        "「高兴」的反义词是「难过」「伤心」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "近义词"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_3_2_3",
+      "kp_id": "cnm_p_yuwen_2a_3_2",
+      "type": "single",
+      "stem": "「仔细」的反义词是「马虎」。下面哪一组词意思相反（ ）",
+      "options": [
+        "勤劳—懒惰",
+        "美丽—漂亮",
+        "高兴—快乐",
+        "立刻—马上"
+      ],
+      "answer": [
+        "勤劳—懒惰"
+      ],
+      "explanation": [
+        "「勤劳」与「懒惰」意思相反，是一组反义词。",
+        "「美丽—漂亮」「高兴—快乐」「立刻—马上」都是近义词。",
+        "判断反义词要看两个词的意思是否相反，而不是字面是否相关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反义词"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_4_1_1",
+      "kp_id": "cnm_p_yuwen_2a_4_1",
+      "type": "single",
+      "stem": "「弯弯的月亮像一只小船」把月亮比作小船。下面哪一句也是比喻句（ ）",
+      "options": [
+        "荷叶像一把撑开的小伞。",
+        "他长得像他爸爸。",
+        "我好像听见有人在叫我。",
+        "天好像要下雨了。"
+      ],
+      "answer": [
+        "荷叶像一把撑开的小伞。"
+      ],
+      "explanation": [
+        "比喻句要有本体和喻体，「荷叶」是本体，「小伞」是喻体，都是不同类的事物。",
+        "「他长得像他爸爸」是同类比较，不是比喻。",
+        "「好像听见」「好像要下雨」表示猜测，也不是比喻。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比喻句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_4_1_2",
+      "kp_id": "cnm_p_yuwen_2a_4_1",
+      "type": "single",
+      "stem": "「小明把窗户擦干净了」是「把」字句。改成「被」字句，正确的是（ ）",
+      "options": [
+        "窗户被小明擦干净了。",
+        "小明被窗户擦干净了。",
+        "窗户把小明擦干净了。",
+        "干净了被小明窗户擦。"
+      ],
+      "answer": [
+        "窗户被小明擦干净了。"
+      ],
+      "explanation": [
+        "「把」字句中，动作的接受者「窗户」在「把」后面。",
+        "改成「被」字句，接受者「窗户」提到句首，「被」后是动作发出者「小明」。",
+        "两句意思相同，只是强调的对象不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "把字句被字句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_4_1_3",
+      "kp_id": "cnm_p_yuwen_2a_4_1",
+      "type": "judge",
+      "stem": "「太阳像个大火球」是比喻句，把太阳比作火球，两者都很热、很亮。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "本体是「太阳」，喻体是「火球」，中间用「像」连接。",
+        "太阳和火球都又热又亮，有相似点，所以比喻成立。",
+        "比喻句的本体和喻体必须是不同类的事物，还要有相似点。",
+        "如「月亮像小船」，就是把月亮比作小船。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比喻句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_4_2_1",
+      "kp_id": "cnm_p_yuwen_2a_4_2",
+      "type": "single",
+      "stem": "写留言条时，下面哪一项格式是正确的（ ）",
+      "options": [
+        "称呼顶格写，正文另起一行空两格，署名和日期写在右下方",
+        "称呼空两格，正文顶格写",
+        "署名写在左上角，日期写在右上角",
+        "只写正文，不用写称呼、署名和日期"
+      ],
+      "answer": [
+        "称呼顶格写，正文另起一行空两格，署名和日期写在右下方"
+      ],
+      "explanation": [
+        "第一行写称呼，如「妈妈：」，要顶格，后面加冒号。",
+        "正文另起一行空两格，如「我去同学家写作业了。」",
+        "最后在右下方写署名和日期，如「小明 10 月 8 日」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "留言条格式"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_4_2_2",
+      "kp_id": "cnm_p_yuwen_2a_4_2",
+      "type": "fill",
+      "stem": "并列的词语之间要用顿号。请在「书包里有铅笔□橡皮□尺子」的方框中填入恰当的标点符号。",
+      "options": [],
+      "answer": [
+        "、",
+        "顿号"
+      ],
+      "explanation": [
+        "「铅笔」「橡皮」「尺子」是并列的词语，中间用「、」。",
+        "顿号用在句子内部并列词语之间，停顿比逗号短。",
+        "如果是并列的分句，则要用逗号，而不是顿号。",
+        "如「我喜欢苹果、香蕉、梨」，三个词之间都用顿号。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "顿号"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2a_4_2_3",
+      "kp_id": "cnm_p_yuwen_2a_4_2",
+      "type": "judge",
+      "stem": "留言条不必写日期，只要写清楚事情和署名就可以了。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "留言条要写日期，别人才知道这条留言是「哪一天」留的。",
+        "留言条包括「称呼、正文、署名、日期」四部分，缺一不可。",
+        "日期一般写在署名的下面，都在正文的右下方。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "留言条格式"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高三上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_shengwu_12a_1_1",
+      "name": "基因工程的应用与前景",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 生物技术与工程",
+      "section": "1.1 基因工程与蛋白质工程",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_11b_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·基因工程应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "基因工程可培育转基因抗虫棉与转基因抗病水稻",
+        "乳腺生物反应器生产的药物与普通细胞相比产量高、成本低",
+        "蛋白质工程的基本思路是从预期蛋白质功能出发设计基因",
+        "基因工程药物可用于治疗糖尿病等疾病"
+      ],
+      "confusions": [
+        "认为转基因作物完全有利无弊",
+        "把蛋白质工程等同于基因工程",
+        "忽略生物反应器的条件要求"
+      ],
+      "typical_types": [
+        "生物技术应用实例分析",
+        "蛋白质工程思路梳理",
+        "生物安全与伦理评价"
+      ],
+      "mastery_signs": [
+        "能说明乳腺生物反应器的优势",
+        "能写出蛋白质工程的基本思路"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_12a_1_2",
+      "name": "细胞工程与胚胎工程",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 生物技术与工程",
+      "section": "1.2 细胞工程与胚胎工程",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·细胞与胚胎工程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "植物组织培养过程包括脱分化与再分化",
+        "动物细胞培养需提供血清等营养物质",
+        "核移植与克隆动物的生殖特点不同",
+        "早期胚胎移植与体外受精技术是胚胎工程的核心"
+      ],
+      "confusions": [
+        "把脱分化与再分化阶段混淆",
+        "认为动物细胞培养不需要无菌条件",
+        "把克隆动物的性染色体组成与核供体相同"
+      ],
+      "typical_types": [
+        "细胞工程流程分析",
+        "胚胎技术应用",
+        "生殖技术伦理评价"
+      ],
+      "mastery_signs": [
+        "能说明植物组织培养中激素比例的作用",
+        "能指出克隆动物与核供体的关系"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_12a_2_1",
+      "name": "发酵工程与酶工程应用",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 发酵工程与酶工程",
+      "section": "2.1 酶的应用与发酵",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·酶工程发酵",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "酶的固定化可提高酶的稳定性并便于回收",
+        "纤维素酶可用于去除棉纺织品中的杂质",
+        "果酒与果醋发酵菌种与条件不同",
+        "发酵过程中要严格控制温度、pH与空气条件"
+      ],
+      "confusions": [
+        "认为固定化酶活性一定高于游离酶",
+        "把纤维素酶与果胶酶用途混淆",
+        "认为发酵只需控温不需控pH"
+      ],
+      "typical_types": [
+        "酶的应用实例分析",
+        "发酵条件控制",
+        "生产流程评价"
+      ],
+      "mastery_signs": [
+        "能说明纤维素酶在纺织工业中的应用",
+        "能比较两种发酵方式的差异"
+      ]
+    },
+    {
+      "id": "cnm_s_shengwu_12a_2_2",
+      "name": "生物技术的安全性与伦理",
+      "subject": "生物",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 发酵工程与酶工程",
+      "section": "2.2 生物安全与伦理",
+      "prerequisites": [
+        {
+          "id": "cnm_s_shengwu_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·生物伦理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "转基因生物的安全性争论有不同观点需理性看待",
+        "生物武器的防治依靠生物技术和国际合作",
+        "器官移植与试管婴儿引发伦理讨论",
+        "我国对生物技术应用实行严格管理"
+      ],
+      "confusions": [
+        "认为转基因生物的争论已有统一结论",
+        "把伦理争议当作技术问题简单判断",
+        "忽略国家在转基因生物管理上的原则"
+      ],
+      "typical_types": [
+        "争议观点分析",
+        "伦理问题评价",
+        "管理原则理解"
+      ],
+      "mastery_signs": [
+        "能说明转基因生物安全性争论的复杂性",
+        "能指出技术应用需遵循的原则"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_12a_1_1_01",
+      "kp_id": "cnm_s_shengwu_12a_1_1",
+      "type": "single",
+      "stem": "乳腺生物反应器生产药物相比普通发酵罐生产的优势是（ ）",
+      "options": [
+        "产量高、成本低、易于提取",
+        "不能控制生产过程",
+        "产量低但纯度高",
+        "只适合生产大分子蛋白质"
+      ],
+      "answer": [
+        "产量高、成本低、易于提取"
+      ],
+      "explanation": [
+        "乳腺生物反应器可以多次利用转基因动物生产药物",
+        "泌乳期可源源不断提取药物，产量高成本低",
+        "答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "生物反应器|应用"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_1_1_02",
+      "kp_id": "cnm_s_shengwu_12a_1_1",
+      "type": "fill",
+      "stem": "蛋白质工程的基本思路是从预期的 ____ 功能出发设计基因。",
+      "options": [],
+      "answer": [
+        "蛋白质"
+      ],
+      "explanation": [
+        "蛋白质工程通过基因修饰或基因合成对现有蛋白质进行改造",
+        "基本思路是从预期蛋白质功能出发设计基因序列",
+        "所以填「蛋白质」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "蛋白质工程|思路"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_1_1_03",
+      "kp_id": "cnm_s_shengwu_12a_1_1",
+      "type": "judge",
+      "stem": "蛋白质工程与基因工程是同一技术的不同名称。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "基因工程是把目的基因导入受体细胞改造生物性状",
+        "蛋白质工程是在此基础上进一步改造蛋白质结构",
+        "二者有联系但层次不同，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "蛋白质工程|基因工程"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_1_2_01",
+      "kp_id": "cnm_s_shengwu_12a_1_2",
+      "type": "single",
+      "stem": "植物组织培养过程中，细胞先进行脱分化形成愈伤组织，再进行（ ）",
+      "options": [
+        "再分化",
+        "脱分化",
+        "有丝分裂",
+        "减数分裂"
+      ],
+      "answer": [
+        "再分化"
+      ],
+      "explanation": [
+        "脱分化使已分化的细胞恢复全能性形成愈伤组织",
+        "再分化使愈伤组织长成完整植株",
+        "所以答案选 B"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "组织培养|再分化"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_1_2_02",
+      "kp_id": "cnm_s_shengwu_12a_1_2",
+      "type": "fill",
+      "stem": "动物细胞培养中，通常需加入血清等天然成分，为细胞提供 ____、营养物质和激素等。",
+      "options": [],
+      "answer": [
+        "生长因子"
+      ],
+      "explanation": [
+        "血清中含有一些人们尚未研究清楚的物质，如生长因子",
+        "为细胞生长提供必需营养和激素",
+        "所以填「生长因子」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "动物细胞培养|血清"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_1_2_03",
+      "kp_id": "cnm_s_shengwu_12a_1_2",
+      "type": "judge",
+      "stem": "克隆动物的性染色体组成与提供细胞核的供体动物完全相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "克隆动物细胞核来自供体，但细胞质主要来自卵细胞",
+        "因此性染色体组成主要与核供体一致，细胞质基因不同",
+        "命题错误在细胞质基因部分"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "克隆|遗传物质"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_2_1_01",
+      "kp_id": "cnm_s_shengwu_12a_2_1",
+      "type": "single",
+      "stem": "纤维素酶在纺织工业中的主要用途是（ ）",
+      "options": [
+        "去除棉纺织品中的杂质",
+        "去除果汁中的果胶",
+        "制作果酒",
+        "制作酱油"
+      ],
+      "answer": [
+        "去除棉纺织品中的杂质"
+      ],
+      "explanation": [
+        "纤维素酶能分解纤维素",
+        "棉纺织品中的纤维素织物成分需要分解以提高品质",
+        "果胶酶用于果汁澄清，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "纤维素酶|应用"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_2_1_02",
+      "kp_id": "cnm_s_shengwu_12a_2_1",
+      "type": "fill",
+      "stem": "果酒发酵使用的菌种是 ____，它属于真菌。",
+      "options": [],
+      "answer": [
+        "酵母菌"
+      ],
+      "explanation": [
+        "果酒发酵的菌种是酵母菌",
+        "酵母菌在无氧条件下把糖分解成酒精和CO₂",
+        "所以填「酵母菌」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "果酒发酵|菌种"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_2_1_03",
+      "kp_id": "cnm_s_shengwu_12a_2_1",
+      "type": "judge",
+      "stem": "酶固定化之后催化效率一定高于游离酶。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "固定化后酶的空间结构可能发生改变，催化效率不一定更高",
+        "但固定化提高了稳定性并便于回收重复使用",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "酶的固定化|效率"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_2_2_01",
+      "kp_id": "cnm_s_shengwu_12a_2_2",
+      "type": "single",
+      "stem": "对于转基因生物的安全性争论，正确的态度是（ ）",
+      "options": [
+        "理性看待不同观点并加强监测与评估",
+        "认为转基因生物绝对安全",
+        "认为转基因生物绝对有害",
+        "不需要任何讨论"
+      ],
+      "answer": [
+        "理性看待不同观点并加强监测与评估"
+      ],
+      "explanation": [
+        "转基因技术的利弊需要科学评估",
+        "既要看到增产抗虫等效益，也要评估潜在生态风险",
+        "所以答案是审慎评估，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "转基因|伦理态度"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_2_2_02",
+      "kp_id": "cnm_s_shengwu_12a_2_2",
+      "type": "fill",
+      "stem": "器官移植面临的两大主要问题是免疫排斥和 ____ 器官不足。",
+      "options": [],
+      "answer": [
+        "供体"
+      ],
+      "explanation": [
+        "器官移植需要合适的供体器官",
+        "我国器官捐献率低，供体严重不足",
+        "所以填「供体」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "器官移植|问题"
+      ]
+    },
+    {
+      "id": "q_shengwu_12a_2_2_03",
+      "kp_id": "cnm_s_shengwu_12a_2_2",
+      "type": "judge",
+      "stem": "试管婴儿技术的伦理问题只涉及生育方式，与技术安全性无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "试管婴儿涉及胚胎体外培养与移植的安全性",
+        "还涉及胚胎地位与知情同意等伦理问题",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "试管婴儿|伦理问题"
+      ]
+    }
+  ]
+}

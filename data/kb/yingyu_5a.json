@@ -1,0 +1,1438 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "5a",
+    "stage": "小学",
+    "grade": "五年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yingyu_5a_1_1",
+      "name": "描述人物性格与外貌的形容词",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 1,
+      "chapter": "第一单元 What's he like?",
+      "section": "Unit 1 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4b_6_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·性格描述",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "性格词：old 年老的、young 年轻的、funny 滑稽的、kind 和善的、strict 严格的",
+        "还有 polite 有礼貌的、hard-working 工作努力的、helpful 乐于助人的、clever 聪明的、shy 害羞的",
+        "问性格用 What's he like?，答语 He's + 形容词",
+        "What's he like? 与 What does he look like? 不同，前者侧重性格"
+      ],
+      "confusions": [
+        "把 What's he like? 与 What does he like?（他喜欢什么）混淆",
+        "把 strict（严格）与 kind（和善）弄反",
+        "把 hard-working 写成 hard working（此词带连字符）"
+      ],
+      "typical_types": [
+        "看中文选性格形容词",
+        "补全人物性格问答",
+        "判断形容词词义"
+      ],
+      "mastery_signs": [
+        "能拼写 8 个性格形容词",
+        "能对 What's he like? 作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_1_2",
+      "name": "Is he ...? 一般疑问句与简答",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 1,
+      "chapter": "第一单元 What's he like?",
+      "section": "Unit 1 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·性格问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Is he strict? 意为「他严格吗？」，肯定答 Yes, he is. 否定 No, he isn't.",
+        "Is she kind? 意为「她和善吗？」，肯定答 Yes, she is.",
+        "Do you know Mr Young? 意为「你认识杨先生吗？」",
+        "Mr 用于男士，Miss 用于未婚女士，Mrs 用于已婚女士"
+      ],
+      "confusions": [
+        "对 Is he ...? 答 Yes, he does",
+        "把 Mr（先生）与 Miss（小姐）用反",
+        "简答中重复主语造成错句"
+      ],
+      "typical_types": [
+        "选择正确简答",
+        "补全人物问答",
+        "判断称呼语使用"
+      ],
+      "mastery_signs": [
+        "能对 Is he strict? 正确简答",
+        "能区分 Mr、Miss、Mrs 的用法"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_2_1",
+      "name": "星期词汇与 What do you have on ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 2,
+      "chapter": "第二单元 My week",
+      "section": "Unit 2 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·星期与课程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "星期：Monday 周一、Tuesday 周二、Wednesday 周三、Thursday 周四、Friday 周五",
+        "Saturday 周六、Sunday 周日，weekend 周末",
+        "星期名首字母必须大写",
+        "What do you have on Mondays? 问「周一你有什么课」"
+      ],
+      "confusions": [
+        "把 Wednesday 拼成 Wensday",
+        "把 Thursday 拼成 Thusday",
+        "星期名首字母小写"
+      ],
+      "typical_types": [
+        "星期与中文配对",
+        "补全课程问答",
+        "判断星期拼写"
+      ],
+      "mastery_signs": [
+        "能按顺序说出 Sunday 到 Saturday",
+        "能正确拼写 Wednesday、Thursday"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_2_2",
+      "name": "频率与日常活动短语",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 2,
+      "chapter": "第二单元 My week",
+      "section": "Unit 2 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·日常活动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "活动短语：wash my clothes 洗衣服、watch TV 看电视、do homework 做作业、read books 读书",
+        "play football 踢足球、play ping-pong 打乒乓球",
+        "often 经常、sometimes 有时、usually 通常",
+        "on the weekend 意为「在周末」，用介词 on"
+      ],
+      "confusions": [
+        "把 play football 写成 play the football",
+        "把 do homework 写成 do a homework",
+        "on the weekend 写成 in the weekend"
+      ],
+      "typical_types": [
+        "补全日常活动短语",
+        "选择频率副词",
+        "判断介词搭配"
+      ],
+      "mastery_signs": [
+        "能说 I often play football on the weekend.",
+        "能拼写 5 个活动短语"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_3_1",
+      "name": "食物词汇与 What would you like to eat?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 3,
+      "chapter": "第三单元 What would you like?",
+      "section": "Unit 3 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·食物点餐",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "食物：sandwich 三明治、salad 沙拉、hamburger 汉堡包、ice cream 冰淇淋",
+        "还有 tea 茶、juice 果汁、soup 汤、fresh 新鲜的、healthy 健康的、delicious 美味的",
+        "What would you like to eat? 问「你想吃什么」",
+        "What would you like to drink? 问「你想喝什么」"
+      ],
+      "confusions": [
+        "分不清 eat（吃）与 drink（喝）的搭配",
+        "把 sandwich 的复数写成 sandwichs（应为 sandwiches）",
+        "把 delicious（美味的）与 healthy（健康的）混淆"
+      ],
+      "typical_types": [
+        "看中文选食物单词",
+        "补全点餐问答",
+        "判断 eat/drink 搭配"
+      ],
+      "mastery_signs": [
+        "能对 What would you like to eat? 答 I'd like a sandwich.",
+        "能拼写 6 个食物单词"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_3_2",
+      "name": "形容词评价食物与 What's your favourite food?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 3,
+      "chapter": "第三单元 What would you like?",
+      "section": "Unit 3 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·食物评价",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "hamburger 的复数 hamburgers，sandwich 的复数 sandwiches",
+        "What's your favourite food? 意为「你最爱吃的食物是什么？」",
+        "答语 I love ... / My favourite food is ...",
+        "They're fresh and healthy. 用 they 指复数食物"
+      ],
+      "confusions": [
+        "答 favourite 时用 I'd like 代替 I love",
+        "单数食物用 They're 指代",
+        "sandwich 复数直接加 s"
+      ],
+      "typical_types": [
+        "补全食物喜好问答",
+        "选择正确的代词指代",
+        "判断复数形式"
+      ],
+      "mastery_signs": [
+        "能说 My favourite food is salad.",
+        "能正确写出 sandwiches"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_4_1",
+      "name": "能力表达 Can you ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 4,
+      "chapter": "第四单元 What can you do?",
+      "section": "Unit 4 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·能力问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "能力短语：sing English songs 唱英文歌、do kung fu 打功夫、play the pipa 弹琵琶、dance 跳舞",
+        "draw cartoons 画漫画、cook 做饭、swim 游泳",
+        "Can you ...? 问能力，肯定答 Yes, I can. 否定答 No, I can't.",
+        "play 后接乐器要加 the，接球类不加 the"
+      ],
+      "confusions": [
+        "说 play pipa，漏掉 the",
+        "对 Can you ...? 答 Yes, I do",
+        "把 do kung fu 写成 play kung fu"
+      ],
+      "typical_types": [
+        "补全能力问答",
+        "选择正确的能力短语",
+        "判断 play 后加 the 的规则"
+      ],
+      "mastery_signs": [
+        "能说 I can sing English songs.",
+        "能区分 play the pipa 与 play football"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_4_2",
+      "name": "What can you do for the party? 与 can 的用法",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 4,
+      "chapter": "第四单元 What can you do?",
+      "section": "Unit 4 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·can 句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "What can you do for the party? 意为「你能为聚会做什么？」",
+        "can 是情态动词，后面接动词原形，没有人称变化",
+        "We can ... 表示「我们能……」",
+        "Great! 用于称赞别人的提议"
+      ],
+      "confusions": [
+        "can 后接 to do，如 can to sing",
+        "第三人称单数用 cans",
+        "把 can 用于过去的能力描述"
+      ],
+      "typical_types": [
+        "补全 can 句型",
+        "判断 can 后动词形式",
+        "选择恰当的交际应答"
+      ],
+      "mastery_signs": [
+        "能说 I can do kung fu for the party.",
+        "能说明 can 后接动词原形"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_5_1",
+      "name": "房间与物品位置 There is/There are",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 5,
+      "chapter": "第五单元 There is a big bed",
+      "section": "Unit 5 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·There be 句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "There is a big bed. 意为「有一张大床」，is 用于单数",
+        "There are two photos. 意为「有两张照片」，are 用于复数",
+        "物品：clock 钟、plant 植物、bottle 瓶子、bike 自行车、photo 照片",
+        "There be 句型表示「某地有某物」"
+      ],
+      "confusions": [
+        "There is two photos，单复数用错",
+        "把 There is 与 have 混用，说 There have a bed",
+        "photo 的复数写成 photoes（应为 photos）"
+      ],
+      "typical_types": [
+        "补全 There be 句型",
+        "判断 is/are 的选择",
+        "看中文选房间物品单词"
+      ],
+      "mastery_signs": [
+        "能说 There is a plant in my room.",
+        "能正确选用 is 与 are"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_5_2",
+      "name": "方位介词 in front of / behind / between",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 5,
+      "chapter": "第五单元 There is a big bed",
+      "section": "Unit 5 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·方位表达",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "in front of 意为「在……前面」，behind 意为「在……后面」",
+        "between 意为「在……之间」，常与 and 连用",
+        "beside 意为「在……旁边」，above 意为「在……上方」",
+        "The bike is in front of the house. 意为「自行车在房子前面」"
+      ],
+      "confusions": [
+        "把 in front of 写成 in the front of（意思不同）",
+        "把 behind（后面）与 beside（旁边）混淆",
+        "between 后漏掉 and"
+      ],
+      "typical_types": [
+        "选择恰当的方位介词",
+        "补全位置描述",
+        "判断介词短语用法"
+      ],
+      "mastery_signs": [
+        "能说 The plant is between the bed and the desk.",
+        "能区分 in front of 与 behind"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_6_1",
+      "name": "自然景物词汇与 Is there ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 6,
+      "chapter": "第六单元 In a nature park",
+      "section": "Unit 6 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·自然景物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "自然景物：forest 森林、river 河流、lake 湖泊、mountain 山、hill 小山",
+        "还有 tree 树、bridge 桥、building 建筑物、village 村庄",
+        "Is there a river in the forest? 问「森林里有河吗？」",
+        "肯定答 Yes, there is. 否定答 No, there isn't."
+      ],
+      "confusions": [
+        "对 Is there ...? 答 Yes, it is",
+        "把 mountain（高山）与 hill（小山）混淆",
+        "river 与 lake 都是水域，但 river 是流动的河"
+      ],
+      "typical_types": [
+        "看中文选自然景物单词",
+        "补全存在句问答",
+        "判断景物词词义"
+      ],
+      "mastery_signs": [
+        "能拼写 forest、river、lake、mountain",
+        "能对 Is there a river? 正确简答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_5a_6_2",
+      "name": "Are there ...? 与数量描述",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "五年级上册",
+      "book_id": "5a",
+      "chapter_no": 6,
+      "chapter": "第六单元 In a nature park",
+      "section": "Unit 6 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_5a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·复数存在句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Are there any tall buildings? 意为「有一些高楼吗？」，any 用于疑问句",
+        "肯定答 Yes, there are. 否定答 No, there aren't.",
+        "There are many trees. 用 many 修饰可数名词复数",
+        "some 用于肯定句，any 用于疑问句和否定句"
+      ],
+      "confusions": [
+        "疑问句中用 some 代替 any",
+        "对 Are there ...? 答 Yes, there is",
+        "aren't 写成 are'nt"
+      ],
+      "typical_types": [
+        "补全复数存在句",
+        "选择 some 或 any",
+        "判断简答规范"
+      ],
+      "mastery_signs": [
+        "能对 Are there any lakes? 答 No, there aren't.",
+        "能区分 some 与 any 的使用"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_5a_1_01",
+      "kp_id": "cnm_p_yingyu_5a_1_1",
+      "type": "single",
+      "stem": "形容一个人「滑稽的、好笑的」，英语单词是（ ）",
+      "options": [
+        "funny",
+        "kind",
+        "strict",
+        "shy"
+      ],
+      "answer": [
+        "funny"
+      ],
+      "explanation": [
+        "funny 意为「滑稽的、好笑的」，由 fun 加 ny 构成。",
+        "kind 是和善的，strict 是严格的，shy 是害羞的。",
+        "He is very funny 意为「他很滑稽」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "性格形容词",
+        "funny",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_1_02",
+      "kp_id": "cnm_p_yingyu_5a_1_1",
+      "type": "fill",
+      "stem": "补全问句：What's your maths teacher ____?（你的数学老师什么样）",
+      "options": [],
+      "answer": [
+        "like",
+        "like?"
+      ],
+      "explanation": [
+        "What's ... like? 是问性格或特征的固定句型，like 不能省。",
+        "答语 He's kind and hard-working. 描述性格。",
+        "注意与 What does he like?（他喜欢什么）区分。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "What's ... like",
+        "性格提问",
+        "固定句型"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_1_03",
+      "kp_id": "cnm_p_yingyu_5a_1_1",
+      "type": "single",
+      "stem": "下面哪个词的意思是「工作努力的」（ ）",
+      "options": [
+        "hard-working",
+        "helpful",
+        "polite",
+        "clever"
+      ],
+      "answer": [
+        "hard-working"
+      ],
+      "explanation": [
+        "hard-working 意为「工作努力的、勤奋的」，中间有连字符。",
+        "helpful 是乐于助人的，polite 是有礼貌的，clever 是聪明的。",
+        "hard-working 常用来形容学生或老师。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "hard-working",
+        "形容词",
+        "连字符"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_1_04",
+      "kp_id": "cnm_p_yingyu_5a_1_2",
+      "type": "single",
+      "stem": "同学问 Is your father strict?，你爸爸确实很严格，应回答（ ）",
+      "options": [
+        "Yes, he is.",
+        "Yes, he does.",
+        "Yes, she is.",
+        "No, he isn't."
+      ],
+      "answer": [
+        "Yes, he is."
+      ],
+      "explanation": [
+        "Is he ...? 的肯定简答是 Yes, he is.，be 动词与问句一致。",
+        "Yes, he does. 答的是 Does he ...? 问句，助动词不符。",
+        "father 是男性，答语主语用 he，不用 she。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Is he",
+        "简答",
+        "be 动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_1_05",
+      "kp_id": "cnm_p_yingyu_5a_1_2",
+      "type": "fill",
+      "stem": "补全答语：— Is she kind? — No, she ____.",
+      "options": [],
+      "answer": [
+        "isn't",
+        "is not",
+        "isn't."
+      ],
+      "explanation": [
+        "Is she ...? 的否定简答是 No, she isn't.",
+        "isn't 是 is not 的缩写形式。",
+        "kind 意为「和善的」，答语否定表示她不和善。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "isn't",
+        "否定简答",
+        "kind"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_1_06",
+      "kp_id": "cnm_p_yingyu_5a_1_2",
+      "type": "judge",
+      "stem": "判断：Mr 用于男士，Miss 用于女士，两个称呼语的首字母都要大写。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Mr 是 Mister 的缩写，用于男士，如 Mr Young。",
+        "Miss 用于未婚女士，Mrs 用于已婚女士。",
+        "作为称呼语，首字母必须大写，不能写成 mr。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Mr/Miss",
+        "称呼语",
+        "大小写"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_2_01",
+      "kp_id": "cnm_p_yingyu_5a_2_1",
+      "type": "single",
+      "stem": "一周中排在星期三之后的那一天，英语单词是（ ）",
+      "options": [
+        "Thursday",
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ],
+      "answer": [
+        "Thursday"
+      ],
+      "explanation": [
+        "Wednesday 是周三，紧接着的是 Thursday 周四。",
+        "Tuesday 是周二，在周三之前；Friday 是周五，在周四之后。",
+        "Thursday 的拼写以 Th- 开头，注意不要写成 Thusday。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "星期",
+        "Thursday",
+        "顺序"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_2_02",
+      "kp_id": "cnm_p_yingyu_5a_2_1",
+      "type": "fill",
+      "stem": "补全问句：What do you have ____ Mondays?（你周一有什么课）",
+      "options": [],
+      "answer": [
+        "on",
+        "on?"
+      ],
+      "explanation": [
+        "在星期几前面用介词 on，如 on Mondays。",
+        "What do you have on Mondays? 问周一的课程安排。",
+        "答语 I have maths and English. 意为「我有数学和英语课」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "on Mondays",
+        "介词 on",
+        "课程问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_2_03",
+      "kp_id": "cnm_p_yingyu_5a_2_1",
+      "type": "single",
+      "stem": "「星期三」的英语拼写是下面哪一个（ ）",
+      "options": [
+        "Wednesday",
+        "Wensday",
+        "Wednseday",
+        "Wendsday"
+      ],
+      "answer": [
+        "Wednesday"
+      ],
+      "explanation": [
+        "Wednesday 意为「星期三」，拼写中间有 d 和 n，不能漏。",
+        "常见错拼是 Wensday，漏掉了字母 d。",
+        "星期名首字母必须大写，写作 Wednesday。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Wednesday",
+        "星期拼写",
+        "易错"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_2_04",
+      "kp_id": "cnm_p_yingyu_5a_2_2",
+      "type": "single",
+      "stem": "「我经常在周末踢足球」用英语表达，下面哪句正确（ ）",
+      "options": [
+        "I often play football on the weekend.",
+        "I often play the football on the weekend.",
+        "I often play football in the weekend.",
+        "I often plays football on weekend."
+      ],
+      "answer": [
+        "I often play football on the weekend."
+      ],
+      "explanation": [
+        "球类运动前不加 the，可以说 play football。",
+        "周末用介词 on，即 on the weekend，不用 in。",
+        "主语 I 后动词用原形 play，不能用 plays。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "play football",
+        "on the weekend",
+        "介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_2_05",
+      "kp_id": "cnm_p_yingyu_5a_2_2",
+      "type": "fill",
+      "stem": "补全短语：____ my clothes（洗我的衣服）",
+      "options": [],
+      "answer": [
+        "wash",
+        "Wash"
+      ],
+      "explanation": [
+        "wash 意为「洗」，wash my clothes 即「洗我的衣服」。",
+        "clothes 意为「衣服」，总是复数形式。",
+        "同类短语还有 do homework 做作业、read books 读书。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "wash my clothes",
+        "活动短语",
+        "clothes"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_2_06",
+      "kp_id": "cnm_p_yingyu_5a_2_2",
+      "type": "judge",
+      "stem": "判断：often、sometimes、usually 都是表示频率的副词。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "often 意为「经常」，是频率副词。",
+        "sometimes 意为「有时」，usually 意为「通常」。",
+        "频率副词常放在实义动词前，如 I often read books."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频率副词",
+        "often",
+        "sometimes"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_3_01",
+      "kp_id": "cnm_p_yingyu_5a_3_1",
+      "type": "single",
+      "stem": "两片面包夹着肉和蔬菜的食物「三明治」，英语是（ ）",
+      "options": [
+        "sandwich",
+        "hamburger",
+        "salad",
+        "ice cream"
+      ],
+      "answer": [
+        "sandwich"
+      ],
+      "explanation": [
+        "sandwich 意为「三明治」，复数是 sandwiches。",
+        "hamburger 是汉堡包，salad 是沙拉，ice cream 是冰淇淋。",
+        "a sandwich 意为「一个三明治」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "sandwich",
+        "食物词汇",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_3_02",
+      "kp_id": "cnm_p_yingyu_5a_3_1",
+      "type": "fill",
+      "stem": "补全问句：What would you like to ____?（你想喝什么）",
+      "options": [],
+      "answer": [
+        "drink",
+        "drink?"
+      ],
+      "explanation": [
+        "喝东西用 drink，What would you like to drink? 问想喝什么。",
+        "吃的东西用 eat，如 What would you like to eat?",
+        "would like to 后接动词原形。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "eat/drink",
+        "点餐提问",
+        "动词辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_3_03",
+      "kp_id": "cnm_p_yingyu_5a_3_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「健康的」，常用来评价食物（ ）",
+      "options": [
+        "healthy",
+        "fresh",
+        "delicious",
+        "sweet"
+      ],
+      "answer": [
+        "healthy"
+      ],
+      "explanation": [
+        "healthy 意为「健康的」，由 health 加 y 构成。",
+        "fresh 是新鲜的，delicious 是美味的，sweet 是甜的。",
+        "Vegetables are healthy 意为「蔬菜是健康的」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "healthy",
+        "食物评价",
+        "构词"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_3_04",
+      "kp_id": "cnm_p_yingyu_5a_3_2",
+      "type": "single",
+      "stem": "sandwich 的复数形式是下面哪一个（ ）",
+      "options": [
+        "sandwiches",
+        "sandwichs",
+        "sandwich",
+        "sandwices"
+      ],
+      "answer": [
+        "sandwiches"
+      ],
+      "explanation": [
+        "以 ch 结尾的名词变复数加 es，即 sandwiches。",
+        "不能直接加 s 写成 sandwichs，这是常见错误。",
+        "同类变化还有 watch→watches、peach→peaches。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "sandwiches",
+        "名词复数",
+        "ch 结尾"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_3_05",
+      "kp_id": "cnm_p_yingyu_5a_3_2",
+      "type": "fill",
+      "stem": "补全答语：— What's your favourite food? — My favourite food ____ salad.",
+      "options": [],
+      "answer": [
+        "is"
+      ],
+      "explanation": [
+        "What's your favourite food? 问「你最爱吃的食物是什么」。",
+        "My favourite food 是单数主语，be 动词用 is。",
+        "完整答句 My favourite food is salad 意为「我最爱吃沙拉」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "favourite food",
+        "is",
+        "喜好问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_3_06",
+      "kp_id": "cnm_p_yingyu_5a_3_2",
+      "type": "judge",
+      "stem": "判断：句子 They're fresh and healthy. 中的 they 指代前文提到的复数食物。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "they 是复数人称代词，指代前文出现的复数名词。",
+        "They're 是 They are 的缩写，后接形容词 fresh 和 healthy。",
+        "若指单数食物则用 It's，如 It's delicious."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "they",
+        "代词指代",
+        "缩写"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_4_01",
+      "kp_id": "cnm_p_yingyu_5a_4_1",
+      "type": "single",
+      "stem": "「游泳」的英语单词是下面哪一个（ ）",
+      "options": [
+        "swim",
+        "dance",
+        "cook",
+        "sing"
+      ],
+      "answer": [
+        "swim"
+      ],
+      "explanation": [
+        "swim 意为「游泳」，如 I can swim.",
+        "dance 是跳舞，cook 是做饭，sing 是唱歌。",
+        "swim 的动名词要双写 m，即 swimming。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "能力短语",
+        "swim",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_4_02",
+      "kp_id": "cnm_p_yingyu_5a_4_1",
+      "type": "fill",
+      "stem": "补全句子：I can ____ the pipa.（我会弹琵琶）",
+      "options": [],
+      "answer": [
+        "play"
+      ],
+      "explanation": [
+        "弹奏乐器用 play，乐器前要加 the，即 play the pipa。",
+        "pipa 是琵琶，是中国民族乐器。",
+        "can 后接动词原形 play，不能接 plays 或 to play。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "play the pipa",
+        "乐器前的 the",
+        "can"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_4_03",
+      "kp_id": "cnm_p_yingyu_5a_4_1",
+      "type": "single",
+      "stem": "下面哪个短语表示「打功夫」（ ）",
+      "options": [
+        "do kung fu",
+        "play kung fu",
+        "make kung fu",
+        "go kung fu"
+      ],
+      "answer": [
+        "do kung fu"
+      ],
+      "explanation": [
+        "功夫与 do 搭配，即 do kung fu，意为「打功夫、练武术」。",
+        "play 多与球类、乐器搭配，如 play football。",
+        "I can do kung fu 意为「我会打功夫」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "do kung fu",
+        "动词搭配",
+        "能力短语"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_4_04",
+      "kp_id": "cnm_p_yingyu_5a_4_2",
+      "type": "single",
+      "stem": "下面哪句中的 can 用法正确（ ）",
+      "options": [
+        "She can sing English songs.",
+        "She can sings English songs.",
+        "She cans sing English songs.",
+        "She can to sing English songs."
+      ],
+      "answer": [
+        "She can sing English songs."
+      ],
+      "explanation": [
+        "can 是情态动词，后接动词原形，即 can sing。",
+        "can 没有人称变化，第三人称单数也不能写成 cans。",
+        "can 后不能加 to，即不能说 can to sing。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "can",
+        "情态动词",
+        "动词原形"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_4_05",
+      "kp_id": "cnm_p_yingyu_5a_4_2",
+      "type": "fill",
+      "stem": "补全答语：— What can you do for the party? — I ____ draw cartoons.",
+      "options": [],
+      "answer": [
+        "can"
+      ],
+      "explanation": [
+        "What can you do ...? 问「你能做什么」，答语用 I can + 动词原形。",
+        "draw cartoons 意为「画漫画」，是能力短语。",
+        "can 表示能力，意为「能、会」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "I can",
+        "What can you do",
+        "聚会"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_4_06",
+      "kp_id": "cnm_p_yingyu_5a_4_2",
+      "type": "judge",
+      "stem": "判断：情态动词 can 后面接动词时，动词要用原形。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "can 是情态动词，后面必须接动词原形，如 can swim。",
+        "不能接动词第三人称单数形式，如不能说 can swims。",
+        "也不能接不定式，如不能说 can to swim。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "can",
+        "动词原形",
+        "语法规则"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_5_01",
+      "kp_id": "cnm_p_yingyu_5a_5_1",
+      "type": "single",
+      "stem": "表示「有一张大床」的句子，正确的英语是（ ）",
+      "options": [
+        "There is a big bed.",
+        "There are a big bed.",
+        "There have a big bed.",
+        "There has a big bed."
+      ],
+      "answer": [
+        "There is a big bed."
+      ],
+      "explanation": [
+        "There be 句型表示「某地有某物」，a big bed 是单数，用 is。",
+        "There are 用于复数，如 There are two beds。",
+        "There 不能与 have/has 连用，这是常见错误。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "There is",
+        "There be 句型",
+        "单复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_5_02",
+      "kp_id": "cnm_p_yingyu_5a_5_1",
+      "type": "fill",
+      "stem": "补全句子：There ____ two photos on the wall.（墙上有两张照片）",
+      "options": [],
+      "answer": [
+        "are"
+      ],
+      "explanation": [
+        "two photos 是复数，There be 句型要用 are。",
+        "photo 的复数是 photos，直接加 s，不是 photoes。",
+        "on the wall 意为「在墙上」，用介词 on。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "There are",
+        "photos",
+        "复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_5_03",
+      "kp_id": "cnm_p_yingyu_5a_5_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「植物」（ ）",
+      "options": [
+        "plant",
+        "clock",
+        "bottle",
+        "bike"
+      ],
+      "answer": [
+        "plant"
+      ],
+      "explanation": [
+        "plant 意为「植物」，也可作动词表示「种植」。",
+        "clock 是钟，bottle 是瓶子，bike 是自行车。",
+        "There is a plant in my room 意为「我房间里有一株植物」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "plant",
+        "房间物品",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_5_04",
+      "kp_id": "cnm_p_yingyu_5a_5_2",
+      "type": "single",
+      "stem": "「自行车在房子前面」用英语表达，下面哪句正确（ ）",
+      "options": [
+        "The bike is in front of the house.",
+        "The bike is in the front of the house.",
+        "The bike is behind the house.",
+        "The bike is between the house."
+      ],
+      "answer": [
+        "The bike is in front of the house."
+      ],
+      "explanation": [
+        "in front of 意为「在……（外部的）前面」，符合语境。",
+        "in the front of 指在某一空间内部的前部，如教室前排。",
+        "behind 是「在后面」，与句意相反。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "in front of",
+        "方位介词",
+        "in the front of"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_5_05",
+      "kp_id": "cnm_p_yingyu_5a_5_2",
+      "type": "fill",
+      "stem": "补全句子：The plant is ____ the bed and the desk.（在床和书桌之间）",
+      "options": [],
+      "answer": [
+        "between"
+      ],
+      "explanation": [
+        "between 意为「在……之间」，常与 and 连用。",
+        "between ... and ... 是固定搭配，前后各接一个名词。",
+        "完整句子 The plant is between the bed and the desk。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "between and",
+        "方位介词",
+        "固定搭配"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_5_06",
+      "kp_id": "cnm_p_yingyu_5a_5_2",
+      "type": "judge",
+      "stem": "判断：behind 的意思是「在……后面」，与 in front of 意思相反。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "behind 意为「在……后面」，如 behind the door。",
+        "in front of 意为「在……前面」，两者是反义关系。",
+        "The cat is behind the door 意为「猫在门后」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "behind",
+        "in front of",
+        "反义介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_6_01",
+      "kp_id": "cnm_p_yingyu_5a_6_1",
+      "type": "single",
+      "stem": "许多树生长的大片「森林」，英语单词是（ ）",
+      "options": [
+        "forest",
+        "river",
+        "lake",
+        "village"
+      ],
+      "answer": [
+        "forest"
+      ],
+      "explanation": [
+        "forest 意为「森林」，是树木茂密的大片区域。",
+        "river 是河流，lake 是湖泊，village 是村庄。",
+        "There is a forest in the park 意为「公园里有一片森林」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "自然景物",
+        "forest",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_6_02",
+      "kp_id": "cnm_p_yingyu_5a_6_1",
+      "type": "fill",
+      "stem": "补全答语：— Is there a river in the forest? — Yes, there ____.",
+      "options": [],
+      "answer": [
+        "is",
+        "is."
+      ],
+      "explanation": [
+        "Is there ...? 的肯定简答是 Yes, there is.",
+        "简答中的 there 要紧跟 be 动词，不能省略。",
+        "river 意为「河流」，in the forest 意为「在森林里」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "Yes there is",
+        "简答",
+        "Is there"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_6_03",
+      "kp_id": "cnm_p_yingyu_5a_6_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「小山、山丘」，比 mountain 矮（ ）",
+      "options": [
+        "hill",
+        "mountain",
+        "lake",
+        "bridge"
+      ],
+      "answer": [
+        "hill"
+      ],
+      "explanation": [
+        "hill 意为「小山、山丘」，比 mountain（高山）矮小。",
+        "lake 是湖泊，bridge 是桥，都不是地形。",
+        "There is a hill behind the village 意为「村庄后面有座小山」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "hill",
+        "mountain",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_6_04",
+      "kp_id": "cnm_p_yingyu_5a_6_2",
+      "type": "single",
+      "stem": "问「公园里有一些高楼吗」，下面哪句正确（ ）",
+      "options": [
+        "Are there any tall buildings in the park?",
+        "Are there some tall buildings in the park?",
+        "Is there any tall buildings in the park?",
+        "Are there any tall building in the park?"
+      ],
+      "answer": [
+        "Are there any tall buildings in the park?"
+      ],
+      "explanation": [
+        "疑问句中用 any 代替 some，即 Are there any ...?",
+        "buildings 是复数，be 动词用 are，不能写成 Is there。",
+        "any 后的可数名词要用复数 buildings，不能只用 building。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Are there any",
+        "some/any",
+        "复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_6_05",
+      "kp_id": "cnm_p_yingyu_5a_6_2",
+      "type": "fill",
+      "stem": "补全答语：— Are there any lakes in the park? — No, there ____.",
+      "options": [],
+      "answer": [
+        "aren't",
+        "are not",
+        "aren't."
+      ],
+      "explanation": [
+        "Are there ...? 的否定简答是 No, there aren't.",
+        "aren't 是 are not 的缩写，常用于简答的否定形式。",
+        "lake 的复数 lakes 与 are 对应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "aren't",
+        "否定简答",
+        "Are there"
+      ]
+    },
+    {
+      "id": "q_yingyu_5a_6_06",
+      "kp_id": "cnm_p_yingyu_5a_6_2",
+      "type": "judge",
+      "stem": "判断：some 常用于肯定句，any 常用于疑问句和否定句。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "肯定句用 some，如 There are some trees.",
+        "疑问句和否定句用 any，如 Are there any trees?",
+        "但表示请求或建议的疑问句也可用 some，如 Would you like some tea?"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "some/any",
+        "肯定疑问否定",
+        "用法"
+      ]
+    }
+  ]
+}

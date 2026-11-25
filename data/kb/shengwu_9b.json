@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "9b",
+    "stage": "初中",
+    "grade": "九年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_shengwu_9b_1_1",
+      "name": "生物的生殖和发育",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第三单元 生物的生殖和发育",
+      "section": "3.1 生殖与发育",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·生殖发育",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生物的生殖方式有无性生殖和有性生殖两类",
+        "种子植物的生殖要经过种子形成和萌发两个阶段",
+        "有性生殖使后代兼有父母双方的遗传特性，增加多样性",
+        "青蛙的发育属于变态发育，经过受精卵、蝌蚪、幼蛙、成蛙四个阶段"
+      ],
+      "confusions": [
+        "认为种子萌发需要阳光",
+        "把蛙的发育过程记错",
+        "认为无性生殖能产生新的遗传变异"
+      ],
+      "typical_types": [
+        "区分有性与无性生殖",
+        "描述青蛙的发育过程",
+        "分析影响种子萌发的条件"
+      ],
+      "mastery_signs": [
+        "能说出有性生殖的优点",
+        "能指出种子的主要结构包括胚芽胚轴胚根子叶"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_9b_1_2",
+      "name": "人体的稳态与生殖健康",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第三单元 生物的生殖和发育",
+      "section": "3.2 稳态与健康",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考常考·人体稳态",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "人体的体温、血糖、水盐平衡等相对稳定称为稳态",
+        "神经调节和激素调节共同维持稳态",
+        "胰岛素降低血糖，胰高血糖素升高血糖",
+        "健康的青少年应当营养均衡、适量运动、充足睡眠"
+      ],
+      "confusions": [
+        "认为稳态是恒定不变的",
+        "把胰岛素与胰高血糖素的作用记反",
+        "认为骆驼刺的根毛是呼吸器官"
+      ],
+      "typical_types": [
+        "稳态调节机制分析",
+        "激素作用判断",
+        "健康生活方式评价"
+      ],
+      "mastery_signs": [
+        "能说明神经与激素调节的关系",
+        "能指出糖尿病的形成与胰岛素的关系"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_9b_2_1",
+      "name": "生物的遗传和变异",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第四单元 生物的遗传和变异",
+      "section": "4.1 遗传与变异",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·遗传变异",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生物的性状由基因和环境共同决定",
+        "基因位于染色体上，基因在染色体上呈线性排列",
+        "相对性状有显性和隐性之分，显性基因控制显性性状",
+        "测交可以测定被测个体的基因类型"
+      ],
+      "confusions": [
+        "认为环境决定一切性状",
+        "把显性性状与显性基因混淆",
+        "认为一对相对性状由一对基因控制是绝对正确的"
+      ],
+      "typical_types": [
+        "遗传图解分析",
+        "显隐性判断",
+        "生物变异类型辨析"
+      ],
+      "mastery_signs": [
+        "能画出显性杂合子测交的遗传图解",
+        "能区分可遗传变异与不可遗传变异"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_9b_2_2",
+      "name": "生物的进化与健康生活",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第四单元 生物的进化和健康生活",
+      "section": "4.2 进化与健康",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考常考·进化与健康",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "自然选择学说认为变异是不定向的，自然选择是定向的",
+        "用进废退和获得性遗传是拉马克的旧说",
+        "抗生素对细菌抗药性变异不起作用，滥用会加剧耐药性",
+        "健康的生活方式要远离烟酒、合理作息"
+      ],
+      "confusions": [
+        "认为变异是有目的的定向改变",
+        "认为抗生素能杀死所有细菌",
+        "传染病流行的三个环节是传染源、传播途径、易感人群"
+      ],
+      "typical_types": [
+        "自然选择过程分析",
+        "抗生素使用与耐药性",
+        "传染病预防措施判断"
+      ],
+      "mastery_signs": [
+        "能说明抗生素滥用导致耐药菌株增加的原因",
+        "能指出控制传染源与切断传播途径的具体措施"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_9b_1_1_01",
+      "kp_id": "cnm_j_shengwu_9b_1_1",
+      "type": "single",
+      "stem": "下列属于有性生殖的是（ ）",
+      "options": [
+        "种子萌发",
+        "酵母菌出芽",
+        "蘑菇孢子繁殖",
+        "青蛙抱对"
+      ],
+      "answer": [
+        "青蛙抱对"
+      ],
+      "explanation": [
+        "有性生殖由两个性细胞结合形成受精卵",
+        "青蛙抱对伴随精卵结合，属于有性生殖",
+        "出芽与孢子繁殖都没有经过两性细胞结合",
+        "所以答案选 D"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "有性生殖",
+        "概念辨析"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_1_1_02",
+      "kp_id": "cnm_j_shengwu_9b_1_1",
+      "type": "fill",
+      "stem": "种子的主要结构是胚，由胚芽、胚轴、胚根和 ____ 组成。",
+      "options": [],
+      "answer": [
+        "子叶"
+      ],
+      "explanation": [
+        "种子的胚由胚芽、胚轴、胚根、子叶四部分构成",
+        "子叶在种子萌发时提供营养",
+        "所以填「子叶」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "种子",
+        "结构"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_1_1_03",
+      "kp_id": "cnm_j_shengwu_9b_1_1",
+      "type": "judge",
+      "stem": "有性生殖产生的后代一定能继承父母的全部遗传特性。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "有性生殖使后代同时获得父母的遗传物质",
+        "但只获得各自的一部分，还要经过组合",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "有性生殖",
+        "遗传特性"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_1_2_01",
+      "kp_id": "cnm_j_shengwu_9b_1_2",
+      "type": "single",
+      "stem": "下列关于人体稳态的叙述，错误的是（ ）",
+      "options": [
+        "人体的稳态是恒定不变的",
+        "神经和激素共同维持人体稳态",
+        "胰岛素能降低血糖浓度",
+        "人体的体温、血糖等维持相对稳定"
+      ],
+      "answer": [
+        "人体的稳态是恒定不变的"
+      ],
+      "explanation": [
+        "稳态是相对稳定而非绝对不变",
+        "B、C、D 三项均正确",
+        "所以错误的选项是 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "稳态",
+        "概念"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_1_2_02",
+      "kp_id": "cnm_j_shengwu_9b_1_2",
+      "type": "fill",
+      "stem": "糖尿病患者尿液中出现葡萄糖，主要原因是胰岛分泌的 ____ 分泌不足。",
+      "options": [],
+      "answer": [
+        "胰岛素"
+      ],
+      "explanation": [
+        "胰岛素的作用是促进血糖合成糖原、加速血糖分解",
+        "分泌不足则血糖升高超过肾糖阈",
+        "所以填「胰岛素」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "激素",
+        "糖尿病"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_1_2_03",
+      "kp_id": "cnm_j_shengwu_9b_1_2",
+      "type": "judge",
+      "stem": "骆驼刺的根系特别发达，主要作用是从土壤中吸收水分和无机盐。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "骆驼刺生长在干旱地区，根系深长可吸收深层土壤水分",
+        "其地上部分叶刺化可减少水分蒸腾",
+        "根的作用是吸收水分和无机盐，命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "生物适应环境",
+        "根的作用"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_2_1_01",
+      "kp_id": "cnm_j_shengwu_9b_2_1",
+      "type": "single",
+      "stem": "控制显性性状的基因称为（ ）",
+      "options": [
+        "显性性状",
+        "隐性性状",
+        "显性基因",
+        "隐性基因"
+      ],
+      "answer": [
+        "显性基因"
+      ],
+      "explanation": [
+        "显性基因控制的性状在杂合状态就能表现出来",
+        "控制显性性状的基因就是显性基因",
+        "所以答案选 C"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "显隐性",
+        "基因"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_2_1_02",
+      "kp_id": "cnm_j_shengwu_9b_2_1",
+      "type": "fill",
+      "stem": "基因在染色体上呈 ____ 性排列。",
+      "options": [],
+      "answer": [
+        "线"
+      ],
+      "explanation": [
+        "基因在染色体上呈线性排列",
+        "这是基因位于染色体上的重要证据",
+        "所以填「线」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "基因",
+        "染色体"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_2_1_03",
+      "kp_id": "cnm_j_shengwu_9b_2_1",
+      "type": "judge",
+      "stem": "环境条件改变引起的性状改变（如花生植株矮壮）属于不可遗传的变异。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "由环境因素引起的变异，遗传物质没有改变",
+        "后代不能遗传这种变异，属于不可遗传变异",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "变异",
+        "可遗传性"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_2_2_01",
+      "kp_id": "cnm_j_shengwu_9b_2_2",
+      "type": "single",
+      "stem": "关于抗生素的使用，下列说法正确的是（ ）",
+      "options": [
+        "抗生素能杀灭所有细菌",
+        "抗生素对细菌的抗药性变异不起作用",
+        "抗生素可以随意使用",
+        "病毒感染也应使用抗生素"
+      ],
+      "answer": [
+        "抗生素对细菌的抗药性变异不起作用"
+      ],
+      "explanation": [
+        "抗生素只能杀死敏感细菌，对已产生抗药性的细菌无效",
+        "抗生素滥用会促使耐药菌株增多，所以 B 正确",
+        "抗生素对病毒无效，答案选 B"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "抗生素",
+        "抗药性"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_2_2_02",
+      "kp_id": "cnm_j_shengwu_9b_2_2",
+      "type": "fill",
+      "stem": "传染病流行的三个环节是传染源、传播途径和 ____。",
+      "options": [],
+      "answer": [
+        "易感人群"
+      ],
+      "explanation": [
+        "三个环节是传染源、传播途径和易感人群",
+        "切断其中任一环节都能有效预防传染病",
+        "所以填「易感人群」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "传染病",
+        "流行环节"
+      ]
+    },
+    {
+      "id": "q_shengwu_9b_2_2_03",
+      "kp_id": "cnm_j_shengwu_9b_2_2",
+      "type": "judge",
+      "stem": "自然选择是定向的，决定生物变异和进化的方向。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "变异是不定向的，自然选择才是定向的",
+        "决定变异方向的是环境而不是自然选择",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "自然选择",
+        "变异"
+      ]
+    }
+  ]
+}

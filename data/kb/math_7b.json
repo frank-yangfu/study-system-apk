@@ -1,0 +1,1744 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "7b",
+    "stage": "初中",
+    "grade": "七年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_math_7b_1_1",
+      "name": "相交线与垂线",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一章 相交线与平行线",
+      "section": "5.1 相交线",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7a_6_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·对顶角与垂线",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两条直线相交所成的四个角中，有公共顶点且两边互为反向延长线的两个角叫对顶角，对顶角相等",
+        "相邻的两个角互为邻补角，邻补角的和等于 180°",
+        "两条直线相交所成的四个角中有一个是直角时，这两条直线互相垂直",
+        "垂线段最短，点到直线的距离是垂线段的长度"
+      ],
+      "confusions": [
+        "把邻补角当成对顶角，或认为相等的两个角一定是对顶角",
+        "求点到直线的距离时量成斜线段的长度",
+        "忽略「过一点有且只有一条直线与已知直线垂直」中的唯一性"
+      ],
+      "typical_types": [
+        "对顶角与邻补角求角度",
+        "垂线段与点到直线的距离",
+        "相交线中的角度计算"
+      ],
+      "mastery_signs": [
+        "能由 ∠AOC=38° 求出 ∠BOD=38°、∠AOD=142°",
+        "能说明测量跳远成绩用到垂线段最短"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_1_2",
+      "name": "平行线的判定",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一章 相交线与平行线",
+      "section": "5.2 平行线及其判定",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·平行判定",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "同一平面内不相交的两条直线叫平行线",
+        "基本事实：过直线外一点，有且只有一条直线与这条直线平行",
+        "判定方法：同位角相等、内错角相等、同旁内角互补，两直线平行",
+        "平行于同一条直线的两条直线平行（传递性）"
+      ],
+      "confusions": [
+        "把平行线的性质当作判定依据，由平行推出角关系却用来判定平行",
+        "把同旁内角「互补」记成「相等」",
+        "忘记「同一平面内」这一前提，误把空间中不相交的直线都当平行"
+      ],
+      "typical_types": [
+        "选择判定两直线平行的依据",
+        "补充条件使两直线平行",
+        "平行线判定的简单推理"
+      ],
+      "mastery_signs": [
+        "能由 ∠1=∠2（同位角）判定 a∥b",
+        "能由同旁内角之和 180° 判定两直线平行"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_1_3",
+      "name": "平行线的性质与平移",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一章 相交线与平行线",
+      "section": "5.3 平行线的性质 5.4 平移",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·平行性质与平移",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两直线平行，同位角相等；内错角相等；同旁内角互补",
+        "平移不改变图形的形状和大小，对应线段平行（或在同一直线上）且相等",
+        "平移由方向和距离决定，对应点所连的线段平行且相等",
+        "两条平行线间的距离处处相等"
+      ],
+      "confusions": [
+        "性质与判定混用：由平行得角关系与由角关系得平行分不清",
+        "认为平移会改变图形的面积或线段长度",
+        "平移作图时对应点连线方向画错"
+      ],
+      "typical_types": [
+        "平行线性质求角",
+        "平移的性质与作图",
+        "用平移求面积"
+      ],
+      "mastery_signs": [
+        "能由 a∥b、∠1=68° 求出同旁内角 112°",
+        "能说明平移前后线段长度不变"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_2_1",
+      "name": "算术平方根与平方根",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二章 实数",
+      "section": "6.1 平方根",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7a_2_5",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·平方根",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "若 x²=a（a≥0），则 x 叫 a 的平方根，其中正的平方根叫算术平方根，记作 √a",
+        "正数有两个平方根且互为相反数，0 的平方根是 0，负数没有平方根",
+        "√a 表示算术平方根，结果一定是非负数",
+        "(√a)²=a（a≥0），√(a²)=|a|"
+      ],
+      "confusions": [
+        "把 √16 算成 ±4，把算术平方根与平方根混为一谈",
+        "认为负数有平方根，如说 √(-4) 有意义",
+        "求 (−5)² 的算术平方根时把答案写成 −5"
+      ],
+      "typical_types": [
+        "求一个数的平方根与算术平方根",
+        "由 x²=a 求 x",
+        "平方根的实际应用（面积、边长）"
+      ],
+      "mastery_signs": [
+        "能说出 16 的平方根是 ±4、算术平方根是 4",
+        "能判断 (−5)² 的算术平方根是 5"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_2_2",
+      "name": "立方根与实数",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二章 实数",
+      "section": "6.2 立方根 6.3 实数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·立方根与无理数",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "若 x³=a，则 x 叫 a 的立方根，记作 ³√a",
+        "正数的立方根为正数，负数的立方根为负数，0 的立方根是 0",
+        "无理数是无限不循环小数，有理数和无理数统称实数",
+        "实数与数轴上的点一一对应，有理数的运算法则与运算律在实数范围内仍成立"
+      ],
+      "confusions": [
+        "认为负数没有立方根，与「负数没有平方根」混淆",
+        "把 22/7、3.14 当成无理数",
+        "认为带根号的数一定是无理数"
+      ],
+      "typical_types": [
+        "求立方根",
+        "无理数的辨析",
+        "实数的大小比较与估算"
+      ],
+      "mastery_signs": [
+        "能算出 ³√(−27)=−3",
+        "能判断 √9 是有理数、−√2 是无理数"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_3_1",
+      "name": "平面直角坐标系与点的坐标",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三章 平面直角坐标系",
+      "section": "7.1 平面直角坐标系",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yuwen_7a_1_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·坐标与象限",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两条互相垂直、原点重合的数轴组成平面直角坐标系",
+        "各象限符号：第一象限 (+,+)、第二象限 (−,+)、第三象限 (−,−)、第四象限 (+,−)",
+        "x 轴上的点纵坐标为 0，y 轴上的点横坐标为 0，坐标轴上的点不属于任何象限",
+        "点 P(a,b) 到 x 轴的距离是 |b|，到 y 轴的距离是 |a|"
+      ],
+      "confusions": [
+        "把点的横纵坐标写反，如把 (−3,4) 写成 (4,−3)",
+        "认为坐标轴上的点属于某个象限",
+        "求到 x 轴的距离时误用 |a|"
+      ],
+      "typical_types": [
+        "判断点所在象限",
+        "坐标轴上点的特征",
+        "点到坐标轴的距离"
+      ],
+      "mastery_signs": [
+        "能判断 (−3,4) 在第二象限",
+        "能由「点在 x 轴上且横坐标为 −4」写出 (−4,0)"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_3_2",
+      "name": "用坐标表示平移",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三章 平面直角坐标系",
+      "section": "7.2 坐标方法的简单应用",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·坐标平移",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "点向右（左）平移 a 个单位，横坐标加（减）a，纵坐标不变",
+        "点向上（下）平移 b 个单位，纵坐标加（减）b，横坐标不变",
+        "图形平移时，各顶点的坐标变化完全相同",
+        "平移不改变图形的形状和大小，只改变位置"
+      ],
+      "confusions": [
+        "左右平移与上下平移的坐标变化混用",
+        "逆向由平移后坐标求原坐标时符号搞反",
+        "认为图形平移后各点坐标变化不相同"
+      ],
+      "typical_types": [
+        "平移后求点的坐标",
+        "由平移前后坐标求平移方式",
+        "坐标系中的平移与面积"
+      ],
+      "mastery_signs": [
+        "能算出 (1,−2) 右移 3、上移 4 得 (4,2)",
+        "能由 A(−1,2)→A′(2,5) 说出向右 3、向上 3"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_4_1",
+      "name": "二元一次方程组及其解法",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 4,
+      "chapter": "第四章 二元一次方程组",
+      "section": "8.1 二元一次方程组 8.2 消元——解二元一次方程组",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7a_5_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·方程组解法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "含有两个未知数、含未知数的项的次数都是 1 的整式方程叫二元一次方程",
+        "两个方程的公共解叫二元一次方程组的解",
+        "解方程组的基本思想是消元：代入消元法和加减消元法",
+        "消元后必须回代求出另一个未知数，并用原方程组检验"
+      ],
+      "confusions": [
+        "代入时漏加括号或符号出错，如 3x+(2x−1) 写成 3x+2x−1=9 时漏括号",
+        "两个方程相减时右边的数忘记相减",
+        "把解写成 (y,x) 的顺序，横纵坐标颠倒"
+      ],
+      "typical_types": [
+        "用代入法或加减法解方程组",
+        "由方程组的解求字母系数",
+        "方程组解的概念辨析"
+      ],
+      "mastery_signs": [
+        "能解出 {x+y=5, x−y=1} 得 x=3、y=2",
+        "能由 x=2、y=−1 求出 a=−3"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_4_2",
+      "name": "实际问题与二元一次方程组",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 4,
+      "chapter": "第四章 二元一次方程组",
+      "section": "8.3 实际问题与二元一次方程组",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·方程组应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "列方程组解应用题的一般步骤：审题、设未知数、列方程组、解方程组、检验、作答",
+        "找两个相等关系是列方程组的关键，两个未知数需要两个独立条件",
+        "常见模型：和差倍分、配套、行程、销售、工程",
+        "检验结果既要满足方程组，又要符合实际意义"
+      ],
+      "confusions": [
+        "只找出一个相等关系就列一元一次方程，浪费了另一个条件",
+        "行程问题中相遇与追及的等量关系混淆",
+        "单位不统一，如速度用 km/h 而时间用分钟"
+      ],
+      "typical_types": [
+        "和差倍分与配套问题",
+        "行程问题",
+        "销售与方案问题"
+      ],
+      "mastery_signs": [
+        "能用方程组求出大船 4 条、小船 4 条",
+        "能求出钢笔每支 14 元"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_5_1",
+      "name": "不等式及其性质",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五章 不等式与不等式组",
+      "section": "9.1 不等式及其性质",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·不等式性质",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "用 <、>、≤、≥ 表示大小关系的式子叫不等式",
+        "不等式两边加（减）同一个数（或式子），不等号方向不变",
+        "不等式两边乘（除）同一个正数，不等号方向不变",
+        "不等式两边乘（除）同一个负数，不等号方向改变"
+      ],
+      "confusions": [
+        "两边乘除负数时忘记改变不等号方向",
+        "把「不大于」写成 <，把「不低于」写成 >",
+        "认为不等式两边同时乘以 0 后仍是不等式"
+      ],
+      "typical_types": [
+        "不等式性质的判断",
+        "用不等式表示数量关系",
+        "由实际问题列不等式"
+      ],
+      "mastery_signs": [
+        "能由 a>b 判断 a−5>b−5",
+        "能把「x 的 3 倍与 2 的差不大于 7」写成 3x−2≤7"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_5_2",
+      "name": "一元一次不等式（组）及其应用",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五章 不等式与不等式组",
+      "section": "9.2 一元一次不等式 9.3 一元一次不等式组",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·不等式组",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "只含一个未知数、未知数的次数是 1 的不等式叫一元一次不等式",
+        "解一元一次不等式的步骤与解方程类似，但系数化为 1 时若除以负数要变号",
+        "不等式组的解集是各个不等式解集的公共部分",
+        "在数轴上表示解集时，≤、≥ 用实心圆点，<、> 用空心圆圈"
+      ],
+      "confusions": [
+        "数轴表示解集时实心与空心画错",
+        "求不等式组解集时「同大取大、同小取小」用反",
+        "去分母时漏乘不含分母的项"
+      ],
+      "typical_types": [
+        "解一元一次不等式并在数轴上表示",
+        "求不等式组的解集与整数解",
+        "不等式的实际应用（最值、方案）"
+      ],
+      "mastery_signs": [
+        "能解出 2x−3<5 得 x<4",
+        "能求不等式组解集 1<x<4"
+      ]
+    },
+    {
+      "id": "cnm_j_math_7b_6_1",
+      "name": "统计调查与频数分布直方图",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 6,
+      "chapter": "第六章 数据的收集、整理与描述",
+      "section": "10.1 统计调查 10.2 直方图",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·统计调查",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "全面调查与抽样调查的适用情形：总体较小、需精确结果用全面调查",
+        "总体、个体、样本、样本容量：样本容量是样本中个体的数目，不带单位",
+        "频率 = 频数 ÷ 总数，各组的频率之和等于 1",
+        "频数分布直方图中小长方形的高表示频数，各组频数之和等于总数"
+      ],
+      "confusions": [
+        "给样本容量加上单位，如「样本容量是 600 名」",
+        "把频数当作频率，或频率计算时漏除以总数",
+        "读直方图时把纵轴当频率，忽略高表示频数"
+      ],
+      "typical_types": [
+        "选择合适的调查方式",
+        "指出总体、样本与样本容量",
+        "频数与频率的计算"
+      ],
+      "mastery_signs": [
+        "能指出样本容量是 600",
+        "能算出 12÷50=0.24 的频率"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_7b_1_1_01",
+      "kp_id": "cnm_j_math_7b_1_1",
+      "type": "single",
+      "stem": "直线 AB 与 CD 相交于点 O，若 ∠AOC = 38°，则 ∠BOD 的度数是（ ）",
+      "options": [
+        "38°",
+        "52°",
+        "142°",
+        "76°"
+      ],
+      "answer": [
+        "38°"
+      ],
+      "explanation": [
+        "∠AOC 与 ∠BOD 是对顶角，由对顶角相等得 ∠BOD = 38°。",
+        "若误把两角当成邻补角，会算成 180-38 = 142°，那是 ∠AOD 的度数。",
+        "检验：∠AOD = 180°-38° = 142°，∠BOD = 180°-142° = 38°，与答案一致。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "对顶角相等",
+        "邻补角",
+        "对顶角与邻补角区分"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_1_02",
+      "kp_id": "cnm_j_math_7b_1_1",
+      "type": "fill",
+      "stem": "两条直线相交于点 O，所成的四个角中有一个角是 65°，则与它相邻的邻补角的度数是____。",
+      "options": [],
+      "answer": [
+        "115",
+        "115°",
+        "115度"
+      ],
+      "explanation": [
+        "相邻的两个角互为邻补角，邻补角的和等于 180°。",
+        "180°-65° = 115°，所以它的邻补角是 115°。",
+        "检验：65°+115° = 180°，恰好是一个平角。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "邻补角",
+        "角度计算"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_1_03",
+      "kp_id": "cnm_j_math_7b_1_1",
+      "type": "single",
+      "stem": "体育课上测跳远成绩，皮尺从落脚点沿垂直于起跳线的方向量到起跳线，量得 2.5 米。这一测量依据的数学结论是（ ）",
+      "options": [
+        "垂线段最短",
+        "两点之间线段最短",
+        "两点确定一条直线",
+        "对顶角相等"
+      ],
+      "answer": [
+        "垂线段最短"
+      ],
+      "explanation": [
+        "落脚点到起跳线可以画出无数条线段，其中垂线段最短，长 2.5 米。",
+        "斜着量出的线段一定比 2.5 米长，因为斜边大于直角边。",
+        "「两点之间线段最短」指连接两点的线段，这里量的是点到直线的距离，故依据是垂线段最短。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "垂线段最短",
+        "点到直线的距离",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_2_01",
+      "kp_id": "cnm_j_math_7b_1_2",
+      "type": "single",
+      "stem": "直线 a、b 被直线 c 所截，∠1 与 ∠2 是同位角，且 ∠1 = 65°、∠2 = 65°，则 a 与 b 的位置关系及判定依据是（ ）",
+      "options": [
+        "a∥b，同位角相等，两直线平行",
+        "a∥b，内错角相等，两直线平行",
+        "a∥b，同旁内角互补，两直线平行",
+        "无法判定 a 与 b 是否平行"
+      ],
+      "answer": [
+        "a∥b，同位角相等，两直线平行"
+      ],
+      "explanation": [
+        "∠1 与 ∠2 是同位角，且 ∠1 = ∠2 = 65°。",
+        "同位角相等，两直线平行，所以 a∥b，即 65° = 65° 保证了两线平行。",
+        "若依据写成「内错角相等」，本题并未给出内错角的度数，推理不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平行线的判定",
+        "同位角",
+        "判定依据选择"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_2_02",
+      "kp_id": "cnm_j_math_7b_1_2",
+      "type": "fill",
+      "stem": "直线 AB、CD 被直线 EF 所截，∠BEF 与 ∠DFE 是同旁内角，且 ∠BEF = 112°、∠DFE = 68°，则 AB 与 CD 的位置关系是____。",
+      "options": [],
+      "answer": [
+        "平行",
+        "AB∥CD",
+        "互相平行",
+        "AB 平行 CD"
+      ],
+      "explanation": [
+        "同旁内角之和为 112°+68° = 180°。",
+        "同旁内角互补，两直线平行，所以 AB∥CD。",
+        "若两直线不平行，同旁内角之和不等于 180°，可见条件是充要的。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "同旁内角互补",
+        "平行线判定"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_2_03",
+      "kp_id": "cnm_j_math_7b_1_2",
+      "type": "single",
+      "stem": "直线 a、b 被直线 c 所截，∠1 与 ∠2 是同旁内角。若 ∠1 = 112°，要使 a∥b，则 ∠2 的度数应为（ ）",
+      "options": [
+        "68°",
+        "112°",
+        "122°",
+        "58°"
+      ],
+      "answer": [
+        "68°"
+      ],
+      "explanation": [
+        "要判定 a∥b，需让同旁内角互补，即 ∠1+∠2 = 180°。",
+        "∠2 = 180°-112° = 68°。",
+        "检验：112°+68° = 180°，满足同旁内角互补。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "同旁内角",
+        "平行条件的逆用"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_3_01",
+      "kp_id": "cnm_j_math_7b_1_3",
+      "type": "single",
+      "stem": "已知直线 a∥b，直线 c 与 a、b 分别相交，∠1 与 ∠2 是同旁内角。若 ∠1 = 68°，则 ∠2 的度数是（ ）",
+      "options": [
+        "112°",
+        "68°",
+        "122°",
+        "32°"
+      ],
+      "answer": [
+        "112°"
+      ],
+      "explanation": [
+        "两直线平行，同旁内角互补，所以 ∠1+∠2 = 180°。",
+        "∠2 = 180°-68° = 112°。",
+        "错选 68° 是把「同旁内角相等」误当成了平行线的性质。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平行线的性质",
+        "同旁内角互补",
+        "性质与判定区分"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_3_02",
+      "kp_id": "cnm_j_math_7b_1_3",
+      "type": "fill",
+      "stem": "把线段 AB 沿水平方向向右平移 4 cm 得到线段 A′B′，若 AB = 7 cm，则 A′B′ = ____cm。",
+      "options": [],
+      "answer": [
+        "7",
+        "7cm",
+        "7 cm"
+      ],
+      "explanation": [
+        "平移不改变图形的形状和大小，所以对应线段相等。",
+        "A′B′ = AB = 7 cm。",
+        "平移只改变位置：A、B 各向右移 4 cm，AA′ = BB′ = 4 cm。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平移的性质",
+        "对应线段相等"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_3_03",
+      "kp_id": "cnm_j_math_7b_1_3",
+      "type": "single",
+      "stem": "某小区有一块长 12 米、宽 8 米的长方形草地，中间有两条宽都是 1 米的小路，一条与长平行、一条与宽平行。把小路平移到草地边上后，草地的面积是（ ）",
+      "options": [
+        "77 平方米",
+        "88 平方米",
+        "84 平方米",
+        "96 平方米"
+      ],
+      "answer": [
+        "77 平方米"
+      ],
+      "explanation": [
+        "把两条小路分别平移到草地边上，剩下的草地拼成一个长方形。",
+        "拼成的长方形长为 12-1 = 11 米，宽为 8-1 = 7 米。",
+        "面积 = 11×7 = 77 平方米；直接扣除得 96-12-8+1 = 77，结果一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "平移的应用",
+        "面积计算",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_1_01",
+      "kp_id": "cnm_j_math_7b_2_1",
+      "type": "single",
+      "stem": "(−5)² 的算术平方根是（ ）",
+      "options": [
+        "5",
+        "−5",
+        "±5",
+        "25"
+      ],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "先算平方：(−5)² = 25。",
+        "25 的算术平方根是 5，算术平方根只取非负值。",
+        "若问 25 的平方根才是 ±5，要区分「算术平方根」与「平方根」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "算术平方根",
+        "平方根",
+        "(−5)² 易错"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_1_02",
+      "kp_id": "cnm_j_math_7b_2_1",
+      "type": "fill",
+      "stem": "已知 x² = 16，则 x 的值是____。",
+      "options": [],
+      "answer": [
+        "±4",
+        "4或-4",
+        "4 或 -4",
+        "4,-4"
+      ],
+      "explanation": [
+        "由 x² = 16 知 x 是 16 的平方根。",
+        "16 的平方根是 ±4，即 x = 4 或 x = -4。",
+        "检验：4² = 16，(-4)² = 16，两个都成立，不能漏解。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "平方根",
+        "分类讨论",
+        "漏解"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_1_03",
+      "kp_id": "cnm_j_math_7b_2_1",
+      "type": "single",
+      "stem": "一块正方形草坪的面积是 49 平方米，这块草坪的边长是（ ）",
+      "options": [
+        "7 米",
+        "24.5 米",
+        "±7 米",
+        "2401 米"
+      ],
+      "answer": [
+        "7 米"
+      ],
+      "explanation": [
+        "设边长为 x 米，由正方形面积公式得 x² = 49。",
+        "解得 x = ±7，边长只能是正数，故 x = 7。",
+        "检验：7×7 = 49，与面积 49 平方米相符。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "平方根的应用",
+        "正方形面积",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_1_04",
+      "kp_id": "cnm_j_math_7b_1_1",
+      "type": "fill",
+      "stem": "直线 AB 与 CD 相交于点 O，∠AOC = 40°，则 ∠AOD 的度数是____。",
+      "options": [],
+      "answer": [
+        "140",
+        "140°"
+      ],
+      "explanation": [
+        "∠AOC 与 ∠AOD 是邻补角，和为 180°。",
+        "∠AOD = 180°-40° = 140°。",
+        "检验：40°+140° = 180°，且 ∠BOC 与 ∠AOD 是对顶角，也为 140°。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "邻补角",
+        "对顶角",
+        "角度计算"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_2_04",
+      "kp_id": "cnm_j_math_7b_1_2",
+      "type": "judge",
+      "stem": "判断：在同一平面内，垂直于同一条直线的两条直线互相平行。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "在同一平面内，若 a⊥c，b⊥c，则 a 与 b 与 c 的夹角都是 90°。",
+        "由同位角相等 90° = 90°，可得 a∥b。",
+        "若无「同一平面内」这一前提，空间中垂直于同一直线的两直线可能相交。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "平行线判定",
+        "垂直于同一直线",
+        "前提条件"
+      ]
+    },
+    {
+      "id": "q_math_7b_1_3_04",
+      "kp_id": "cnm_j_math_7b_1_3",
+      "type": "single",
+      "stem": "已知直线 a∥b，一条射线与 a 成的角为 55°，则这条射线与 b 所成的同位角度数是（ ）",
+      "options": [
+        "55°",
+        "125°",
+        "35°",
+        "145°"
+      ],
+      "answer": [
+        "55°"
+      ],
+      "explanation": [
+        "两直线平行，同位角相等，所以同位角为 55°。",
+        "同旁内角才互补：180°-55° = 125°，那是与它同旁内角的度数。",
+        "检验：55°+125° = 180°，与同旁内角关系一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平行线性质",
+        "同位角"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_1_04",
+      "kp_id": "cnm_j_math_7b_2_1",
+      "type": "single",
+      "stem": "若 √(a−3) 有意义，则 a 的取值范围是（ ）",
+      "options": [
+        "a≥3",
+        "a>3",
+        "a≤3",
+        "a>0"
+      ],
+      "answer": [
+        "a≥3"
+      ],
+      "explanation": [
+        "二次根式 √(a−3) 有意义，被开方数必须非负。",
+        "所以 a−3≥0，解得 a≥3。",
+        "检验：取 a = 3 时 √0 = 0 有意义；取 a = 2 时 √(−1) 无意义。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "二次根式有意义",
+        "被开方数非负"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_2_01",
+      "kp_id": "cnm_j_math_7b_2_2",
+      "type": "single",
+      "stem": "³√(−27) 的值是（ ）",
+      "options": [
+        "−3",
+        "3",
+        "±3",
+        "−9"
+      ],
+      "answer": [
+        "−3"
+      ],
+      "explanation": [
+        "因为 (−3)³ = −27，所以 −27 的立方根是 −3。",
+        "负数的立方根是负数，³√(−27) = −3。",
+        "检验：(−3)×(−3)×(−3) = 9×(−3) = −27，成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "立方根",
+        "负数立方根"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_2_02",
+      "kp_id": "cnm_j_math_7b_2_2",
+      "type": "fill",
+      "stem": "在 −√2、0.1010010001…、22/7、π、√9 中，无理数的个数是____个。",
+      "options": [],
+      "answer": [
+        "3",
+        "3个",
+        "三"
+      ],
+      "explanation": [
+        "−√2 与 π 是无限不循环小数，都是无理数；0.1010010001… 也无循环节，是无理数。",
+        "22/7 是分数，√9 = 3 是整数，两者都是有理数。",
+        "核对：5 个数中无理数 3 个、有理数 2 个，3+2 = 5。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "无理数",
+        "有理数分类",
+        "循环小数"
+      ]
+    },
+    {
+      "id": "q_math_7b_2_2_03",
+      "kp_id": "cnm_j_math_7b_2_2",
+      "type": "single",
+      "stem": "一个正方体木块的体积是 64 立方厘米，它的棱长是（ ）",
+      "options": [
+        "4 厘米",
+        "8 厘米",
+        "16 厘米",
+        "±4 厘米"
+      ],
+      "answer": [
+        "4 厘米"
+      ],
+      "explanation": [
+        "设棱长为 x 厘米，由体积公式得 x³ = 64。",
+        "因为 4³ = 64，所以 x = 4。",
+        "棱长只能取正数，故答案为 4 厘米，不写 ±4。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "立方根应用",
+        "正方体体积",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_1_01",
+      "kp_id": "cnm_j_math_7b_3_1",
+      "type": "single",
+      "stem": "在平面直角坐标系中，点 P(−3, 4) 位于（ ）",
+      "options": [
+        "第二象限",
+        "第一象限",
+        "第三象限",
+        "第四象限"
+      ],
+      "answer": [
+        "第二象限"
+      ],
+      "explanation": [
+        "点 P 的横坐标为 −3，满足 −3<0；纵坐标为 4，满足 4>0。",
+        "横负纵正对应第二象限，所以点 P(−3,4) 在第二象限。",
+        "核对符号规律：第一 (+,+)、第二 (−,+)、第三 (−,−)、第四 (+,−)。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "象限判断",
+        "坐标符号"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_1_02",
+      "kp_id": "cnm_j_math_7b_3_1",
+      "type": "fill",
+      "stem": "点 M 在 x 轴上，且到 y 轴的距离是 3，则点 M 的坐标可以是____。",
+      "options": [],
+      "answer": [
+        "(3,0)",
+        "(-3,0)",
+        "(3,0)或(-3,0)"
+      ],
+      "explanation": [
+        "x 轴上的点纵坐标为 0，所以设 M 的坐标为 (a, 0)。",
+        "到 y 轴的距离是 |a| = 3，解得 a = 3 或 a = -3。",
+        "检验：(3,0) 与 (-3,0) 都在 x 轴上，到 y 轴距离都是 3。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "坐标轴上点的特征",
+        "分类讨论",
+        "漏解"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_1_03",
+      "kp_id": "cnm_j_math_7b_3_1",
+      "type": "single",
+      "stem": "点 A(2, −5) 到 x 轴的距离是（ ）",
+      "options": [
+        "5",
+        "2",
+        "−5",
+        "√29"
+      ],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "到 x 轴的距离等于纵坐标的绝对值，即 |−5| = 5。",
+        "到 y 轴的距离才是横坐标的绝对值 |2| = 2，不要混用。",
+        "检验：点 A 的纵坐标为 −5，距离取绝对值后得 5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "点到坐标轴距离",
+        "绝对值"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_1_04",
+      "kp_id": "cnm_j_math_7b_3_1",
+      "type": "single",
+      "stem": "已知点 Q(a+1, a−2) 在第三象限，则 a 应满足的条件是（ ）",
+      "options": [
+        "a<−1",
+        "−1<a<2",
+        "a>2",
+        "a<−2"
+      ],
+      "answer": [
+        "a<−1"
+      ],
+      "explanation": [
+        "第三象限的点的横、纵坐标都小于 0，故 a+1<0 且 a−2<0。",
+        "由 a+1<0 得 a<−1；由 a−2<0 得 a<2。",
+        "取公共部分：a<−1 且 a<2，即 a<−1。",
+        "检验：取 a = −3，则 −3+1 = −2<0、−3−2 = −5<0，确在第三象限。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "象限符号",
+        "不等式组",
+        "公共部分"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_2_01",
+      "kp_id": "cnm_j_math_7b_3_2",
+      "type": "single",
+      "stem": "点 P(1, −2) 先向右平移 3 个单位长度，再向上平移 4 个单位长度，得到点 P′ 的坐标是（ ）",
+      "options": [
+        "(4, 2)",
+        "(4, −6)",
+        "(−2, 2)",
+        "(4, −2)"
+      ],
+      "answer": [
+        "(4, 2)"
+      ],
+      "explanation": [
+        "向右平移 3 个单位，横坐标加 3：1+3 = 4。",
+        "向上平移 4 个单位，纵坐标加 4：−2+4 = 2。",
+        "所以 P′ 的坐标是 (4, 2)，横纵坐标的变化互不影响。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平移与坐标变化",
+        "横纵坐标分别处理"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_2_02",
+      "kp_id": "cnm_j_math_7b_3_2",
+      "type": "fill",
+      "stem": "点 A(−1, 2) 平移后得到点 A′(2, 5)，则点 A 是向____平移了 3 个单位长度，再向上平移 3 个单位长度。",
+      "options": [],
+      "answer": [
+        "右",
+        "右方",
+        "向右"
+      ],
+      "explanation": [
+        "比较横坐标：−1 变为 2，说明横坐标加 3，即向右平移 3 个单位。",
+        "比较纵坐标：2 变为 5，纵坐标加 3，即向上平移 3 个单位。",
+        "检验：−1+3 = 2，2+3 = 5，与 A′ 坐标一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "平移的坐标变化",
+        "逆向判断方向"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_2_03",
+      "kp_id": "cnm_j_math_7b_3_2",
+      "type": "single",
+      "stem": "三角形 ABC 的三个顶点坐标分别为 A(1, 1)、B(4, 1)、C(2, 3)。把三角形 ABC 向右平移 2 个单位长度，则顶点 A 的对应点 A′ 的坐标是（ ）",
+      "options": [
+        "(3, 1)",
+        "(1, 3)",
+        "(−1, 1)",
+        "(3, 3)"
+      ],
+      "answer": [
+        "(3, 1)"
+      ],
+      "explanation": [
+        "图形平移时，各顶点按同一方式平移，坐标变化相同。",
+        "向右平移 2 个单位，横坐标加 2，纵坐标不变。",
+        "所以 A′ 为 (1+2, 1) = (3, 1)；B′ 为 (6,1)，C′ 为 (4,3)。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "图形平移",
+        "顶点坐标"
+      ]
+    },
+    {
+      "id": "q_math_7b_3_2_04",
+      "kp_id": "cnm_j_math_7b_3_2",
+      "type": "single",
+      "stem": "把点 P(a, b) 向上平移 2 个单位长度后得到点 (3, 5)，则 a、b 的值分别是（ ）",
+      "options": [
+        "a=3, b=3",
+        "a=3, b=7",
+        "a=1, b=5",
+        "a=5, b=3"
+      ],
+      "answer": [
+        "a=3, b=3"
+      ],
+      "explanation": [
+        "向上平移 2 个单位，纵坐标加 2、横坐标不变，故 a = 3。",
+        "由 b+2 = 5 得 b = 3。",
+        "检验：点 (3,3) 向上平移 2 个单位得 (3,5)，与题意相符；误选 b=7 是把方向搞反。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "逆向求坐标",
+        "平移方向"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_1_01",
+      "kp_id": "cnm_j_math_7b_4_1",
+      "type": "single",
+      "stem": "二元一次方程组 {x+y=5, x−y=1} 的解是（ ）",
+      "options": [
+        "x=3, y=2",
+        "x=2, y=3",
+        "x=4, y=1",
+        "x=1, y=4"
+      ],
+      "answer": [
+        "x=3, y=2"
+      ],
+      "explanation": [
+        "两式相加消去 y：2x = 6，得 x = 3。",
+        "把 x = 3 代入 x+y = 5，得 y = 2。",
+        "检验：3+2 = 5，3−2 = 1，两个方程都成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "加减消元",
+        "方程组求解"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_1_02",
+      "kp_id": "cnm_j_math_7b_4_1",
+      "type": "fill",
+      "stem": "解二元一次方程组 {2x+y=7, x−y=2}，则 x 的值是____。",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "由 x−y = 2 得 x = y+2，代入第一个方程。",
+        "2(y+2)+y = 7，即 3y+4 = 7，得 y = 1。",
+        "回代 x = 1+2 = 3；检验：2×3+1 = 7，3−1 = 2。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "代入消元",
+        "回代"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_1_03",
+      "kp_id": "cnm_j_math_7b_4_1",
+      "type": "single",
+      "stem": "已知 x=2、y=−1 是二元一次方程 3x+ay = 7 的一组解，则 a 的值是（ ）",
+      "options": [
+        "−1",
+        "1",
+        "13",
+        "−13"
+      ],
+      "answer": [
+        "−1"
+      ],
+      "explanation": [
+        "把 x = 2、y = −1 代入方程，得 3×2+a×(−1) = 7。",
+        "化简得 6−a = 7，移项得 −a = 7−6 = 1。",
+        "所以 a = −1；检验：6−(−1) = 7，代入正确。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "方程的解",
+        "代入求系数"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_1_04",
+      "kp_id": "cnm_j_math_7b_4_1",
+      "type": "single",
+      "stem": "某班进行篮球比赛，胜一场得 2 分，负一场得 1 分。该班共比赛 10 场，共得 16 分。设胜 x 场、负 y 场，则这个班胜了（ ）",
+      "options": [
+        "6 场",
+        "4 场",
+        "5 场",
+        "7 场"
+      ],
+      "answer": [
+        "6 场"
+      ],
+      "explanation": [
+        "由场次关系得 x+y = 10，由得分关系得 2x+y = 16。",
+        "两式相减：x = 6，即胜 6 场。",
+        "回代 y = 10−6 = 4；检验：2×6+4 = 16 分，与总分相符。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "方程组应用",
+        "比赛积分",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_2_01",
+      "kp_id": "cnm_j_math_7b_4_2",
+      "type": "single",
+      "stem": "七年级 44 名同学去公园划船，共租了 8 条船，每条大船坐 6 人，每条小船坐 4 人，所有船恰好坐满。则租用的大船有（ ）",
+      "options": [
+        "6 条",
+        "4 条",
+        "5 条",
+        "2 条"
+      ],
+      "answer": [
+        "6 条"
+      ],
+      "explanation": [
+        "设大船 x 条、小船 y 条，由船数得 x+y = 8。",
+        "由人数得 6x+4y = 44，把 y = 8−x 代入：6x+32−4x = 44。",
+        "解得 2x = 12，x = 6；检验：大船 6 条坐 36 人，小船 2 条坐 8 人，合计 44 人。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "方程组应用",
+        "配套问题",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_2_02",
+      "kp_id": "cnm_j_math_7b_4_2",
+      "type": "fill",
+      "stem": "买 2 支钢笔和 3 本笔记本共 47 元，买 3 支钢笔和 2 本笔记本共 53 元，则一支钢笔____元。",
+      "options": [],
+      "answer": [
+        "13",
+        "13元"
+      ],
+      "explanation": [
+        "设钢笔单价 x 元、笔记本单价 y 元，得 2x+3y = 47，3x+2y = 53。",
+        "第一式乘 3、第二式乘 2：6x+9y = 141，6x+4y = 106。",
+        "相减得 5y = 35，y = 7；回代 2x+21 = 47 得 x = 13。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "方程组应用",
+        "销售问题",
+        "加减消元"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_2_03",
+      "kp_id": "cnm_j_math_7b_4_2",
+      "type": "single",
+      "stem": "甲、乙两地相距 30 千米。小明从甲地、小红从乙地同时出发相向而行，2 小时后相遇；若两人仍从原地同时同向而行，小明 6 小时后追上小红。则小明的速度是（ ）",
+      "options": [
+        "10 千米/时",
+        "5 千米/时",
+        "15 千米/时",
+        "12 千米/时"
+      ],
+      "answer": [
+        "10 千米/时"
+      ],
+      "explanation": [
+        "相向而行 2 小时走完全程：2(v₁+v₂) = 30，得 v₁+v₂ = 15。",
+        "同向而行 6 小时追上：6(v₁−v₂) = 30，得 v₁−v₂ = 5。",
+        "两式相加得 2v₁ = 20，v₁ = 10；检验：v₂ = 5，10+5 = 15，10−5 = 5。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "方程组应用",
+        "行程问题",
+        "相遇与追及"
+      ]
+    },
+    {
+      "id": "q_math_7b_4_2_04",
+      "kp_id": "cnm_j_math_7b_4_2",
+      "type": "single",
+      "stem": "某车间有 22 名工人，每人每天可生产螺钉 1200 个或螺母 2000 个，1 个螺钉要配 2 个螺母。设安排 x 人生产螺钉、y 人生产螺母，恰好配套，则应列方程组（ ）",
+      "options": [
+        "{x+y=22, 2×1200x=2000y}",
+        "{x+y=22, 1200x=2×2000y}",
+        "{x+y=22, 1200x=2000y}",
+        "{x−y=0, 1200x=2000y}"
+      ],
+      "answer": [
+        "{x+y=22, 2×1200x=2000y}"
+      ],
+      "explanation": [
+        "人数关系：x+y = 22。",
+        "1 个螺钉配 2 个螺母，即螺母数是螺钉数的 2 倍：2000y = 2×1200x。",
+        "解得 2400x = 2000y，即 x:y = 5:6，x = 10、y = 12，10+12 = 22 符合题意。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方程组建模",
+        "配套问题",
+        "螺母是螺钉的 2 倍"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_1_01",
+      "kp_id": "cnm_j_math_7b_5_1",
+      "type": "single",
+      "stem": "已知 a>b，把不等式的两边都减去 5，得到的新不等式是（ ）",
+      "options": [
+        "a−5>b−5",
+        "a−5<b−5",
+        "5−a>5−b",
+        "−5a>−5b"
+      ],
+      "answer": [
+        "a−5>b−5"
+      ],
+      "explanation": [
+        "不等式两边都减 5，不等号方向不变，得 a−5>b−5。",
+        "5−a 与 5−b 相当于两边乘以 −1 后加 5，方向要改变，故 5−a<5−b。",
+        "−5a 与 −5b 是不等式两边同乘 −5，方向改变，应为 −5a<−5b。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不等式性质",
+        "乘负数变号"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_1_02",
+      "kp_id": "cnm_j_math_7b_5_1",
+      "type": "fill",
+      "stem": "用不等式表示：x 的 3 倍与 2 的差不大于 7，可写成____。",
+      "options": [],
+      "answer": [
+        "3x-2≤7",
+        "3x−2≤7",
+        "3x-2<=7"
+      ],
+      "explanation": [
+        "「x 的 3 倍」记作 3x，「与 2 的差」记作 3x−2。",
+        "「不大于」表示小于或等于，用 ≤ 表示。",
+        "所以不等式为 3x−2≤7；检验：x = 3 时 9−2 = 7，满足等号情形。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "列不等式",
+        "不大于的含义"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_1_03",
+      "kp_id": "cnm_j_math_7b_5_1",
+      "type": "single",
+      "stem": "某市冬季某天的最高气温是 3℃，最低气温是 −7℃，若用 t℃ 表示当天某一时刻的气温，则 t 满足（ ）",
+      "options": [
+        "−7≤t≤3",
+        "−7<t<3",
+        "t≥3",
+        "t≤−7"
+      ],
+      "answer": [
+        "−7≤t≤3"
+      ],
+      "explanation": [
+        "气温不会低于最低气温 −7℃，也不会高于最高气温 3℃。",
+        "「不低于」用 ≥，「不高于」用 ≤，故 −7≤t 且 t≤3。",
+        "合起来写成 −7≤t≤3；取 t = 3 或 t = −7 时都实际出现过，故含等号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不等式组",
+        "区间表示",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_1_04",
+      "kp_id": "cnm_j_math_7b_5_1",
+      "type": "single",
+      "stem": "若关于 x 的不等式 (m−2)x > m−2 的解集是 x < 1，则 m 的取值范围是（ ）",
+      "options": [
+        "m<2",
+        "m>2",
+        "m=2",
+        "m≤2"
+      ],
+      "answer": [
+        "m<2"
+      ],
+      "explanation": [
+        "不等式两边同除以 m−2，解集由 x>1 变成了 x<1，说明不等号方向改变了。",
+        "两边同除以负数时不等号才变号，所以 m−2<0。",
+        "解得 m<2；检验：取 m = 0，得 −2x>−2，即 x<1，符合题意。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "不等式性质",
+        "除数为负",
+        "逆向思维"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_2_01",
+      "kp_id": "cnm_j_math_7b_5_2",
+      "type": "single",
+      "stem": "不等式 2x−3<5 的解集是（ ）",
+      "options": [
+        "x<4",
+        "x>4",
+        "x<1",
+        "x>1"
+      ],
+      "answer": [
+        "x<4"
+      ],
+      "explanation": [
+        "移项：2x<5+3，即 2x<8。",
+        "两边同除以正数 2，不等号方向不变：x<4。",
+        "检验：取 x = 3，则 2×3−3 = 3<5 成立；取 x = 5，则 7<5 不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "解一元一次不等式",
+        "移项"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_2_02",
+      "kp_id": "cnm_j_math_7b_5_2",
+      "type": "fill",
+      "stem": "解不等式 −3x≥6，得 x 的取值范围是____。",
+      "options": [],
+      "answer": [
+        "x≤-2",
+        "x≤−2",
+        "x<=-2"
+      ],
+      "explanation": [
+        "不等式两边同除以 −3。",
+        "除以负数时不等号方向要改变，所以 x≤6÷(−3) = −2。",
+        "检验：取 x = −3，则 −3×(−3) = 9≥6 成立；取 x = 0，则 0≥6 不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不等式性质",
+        "除以负数变号"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_2_03",
+      "kp_id": "cnm_j_math_7b_5_2",
+      "type": "single",
+      "stem": "不等式组 {x>1, x<4} 的整数解共有（ ）",
+      "options": [
+        "2 个",
+        "3 个",
+        "4 个",
+        "1 个"
+      ],
+      "answer": [
+        "2 个"
+      ],
+      "explanation": [
+        "不等式组的解集是 1<x<4。",
+        "在 1 与 4 之间的整数只有 2 和 3，共 2 个。",
+        "端点 1 与 4 都是空心，不能取，所以不把 1、4 计入。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "不等式组解集",
+        "整数解",
+        "端点取舍"
+      ]
+    },
+    {
+      "id": "q_math_7b_5_2_04",
+      "kp_id": "cnm_j_math_7b_5_2",
+      "type": "single",
+      "stem": "某校组织 240 名学生乘车外出，租用 45 座和 30 座两种客车共 6 辆，要求每名学生都有座位且每辆车都坐满。设租 45 座车 x 辆，则应列方程（ ）",
+      "options": [
+        "45x+30(6−x)=240",
+        "45x+30x=240",
+        "45(6−x)+30x=240",
+        "45x−30(6−x)=240"
+      ],
+      "answer": [
+        "45x+30(6−x)=240"
+      ],
+      "explanation": [
+        "45 座车 x 辆，则 30 座车有 (6−x) 辆。",
+        "总座位数等于学生数：45x+30(6−x) = 240。",
+        "化简得 15x+180 = 240，x = 4；检验：45×4+30×2 = 180+60 = 240。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "不等式与方程建模",
+        "方案问题",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_7b_6_1_01",
+      "kp_id": "cnm_j_math_7b_6_1",
+      "type": "single",
+      "stem": "要了解西宁市 600 名七年级学生的视力情况，从中抽取 50 名学生进行调查，则样本容量是（ ）",
+      "options": [
+        "50",
+        "600",
+        "50 名",
+        "600 名"
+      ],
+      "answer": [
+        "50"
+      ],
+      "explanation": [
+        "总体是 600 名学生的视力情况，样本是抽取的 50 名学生的视力情况。",
+        "样本容量是样本中个体的数目，即 50。",
+        "样本容量只是一个数，不带单位，写成「50 名」是错误的。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "总体与样本",
+        "样本容量不带单位"
+      ]
+    },
+    {
+      "id": "q_math_7b_6_1_02",
+      "kp_id": "cnm_j_math_7b_6_1",
+      "type": "fill",
+      "stem": "某班 50 名学生的身高数据分组后，160~165 cm 这一组的频数是 12，则这一组的频率是____。",
+      "options": [],
+      "answer": [
+        "0.24",
+        "0.24"
+      ],
+      "explanation": [
+        "频率 = 频数 ÷ 总数。",
+        "12÷50 = 0.24。",
+        "检验：各组的频率之和应等于 1，0.24 是其中一部分，占 24%。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "频率计算",
+        "频数"
+      ]
+    },
+    {
+      "id": "q_math_7b_6_1_03",
+      "kp_id": "cnm_j_math_7b_6_1",
+      "type": "single",
+      "stem": "某班为了解全班学生对四种午餐口味的偏好，需要调查每一个学生且结果要精确，最适合采用的调查方式是（ ）",
+      "options": [
+        "全面调查",
+        "抽样调查",
+        "随机抽取 10 人调查",
+        "只调查男生"
+      ],
+      "answer": [
+        "全面调查"
+      ],
+      "explanation": [
+        "全班人数不多，且要得到每个人准确的偏好数据。",
+        "全面调查适合总体较小、需要精确结果的调查，共 40 多人的班级正合适。",
+        "若随机抽 10 人，样本量太小，偏差大，不能代表全班。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "全面调查",
+        "抽样调查",
+        "调查方式选择"
+      ]
+    },
+    {
+      "id": "q_math_7b_6_1_04",
+      "kp_id": "cnm_j_math_7b_6_1",
+      "type": "single",
+      "stem": "某校抽取 200 名学生调查每天睡眠时间，其中睡眠时间不足 8 小时的有 130 人。若该校共有 1600 名学生，估计全校睡眠不足 8 小时的学生约有（ ）",
+      "options": [
+        "1040 人",
+        "130 人",
+        "260 人",
+        "800 人"
+      ],
+      "answer": [
+        "1040 人"
+      ],
+      "explanation": [
+        "样本中睡眠不足 8 小时的频率为 130÷200 = 0.65。",
+        "用样本频率估计总体：1600×0.65 = 1040 人。",
+        "检验：1040÷1600 = 0.65，与样本频率一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "用样本估计总体",
+        "频率",
+        "生活情境"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2006 @@
+{
+  "meta": {
+    "subject": "历史",
+    "book_id": "7b",
+    "stage": "初中",
+    "grade": "七年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_lishi_7b_1_1",
+      "name": "隋朝的统一与开通大运河",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 隋唐时期",
+      "section": "隋朝的统一与灭亡",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_4_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·隋统一与大运河",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "581 年杨坚建立隋朝，定都长安，杨坚就是隋文帝",
+        "589 年隋文帝灭掉南方的陈朝，结束长期分裂，统一全国",
+        "605 年起隋炀帝开凿大运河，以洛阳为中心，北达涿郡，南至余杭",
+        "大运河沟通海河、黄河、淮河、长江、钱塘江五大水系，加强了南北地区政治、经济和文化交流"
+      ],
+      "confusions": [
+        "把隋朝建立时间 581 年与统一时间 589 年混淆",
+        "认为大运河的中心是长安或涿郡，其实以洛阳为中心",
+        "把大运河的南北端点记反"
+      ],
+      "typical_types": [
+        "统一时间判断",
+        "大运河的中心与端点",
+        "开凿大运河的意义"
+      ],
+      "mastery_signs": [
+        "能说出 581 年建隋、589 年统一",
+        "能说出大运河以洛阳为中心及南北端点"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_1_2",
+      "name": "贞观之治与开元盛世",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 隋唐时期",
+      "section": "从「贞观之治」到「开元盛世」",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·治世局面",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "唐太宗李世民年号贞观，他在位期间政治清明，史称「贞观之治」",
+        "唐太宗吸取隋亡教训，勤于政事，虚心纳谏，重用魏征等敢于直言的大臣",
+        "唐太宗进一步完善三省六部制，合并州县，减轻人民负担",
+        "唐玄宗统治前期年号开元，政局稳定、经济繁荣，史称「开元盛世」"
+      ],
+      "confusions": [
+        "把「贞观之治」安在唐玄宗头上，其实属于唐太宗",
+        "把魏征说成唐玄宗的宰相",
+        "「开元盛世」是唐玄宗前期，误认为贯穿他在位始终"
+      ],
+      "typical_types": [
+        "治世与皇帝对应",
+        "唐太宗的措施归类",
+        "开元盛世的表现"
+      ],
+      "mastery_signs": [
+        "能说出「贞观之治」是唐太宗时期",
+        "能列举唐太宗 3 项治国措施"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_1_3",
+      "name": "科举制与盛唐开放的社会风气",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 隋唐时期",
+      "section": "科举取士与社会风气",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_1_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·科举制",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "隋炀帝时正式设置进士科，标志科举制正式确立",
+        "唐太宗增加考试科目，以进士、明经两科为主；武则天首创殿试和武举",
+        "科举制加强了皇帝在选官和用人上的权力，扩大了官吏选拔范围",
+        "唐朝的社会风气比较开放，妇女喜骑马、打球，社会充满活力"
+      ],
+      "confusions": [
+        "认为科举制首创于唐朝，其实隋朝创立",
+        "把殿试的首创者说成唐太宗，其实是武则天",
+        "忽略科举制打破门第限制的意义"
+      ],
+      "typical_types": [
+        "科举制发展脉络排序",
+        "进士科设立的意义",
+        "武则天的创新"
+      ],
+      "mastery_signs": [
+        "能说出进士科设立标志科举制确立",
+        "能说出武则天首创殿试"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_1_4",
+      "name": "从安史之乱到唐朝灭亡",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 隋唐时期",
+      "section": "安史之乱与唐朝衰亡",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·安史之乱",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "755 年，安禄山、史思明发动叛乱，史称「安史之乱」，763 年被平定",
+        "安史之乱使唐朝由盛转衰，藩镇割据局面形成",
+        "黄巢起义给唐朝统治以致命打击",
+        "907 年朱温建立后梁，唐朝灭亡"
+      ],
+      "confusions": [
+        "把安史之乱的时间记成 745 年或 755 年之外的年份",
+        "认为安史之乱后唐朝立即灭亡，其实此后唐朝又延续约 150 年",
+        "把灭唐的人说成黄巢，其实黄巢起义后被镇压，唐亡于朱温"
+      ],
+      "typical_types": [
+        "安史之乱的时间与影响",
+        "唐朝灭亡的标志",
+        "衰亡过程排序"
+      ],
+      "mastery_signs": [
+        "能说出安史之乱使唐朝由盛转衰",
+        "能说出 907 年唐朝灭亡"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_1_5",
+      "name": "民族交往与交融：文成公主入藏",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 隋唐时期",
+      "section": "隋唐民族关系与对外交往",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_1_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·民族交融",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "唐太宗时期，文成公主入藏嫁给吐蕃赞普松赞干布",
+        "文成公主入藏带去谷物种子、书籍、工匠，促进了吐蕃经济文化发展",
+        "唐蕃「和同为一家」，唐太宗被各族尊为「天可汗」",
+        "唐朝实行开明的民族政策，西北各族首领尊奉唐太宗为各族共同的首领"
+      ],
+      "confusions": [
+        "把文成公主入藏说成唐玄宗时期，其实是唐太宗时期",
+        "把嫁给对象说成尺带珠丹，松赞干布迎娶的是文成公主",
+        "把「天可汗」的称呼对象说成唐玄宗"
+      ],
+      "typical_types": [
+        "文成公主入藏的意义",
+        "唐蕃关系史实判断",
+        "开明民族政策的表现"
+      ],
+      "mastery_signs": [
+        "能说出文成公主嫁松赞干布发生在唐太宗时",
+        "能说明入藏的两点影响"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_2_1",
+      "name": "北宋的建立与重文轻武",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 辽宋夏金元时期",
+      "section": "北宋的政治",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_1_5",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·北宋政治",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "960 年，赵匡胤在陈桥驿发动兵变，建立宋朝，定都开封（东京），史称北宋",
+        "宋太祖采取「先南后北」方针，陆续消灭南方割据政权，结束中原和南方的分裂割据局面",
+        "北宋实行重文轻武政策，文臣统兵，文官担任中央和地方要职",
+        "重文轻武扭转了五代十国时期尚武轻文的风气，但也导致军队战斗力减弱"
+      ],
+      "confusions": [
+        "把北宋建立时间记成 979 年，979 年是灭北汉",
+        "把「陈桥兵变」的主角说成赵光义",
+        "只看到重文轻武的优点，忽视削弱军力的弊端"
+      ],
+      "typical_types": [
+        "北宋建立时间与人物",
+        "重文轻武的评价",
+        "加强中央集权措施"
+      ],
+      "mastery_signs": [
+        "能说出 960 年赵匡胤建立北宋",
+        "能辩证评价重文轻武政策"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_2_2",
+      "name": "辽宋夏金的并立与和战",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 辽宋夏金元时期",
+      "section": "民族政权并立",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·政权并立",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "10 世纪初契丹族首领耶律阿保机建立辽；11 世纪初党项族元昊建立西夏",
+        "1005 年宋辽达成澶渊之盟，此后保持长期和平",
+        "1115 年女真族完颜阿骨打建立金；1127 年金灭北宋，史称「靖康之变」",
+        "同年赵构登上皇位，定都临安，史称南宋"
+      ],
+      "confusions": [
+        "把澶渊之盟的时间记错或认为它是不平等条约之外的内容",
+        "把辽的建立者说成完颜阿骨打，完颜阿骨打建立的是金",
+        "把北宋灭亡说成辽的进攻，其实是金"
+      ],
+      "typical_types": [
+        "政权与建立者对应",
+        "澶渊之盟内容",
+        "靖康之变影响"
+      ],
+      "mastery_signs": [
+        "能对应辽、西夏、金的建立者",
+        "能说出 1127 年金灭北宋"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_2_3",
+      "name": "经济重心南移与商业繁荣",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 辽宋夏金元时期",
+      "section": "宋代经济发展",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·经济重心南移",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宋代从越南引进优良品种占城稻，水稻产量跃居粮食作物首位",
+        "江西景德镇成为著名的瓷都；广州、泉州是闻名世界的大商港",
+        "北宋前期四川地区出现世界上最早的纸币「交子」",
+        "南宋时经济重心南移最终完成，「苏湖熟，天下足」"
+      ],
+      "confusions": [
+        "把交子出现的时间说成南宋",
+        "把瓷都说成江西吉州，著名瓷都是景德镇",
+        "忘记占城稻是从越南引进"
+      ],
+      "typical_types": [
+        "交子的意义",
+        "经济重心南移完成时间",
+        "宋代商业表现判断"
+      ],
+      "mastery_signs": [
+        "能说出交子是世界上最早的纸币",
+        "能说出南宋经济重心南移完成"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_2_4",
+      "name": "成吉思汗崛起与元朝统一",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 辽宋夏金元时期",
+      "section": "蒙古兴起与元朝建立",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·元朝统一",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1206 年，铁木真统一蒙古草原，建立蒙古政权，被尊为成吉思汗",
+        "1271 年忽必烈改国号为元，定都大都；1276 年元军攻占临安，南宋灭亡",
+        "1279 年元朝统一全国，结束了长期分裂割据局面",
+        "元朝疆域「北逾阴山，西极流沙，东尽辽左，南越海表」，是我国历史上版图最大的王朝之一"
+      ],
+      "confusions": [
+        "把建立元朝的人说成成吉思汗，忽必烈定国号元",
+        "把南宋灭亡时间记成 1271 年或 1279 年（攻占临安为 1276）",
+        "忽略 1279 年统一的标志性意义"
+      ],
+      "typical_types": [
+        "成吉思汗与忽必烈的功绩区分",
+        "元统一时间线",
+        "元朝疆域特点"
+      ],
+      "mastery_signs": [
+        "能区分铁木真与忽必烈的贡献",
+        "能按序说出 1206、1271、1279 年的事件"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_2_5",
+      "name": "元朝的行省制度与民族交融",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 辽宋夏金元时期",
+      "section": "元朝的统治",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_2_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·行省制度",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "元朝在中央设中书省掌管全国政务，地方推行行省制度",
+        "行省制度是中国古代地方行政制度的重大变革，省制影响至今",
+        "元朝设宣政院管理西藏军政事务，西藏正式纳入中央管辖",
+        "元朝设澎湖巡检司管辖澎湖和琉球（今台湾），并形成新民族「回族」"
+      ],
+      "confusions": [
+        "把行省制度的实行者说成宋朝或明朝",
+        "把管理西藏的机构说成宣政司或理藩院",
+        "忘记回族是元朝民族交融形成的新民族"
+      ],
+      "typical_types": [
+        "行省制度的影响",
+        "宣政院与西藏",
+        "民族交融的表现"
+      ],
+      "mastery_signs": [
+        "能说出行省制度对后世的影响",
+        "能说出元朝经略西藏、台湾的机构"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_2_6",
+      "name": "宋元都市生活与科技文化",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 辽宋夏金元时期",
+      "section": "宋元文化与科技",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_2_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·宋元文化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "北宋开封的大相国寺每月多次开放「万姓交易」，瓦子勾栏娱乐丰富",
+        "北宋毕昇发明活字印刷术（泥活字）；北宋末年指南针开始用于航海",
+        "元朝王祯发明转轮排字法；火药在宋元广泛用于战争",
+        "宋词代表有苏轼、李清照、辛弃疾；元代关汉卿《窦娥冤》是元曲名作"
+      ],
+      "confusions": [
+        "把雕版印刷与活字印刷混淆，毕昇是活字印刷",
+        "把《窦娥冤》的作者说成马致远",
+        "认为指南针宋代才发明，其实宋代开始应用于航海"
+      ],
+      "typical_types": [
+        "三大发明在宋元的发展",
+        "词人与作品对应",
+        "瓦子的含义"
+      ],
+      "mastery_signs": [
+        "能说出毕昇发明活字印刷",
+        "能对应苏轼、李清照、辛弃疾的词风"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_3_1",
+      "name": "明朝的建立与朱元璋强化皇权",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 明清时期",
+      "section": "明朝的统治",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_2_6",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·明朝政治",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1368 年朱元璋称帝，建立明朝，定都应天府（今南京），他就是明太祖",
+        "明太祖废除丞相制度和中书省，六部直接对皇帝负责",
+        "明太祖设锦衣卫，明成祖设东厂，监视官民，是特务机构",
+        "明朝实行八股取士，考试题目来自「四书」「五经」，禁锢了思想"
+      ],
+      "confusions": [
+        "把废丞相说成明成祖的举措",
+        "把东厂的设立说成明太祖，东厂由明成祖设",
+        "认为八股取士选拔了实用人才，其实禁锢思想"
+      ],
+      "typical_types": [
+        "废丞相的意义",
+        "特务机构与皇帝对应",
+        "八股取士的评价"
+      ],
+      "mastery_signs": [
+        "能说出明太祖废丞相",
+        "能评价八股取士的消极影响"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_3_2",
+      "name": "郑和下西洋与戚继光抗倭",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 明清时期",
+      "section": "明朝的对外关系",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·郑和下西洋",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1405—1433 年，明成祖派郑和七次下西洋，从刘家港出发",
+        "郑和船队最远到达非洲东海岸和红海沿岸",
+        "郑和下西洋是世界航海史上的壮举，增进了中国与亚非国家的友好关系",
+        "明朝中期，戚继光组建「戚家军」，在台州九战九捷，平定浙东倭患"
+      ],
+      "confusions": [
+        "把下西洋的时间说成明太祖时期，其实是明成祖",
+        "把最远到达地区说成欧洲或好望角以西",
+        "把戚继光的抗倭地区说成北方边境"
+      ],
+      "typical_types": [
+        "郑和下西洋的概况与意义",
+        "戚继光抗倭史实",
+        "和平交往与武力冲突的区分"
+      ],
+      "mastery_signs": [
+        "能说出七下西洋的时间跨度",
+        "能说出最远到达非洲东海岸和红海沿岸"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_3_3",
+      "name": "清朝的建立与君主专制强化",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 明清时期",
+      "section": "清朝的政治制度",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·军机处",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1636 年皇太极改国号为清；1644 年清军入关，逐步统一全国",
+        "雍正帝设立军机处，军政大事由皇帝一人裁决，标志君主专制进一步强化",
+        "康熙、雍正、乾隆三朝大兴「文字狱」，钳制思想",
+        "清朝在文化上实行八股取士，实行闭关锁国政策，只开放广州一处对外通商"
+      ],
+      "confusions": [
+        "把军机处的设立说成康熙或乾隆，其实是雍正",
+        "把改国号为清的人说成努尔哈赤，其实皇太极（努尔哈赤建后金）",
+        "把闭关锁国理解为绝对禁绝一切对外贸易"
+      ],
+      "typical_types": [
+        "军机处与专制强化",
+        "清朝前期帝王举措对应",
+        "闭关锁国的评价"
+      ],
+      "mastery_signs": [
+        "能说出军机处由雍正设立",
+        "能分析文字狱和闭关锁国的消极影响"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_3_4",
+      "name": "明清经济发展与《天工开物》",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 明清时期",
+      "section": "明清经济发展",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·明清经济",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "明代引进了原产美洲的玉米、甘薯、马铃薯、花生等高产作物",
+        "明朝苏州是丝织业中心，出现「机户出资，机工出力」的雇佣关系",
+        "晋商、徽商是明清著名商帮，实力雄厚",
+        "宋应星的《天工开物》被称为「中国 17 世纪的工艺百科全书」"
+      ],
+      "confusions": [
+        "认为高产作物是元代引进，其实明代",
+        "把《天工开物》的作者说成徐光启，徐光启著《农政全书》",
+        "忽视「机户出资、机工出力」体现资本主义萌芽"
+      ],
+      "typical_types": [
+        "高产作物判断",
+        "科技著作与作者对应",
+        "生产关系新变化"
+      ],
+      "mastery_signs": [
+        "能列举 3 种明代引进的美洲作物",
+        "能说出《天工开物》的地位"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7b_3_5",
+      "name": "明清小说与戏曲",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 明清时期",
+      "section": "明清文学艺术",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7b_3_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·四大名著",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《三国演义》罗贯中，我国章回体小说的开山之作",
+        "《水浒传》施耐庵，描写北宋末年宋江起义",
+        "《西游记》吴承恩，以唐代玄奘取经为素材",
+        "《红楼梦》曹雪芹，清代小说艺术最高峰；汤显祖《牡丹亭》是明代戏曲名作，清代京剧形成"
+      ],
+      "confusions": [
+        "把《西游记》的作者说成施耐庵",
+        "把《红楼梦》说成明代作品，其实清代",
+        "把京剧形成的时间说成明代"
+      ],
+      "typical_types": [
+        "四大名著作者对应",
+        "作品反映的时代背景",
+        "戏曲发展脉络"
+      ],
+      "mastery_signs": [
+        "能对应四大名著与作者",
+        "能说出京剧形成于清代中后期"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_lishi_7b_1_01",
+      "kp_id": "cnm_j_lishi_7b_1_1",
+      "type": "single",
+      "stem": "581 年杨坚夺取北周政权建立隋朝。隋朝结束分裂、统一全国是在（ ）",
+      "options": [
+        "581 年",
+        "589 年",
+        "605 年",
+        "618 年"
+      ],
+      "answer": [
+        "589 年"
+      ],
+      "explanation": [
+        "581 年杨坚建隋，589 年灭陈统一。",
+        "灭陈结束了南北朝 370 余年的分裂。",
+        "618 年隋亡，唐高祖建唐。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "隋朝",
+        "统一时间"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_02",
+      "kp_id": "cnm_j_lishi_7b_1_1",
+      "type": "single",
+      "stem": "隋炀帝下令开凿的大运河，以洛阳为中心，北达涿郡，南至余杭。它的开通所起的作用主要是（ ）",
+      "options": [
+        "加强了南北地区政治、经济和文化交流",
+        "彻底解决了北方边患问题",
+        "使隋朝的都城迁到了余杭",
+        "取代了海上交通的全部功能"
+      ],
+      "answer": [
+        "加强了南北地区政治、经济和文化交流"
+      ],
+      "explanation": [
+        "大运河 605 年动工，全长约 2700 公里。",
+        "沟通 5 大水系，漕粮可直达洛阳。",
+        "沿岸扬州等城市因运河而繁荣。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "大运河",
+        "作用"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_03",
+      "kp_id": "cnm_j_lishi_7b_1_1",
+      "type": "fill",
+      "stem": "隋朝大运河沟通了海河、黄河、淮河、＿＿＿、钱塘江五大水系。",
+      "options": [],
+      "answer": [
+        "长江"
+      ],
+      "explanation": [
+        "五大水系由北向南依次排列。",
+        "长江是其中水量最大的水系。",
+        "通济渠、邗沟等段沟通诸水系。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "大运河",
+        "五大水系"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_04",
+      "kp_id": "cnm_j_lishi_7b_1_1",
+      "type": "judge",
+      "stem": "判断：大运河的开凿虽有役使民力过重的问题，但它加强了南北交通，对后世经济发展影响深远。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "开河役使民夫数百万，劳役沉重。",
+        "运河全长约 2700 公里，贯通 5 大水系。",
+        "此后历代漕运皆依赖此河。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "大运河",
+        "评价"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_05",
+      "kp_id": "cnm_j_lishi_7b_1_2",
+      "type": "single",
+      "stem": "唐太宗统治时期政治清明、经济发展、国力增强，被誉为「贞观之治」。唐太宗的年号是（ ）",
+      "options": [
+        "开皇",
+        "贞观",
+        "开元",
+        "武德"
+      ],
+      "answer": [
+        "贞观"
+      ],
+      "explanation": [
+        "「贞观之治」属于唐太宗李世民。",
+        "「贞观」是其年号，历时 23 年。",
+        "开元是唐玄宗前期年号（713—741 年）。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "贞观之治",
+        "唐太宗"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_06",
+      "kp_id": "cnm_j_lishi_7b_1_2",
+      "type": "single",
+      "stem": "唐太宗注意任用贤才、虚心纳谏。曾 200 多次当面批评他的大臣是（ ）",
+      "options": [
+        "房玄龄",
+        "杜如晦",
+        "魏征",
+        "姚崇"
+      ],
+      "answer": [
+        "魏征"
+      ],
+      "explanation": [
+        "魏征前后进谏 200 多次。",
+        "太宗叹「以人为镜，可以明得失」。",
+        "姚崇是开元年间名相。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "魏征",
+        "纳谏"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_07",
+      "kp_id": "cnm_j_lishi_7b_1_2",
+      "type": "fill",
+      "stem": "唐玄宗统治前期，年号＿＿＿，政治稳定、经济繁荣，被誉为「开元盛世」。",
+      "options": [],
+      "answer": [
+        "开元"
+      ],
+      "explanation": [
+        "「开元」是唐玄宗前期年号（713—741 年）。",
+        "姚崇、宋璟相继为相，政局稳定。",
+        "杜甫诗云「忆昔开元全盛日」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "开元盛世",
+        "唐玄宗"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_08",
+      "kp_id": "cnm_j_lishi_7b_1_2",
+      "type": "judge",
+      "stem": "判断：唐太宗进一步完善三省六部制，明确了中央机构的职权和决策程序。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "三省为中书省、门下省、尚书省。",
+        "六部隶属尚书省，分工明确。",
+        "该制隋朝创立，唐朝进一步完善。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "三省六部制"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_09",
+      "kp_id": "cnm_j_lishi_7b_1_3",
+      "type": "single",
+      "stem": "科举制在隋朝创立后不断发展。正式设置进士科、标志着科举制正式确立的皇帝是（ ）",
+      "options": [
+        "隋文帝",
+        "隋炀帝",
+        "唐太宗",
+        "武则天"
+      ],
+      "answer": [
+        "隋炀帝"
+      ],
+      "explanation": [
+        "隋炀帝 605 年设进士科。",
+        "进士科以考试「时务策」取士。",
+        "此前九品中正制只重门第。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "进士科",
+        "隋炀帝"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_10",
+      "kp_id": "cnm_j_lishi_7b_1_3",
+      "type": "single",
+      "stem": "武则天统治时期，在科举方面首创的是（ ）",
+      "options": [
+        "设立进士科",
+        "首创殿试和武举",
+        "废除科举考试",
+        "以四书五经命题"
+      ],
+      "answer": [
+        "首创殿试和武举"
+      ],
+      "explanation": [
+        "武则天首创殿试，亲自面试贡士。",
+        "她还创设武举选拔军事人才。",
+        "进士科由隋炀帝 605 年设立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "武则天",
+        "殿试"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_11",
+      "kp_id": "cnm_j_lishi_7b_1_3",
+      "type": "judge",
+      "stem": "判断：科举制改善了用人制度，使有才学的人能够凭考试参政，促进了社会阶层的流动。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "科举制沿用约 1300 年，至 1905 年废除。",
+        "唐代不少宰相出身寒门进士。",
+        "「朝为田舍郎，暮登天子堂」即写照。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "科举制",
+        "影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_12",
+      "kp_id": "cnm_j_lishi_7b_1_4",
+      "type": "single",
+      "stem": "755 年，安禄山、史思明发动叛乱，持续 8 年之久。这场使唐朝由盛转衰的动乱是（ ）",
+      "options": [
+        "八王之乱",
+        "安史之乱",
+        "黄巢起义",
+        "靖康之变"
+      ],
+      "answer": [
+        "安史之乱"
+      ],
+      "explanation": [
+        "安史之乱发生于 755—763 年。",
+        "历时 8 年，北方经济遭重创。",
+        "黄巢起义发生在 874—884 年。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "安史之乱"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_13",
+      "kp_id": "cnm_j_lishi_7b_1_4",
+      "type": "single",
+      "stem": "唐朝灭亡的标志是（ ）",
+      "options": [
+        "安史之乱爆发",
+        "黄巢起义军攻入长安",
+        "907 年朱温建立后梁",
+        "宋太祖统一中原"
+      ],
+      "answer": [
+        "907 年朱温建立后梁"
+      ],
+      "explanation": [
+        "907 年朱温废唐哀帝，建立后梁。",
+        "唐朝历 21 帝、289 年而亡。",
+        "黄巢起义只是沉重打击唐统治。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "唐朝灭亡",
+        "朱温"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_14",
+      "kp_id": "cnm_j_lishi_7b_1_4",
+      "type": "fill",
+      "stem": "唐朝后期，各地节度使拥兵自重、割据一方，这种局面被称为＿＿＿割据。",
+      "options": [],
+      "answer": [
+        "藩镇"
+      ],
+      "explanation": [
+        "河朔三镇不听朝廷号令。",
+        "节度使集军、政、财权于一身。",
+        "中央与藩镇矛盾贯穿唐后期 150 年。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "藩镇割据"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_15",
+      "kp_id": "cnm_j_lishi_7b_1_5",
+      "type": "single",
+      "stem": "唐太宗时期，文成公主入藏嫁给了吐蕃赞普（ ）",
+      "options": [
+        "松赞干布",
+        "尺带珠丹",
+        "忽必烈",
+        "阿保机"
+      ],
+      "answer": [
+        "松赞干布"
+      ],
+      "explanation": [
+        "641 年文成公主入藏和亲。",
+        "松赞干布统一青藏高原建吐蕃。",
+        "尺带珠丹是后来的吐蕃赞普。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "文成公主",
+        "松赞干布"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_16",
+      "kp_id": "cnm_j_lishi_7b_1_5",
+      "type": "single",
+      "stem": "文成公主入藏带去了谷物种子、书籍、工匠等。这次联姻的最重要影响是（ ）",
+      "options": [
+        "促成了唐与吐蕃的「和同为一家」并促进吐蕃发展",
+        "使吐蕃并入唐朝版图",
+        "结束了唐朝与突厥的战争",
+        "开通了通往印度的海上航路"
+      ],
+      "answer": [
+        "促成了唐与吐蕃的「和同为一家」并促进吐蕃发展"
+      ],
+      "explanation": [
+        "公主带去谷物种子、书籍和工匠技艺。",
+        "松赞干布派子弟赴长安国学学习。",
+        "唐蕃「和同为一家」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "文成公主",
+        "影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_1_17",
+      "kp_id": "cnm_j_lishi_7b_1_5",
+      "type": "judge",
+      "stem": "判断：唐朝实行开明的民族政策，西北各族首领尊奉唐太宗为「天可汗」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "630 年各族共尊唐太宗为「天可汗」。",
+        "太宗称「朕独爱之如一」。",
+        "开明政策赢得各族拥戴。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "天可汗",
+        "民族政策"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_01",
+      "kp_id": "cnm_j_lishi_7b_2_1",
+      "type": "single",
+      "stem": "960 年，赵匡胤发动兵变建立北宋。这次兵变发生在（ ）",
+      "options": [
+        "玄武门",
+        "陈桥驿",
+        "大泽乡",
+        "澶州"
+      ],
+      "answer": [
+        "陈桥驿"
+      ],
+      "explanation": [
+        "960 年赵匡胤在陈桥驿「黄袍加身」。",
+        "定都东京（今河南开封）。",
+        "玄武门之变是 626 年唐朝事件。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "陈桥兵变",
+        "赵匡胤"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_02",
+      "kp_id": "cnm_j_lishi_7b_2_1",
+      "type": "single",
+      "stem": "宋朝实行重文轻武政策，其主要影响是（ ）",
+      "options": [
+        "扭转了尚武轻文的风气，但导致军队战斗力减弱",
+        "彻底消除了武将夺权的可能性",
+        "使宋朝军队消灭了辽和西夏",
+        "使皇权完全不受文官制约"
+      ],
+      "answer": [
+        "扭转了尚武轻文的风气，但导致军队战斗力减弱"
+      ],
+      "explanation": [
+        "宋代文官任统帅，武将受节制。",
+        "「满朝朱紫贵，尽是读书人」。",
+        "边防屡败，形成积弱局面。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "重文轻武",
+        "影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_03",
+      "kp_id": "cnm_j_lishi_7b_2_1",
+      "type": "judge",
+      "stem": "判断：宋太祖为了加强集权，在酒宴上解除禁军将领的兵权，史称「杯酒释兵权」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "961 年太祖宴请石守信等禁军将领。",
+        "次日诸将「称疾」交出兵权。",
+        "禁军此后改由文官掌管。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "杯酒释兵权"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_04",
+      "kp_id": "cnm_j_lishi_7b_2_2",
+      "type": "single",
+      "stem": "1005 年宋辽议和，此后宋辽之间保持了长期和平。这次议和被称为（ ）",
+      "options": [
+        "澶渊之盟",
+        "绍兴和议",
+        "城下之盟",
+        "檀渊之战"
+      ],
+      "answer": [
+        "澶渊之盟"
+      ],
+      "explanation": [
+        "澶渊之盟订立于 1005 年。",
+        "宋每年给辽岁币银 10 万两、绢 20 万匹。",
+        "此后宋辽保持约 120 年和平。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "澶渊之盟"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_05",
+      "kp_id": "cnm_j_lishi_7b_2_2",
+      "type": "single",
+      "stem": "1115 年建立金政权、1127 年灭掉北宋的女真族首领是（ ）",
+      "options": [
+        "耶律阿保机",
+        "元昊",
+        "完颜阿骨打",
+        "铁木真"
+      ],
+      "answer": [
+        "完颜阿骨打"
+      ],
+      "explanation": [
+        "完颜阿骨打 1115 年建立金。",
+        "金 1125 年灭辽，1127 年灭北宋。",
+        "耶律阿保机建辽，元昊建西夏。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "金",
+        "完颜阿骨打"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_06",
+      "kp_id": "cnm_j_lishi_7b_2_2",
+      "type": "fill",
+      "stem": "金军攻破开封后掳走徽、钦二帝，北宋灭亡，史称＿＿＿之变。",
+      "options": [],
+      "answer": [
+        "靖康"
+      ],
+      "explanation": [
+        "靖康之变发生于 1127 年。",
+        "徽、钦二帝被掳往金国五国城。",
+        "同年赵构即位，后定都临安。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "靖康之变"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_07",
+      "kp_id": "cnm_j_lishi_7b_2_2",
+      "type": "judge",
+      "stem": "判断：辽、西夏、金都是少数民族建立的政权，它们与宋朝既有战争又有和平交往。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "辽、西夏、金分别建于 916 年、1038 年、1115 年。",
+        "宋辽边境有「榷场」互市。",
+        "战争与和平交往交替出现。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "民族政权",
+        "和战"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_08",
+      "kp_id": "cnm_j_lishi_7b_2_3",
+      "type": "single",
+      "stem": "北宋前期，四川地区出现了世界上最早的纸币，它叫（ ）",
+      "options": [
+        "会子",
+        "交子",
+        "银票",
+        "宝钞"
+      ],
+      "answer": [
+        "交子"
+      ],
+      "explanation": [
+        "交子出现于北宋前期四川成都。",
+        "比欧洲最早纸币早约 600 年。",
+        "南宋时又发行「会子」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "交子",
+        "纸币"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_09",
+      "kp_id": "cnm_j_lishi_7b_2_3",
+      "type": "single",
+      "stem": "「苏湖熟，天下足」这句谚语反映南宋时经济重心南移完成。南移完成的最主要原因是（ ）",
+      "options": [
+        "南方相对安定，人口南迁带去劳动力和技术",
+        "南方气候变得温暖湿润",
+        "南方 rulers 重文轻武",
+        "北方粮食完全停止生产"
+      ],
+      "answer": [
+        "南方相对安定，人口南迁带去劳动力和技术"
+      ],
+      "explanation": [
+        "北方人口两次大规模南迁。",
+        "南迁者带去「秧马」等农具技术。",
+        "南宋谚语「苏湖熟，天下足」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "经济重心南移",
+        "原因"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_10",
+      "kp_id": "cnm_j_lishi_7b_2_3",
+      "type": "fill",
+      "stem": "宋代从越南引进的优良水稻品种叫＿＿＿稻，使水稻产量跃居粮食作物首位。",
+      "options": [],
+      "answer": [
+        "占城"
+      ],
+      "explanation": [
+        "「占城稻」原产于今越南中南部。",
+        "宋真宗（998—1022 年在位）下令推广。",
+        "占城稻早熟耐旱，亩产大增。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "占城稻"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_11",
+      "kp_id": "cnm_j_lishi_7b_2_4",
+      "type": "single",
+      "stem": "1206 年统一蒙古草原、建立蒙古政权的首领被尊称为（ ）",
+      "options": [
+        "忽必烈",
+        "成吉思汗",
+        "完颜阿骨打",
+        "冒顿单于"
+      ],
+      "answer": [
+        "成吉思汗"
+      ],
+      "explanation": [
+        "1206 年铁木真被尊为「成吉思汗」。",
+        "建立蒙古政权，定都和林。",
+        "忽必烈 1271 年才定国号元。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "成吉思汗",
+        "1206年"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_12",
+      "kp_id": "cnm_j_lishi_7b_2_4",
+      "type": "single",
+      "stem": "下列事件按时间先后排序正确的是（ ）",
+      "options": [
+        "铁木真统一蒙古→忽必烈定国号元→元军攻占临安→元朝统一全国",
+        "忽必烈定国号元→铁木真统一蒙古→元朝统一全国→元军攻占临安",
+        "元军攻占临安→铁木真统一蒙古→忽必烈定国号元→元朝统一全国",
+        "铁木真统一蒙古→元军攻占临安→忽必烈定国号元→元朝统一全国"
+      ],
+      "answer": [
+        "铁木真统一蒙古→忽必烈定国号元→元军攻占临安→元朝统一全国"
+      ],
+      "explanation": [
+        "1206 年铁木真统一蒙古草原。",
+        "1271 年忽必烈定国号元。",
+        "1276 年占临安，1279 年统一全国。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "元朝",
+        "时间排序"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_13",
+      "kp_id": "cnm_j_lishi_7b_2_4",
+      "type": "fill",
+      "stem": "1279 年元军消灭南宋残余势力，统一全国，结束了我国历史上较长时间的＿＿分裂割据局面。",
+      "options": [],
+      "answer": [
+        "政权",
+        "多个政权并立"
+      ],
+      "explanation": [
+        "1279 年崖山海战灭南宋残余。",
+        "结束辽宋夏金 300 余年并立。",
+        "元朝成为统一多民族国家。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "元朝统一"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_14",
+      "kp_id": "cnm_j_lishi_7b_2_5",
+      "type": "single",
+      "stem": "元朝在地方实行行省制度，中央设中书省管理全国政务。行省制度的深远影响是（ ）",
+      "options": [
+        "是中国古代地方行政制度的重大变革，省制沿用至今",
+        "彻底废除了所有的地方政府",
+        "使西藏脱离了中央管辖",
+        "取消了皇帝对地方的领导权"
+      ],
+      "answer": [
+        "是中国古代地方行政制度的重大变革，省制沿用至今"
+      ],
+      "explanation": [
+        "元朝全国设 10 个行省。",
+        "如岭北行省、辽阳行省。",
+        "「省」制沿用至今已 700 余年。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "行省制度",
+        "影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_15",
+      "kp_id": "cnm_j_lishi_7b_2_5",
+      "type": "single",
+      "stem": "元朝设立＿＿院，掌管西藏的军政事务，西藏正式成为中央直接管辖下的一个地方行政区域。机构名称是（ ）",
+      "options": [
+        "宣政院",
+        "理藩院",
+        "西域都护府",
+        "澎湖巡检司"
+      ],
+      "answer": [
+        "宣政院"
+      ],
+      "explanation": [
+        "宣政院设于元世祖时期（1264 年）。",
+        "宣政院是管理西藏军政事务的机构。",
+        "西藏自此纳入中央版图。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "宣政院",
+        "西藏"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_16",
+      "kp_id": "cnm_j_lishi_7b_2_5",
+      "type": "judge",
+      "stem": "判断：元朝时期，来自中亚、西亚的波斯人、阿拉伯人等与汉、蒙等民族长期杂居相处，逐渐形成了一个新的民族——回族。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "大批波斯人、阿拉伯人元代入华。",
+        "与汉、蒙、畏兀儿等族通婚。",
+        "元末形成新民族「回族」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "回族",
+        "民族交融"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_17",
+      "kp_id": "cnm_j_lishi_7b_2_6",
+      "type": "single",
+      "stem": "北宋匠人毕昇发明的印刷技术，大大促进了文化传播。这项技术是（ ）",
+      "options": [
+        "雕版印刷术",
+        "活字印刷术",
+        "转轮排字法",
+        "铜活字印刷"
+      ],
+      "answer": [
+        "活字印刷术"
+      ],
+      "explanation": [
+        "毕昇约 1041—1048 年间发明泥活字。",
+        "沈括《梦溪笔谈》详细记载。",
+        "后传至朝鲜、日本和欧洲。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "毕昇",
+        "活字印刷"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_18",
+      "kp_id": "cnm_j_lishi_7b_2_6",
+      "type": "single",
+      "stem": "元代剧作家关汉卿的代表作是（ ）",
+      "options": [
+        "《窦娥冤》",
+        "《牡丹亭》",
+        "《西厢记》",
+        "《长恨歌》"
+      ],
+      "answer": [
+        "《窦娥冤》"
+      ],
+      "explanation": [
+        "《窦娥冤》是元杂剧悲剧代表作。",
+        "关汉卿与马致远等并称「元曲四大家」。",
+        "《牡丹亭》是明代汤显祖作品。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "关汉卿",
+        "窦娥冤"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_2_19",
+      "kp_id": "cnm_j_lishi_7b_2_6",
+      "type": "fill",
+      "stem": "宋代城市中集说书、杂技、戏曲等多种表演于一体的娱乐场所叫＿＿＿。",
+      "options": [],
+      "answer": [
+        "瓦子",
+        "瓦舍",
+        "瓦肆"
+      ],
+      "explanation": [
+        "瓦子是宋代都市娱乐场所。",
+        "其中的表演场地称「勾栏」。",
+        "开封大相国寺周边瓦子最多。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "瓦子",
+        "市民文化"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_01",
+      "kp_id": "cnm_j_lishi_7b_3_1",
+      "type": "single",
+      "stem": "1368 年建立明朝的皇帝朱元璋，即位后采取的重大举措之一是（ ）",
+      "options": [
+        "废除丞相制度和中书省，六部直接对皇帝负责",
+        "设立军机处加强专制",
+        "开创科举制选拔官员",
+        "颁布推恩令削弱诸侯"
+      ],
+      "answer": [
+        "废除丞相制度和中书省，六部直接对皇帝负责"
+      ],
+      "explanation": [
+        "1380 年「胡惟庸案」后废丞相。",
+        "丞相是自秦朝延续 1500 多年的制度。",
+        "六部直接对皇帝负责。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "废丞相",
+        "明太祖"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_02",
+      "kp_id": "cnm_j_lishi_7b_3_1",
+      "type": "single",
+      "stem": "明朝科举考试只从「四书」「五经」命题，考生答题必须按固定格式，这种考试方式叫（ ）",
+      "options": [
+        "策论取士",
+        "八股取士",
+        "殿试武举",
+        "恩荫入仕"
+      ],
+      "answer": [
+        "八股取士"
+      ],
+      "explanation": [
+        "八股文须分「破题」「承题」等八部分。",
+        "题目出自「四书」「五经」。",
+        "读书人思想僵化，不务实际。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "八股取士"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_03",
+      "kp_id": "cnm_j_lishi_7b_3_1",
+      "type": "fill",
+      "stem": "明太祖设立＿＿＿，由皇帝直接指挥，不受法律约束，成为监视官民的特务机构。",
+      "options": [],
+      "answer": [
+        "锦衣卫"
+      ],
+      "explanation": [
+        "锦衣卫由明太祖 1382 年设立。",
+        "明成祖又增设「东厂」。",
+        "二者合称「厂卫」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "锦衣卫",
+        "厂卫"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_04",
+      "kp_id": "cnm_j_lishi_7b_3_1",
+      "type": "judge",
+      "stem": "判断：明朝设锦衣卫、东厂等特务机构监视官民，这是皇权高度膨胀的表现。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "锦衣卫设于 1382 年。",
+        "东厂设于 1420 年，由宦官统领。",
+        "厂卫是皇权膨胀的标志。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "厂卫",
+        "皇权"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_05",
+      "kp_id": "cnm_j_lishi_7b_3_2",
+      "type": "single",
+      "stem": "1405—1433 年，郑和奉命七次下西洋。船队最远到达的地区是（ ）",
+      "options": [
+        "印度洋西岸和阿拉伯半岛",
+        "非洲东海岸和红海沿岸",
+        "欧洲西部沿海",
+        "美洲大陆"
+      ],
+      "answer": [
+        "非洲东海岸和红海沿岸"
+      ],
+      "explanation": [
+        "1405 年首航，1433 年第七次返航。",
+        "最大宝船长约 150 米。",
+        "比哥伦布首航早 87 年。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "郑和下西洋",
+        "航程"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_06",
+      "kp_id": "cnm_j_lishi_7b_3_2",
+      "type": "single",
+      "stem": "明朝中期，倭寇侵扰东南沿海。在台州九战九捷、平定浙东倭患的将领是（ ）",
+      "options": [
+        "戚继光",
+        "郑成功",
+        "岳飞",
+        "文天祥"
+      ],
+      "answer": [
+        "戚继光"
+      ],
+      "explanation": [
+        "戚继光组建「戚家军」。",
+        "台州九战九捷，荡平浙东倭患。",
+        "郑成功是收复台湾的民族英雄。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "戚继光",
+        "抗倭"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_07",
+      "kp_id": "cnm_j_lishi_7b_3_2",
+      "type": "fill",
+      "stem": "郑和的船队从＿＿＿港出发，最远到达非洲东海岸和红海沿岸，是世界航海史上的壮举。",
+      "options": [],
+      "answer": [
+        "刘家港",
+        "刘家"
+      ],
+      "explanation": [
+        "刘家港在今江苏太仓。",
+        "船队最多时约 200 余艘。",
+        "随行人员约 2.7 万人。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "刘家港",
+        "下西洋"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_08",
+      "kp_id": "cnm_j_lishi_7b_3_3",
+      "type": "single",
+      "stem": "雍正帝设立的辅助皇帝处理政务的中枢机构是（ ）",
+      "options": [
+        "中书省",
+        "军机处",
+        "内阁",
+        "尚书省"
+      ],
+      "answer": [
+        "军机处"
+      ],
+      "explanation": [
+        "军机处设于 1729 年前后。",
+        "军机大臣「跪受笔录」。",
+        "君主专制达到顶峰。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "军机处",
+        "雍正"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_09",
+      "kp_id": "cnm_j_lishi_7b_3_3",
+      "type": "single",
+      "stem": "1636 年把后金改国号为清的皇帝是（ ）",
+      "options": [
+        "努尔哈赤",
+        "皇太极",
+        "顺治帝",
+        "康熙帝"
+      ],
+      "answer": [
+        "皇太极"
+      ],
+      "explanation": [
+        "皇太极 1636 年改国号「清」。",
+        "努尔哈赤 1616 年建「后金」。",
+        "1644 年清军入关，定鼎北京。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "皇太极",
+        "改国号"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_10",
+      "kp_id": "cnm_j_lishi_7b_3_3",
+      "type": "judge",
+      "stem": "判断：清朝的文字狱加强了对思想文化的控制，禁锢了思想，阻碍了社会的进步。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "康熙朝有「明史案」（1663 年）。",
+        "庄氏修史获罪，株连 70 余人。",
+        "思想禁锢阻碍学术进步。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "文字狱",
+        "影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_11",
+      "kp_id": "cnm_j_lishi_7b_3_4",
+      "type": "single",
+      "stem": "明代从美洲引进、在清代继续推广的高产粮食作物不包括（ ）",
+      "options": [
+        "玉米",
+        "甘薯",
+        "马铃薯",
+        "粟"
+      ],
+      "answer": [
+        "粟"
+      ],
+      "explanation": [
+        "玉米约 16 世纪（明代）传入中国。",
+        "甘薯于 1593 年由陈振龙自吕宋引入。",
+        "粟是中国本土最早驯化的作物之一。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "高产作物",
+        "美洲"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_12",
+      "kp_id": "cnm_j_lishi_7b_3_4",
+      "type": "single",
+      "stem": "明代苏州出现「机户出资，机工出力」的现象。这一现象反映的实质问题是（ ）",
+      "options": [
+        "出现了雇佣与被雇佣的生产关系（资本主义性质的生产关系萌芽）",
+        "手工业完全由国家垄断经营",
+        "农业与手工业彻底分离",
+        "商人政治地位超过士人"
+      ],
+      "answer": [
+        "出现了雇佣与被雇佣的生产关系（资本主义性质的生产关系萌芽）"
+      ],
+      "explanation": [
+        "机户出资购机，机工出力受雇。",
+        "「得钱度日」反映雇佣关系。",
+        "苏州丝织业中最典型。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "机户机工",
+        "资本主义萌芽"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_13",
+      "kp_id": "cnm_j_lishi_7b_3_4",
+      "type": "fill",
+      "stem": "明代宋应星编写的＿＿＿＿＿，总结农业和手工业生产技术，被称为「中国 17 世纪的工艺百科全书」。",
+      "options": [],
+      "answer": [
+        "天工开物",
+        "《天工开物》"
+      ],
+      "explanation": [
+        "《天工开物》成书于 1637 年。",
+        "全书 18 卷，图文并茂。",
+        "徐光启著作是《农政全书》。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "天工开物",
+        "宋应星"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_14",
+      "kp_id": "cnm_j_lishi_7b_3_5",
+      "type": "single",
+      "stem": "《西游记》以玄奘取经的故事为素材，充满浪漫想象。它的作者是（ ）",
+      "options": [
+        "罗贯中",
+        "施耐庵",
+        "吴承恩",
+        "曹雪芹"
+      ],
+      "answer": [
+        "吴承恩"
+      ],
+      "explanation": [
+        "吴承恩是《西游记》作者。",
+        "故事以玄奘取经为素材。",
+        "罗贯中写《三国演义》。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "西游记",
+        "吴承恩"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_15",
+      "kp_id": "cnm_j_lishi_7b_3_5",
+      "type": "single",
+      "stem": "《红楼梦》以贾、史、王、薛四大家族的兴衰为背景，被视为我国古典小说艺术的高峰。它的作者是（ ）",
+      "options": [
+        "曹雪芹",
+        "吴承恩",
+        "罗贯中",
+        "汤显祖"
+      ],
+      "answer": [
+        "曹雪芹"
+      ],
+      "explanation": [
+        "《红楼梦》为清代曹雪芹所著。",
+        "高鹗续写后 40 回。",
+        "被誉为古典小说艺术巅峰。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "红楼梦",
+        "曹雪芹"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_16",
+      "kp_id": "cnm_j_lishi_7b_3_5",
+      "type": "fill",
+      "stem": "明代戏曲家汤显祖的代表作《＿＿＿》通过杜丽娘与柳梦梅的故事歌颂爱情自由。",
+      "options": [],
+      "answer": [
+        "牡丹亭",
+        "《牡丹亭》"
+      ],
+      "explanation": [
+        "《牡丹亭》是明代戏曲代表作。",
+        "杜丽娘为情而死又复生。",
+        "与《紫钗记》等合称「临川四梦」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "牡丹亭",
+        "汤显祖"
+      ]
+    },
+    {
+      "id": "q_lishi_7b_3_17",
+      "kp_id": "cnm_j_lishi_7b_3_5",
+      "type": "judge",
+      "stem": "判断：京剧在清代中后期逐渐形成，融合了徽调、汉调等多种声腔，被誉为中国的「国粹」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "1790 年徽班进京，京剧逐渐形成。",
+        "徽调、汉调互相融合。",
+        "京剧后来被称为「国粹」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "京剧",
+        "国粹"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1442 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "4a",
+    "stage": "小学",
+    "grade": "四年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yingyu_4a_1_1",
+      "name": "教室物品词汇与 What's in ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 1,
+      "chapter": "第一单元 My classroom",
+      "section": "Unit 1 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_6_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·教室物品",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "教室物品：classroom 教室、window 窗户、blackboard 黑板、light 灯",
+        "还有 picture 图画、door 门、floor 地板、computer 电脑",
+        "What's in the classroom? 问教室里有什么，答语用 There is / There are",
+        "teacher's desk 意为「讲台」，是所有格形式"
+      ],
+      "confusions": [
+        "把 window 与 wall 混淆",
+        "blackboard 拆开写成 black board",
+        "答 There is 时误用 are，或反之"
+      ],
+      "typical_types": [
+        "看中文选教室物品单词",
+        "补全 What's in ...? 问答",
+        "判断单词拼写"
+      ],
+      "mastery_signs": [
+        "能拼写 8 个教室物品单词",
+        "能回答 What's in the classroom?"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_1_2",
+      "name": "Let's ... 祈使句与位置描述",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 1,
+      "chapter": "第一单元 My classroom",
+      "section": "Unit 1 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·祈使句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Let's go and see! 意为「我们去看看吧！」，Let's 是 Let us 的缩写",
+        "Let's clean the classroom. 意为「我们打扫教室吧」",
+        "The picture is near the window. 用 near 表示「在……附近」",
+        "Let's 后接动词原形，不能接 to do"
+      ],
+      "confusions": [
+        "Let's 后接 to clean，多加了 to",
+        "把 near（附近）与 under（下面）混淆",
+        "把 Let's 写成 Lets"
+      ],
+      "typical_types": [
+        "补全 Let's 祈使句",
+        "选择恰当的位置介词",
+        "判断句意"
+      ],
+      "mastery_signs": [
+        "能说 Let's clean the blackboard.",
+        "能用 near 描述物品位置"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_2_1",
+      "name": "书包与书本词汇",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 2,
+      "chapter": "第二单元 My schoolbag",
+      "section": "Unit 2 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·书本词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "书本类：schoolbag 书包、maths book 数学书、English book 英语书",
+        "还有 Chinese book 语文书、storybook 故事书、notebook 笔记本",
+        "What's in your schoolbag? 问书包里有什么",
+        "English 和 Chinese 是专有名词，首字母必须大写"
+      ],
+      "confusions": [
+        "把 English book 写成 english book",
+        "把 storybook 写成 story book（此词常合写）",
+        "把 maths book 写成 math book（英式用 maths）"
+      ],
+      "typical_types": [
+        "看中文选书本单词",
+        "补全书包问答",
+        "判断专有名词大小写"
+      ],
+      "mastery_signs": [
+        "能拼写 schoolbag、notebook、storybook",
+        "能说 An English book and a maths book."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_2_2",
+      "name": "What colour is it? 与冠词 a/an",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 2,
+      "chapter": "第二单元 My schoolbag",
+      "section": "Unit 2 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·冠词与颜色",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "What colour is it? 问单数物品的颜色，答语 It's + 颜色",
+        "不定冠词 a 用于辅音音素开头的词前，an 用于元音音素开头的词前",
+        "an English book、an apple、an orange 都用 an",
+        "a Chinese book、a maths book 用 a"
+      ],
+      "confusions": [
+        "说 a English book，应改为 an English book",
+        "认为以元音字母开头的词一定用 an（要看读音）",
+        "把 What colour 与 What's colour 混用"
+      ],
+      "typical_types": [
+        "选择 a 或 an",
+        "补全颜色问答",
+        "判断冠词使用"
+      ],
+      "mastery_signs": [
+        "能正确使用 a 与 an",
+        "能对 What colour is it? 作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_3_1",
+      "name": "描述外貌的形容词与短语",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 3,
+      "chapter": "第三单元 My friends",
+      "section": "Unit 3 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·外貌描述",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "外貌描述：tall and strong 又高又壮、short and thin 又矮又瘦",
+        "还有 friendly 友好的、quiet 安静的、long hair 长头发、short hair 短头发",
+        "描述头发用 has：She has long hair.",
+        "glasses 眼镜、shoes 鞋、hat 帽子常以复数或单数形式出现"
+      ],
+      "confusions": [
+        "描述头发用 is long hair，应改为 has long hair",
+        "把 quiet（安静的）与 quite 混淆",
+        "把 friendly 写成 friendy"
+      ],
+      "typical_types": [
+        "选择恰当的外貌形容词",
+        "补全人物描述",
+        "判断 has 与 is 的用法"
+      ],
+      "mastery_signs": [
+        "能说 My friend is tall and strong.",
+        "能描述 She has long hair."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_3_2",
+      "name": "Who's he? 问答与 his/her",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 3,
+      "chapter": "第三单元 My friends",
+      "section": "Unit 3 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·物主代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Who's he? 答 He's my friend.；Who's she? 答 She's my friend.",
+        "his 意为「他的」，her 意为「她的」，后面直接接名词",
+        "His name is Mike. / Her name is Amy.",
+        "he's 与 his 读音相近，注意区分"
+      ],
+      "confusions": [
+        "把 his 用于女性，her 用于男性",
+        "把 He's name 当成「他的名字」，应为 His name",
+        "回答 Who's she? 时用 He's"
+      ],
+      "typical_types": [
+        "选择 his 或 her",
+        "补全人物问答",
+        "判断人称代词使用"
+      ],
+      "mastery_signs": [
+        "能区分 his 与 her",
+        "能对 Who's he? 正确作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_4_1",
+      "name": "房间与家具词汇",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 4,
+      "chapter": "第四单元 My home",
+      "section": "Unit 4 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·房间词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "房间：bedroom 卧室、living room 客厅、study 书房、kitchen 厨房、bathroom 卫生间",
+        "家具与物品：bed 床、phone 电话、sofa 沙发、fridge 冰箱、table 桌子",
+        "Where's ...? 是 Where is 的缩写，问位置",
+        "答语 It's in the + 房间名"
+      ],
+      "confusions": [
+        "把 living room 写成 livingroom",
+        "把 study（书房）当成动词「学习」",
+        "把 kitchen（厨房）与 chicken（鸡）混淆"
+      ],
+      "typical_types": [
+        "看中文选房间单词",
+        "补全位置问答",
+        "判断单词拼写"
+      ],
+      "mastery_signs": [
+        "能拼写 5 个房间名和 5 件家具",
+        "能说 It's in the living room."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_4_2",
+      "name": "Is she ...? / Are they ...? 一般疑问句",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 4,
+      "chapter": "第四单元 My home",
+      "section": "Unit 4 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·一般疑问句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Is she in the living room? 肯定简答 Yes, she is. 否定简答 No, she isn't.",
+        "Are they in the kitchen? 肯定简答 Yes, they are. 否定 No, they aren't.",
+        "aren't 是 are not 的缩写",
+        "问单数用 is，问复数用 are"
+      ],
+      "confusions": [
+        "对 Is she ...? 答 Yes, they are.",
+        "把 aren't 写成 arn't",
+        "否定简答写成 No, she is not in."
+      ],
+      "typical_types": [
+        "选择正确简答",
+        "补全一般疑问句",
+        "判断简答是否规范"
+      ],
+      "mastery_signs": [
+        "能对 Are they in the kitchen? 答 No, they aren't.",
+        "能区分 is 与 are 的简答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_5_1",
+      "name": "食物词汇与 What would you like?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Dinner's ready",
+      "section": "Unit 5 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·晚餐食物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "食物：beef 牛肉、chicken 鸡肉、noodles 面条、soup 汤、vegetable 蔬菜",
+        "还有 bread 面包、milk 牛奶、egg 鸡蛋、water 水、rice 米饭、fish 鱼",
+        "What would you like? 意为「你想要什么？」，比 What do you want 更礼貌",
+        "答语 I'd like some + 食物"
+      ],
+      "confusions": [
+        "把 noodle 当不可数，写成 some noodle",
+        "chicken 指鸡肉时不可数，指小鸡时可数",
+        "把 soup（汤）与 soap（肥皂）混淆"
+      ],
+      "typical_types": [
+        "看中文选食物单词",
+        "补全晚餐问答",
+        "判断可数与不可数"
+      ],
+      "mastery_signs": [
+        "能拼写 8 个食物单词",
+        "能对 What would you like? 答 I'd like some beef."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_5_2",
+      "name": "餐具词汇与 Would you like ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Dinner's ready",
+      "section": "Unit 5 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·餐桌用语",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "餐具：chopsticks 筷子、bowl 碗、fork 叉子、knife 刀、spoon 勺子",
+        "Would you like some soup? 意为「你想喝点汤吗？」，用于征求意愿",
+        "肯定答语 Yes, please. 否定答语 No, thanks.",
+        "Pass me the bowl, please. 意为「请把碗递给我」"
+      ],
+      "confusions": [
+        "对 Would you like ...? 答 Yes, I do.",
+        "把 chopsticks 写成单数 chopstick 用作一双",
+        "把 knife 的复数写成 knifes（应为 knives）"
+      ],
+      "typical_types": [
+        "选择恰当餐桌用语",
+        "补全请求与应答",
+        "判断名词复数"
+      ],
+      "mastery_signs": [
+        "能对 Would you like some soup? 答 Yes, please.",
+        "能说 Pass me the fork, please."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_6_1",
+      "name": "家庭成员与 How many people 问答",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 6,
+      "chapter": "第六单元 Meet my family",
+      "section": "Unit 6 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·家庭人数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "家庭称谓：parents 父母、uncle 叔叔、aunt 阿姨、baby brother 小弟弟、cousin 表兄弟姐妹",
+        "How many people are there in your family? 问家里有几口人",
+        "答语 There are + 数字 + people.",
+        "puppy 小狗，people 本身是复数"
+      ],
+      "confusions": [
+        "把 people 写成 peoples 表示很多人",
+        "把 cousin 的性别搞混（男女都可指）",
+        "答语用 There is three people，应用 are"
+      ],
+      "typical_types": [
+        "看中文选家庭称谓",
+        "补全家庭人数问答",
+        "判断 people 的单复数"
+      ],
+      "mastery_signs": [
+        "能说 There are four people in my family.",
+        "能拼写 parents、uncle、aunt、cousin"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_4a_6_2",
+      "name": "职业词汇与 What's your father's job?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "四年级上册",
+      "book_id": "4a",
+      "chapter_no": 6,
+      "chapter": "第六单元 Meet my family",
+      "section": "Unit 6 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_4a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·职业问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "职业：doctor 医生、cook 厨师、driver 司机、farmer 农民",
+        "还有 nurse 护士、football player 足球运动员、basketball player 篮球运动员、teacher 教师",
+        "What's your father's job? 意为「你爸爸的工作是什么？」",
+        "答语 He's a doctor.，职业名词前要加 a 或 an"
+      ],
+      "confusions": [
+        "答语漏掉冠词，说成 He's doctor",
+        "把 father's 写成 fathers 或 father",
+        "把 cook（厨师）与 cooker（炊具）混淆"
+      ],
+      "typical_types": [
+        "看中文选职业单词",
+        "补全职业问答",
+        "判断名词所有格"
+      ],
+      "mastery_signs": [
+        "能拼写 6 个职业单词",
+        "能对 What's your father's job? 作答"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_4a_1_01",
+      "kp_id": "cnm_p_yingyu_4a_1_1",
+      "type": "single",
+      "stem": "教室里供老师写字、讲课用的那块大黑板，英语是（ ）",
+      "options": [
+        "blackboard",
+        "window",
+        "floor",
+        "picture"
+      ],
+      "answer": [
+        "blackboard"
+      ],
+      "explanation": [
+        "blackboard 意为「黑板」，由 black 与 board 合成。",
+        "window 是窗户，floor 是地板，picture 是图画。",
+        "老师常在 blackboard 上写板书。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "教室物品",
+        "blackboard",
+        "合成词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_1_02",
+      "kp_id": "cnm_p_yingyu_4a_1_1",
+      "type": "fill",
+      "stem": "补全问题：What's ____ the classroom?（教室里有什么）",
+      "options": [],
+      "answer": [
+        "in",
+        "in."
+      ],
+      "explanation": [
+        "What's in the classroom? 意为「教室里有什么？」。",
+        "in 表示「在……里面」，classroom 是教室。",
+        "答语可用 There is a blackboard. 或 There are many desks."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "What's in",
+        "介词 in",
+        "教室问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_1_03",
+      "kp_id": "cnm_p_yingyu_4a_1_1",
+      "type": "single",
+      "stem": "「讲台」的英语说法是下面哪一个（ ）",
+      "options": [
+        "teacher's desk",
+        "teachers desk",
+        "teacher desk",
+        "the teacher desk"
+      ],
+      "answer": [
+        "teacher's desk"
+      ],
+      "explanation": [
+        "讲台写作 teacher's desk，用名词所有格表示「老师的」。",
+        "所有格在 teacher 后加 's，表示所属关系。",
+        "teachers desk 少了撇号，teacher desk 少了所有格标记。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "teacher's desk",
+        "名词所有格",
+        "教室物品"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_1_04",
+      "kp_id": "cnm_p_yingyu_4a_1_2",
+      "type": "single",
+      "stem": "你想提议大家一起打扫教室，下面哪句最恰当（ ）",
+      "options": [
+        "Let's clean the classroom.",
+        "Let's to clean the classroom.",
+        "I clean the classroom.",
+        "Do you clean the classroom?"
+      ],
+      "answer": [
+        "Let's clean the classroom."
+      ],
+      "explanation": [
+        "Let's + 动词原形表示提议，Let's clean 就是「我们打扫吧」。",
+        "Let's 后不能接 to clean，动词要用原形。",
+        "I clean 只是陈述，Do you clean 是提问，都不是提议。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Let's",
+        "祈使句",
+        "提建议"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_1_05",
+      "kp_id": "cnm_p_yingyu_4a_1_2",
+      "type": "fill",
+      "stem": "补全句子：The picture is ____ the window.（图画在窗户附近）",
+      "options": [],
+      "answer": [
+        "near",
+        "near."
+      ],
+      "explanation": [
+        "near 意为「在……附近」，near the window 即「在窗户附近」。",
+        "The picture 是单数主语，be 动词用 is。",
+        "near 与 under（在下面）、on（在上面）都表示位置。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "near",
+        "位置介词",
+        "句意理解"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_1_06",
+      "kp_id": "cnm_p_yingyu_4a_1_2",
+      "type": "judge",
+      "stem": "判断：Let's go and see! 的意思是「我们去看看吧！」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Let's 是 Let us 的缩写，意为「让我们」。",
+        "go and see 意为「去看一看」，两个动词用 and 连接。",
+        "整句 Let's go and see 即「我们去看看吧」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Let's",
+        "句意翻译",
+        "and 连接"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_2_01",
+      "kp_id": "cnm_p_yingyu_4a_2_1",
+      "type": "single",
+      "stem": "「英语书」的英语说法是下面哪一个（ ）",
+      "options": [
+        "English book",
+        "english book",
+        "England book",
+        "Englishbook"
+      ],
+      "answer": [
+        "English book"
+      ],
+      "explanation": [
+        "英语书写作 English book，English 是专有名词，首字母大写。",
+        "English 与 book 是两个单词，中间要空一格。",
+        "England 是「英格兰」，指国家地区，不是「英语」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "English book",
+        "专有名词",
+        "大小写"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_2_02",
+      "kp_id": "cnm_p_yingyu_4a_2_1",
+      "type": "fill",
+      "stem": "补全问题：What's in your ____?（你的书包里有什么）",
+      "options": [],
+      "answer": [
+        "schoolbag",
+        "school bag"
+      ],
+      "explanation": [
+        "schoolbag 意为「书包」，由 school 与 bag 合成。",
+        "What's in your schoolbag? 是问书包里有什么的固定问句。",
+        "答语可用 An English book and a maths book."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "schoolbag",
+        "What's in your",
+        "问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_2_03",
+      "kp_id": "cnm_p_yingyu_4a_2_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「故事书」（ ）",
+      "options": [
+        "storybook",
+        "notebook",
+        "maths book",
+        "Chinese book"
+      ],
+      "answer": [
+        "storybook"
+      ],
+      "explanation": [
+        "storybook 意为「故事书」，由 story 与 book 合成。",
+        "notebook 是笔记本，maths book 是数学书。",
+        "Chinese book 是语文书，Chinese 首字母要大写。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "storybook",
+        "书本词汇",
+        "合成词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_2_04",
+      "kp_id": "cnm_p_yingyu_4a_2_2",
+      "type": "single",
+      "stem": "下面哪一组冠词使用完全正确（ ）",
+      "options": [
+        "an English book, an apple",
+        "a English book, a apple",
+        "an English book, a apple",
+        "a English book, an apple"
+      ],
+      "answer": [
+        "an English book, an apple"
+      ],
+      "explanation": [
+        "English 与 apple 都以元音音素开头，前面用 an。",
+        "a 用于辅音音素开头的词前，如 a Chinese book、a maths book。",
+        "冠词选择看读音不看拼写字母。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "冠词 a/an",
+        "English book",
+        "apple"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_2_05",
+      "kp_id": "cnm_p_yingyu_4a_2_2",
+      "type": "fill",
+      "stem": "补全答语：— What colour is your schoolbag? — ____ blue.",
+      "options": [],
+      "answer": [
+        "It's",
+        "It is",
+        "it's"
+      ],
+      "explanation": [
+        "答语用 it 指代上句的 your schoolbag。",
+        "It's 是 It is 的缩写，后面接颜色 blue。",
+        "完整答句 It's blue 意为「它是蓝色的」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "It's",
+        "颜色答语",
+        "指代"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_2_06",
+      "kp_id": "cnm_p_yingyu_4a_2_2",
+      "type": "judge",
+      "stem": "判断：句子 I have a Chinese book and an English book. 中的 a 与 an 都用得正确。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Chinese 以辅音音素开头，前面用 a，即 a Chinese book。",
+        "English 以元音音素开头，前面用 an，即 an English book。",
+        "两个分句用 and 连接，冠词各管一个名词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "a/an",
+        "Chinese book",
+        "English book"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_3_01",
+      "kp_id": "cnm_p_yingyu_4a_3_1",
+      "type": "single",
+      "stem": "描述一个女孩「她留着长头发」，下面哪句正确（ ）",
+      "options": [
+        "She has long hair.",
+        "She is long hair.",
+        "She have long hair.",
+        "She has a long hair."
+      ],
+      "answer": [
+        "She has long hair."
+      ],
+      "explanation": [
+        "描述头发用 have/has，主语 she 用 has，即 She has long hair.",
+        "hair 指一头发丝时不可数，前面不加 a。",
+        "She is long hair 把 has 误用成 is，语法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "has long hair",
+        "外貌描述",
+        "不可数"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_3_02",
+      "kp_id": "cnm_p_yingyu_4a_3_1",
+      "type": "fill",
+      "stem": "补全句子：My friend is tall and ____.（我的朋友又高又壮）",
+      "options": [],
+      "answer": [
+        "strong",
+        "strong."
+      ],
+      "explanation": [
+        "strong 意为「强壮的」，tall and strong 即「又高又壮」。",
+        "and 连接两个并列的形容词，都作 is 的表语。",
+        "tall and strong 是 PEP 教材描述男生的常用短语。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "tall and strong",
+        "形容词并列",
+        "外貌描述"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_3_03",
+      "kp_id": "cnm_p_yingyu_4a_3_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「安静的、文静的」（ ）",
+      "options": [
+        "quiet",
+        "quite",
+        "friendly",
+        "strong"
+      ],
+      "answer": [
+        "quiet"
+      ],
+      "explanation": [
+        "quiet 意为「安静的」，如 My friend is quiet.",
+        "quite 意为「相当、十分」，与 quiet 拼写相近但意思不同。",
+        "friendly 是友好的，strong 是强壮的。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "quiet",
+        "词形辨析",
+        "形容词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_3_04",
+      "kp_id": "cnm_p_yingyu_4a_3_2",
+      "type": "single",
+      "stem": "「她的名字叫埃米」，下面哪句正确（ ）",
+      "options": [
+        "Her name is Amy.",
+        "His name is Amy.",
+        "She name is Amy.",
+        "He name is Amy."
+      ],
+      "answer": [
+        "Her name is Amy."
+      ],
+      "explanation": [
+        "her 意为「她的」，修饰 name，即 Her name is Amy.",
+        "his 意为「他的」，用于男性，Amy 是女孩名。",
+        "She name 和 He name 都缺了所有格，语法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "her",
+        "his",
+        "物主代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_3_05",
+      "kp_id": "cnm_p_yingyu_4a_3_2",
+      "type": "fill",
+      "stem": "补全问答：— Who's ____? — He's my friend Mike.",
+      "options": [],
+      "answer": [
+        "he",
+        "he?"
+      ],
+      "explanation": [
+        "由答语 He's my friend Mike 可知问的是男性，用 Who's he?",
+        "Who's 是 Who is 的缩写，意为「……是谁」。",
+        "问女性则用 Who's she?，答语 She's ..."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Who's he",
+        "问答对应",
+        "人称"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_3_06",
+      "kp_id": "cnm_p_yingyu_4a_3_2",
+      "type": "judge",
+      "stem": "判断：句子 He has glasses and his shoes are blue. 中 his 表示「他的」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "his 是形容词性物主代词，意为「他的」，修饰 shoes。",
+        "glasses 意为「眼镜」，常用复数形式。",
+        "整句意为「他戴眼镜，他的鞋是蓝色的」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "his",
+        "glasses",
+        "句意理解"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_4_01",
+      "kp_id": "cnm_p_yingyu_4a_4_1",
+      "type": "single",
+      "stem": "我们睡觉的房间「卧室」，英语单词是（ ）",
+      "options": [
+        "bedroom",
+        "kitchen",
+        "bathroom",
+        "study"
+      ],
+      "answer": [
+        "bedroom"
+      ],
+      "explanation": [
+        "bedroom 意为「卧室」，由 bed 与 room 合成。",
+        "kitchen 是厨房，bathroom 是卫生间，study 是书房。",
+        "bedroom 中的 bed 就是「床」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "房间词汇",
+        "bedroom",
+        "合成词"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_4_02",
+      "kp_id": "cnm_p_yingyu_4a_4_1",
+      "type": "fill",
+      "stem": "补全答语：— Where's my phone? — It's in the ____.（在客厅里）",
+      "options": [],
+      "answer": [
+        "living room",
+        "living-room",
+        "livingroom"
+      ],
+      "explanation": [
+        "客厅写作 living room，由 living 与 room 两词组成。",
+        "Where's 是 Where is 的缩写，问「在哪里」。",
+        "答语 It's in the living room 意为「它在客厅里」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "living room",
+        "Where's",
+        "位置问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_4_03",
+      "kp_id": "cnm_p_yingyu_4a_4_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「冰箱」（ ）",
+      "options": [
+        "fridge",
+        "sofa",
+        "bed",
+        "table"
+      ],
+      "answer": [
+        "fridge"
+      ],
+      "explanation": [
+        "fridge 意为「冰箱」，是 refrigerator 的简称。",
+        "sofa 是沙发，bed 是床，table 是桌子。",
+        "The milk is in the fridge 意为「牛奶在冰箱里」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "fridge",
+        "家具词汇",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_4_04",
+      "kp_id": "cnm_p_yingyu_4a_4_2",
+      "type": "single",
+      "stem": "别人问 Is she in the living room?，她确实在客厅里，你应回答（ ）",
+      "options": [
+        "Yes, she is.",
+        "Yes, he is.",
+        "Yes, they are.",
+        "No, she isn't."
+      ],
+      "answer": [
+        "Yes, she is."
+      ],
+      "explanation": [
+        "Is she ...? 的肯定简答是 Yes, she is.，主语必须与问句一致。",
+        "Yes, he is. 答的是 Is he ...?，性别不符。",
+        "Yes, they are. 答的是 Are they ...?，主语不符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Is she",
+        "简答",
+        "主语一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_4_05",
+      "kp_id": "cnm_p_yingyu_4a_4_2",
+      "type": "fill",
+      "stem": "补全否定简答：— Are they in the kitchen? — No, they ____.",
+      "options": [],
+      "answer": [
+        "aren't",
+        "are not",
+        "aren't."
+      ],
+      "explanation": [
+        "Are they ...? 的否定简答是 No, they aren't.",
+        "aren't 是 are not 的缩写，注意撇号位置在 n 后。",
+        "问句是复数 they，简答也要用 are 系列。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "aren't",
+        "否定简答",
+        "复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_4_06",
+      "kp_id": "cnm_p_yingyu_4a_4_2",
+      "type": "judge",
+      "stem": "判断：问单数用 Is she ...?，问复数用 Are they ...?。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "she 是第三人称单数，be 动词用 is，即 Is she in the study?",
+        "they 是复数，be 动词用 are，即 Are they in the study?",
+        "简答也要与问句的 be 动词保持一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "is/are",
+        "一般疑问句",
+        "单复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_5_01",
+      "kp_id": "cnm_p_yingyu_4a_5_1",
+      "type": "single",
+      "stem": "「牛肉」的英语单词是下面哪一个（ ）",
+      "options": [
+        "beef",
+        "chicken",
+        "fish",
+        "soup"
+      ],
+      "answer": [
+        "beef"
+      ],
+      "explanation": [
+        "beef 意为「牛肉」，是不可数名词。",
+        "chicken 是鸡肉，fish 是鱼，soup 是汤。",
+        "I'd like some beef 意为「我想要些牛肉」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "beef",
+        "食物词汇",
+        "不可数"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_5_02",
+      "kp_id": "cnm_p_yingyu_4a_5_1",
+      "type": "fill",
+      "stem": "补全对话：— What would you like? — I'd like some ____.（面条）",
+      "options": [],
+      "answer": [
+        "noodles",
+        "noodle"
+      ],
+      "explanation": [
+        "noodles 意为「面条」，通常用复数形式。",
+        "I'd like 是 I would like 的缩写，意为「我想要」。",
+        "What would you like? 比 What do you want? 更礼貌。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "noodles",
+        "What would you like",
+        "点餐"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_5_03",
+      "kp_id": "cnm_p_yingyu_4a_5_1",
+      "type": "single",
+      "stem": "下面哪一组食物通常都作不可数名词使用（ ）",
+      "options": [
+        "rice, milk, beef",
+        "noodles, eggs, apples",
+        "bananas, pears, eggs",
+        "cakes, noodles, apples"
+      ],
+      "answer": [
+        "rice, milk, beef"
+      ],
+      "explanation": [
+        "rice 米饭、milk 牛奶、beef 牛肉都是不可数名词，不加 s。",
+        "noodles、eggs、apples 都是可数名词，常用复数。",
+        "不可数名词前用 some，如 some rice、some milk。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "可数不可数",
+        "rice",
+        "milk"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_5_04",
+      "kp_id": "cnm_p_yingyu_4a_5_2",
+      "type": "single",
+      "stem": "妈妈问你 Would you like some soup?，你想喝，应当回答（ ）",
+      "options": [
+        "Yes, please.",
+        "Yes, I do.",
+        "Yes, I am.",
+        "No, thanks."
+      ],
+      "answer": [
+        "Yes, please."
+      ],
+      "explanation": [
+        "Would you like ...? 的肯定答语是 Yes, please.",
+        "Yes, I do. 答的是 Do you like ...? 问句。",
+        "Yes, I am. 答的是 Are you ...? 问句，都不对应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Would you like",
+        "Yes please",
+        "餐桌用语"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_5_05",
+      "kp_id": "cnm_p_yingyu_4a_5_2",
+      "type": "fill",
+      "stem": "补全句子：Pass me the ____, please.（请把碗递给我）",
+      "options": [],
+      "answer": [
+        "bowl",
+        "bowl."
+      ],
+      "explanation": [
+        "bowl 意为「碗」，Pass me the bowl 即「把碗递给我」。",
+        "pass 意为「传递」，please 让语气更礼貌。",
+        "餐具还有 fork 叉子、knife 刀、spoon 勺子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "bowl",
+        "Pass me",
+        "餐具"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_5_06",
+      "kp_id": "cnm_p_yingyu_4a_5_2",
+      "type": "judge",
+      "stem": "判断：knife（刀）的复数是 knives。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "以 -fe 结尾的名词变复数时，把 fe 变成 v 再加 es。",
+        "knife 的复数就是 knives，如 two knives。",
+        "同类变化还有 leaf—leaves、wife—wives。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "knife",
+        "名词复数",
+        "不规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_6_01",
+      "kp_id": "cnm_p_yingyu_4a_6_1",
+      "type": "single",
+      "stem": "「父母」的英语单词是下面哪一个（ ）",
+      "options": [
+        "parents",
+        "cousin",
+        "uncle",
+        "aunt"
+      ],
+      "answer": [
+        "parents"
+      ],
+      "explanation": [
+        "parents 意为「父母」，是 father 和 mother 的合称。",
+        "cousin 是表兄弟姐妹，uncle 是叔叔，aunt 是阿姨。",
+        "parents 是复数形式，指父母两人。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "家庭成员",
+        "parents",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_6_02",
+      "kp_id": "cnm_p_yingyu_4a_6_1",
+      "type": "fill",
+      "stem": "补全答语：— How many people are there in your family? — There ____ four people.",
+      "options": [],
+      "answer": [
+        "are"
+      ],
+      "explanation": [
+        "people 意为「人们」，是复数名词，be 动词用 are。",
+        "There are four people 意为「有四口人」。",
+        "若问单数物品才用 There is，如 There is a cat."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "There are",
+        "people",
+        "家庭人数"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_6_03",
+      "kp_id": "cnm_p_yingyu_4a_6_1",
+      "type": "single",
+      "stem": "下面哪个词既可以指男孩也可以指女孩的表兄弟姐妹（ ）",
+      "options": [
+        "cousin",
+        "brother",
+        "sister",
+        "uncle"
+      ],
+      "answer": [
+        "cousin"
+      ],
+      "explanation": [
+        "cousin 意为「堂（表）兄弟姐妹」，男女都可用。",
+        "brother 是兄弟，sister 是姐妹，都只指同父母的。",
+        "uncle 是叔叔、舅舅、姑父，指长辈。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "cousin",
+        "亲属称谓",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_6_04",
+      "kp_id": "cnm_p_yingyu_4a_6_2",
+      "type": "single",
+      "stem": "你爸爸是医生，别人问 What's your father's job?，你应回答（ ）",
+      "options": [
+        "He's a doctor.",
+        "He's doctor.",
+        "She's a doctor.",
+        "He's a cook."
+      ],
+      "answer": [
+        "He's a doctor."
+      ],
+      "explanation": [
+        "职业名词前要加冠词，a doctor 意为「一名医生」。",
+        "father 是男性，答语主语用 he，不用 she。",
+        "He's a cook 是「他是厨师」，与「医生」不符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "职业问答",
+        "冠词",
+        "father's job"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_6_05",
+      "kp_id": "cnm_p_yingyu_4a_6_2",
+      "type": "fill",
+      "stem": "补全句子：My mother is a ____. She works in a hospital.（护士）",
+      "options": [],
+      "answer": [
+        "nurse"
+      ],
+      "explanation": [
+        "nurse 意为「护士」，在医院工作。",
+        "My mother is a nurse 中 is 后接职业名词，前面加 a。",
+        "医生是 doctor，也在医院工作，但护士对应 nurse。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "nurse",
+        "职业词汇",
+        "hospital"
+      ]
+    },
+    {
+      "id": "q_yingyu_4a_6_06",
+      "kp_id": "cnm_p_yingyu_4a_6_2",
+      "type": "judge",
+      "stem": "判断：句子 What's your father's job? 中的 father's 是所有格形式，意为「爸爸的」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "名词后加 's 构成所有格，father's 意为「爸爸的」。",
+        "father's job 就是「爸爸的工作」，job 意为「工作、职业」。",
+        "注意不要漏写撇号，写成 fathers job 是错的。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "名词所有格",
+        "father's job",
+        "撇号"
+      ]
+    }
+  ]
+}

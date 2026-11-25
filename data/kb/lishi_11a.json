@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "subject": "历史",
+    "book_id": "11a",
+    "stage": "高中",
+    "grade": "高二上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_lishi_11a_1_1",
+      "name": "古代中国的政治制度",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一单元 中国古代的政治制度",
+      "section": "1.1 夏商周制度与秦汉中央集权",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_10b_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·古代政治制度",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "西周分封制与宗法制相结合，礼乐制度维护秩序",
+        "秦朝确立皇帝制度、三公九卿制与郡县制",
+        "汉朝实行中外朝制度，尚书台成为中枢",
+        "隋唐实行三省六部制与科举制",
+        "宋朝实行二府三司制与文人政治"
+      ],
+      "confusions": [
+        "把宗法制度与分封制混为一谈",
+        "认为三公九卿制是中央集权的巅峰",
+        "把三省六部制与秦朝三公九卿制混淆"
+      ],
+      "typical_types": [
+        "制度沿革梳理",
+        "中央机构职权比较",
+        "制度创新意义分析"
+      ],
+      "mastery_signs": [
+        "能说明分封制与宗法制的关系",
+        "能指出三省六部制如何分割相权"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_11a_1_2",
+      "name": "从汉至元政治制度的演变",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一单元 中国古代的政治制度",
+      "section": "1.2 宋元明清的制度",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·宋元明清制度",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宋朝二府三司制分割了宰相权",
+        "元朝设中书省作为最高行政机构，行省制度确立",
+        "明朝废丞相设内阁，清朝设军机处",
+        "明朝设厂卫特务机构，清朝设军机处加强皇权"
+      ],
+      "confusions": [
+        "认为宋朝的二府三司制加强的是皇权",
+        "把行省制与秦朝郡县制看作同一制度",
+        "认为内阁是法定中央机构"
+      ],
+      "typical_types": [
+        "中央集权演进分析",
+        "机构职能辨析",
+        "君主专制强化趋势分析"
+      ],
+      "mastery_signs": [
+        "能说明宋代分权与明代集权的不同取向",
+        "能指出内阁与军机处在决策地位上的差异"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_11a_2_1",
+      "name": "中国古代的科学技术与文学艺术",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二单元 古代中国的经济与文化",
+      "section": "2.1 古代科技与文化",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_11a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·古代科技文化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "四大发明是中国对世界文明的重大贡献",
+        "造纸术的改进使书写材料日益普及",
+        "《诗经》是我国最早的一部诗歌总集",
+        "《史记》是我国第一部纪传体通史",
+        "书法艺术有楷书、行书、草书等，绘画有文人画"
+      ],
+      "confusions": [
+        "把《资治通鉴》与《史记》体例混淆",
+        "认为活字印刷术出现于宋代",
+        "把唐诗宋词元曲的时代弄反"
+      ],
+      "typical_types": [
+        "科技成就意义分析",
+        "文学史实辨析",
+        "艺术成就比较"
+      ],
+      "mastery_signs": [
+        "能说明活字印刷术对文化传播的推动",
+        "能按时代顺序排列唐诗宋词元曲"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_11a_2_2",
+      "name": "近代中国思想与救亡图存",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第三单元 近代中国的救亡图存",
+      "section": "3.1 近代中国的思想历程",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_11a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·近代中国思想",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "太平天国运动提出《天朝田亩制度》与《资政新篇》",
+        "洋务运动以自强求富为口号",
+        "维新变法主张君主立宪，戊戌变法仅持续百余日",
+        "辛亥革命推翻清朝统治，建立中华民国",
+        "新文化运动高举民主与科学的旗帜"
+      ],
+      "confusions": [
+        "认为洋务运动实现了富国强兵",
+        "把戊戌变法与辛亥革命的目标搞混",
+        "认为新文化运动动摇了封建统治基础"
+      ],
+      "typical_types": [
+        "救亡方案比较",
+        "运动原因与影响分析",
+        "思想主张辨识"
+      ],
+      "mastery_signs": [
+        "能比较洋务运动与维新变法的学习层次",
+        "能说明新文化运动的思想解放意义"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_11a_3_1",
+      "name": "现代中国的建设与民族复兴",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 3,
+      "chapter": "第四单元 中国特色社会主义建设道路",
+      "section": "3.1 新中国成立与建设",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_11a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·新中国建设",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1949年新中国成立标志新民主主义革命基本胜利",
+        "1950年颁布《中华人民共和国土地改革法》",
+        "1953年提出过渡时期总路线，实施一化三改",
+        "1978年十一届三中全会作出改革开放的历史性决策",
+        "1992年中共十四大明确建立社会主义市场经济体制目标"
+      ],
+      "confusions": [
+        "把一五计划与一化三改混为一谈",
+        "认为改革开放始于1979年经济特区建设而忽略1978年决策",
+        "把家庭联产承包责任制与土地改革混为一谈"
+      ],
+      "typical_types": [
+        "建国以来重大决策分析",
+        "经济体制演进梳理",
+        "历史意义评价"
+      ],
+      "mastery_signs": [
+        "能说明十一届三中全会的历史转折意义",
+        "能梳理农村经济体制改革的脉络"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_lishi_11a_1_1_01",
+      "kp_id": "cnm_s_lishi_11a_1_1",
+      "type": "single",
+      "stem": "西周时期宗法制与分封制的关系是（ ）",
+      "options": [
+        "分封制建立政治等级，宗法制维系血缘关系",
+        "两者互不相干",
+        "宗法制是分封制的前提且完全等同",
+        "分封制是宗法制的唯一内容"
+      ],
+      "answer": [
+        "分封制建立政治等级，宗法制维系血缘关系"
+      ],
+      "explanation": [
+        "分封制把土地和人民分封给诸侯，建立政治等级",
+        "宗法制以血缘关系确定继承与等级秩序",
+        "两者互为表里、共同维护周礼，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "西周|分封制与宗法制"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_1_1_02",
+      "kp_id": "cnm_s_lishi_11a_1_1",
+      "type": "fill",
+      "stem": "秦朝中央实行三公九卿制，其中协助皇帝处理政务的是 ____ 官。",
+      "options": [],
+      "answer": [
+        "丞相"
+      ],
+      "explanation": [
+        "三公指丞相、太尉、御史大夫",
+        "丞相协助皇帝处理全国政务，百官之首",
+        "所以填「丞相」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "秦朝|三公九卿制"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_1_1_03",
+      "kp_id": "cnm_s_lishi_11a_1_1",
+      "type": "judge",
+      "stem": "隋唐的三省六部制与秦朝的三公九卿制在本质上是完全相同的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "秦朝三公九卿制下丞相一人之下万人之上，皇权高度集中",
+        "隋唐三省分工协作、相互牵制，削弱了相权加强了皇权",
+        "二者本质不同，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "三省六部制|三公九卿制"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_1_2_01",
+      "kp_id": "cnm_s_lishi_11a_1_2",
+      "type": "single",
+      "stem": "元朝作为最高行政机构的机构是（ ）",
+      "options": [
+        "中书省",
+        "枢密院",
+        "尚书省",
+        "军机处"
+      ],
+      "answer": [
+        "中书省"
+      ],
+      "explanation": [
+        "元朝设中书省作为最高行政机构统领全国军政事务",
+        "枢密院掌军事、尚书省掌行政",
+        "军机处是清朝机构，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "元朝|中书省"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_1_2_02",
+      "kp_id": "cnm_s_lishi_11a_1_2",
+      "type": "fill",
+      "stem": "明朝废除丞相后设立的协助皇帝处理政务的机构是 ____。",
+      "options": [],
+      "answer": [
+        "内阁"
+      ],
+      "explanation": [
+        "明太祖废丞相后皇帝政务负担加重",
+        "明成祖设内阁作为顾问机构 helping 皇帝处理政务",
+        "内阁不是法定中央机构，填「内阁」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "明朝|内阁"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_1_2_03",
+      "kp_id": "cnm_s_lishi_11a_1_2",
+      "type": "judge",
+      "stem": "明代内阁是法定的中央一级行政机构，其票拟对皇帝具有制约作用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "内阁只是皇帝的顾问机构，不是法定中央机构",
+        "票拟要经皇帝批红才能生效，无法制约皇权",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "内阁|地位"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_2_1_01",
+      "kp_id": "cnm_s_lishi_11a_2_1",
+      "type": "single",
+      "stem": "我国现存最早的一部诗歌总集是（ ）",
+      "options": [
+        "《诗经》",
+        "《楚辞》",
+        "《乐府诗集》",
+        "《史记》"
+      ],
+      "answer": [
+        "《诗经》"
+      ],
+      "explanation": [
+        "《诗经》收诗三百余篇，是我国最早的一部诗歌总集",
+        "《楚辞》由屈原开创，《史记》是第一部纪传体通史",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "诗经|文学常识"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_2_1_02",
+      "kp_id": "cnm_s_lishi_11a_2_1",
+      "type": "fill",
+      "stem": "北宋毕昇发明的印刷术是 ____ 术，显著提高了书籍的印制效率。",
+      "options": [],
+      "answer": [
+        "活字印刷"
+      ],
+      "explanation": [
+        "北宋毕昇发明泥活字印刷术",
+        "活字印刷可重复排版，显著提高印制效率",
+        "所以填「活字印刷」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "活字印刷|毕昇"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_2_1_03",
+      "kp_id": "cnm_s_lishi_11a_2_1",
+      "type": "judge",
+      "stem": "《资治通鉴》与《史记》都是纪传体通史。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《史记》是我国第一部纪传体通史，记述了从黄帝到汉武帝的历史",
+        "《资治通鉴》是编年体通史，记载从战国到五代的历史",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "资治通鉴|史记"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_2_2_01",
+      "kp_id": "cnm_s_lishi_11a_2_2",
+      "type": "single",
+      "stem": "近代中国学习西方的主张，按层次由表及里推进的正确顺序是（ ）",
+      "options": [
+        "器物—制度—思想文化",
+        "思想文化—制度—器物",
+        "制度—器物—思想文化",
+        "器物—思想文化—制度"
+      ],
+      "answer": [
+        "器物—制度—思想文化"
+      ],
+      "explanation": [
+        "洋务运动学习西方器物即技术层面",
+        "戊戌变法与辛亥革命学习制度",
+        "新文化运动深入到思想文化层面",
+        "这一历程由表及里逐步深入，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "近代中国|向西方学习"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_2_2_02",
+      "kp_id": "cnm_s_lishi_11a_2_2",
+      "type": "fill",
+      "stem": "新文化运动高举 ____ 与科学两面大旗。",
+      "options": [],
+      "answer": [
+        "民主"
+      ],
+      "explanation": [
+        "新文化运动以民主与科学为旗帜",
+        "民主指资产阶级民主思想，科学指反对愚昧迷信的理性精神",
+        "所以填「民主」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "新文化运动|旗帜"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_2_2_03",
+      "kp_id": "cnm_s_lishi_11a_2_2",
+      "type": "judge",
+      "stem": "辛亥革命推翻了封建君主专制制度，使民主共和观念深入人心。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "辛亥革命推翻清朝统治，结束了两千多年的君主专制制度",
+        "颁布《中华民国临时约法》，民主共和观念深入人心",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "辛亥革命|影响"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_3_1_01",
+      "kp_id": "cnm_s_lishi_11a_3_1",
+      "type": "single",
+      "stem": "我国社会主义建设道路的伟大历史转折点是（ ）",
+      "options": [
+        "1978年中共十一届三中全会",
+        "1949年新中国成立",
+        "1956年三大改造完成",
+        "1992年中共十四大"
+      ],
+      "answer": [
+        "1978年中共十一届三中全会"
+      ],
+      "explanation": [
+        "1978年12月十一届三中全会作出把党和国家工作中心转移到经济建设上来、实行改革开放的决策",
+        "这是新中国成立以来党的历史上具有深远意义的伟大转折",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "十一届三中全会|历史转折"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_3_1_02",
+      "kp_id": "cnm_s_lishi_11a_3_1",
+      "type": "fill",
+      "stem": "1953年中国提出过渡时期总路线，其核心内容是 ____。",
+      "options": [],
+      "answer": [
+        "一化三改"
+      ],
+      "explanation": [
+        "过渡时期总路线简称一化三改",
+        "一化指逐步实现国家的社会主义工业化",
+        "三改指对农业、手工业、资本主义工商业的社会主义改造",
+        "所以填「一化三改」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "过渡时期总路线|一化三改"
+      ]
+    },
+    {
+      "id": "q_lishi_11a_3_1_03",
+      "kp_id": "cnm_s_lishi_11a_3_1",
+      "type": "judge",
+      "stem": "改革开放的决策是在十一届三中全会上作出的，而不是在设立经济特区时才作出。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "1978年十二届三中全会就作出了改革开放的伟大决策",
+        "1980年设立深圳等经济特区是对这一决策的具体实践",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "改革开放|决策时间"
+      ]
+    }
+  ]
+}

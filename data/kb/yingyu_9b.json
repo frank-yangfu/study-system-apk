@@ -1,0 +1,1543 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "9b",
+    "stage": "初中",
+    "grade": "九年级全一册（下）",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_yingyu_9b_1_1",
+      "name": "由 how 引导的感叹句",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第一单元 How can we become good learners (Section B)",
+      "section": "Unit 1 语法·感叹句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_9_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·感叹句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "how 引导感叹句修饰形容词或副词，结构是 How + adj./adv. + 主语 + 谓语",
+        "what 引导感叹句修饰名词，结构是 What + a/an + adj. + 单数名词",
+        "how 后不接名词，what 后不直接接形容词",
+        "口语中主语和谓语常省略"
+      ],
+      "confusions": [
+        "把 How beautiful flowers! 当正确，应为 What beautiful flowers!",
+        "把 What a nice day 写成 How a nice day",
+        "漏掉单数名词前的 a 或 an"
+      ],
+      "typical_types": [
+        "选择 how 或 what",
+        "改写感叹句",
+        "判断感叹句正误"
+      ],
+      "mastery_signs": [
+        "能正确构成 what 和 how 感叹句",
+        "能完成陈述句到感叹句的转换"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_1_2",
+      "name": "宾语从句（复习）：引导词选择",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第一单元 How can we become good learners (Section B)",
+      "section": "Unit 1 语法·宾语从句复习",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·宾语从句引导词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "陈述句变宾语从句用 that，that 可省略",
+        "一般疑问句变宾语从句用 if 或 whether",
+        "特殊疑问句变宾语从句保留原疑问词作引导词",
+        "所有宾语从句都用陈述语序"
+      ],
+      "confusions": [
+        "把疑问语序带入宾语从句",
+        "该用 if 时误用 that",
+        "引导词与从句内容不对应"
+      ],
+      "typical_types": [
+        "合并句子",
+        "选择引导词",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能根据原句类型选对引导词",
+        "能保证从句陈述语序"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_2_1",
+      "name": "被动语态（复习）：各时态的被动",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第二单元 What are the shirts made of (Section B)",
+      "section": "Unit 2 语法·被动语态复习",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·被动语态综合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "被动语态的基本结构是 be + 过去分词",
+        "各时态的被动由 be 的时态变化体现，过去分词不变",
+        "一般现在时 am/is/are done，一般过去时 was/were done",
+        "一般将来时 will be done，现在完成时 have/has been done"
+      ],
+      "confusions": [
+        "把 was done 写成 was did",
+        "将来时被动漏掉 be，写成 will done",
+        "完成时被动漏掉 been，写成 has done"
+      ],
+      "typical_types": [
+        "选择被动形式",
+        "主动改被动",
+        "判断时态"
+      ],
+      "mastery_signs": [
+        "能写出四种时态的被动句",
+        "能根据时间状语选对被动时态"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_2_2",
+      "name": "含情态动词的被动语态",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第二单元 What are the shirts made of (Section B)",
+      "section": "Unit 2 语法·情态动词被动",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·情态动词被动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "含情态动词的被动结构是 情态动词 + be + 过去分词",
+        "情态动词没有人称和数的变化",
+        "否定形式是 情态动词 + not + be + 过去分词",
+        "疑问句把情态动词提到句首"
+      ],
+      "confusions": [
+        "把 must be done 写成 must done",
+        "否定式写成 mustn't be done 以外的错误形式",
+        "把 can be done 写成 can is done"
+      ],
+      "typical_types": [
+        "选择被动结构",
+        "改否定句",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能正确使用 must be done、can be done",
+        "能写出情态动词被动的否定句"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_3_1",
+      "name": "定语从句（复习）：关系代词的选用",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Could you tell me where the restrooms are (Section B)",
+      "section": "Unit 3 语法·定语从句复习",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·定语从句综合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "先行词指人用 who 或 that，指物用 which 或 that",
+        "whose 表示所属关系，后接名词",
+        "关系代词在从句中作宾语时可省略",
+        "先行词被最高级、序数词、all、only 修饰时多用 that"
+      ],
+      "confusions": [
+        "把指物的先行词用 who",
+        "whose 与 who 混用",
+        "从句中重复使用先行词"
+      ],
+      "typical_types": [
+        "选择关系代词",
+        "合并句子",
+        "判断省略"
+      ],
+      "mastery_signs": [
+        "能根据先行词和从句成分选对关系代词",
+        "能识别 whose 表示所属的场合"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_3_2",
+      "name": "定语从句：关系副词 where 与 when",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Could you tell me where the restrooms are (Section B)",
+      "section": "Unit 3 语法·关系副词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·关系副词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "关系副词 where 修饰表示地点的先行词，在从句中作地点状语",
+        "关系副词 when 修饰表示时间的先行词，作时间状语",
+        "用关系代词还是关系副词，取决于从句中缺什么成分",
+        "从句缺主语或宾语用关系代词，缺状语用关系副词"
+      ],
+      "confusions": [
+        "从句缺宾语却用 where",
+        "把 the place where I visited 当正确，visited 缺宾语应用 which",
+        "when 与 which 混用"
+      ],
+      "typical_types": [
+        "选择关系代词或关系副词",
+        "改错",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能判断从句缺的是成分还是状语",
+        "能正确使用 where 和 when 引导的定语从句"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_4_1",
+      "name": "非谓语动词：不定式与动名词的辨析",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 4,
+      "chapter": "第四单元 I used to be afraid of the dark (Section B)",
+      "section": "Unit 4 语法·非谓语辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·非谓语动词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "有些动词后只能接 to do，如 want、hope、decide、plan",
+        "有些动词后只能接 doing，如 enjoy、finish、mind、practice",
+        "有些动词后接两者但意思不同，如 remember、forget、stop",
+        "介词后一律接动名词"
+      ],
+      "confusions": [
+        "把 want doing 当正确",
+        "把 stop to do 与 stop doing 混为一谈",
+        "介词后接动词原形"
+      ],
+      "typical_types": [
+        "选择 to do 或 doing",
+        "辨析意思差异",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能列举两类动词各 4 个",
+        "能说出 stop doing 与 stop to do 的区别"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_4_2",
+      "name": "remember、forget、stop 后接 to do 与 doing 的区别",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 4,
+      "chapter": "第四单元 I used to be afraid of the dark (Section B)",
+      "section": "Unit 4 语法·非谓语辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·非谓语意思辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "remember to do 表示记得要做某事（还没做）",
+        "remember doing 表示记得做过某事（已做过）",
+        "forget to do 表示忘记要做，forget doing 表示忘记做过",
+        "stop to do 表示停下来去做另一件事，stop doing 表示停止正在做的事"
+      ],
+      "confusions": [
+        "把 remember doing 理解为记得去做",
+        "把 stop to do 理解为停止做某事",
+        "忽略语境随意选择 to do 或 doing"
+      ],
+      "typical_types": [
+        "选择正确形式",
+        "根据语境判断",
+        "翻译句子"
+      ],
+      "mastery_signs": [
+        "能准确区分三组词的含义",
+        "能根据语境选对非谓语形式"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_5_1",
+      "name": "被动语态与主动语态的选用",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 5,
+      "chapter": "第五单元 What are the shirts made of (Section A 复习)",
+      "section": "Unit 5 语法·主被动辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·主被动辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主语是动作执行者用主动语态，是承受者用被动语态",
+        "happen、appear、arrive 等不及物动词没有被动语态",
+        "sell、write、read 等词可用主动形式表被动意义",
+        "判断语态先看主语与动词的逻辑关系"
+      ],
+      "confusions": [
+        "把不及物动词用于被动，如 was happened",
+        "把 The book sells well 改成 is sold well",
+        "忽略主语是执行者仍用被动"
+      ],
+      "typical_types": [
+        "选择主动或被动",
+        "改错",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能准确判断主被动",
+        "能说出 3 个无被动的动词"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_6_1",
+      "name": "it 作形式主语与形式宾语",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 6,
+      "chapter": "第六单元 When was it invented (Section B)",
+      "section": "Unit 6 语法·it 的用法",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·it 形式主语",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "it 可作形式主语，真正的主语是不定式或从句",
+        "It's important to learn English well. 中 it 是形式主语",
+        "it 可作形式宾语，如 I find it hard to learn maths",
+        "it 还可指时间、天气、距离等"
+      ],
+      "confusions": [
+        "把 It's important to learn 写成 To learn is it important",
+        "形式宾语后漏掉真正的宾语 to do",
+        "把 it 与 this、that 混用"
+      ],
+      "typical_types": [
+        "选择 it 的位置",
+        "改写句子",
+        "判断 it 的作用"
+      ],
+      "mastery_signs": [
+        "能正确使用 it 作形式主语",
+        "能识别 it 指代时间天气的用法"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_7_1",
+      "name": "情态动词表推测：must、may、can't",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 7,
+      "chapter": "第七单元 Teenagers should be allowed to choose their own clothes (Section B)",
+      "section": "Unit 7 语法·情态动词推测",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·情态动词表推测",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "must 表示肯定的推测，意为「一定」",
+        "may 表示可能性较小的推测，意为「可能」",
+        "can't 表示否定的推测，意为「不可能」",
+        "mustn't 表示禁止，不能用于表示推测"
+      ],
+      "confusions": [
+        "用 mustn't 表示否定的推测",
+        "把 can't 与 mustn't 混用",
+        "忽略语境中证据的强弱"
+      ],
+      "typical_types": [
+        "根据语境选择情态动词",
+        "判断推测语气",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能用 must、may、can't 表示三种推测",
+        "能区分 can't 与 mustn't"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_8_1",
+      "name": "状语从句：if、unless 与 as soon as",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 8,
+      "chapter": "第八单元 It must belong to Carla (Section B)",
+      "section": "Unit 8 语法·条件状语从句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·条件状语从句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "if 引导条件状语从句，意为「如果」",
+        "unless 意为「除非」，相当于 if... not",
+        "主句用一般将来时，if、unless 从句用一般现在时",
+        "as soon as 意为「一……就」，主将从现同样适用"
+      ],
+      "confusions": [
+        "把 if 从句也用 will，写成 if it will rain",
+        "把 unless 与 if 等同",
+        "主从句时态搭配错误"
+      ],
+      "typical_types": [
+        "选择 if 或 unless",
+        "时态填空",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能正确使用主将从现规则",
+        "能用 unless 改写 if... not"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9b_9_1",
+      "name": "初中核心语法综合：时态、语态与从句",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（下）",
+      "book_id": "9b",
+      "chapter_no": 9,
+      "chapter": "第九单元 综合复习",
+      "section": "Unit 9 语法·综合复习",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9b_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·语法综合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "判断时态看时间状语和语境",
+        "判断语态看主语与动词的逻辑关系",
+        "判断从句类型看它修饰或充当什么成分",
+        "主从复合句要注意时态呼应与陈述语序"
+      ],
+      "confusions": [
+        "多个考点叠加时只抓一个而忽略其他",
+        "从句语序与主句时态同时出错",
+        "被动语态中混入主动结构"
+      ],
+      "typical_types": [
+        "综合选择",
+        "改错",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能在复杂句中同时处理时态、语态、从句",
+        "能独立完成中考难度的单句改错"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_9b_1_1_1",
+      "kp_id": "cnm_j_yingyu_9b_1_1",
+      "type": "single",
+      "stem": "___ beautiful the West Lake is in spring! Many visitors come to take photos.",
+      "options": [
+        "How",
+        "What",
+        "What a",
+        "How a"
+      ],
+      "answer": [
+        "How"
+      ],
+      "explanation": [
+        "beautiful 是形容词，感叹句用 How 引导。",
+        "结构是 How + 形容词 + 主语 + 谓语，即 How beautiful the West Lake is。",
+        "What 引导感叹句时要修饰名词，如 What a beautiful lake!"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感叹句",
+        "how"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_1_1_2",
+      "kp_id": "cnm_j_yingyu_9b_1_1",
+      "type": "single",
+      "stem": "___ good news it is! Our team won the first prize.",
+      "options": [
+        "What",
+        "What a",
+        "How",
+        "How a"
+      ],
+      "answer": [
+        "What"
+      ],
+      "explanation": [
+        "news 是不可数名词，感叹句用 What 引导。",
+        "结构是 What + 形容词 + 不可数名词 + 主语 + 谓语。",
+        "不可数名词前不能加 a，所以不能选 What a。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "感叹句",
+        "what"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_1_1_3",
+      "kp_id": "cnm_j_yingyu_9b_1_1",
+      "type": "fill",
+      "stem": "把「The film is very interesting.」改为感叹句：___ interesting the film is!",
+      "options": [],
+      "answer": [
+        "How"
+      ],
+      "explanation": [
+        "interesting 是形容词，用 How 引导感叹句。",
+        "结构是 How + 形容词 + 主语 + 谓语。",
+        "也可写成 What an interesting film it is!。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "感叹句",
+        "how"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_1_2_1",
+      "kp_id": "cnm_j_yingyu_9b_1_2",
+      "type": "single",
+      "stem": "— Do you know ___ the meeting will start? — At nine o'clock.",
+      "options": [
+        "when",
+        "where",
+        "how",
+        "why"
+      ],
+      "answer": [
+        "when"
+      ],
+      "explanation": [
+        "答语 At nine o'clock 表示时间，所以问「会议何时开始」。",
+        "when 作宾语从句的引导词，从句用陈述语序 will start。",
+        "where 问地点，how 问方式，都不符合答语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "宾语从句",
+        "引导词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_1_2_2",
+      "kp_id": "cnm_j_yingyu_9b_1_2",
+      "type": "single",
+      "stem": "合并句子：Does he like music? I want to know. → I want to know ___ he likes music.",
+      "options": [
+        "if",
+        "that",
+        "what",
+        "which"
+      ],
+      "answer": [
+        "if"
+      ],
+      "explanation": [
+        "原句是一般疑问句，变宾语从句用 if 或 whether。",
+        "从句要用陈述语序，即 he likes music。",
+        "that 只能引导陈述句变来的宾语从句。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "宾语从句",
+        "if"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_1_2_3",
+      "kp_id": "cnm_j_yingyu_9b_1_2",
+      "type": "judge",
+      "stem": "宾语从句无论由 that、if 还是疑问词引导，都必须使用陈述语序。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 I don't know if he will come. 中 he will come 是陈述语序。",
+        "再如 Tell me what you want. 中 what you want 也是陈述语序。",
+        "疑问语序只保留在主句，从句一律陈述语序。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "宾语从句",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_2_1_1",
+      "kp_id": "cnm_j_yingyu_9b_2_1",
+      "type": "single",
+      "stem": "The classroom ___ by the students every day, so it is always clean.",
+      "options": [
+        "is cleaned",
+        "cleans",
+        "was cleaned",
+        "is cleaning"
+      ],
+      "answer": [
+        "is cleaned"
+      ],
+      "explanation": [
+        "classroom 是被打扫的对象，用被动语态。",
+        "every day 表示经常性，用一般现在时，主语单数用 is。",
+        "clean 的过去分词是 cleaned，所以填 is cleaned。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "一般现在时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_2_1_2",
+      "kp_id": "cnm_j_yingyu_9b_2_1",
+      "type": "single",
+      "stem": "A new hospital ___ in our city next year.",
+      "options": [
+        "will be built",
+        "will built",
+        "is built",
+        "has been built"
+      ],
+      "answer": [
+        "will be built"
+      ],
+      "explanation": [
+        "next year 表示将来，用一般将来时被动。",
+        "将来时被动结构是 will be + 过去分词。",
+        "build 的过去分词是 built，所以填 will be built。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "被动语态",
+        "一般将来时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_2_1_3",
+      "kp_id": "cnm_j_yingyu_9b_2_1",
+      "type": "judge",
+      "stem": "一般过去时的被动语态结构是 was/were + 过去分词，主语是复数时用 were。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 The trees were planted last spring. 中主语复数用 were。",
+        "再如 The bridge was built in 1998. 中主语单数用 was。",
+        "过去分词不随时态变化，变化的只是 be 动词。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "一般过去时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_2_2_1",
+      "kp_id": "cnm_j_yingyu_9b_2_2",
+      "type": "single",
+      "stem": "Waste paper must ___ into the correct bin to protect the environment.",
+      "options": [
+        "be put",
+        "put",
+        "been put",
+        "be putting"
+      ],
+      "answer": [
+        "be put"
+      ],
+      "explanation": [
+        "含情态动词的被动结构是 must be + 过去分词。",
+        "put 的过去分词仍是 put，所以是 must be put。",
+        "不能写成 must put 或 must been put。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "情态动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_2_2_2",
+      "kp_id": "cnm_j_yingyu_9b_2_2",
+      "type": "single",
+      "stem": "These old buildings ___ down, because they are very dangerous now.",
+      "options": [
+        "must be pulled",
+        "must pulled",
+        "must be pulling",
+        "must been pulled"
+      ],
+      "answer": [
+        "must be pulled"
+      ],
+      "explanation": [
+        "情态动词 must 表示必须，被动结构是 must be + 过去分词。",
+        "pull down 是短语动词，变被动时 down 要保留。",
+        "所以填 must be pulled down。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "被动语态",
+        "情态动词",
+        "短语动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_2_2_3",
+      "kp_id": "cnm_j_yingyu_9b_2_2",
+      "type": "fill",
+      "stem": "改否定句：The homework can be finished today. → The homework ___ ___ finished today.",
+      "options": [],
+      "answer": [
+        "can't be",
+        "cannot be",
+        "can not be"
+      ],
+      "explanation": [
+        "含情态动词的被动否定结构是 情态动词 + not + be + 过去分词。",
+        "所以改为 The homework can't be finished today.。",
+        "注意 not 要放在 be 之前，不能写成 can be not finished。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "被动语态",
+        "否定句"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_3_1_1",
+      "kp_id": "cnm_j_yingyu_9b_3_1",
+      "type": "single",
+      "stem": "The woman ___ is standing at the gate is our new head teacher.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answer": [
+        "who"
+      ],
+      "explanation": [
+        "先行词 the woman 指人，关系代词用 who。",
+        "who 在从句中作主语，后面紧跟 is standing。",
+        "which 只能指物，whose 表示所属关系。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "who"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_3_1_2",
+      "kp_id": "cnm_j_yingyu_9b_3_1",
+      "type": "single",
+      "stem": "I like the song ___ has a beautiful melody, and I listen to it every day.",
+      "options": [
+        "that",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "先行词 the song 指物，关系代词可用 that 或 which。",
+        "that 在从句中作主语，后面紧跟 has。",
+        "who 只能指人，不能修饰物。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "定语从句",
+        "that"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_3_1_3",
+      "kp_id": "cnm_j_yingyu_9b_3_1",
+      "type": "judge",
+      "stem": "「The boy who mother is a doctor」中 who 用得不对，应改为 whose。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "whose 表示所属关系，修饰后面的名词 mother。",
+        "句意为「母亲是医生的那个男孩」，所属关系要用 whose。",
+        "who 只表示「谁」，不能表示所属。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "whose"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_3_2_1",
+      "kp_id": "cnm_j_yingyu_9b_3_2",
+      "type": "single",
+      "stem": "This is the village ___ I spent my childhood, and I still miss it.",
+      "options": [
+        "where",
+        "which",
+        "that",
+        "when"
+      ],
+      "answer": [
+        "where"
+      ],
+      "explanation": [
+        "先行词 the village 表示地点，从句中 spent 不缺宾语。",
+        "spent my childhood 已经完整，缺的是地点状语，用 where。",
+        "若用 which，从句就缺介词，如 in which 才成立。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "关系副词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_3_2_2",
+      "kp_id": "cnm_j_yingyu_9b_3_2",
+      "type": "single",
+      "stem": "I'll never forget the day ___ we first met in Xining.",
+      "options": [
+        "when",
+        "which",
+        "that",
+        "where"
+      ],
+      "answer": [
+        "when"
+      ],
+      "explanation": [
+        "先行词 the day 表示时间，从句中 met 不缺主语或宾语。",
+        "缺的是时间状语，所以用关系副词 when。",
+        "若用 which，要说 on which we first met。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "关系副词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_3_2_3",
+      "kp_id": "cnm_j_yingyu_9b_3_2",
+      "type": "fill",
+      "stem": "改错：This is the house where he bought last year. → This is the house ___ he bought last year.",
+      "options": [],
+      "answer": [
+        "which",
+        "that"
+      ],
+      "explanation": [
+        "bought 是及物动词，后面缺宾语，所以不能用关系副词 where。",
+        "缺宾语时要用关系代词 which 或 that。",
+        "正确句子是 This is the house which he bought last year.。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "定语从句",
+        "关系代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_4_1_1",
+      "kp_id": "cnm_j_yingyu_9b_4_1",
+      "type": "single",
+      "stem": "My mother is good at ___ dumplings, and she makes them every Spring Festival.",
+      "options": [
+        "making",
+        "make",
+        "to make",
+        "made"
+      ],
+      "answer": [
+        "making"
+      ],
+      "explanation": [
+        "be good at 中 at 是介词，后面要接动名词。",
+        "make 加 -ing 变成 making，所以填 making。",
+        "注意不能说 be good at make 或 be good at to make。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动名词",
+        "介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_4_1_2",
+      "kp_id": "cnm_j_yingyu_9b_4_1",
+      "type": "single",
+      "stem": "— Would you like ___ shopping with me? — Sorry, I'm busy ___ my homework.",
+      "options": [
+        "to go; doing",
+        "going; to do",
+        "to go; to do",
+        "going; doing"
+      ],
+      "answer": [
+        "to go; doing"
+      ],
+      "explanation": [
+        "would like to do sth. 表示想要做某事，用 to go。",
+        "be busy doing sth. 表示忙于做某事，用 doing。",
+        "注意 be busy 后不能接 to do。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "非谓语动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_4_1_3",
+      "kp_id": "cnm_j_yingyu_9b_4_1",
+      "type": "judge",
+      "stem": "「She finished to write the letter.」是正确的英语句子。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "finish 后只能接动名词，不能接不定式。",
+        "正确说法是 She finished writing the letter.。",
+        "同类动词还有 enjoy、mind、practice。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "非谓语动词",
+        "finish"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_4_2_1",
+      "kp_id": "cnm_j_yingyu_9b_4_2",
+      "type": "single",
+      "stem": "— Did you remember ___ the door? — Yes, I locked it before I left.",
+      "options": [
+        "to lock",
+        "locking",
+        "lock",
+        "locked"
+      ],
+      "answer": [
+        "to lock"
+      ],
+      "explanation": [
+        "句意强调「是否记得要去锁门」，且答语说锁了。",
+        "remember to do sth. 表示记得要做某事，符合语境。",
+        "remember doing 表示记得做过某事，与此处问询不同。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "非谓语动词",
+        "remember"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_4_2_2",
+      "kp_id": "cnm_j_yingyu_9b_4_2",
+      "type": "single",
+      "stem": "He was so tired that he stopped ___ a rest by the road.",
+      "options": [
+        "to have",
+        "having",
+        "have",
+        "had"
+      ],
+      "answer": [
+        "to have"
+      ],
+      "explanation": [
+        "stop to do sth. 表示停下来去做另一件事，这里指停下休息。",
+        "stop doing sth. 表示停止正在做的事。",
+        "由句意「太累了，停下来休息一下」可知用 to have。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "非谓语动词",
+        "stop"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_4_2_3",
+      "kp_id": "cnm_j_yingyu_9b_4_2",
+      "type": "fill",
+      "stem": "用括号内词的适当形式填空：I'll never forget ___ (visit) the Great Wall for the first time.",
+      "options": [],
+      "answer": [
+        "visiting"
+      ],
+      "explanation": [
+        "forget doing sth. 表示忘记做过某事，此处强调难忘的经历。",
+        "由 never forget 和「第一次游览长城」可知是已发生的事。",
+        "所以填 visiting，写成 forget visiting。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "非谓语动词",
+        "forget"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_5_1_1",
+      "kp_id": "cnm_j_yingyu_9b_5_1",
+      "type": "single",
+      "stem": "The accident ___ on this road last night, and two people were hurt.",
+      "options": [
+        "happened",
+        "was happened",
+        "is happened",
+        "was happening"
+      ],
+      "answer": [
+        "happened"
+      ],
+      "explanation": [
+        "happen 是不及物动词，没有被动语态。",
+        "last night 表示过去，用过去式 happened。",
+        "写成 was happened 是典型的语态误用。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "主动语态",
+        "不及物动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_5_1_2",
+      "kp_id": "cnm_j_yingyu_9b_5_1",
+      "type": "single",
+      "stem": "This kind of book ___ well, so the bookstore orders more every month.",
+      "options": [
+        "sells",
+        "is sold",
+        "sold",
+        "was sold"
+      ],
+      "answer": [
+        "sells"
+      ],
+      "explanation": [
+        "sell 可用主动形式表被动意义，表示「卖得好」。",
+        "主语 This kind of book 视为单数，动词用 sells。",
+        "写成 is sold well 是常见误用，sold well 不与 is 搭配表畅销。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "主动表被动"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_5_1_3",
+      "kp_id": "cnm_j_yingyu_9b_5_1",
+      "type": "judge",
+      "stem": "「The new machine was arrived yesterday.」是正确的被动语态句子。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "arrive 是不及物动词，不能用于被动语态。",
+        "正确说法是 The new machine arrived yesterday.。",
+        "happen、appear、arrive 等词都只有主动形式。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "不及物动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_6_1_1",
+      "kp_id": "cnm_j_yingyu_9b_6_1",
+      "type": "single",
+      "stem": "___ is very important for teenagers to get enough sleep every night.",
+      "options": [
+        "It",
+        "This",
+        "That",
+        "What"
+      ],
+      "answer": [
+        "It"
+      ],
+      "explanation": [
+        "it 作形式主语，真正的主语是后面的不定式 to get enough sleep。",
+        "结构是 It is + adj. + for sb. + to do sth.。",
+        "不能用 This 或 That 作形式主语。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "it",
+        "形式主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_6_1_2",
+      "kp_id": "cnm_j_yingyu_9b_6_1",
+      "type": "single",
+      "stem": "I find ___ hard to learn English grammar well, but I won't give up.",
+      "options": [
+        "it",
+        "this",
+        "that",
+        "one"
+      ],
+      "answer": [
+        "it"
+      ],
+      "explanation": [
+        "it 作形式宾语，真正的宾语是后面的 to learn English grammar。",
+        "结构是 find it + adj. + to do sth.。",
+        "形式宾语只能用 it，不能用 this 或 that。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "it",
+        "形式宾语"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_6_1_3",
+      "kp_id": "cnm_j_yingyu_9b_6_1",
+      "type": "fill",
+      "stem": "改同义句：To learn a foreign language is not easy. → ___ is not easy to learn a foreign language.",
+      "options": [],
+      "answer": [
+        "It"
+      ],
+      "explanation": [
+        "不定式作主语时，常用 it 作形式主语，把不定式后置。",
+        "所以写成 It is not easy to learn a foreign language.。",
+        "it 在此没有实际意义，只起语法作用。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "it",
+        "形式主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_7_1_1",
+      "kp_id": "cnm_j_yingyu_9b_7_1",
+      "type": "single",
+      "stem": "— Whose English book is this? — It ___ be Mary's. Look, her name is on it.",
+      "options": [
+        "must",
+        "may",
+        "can't",
+        "mustn't"
+      ],
+      "answer": [
+        "must"
+      ],
+      "explanation": [
+        "书上有 Mary 的名字，这是很强的证据，表示肯定推测。",
+        "must 表示「一定」，用于肯定推测。",
+        "can't 表示「不可能」，与证据矛盾。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "情态动词",
+        "推测"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_7_1_2",
+      "kp_id": "cnm_j_yingyu_9b_7_1",
+      "type": "single",
+      "stem": "— Who is knocking at the door? — It ___ be Tom. He is in Beijing now.",
+      "options": [
+        "can't",
+        "mustn't",
+        "must",
+        "may"
+      ],
+      "answer": [
+        "can't"
+      ],
+      "explanation": [
+        "Tom 现在在北京，所以不可能是他，用否定推测。",
+        "can't 表示「不可能」，用于否定推测。",
+        "mustn't 表示禁止，不能用于推测。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "推测"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_7_1_3",
+      "kp_id": "cnm_j_yingyu_9b_7_1",
+      "type": "judge",
+      "stem": "表示否定的推测要用 can't，而不能用 mustn't，因为 mustn't 表示禁止。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 It can't be true. 表示「这不可能是真的」。",
+        "mustn't 意为「不准、禁止」，如 You mustn't smoke here.。",
+        "两者含义完全不同，不能互换。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "推测"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_8_1_1",
+      "kp_id": "cnm_j_yingyu_9b_8_1",
+      "type": "single",
+      "stem": "If it ___ tomorrow, we will stay at home and watch a movie.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "is raining"
+      ],
+      "answer": [
+        "rains"
+      ],
+      "explanation": [
+        "if 引导条件状语从句，主句用一般将来时 will stay。",
+        "从句要用一般现在时表示将来，即「主将从现」。",
+        "所以填 rains，不能写 will rain。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "条件状语从句",
+        "主将从现"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_8_1_2",
+      "kp_id": "cnm_j_yingyu_9b_8_1",
+      "type": "single",
+      "stem": "You will miss the bus ___ you leave now.",
+      "options": [
+        "unless",
+        "if",
+        "because",
+        "though"
+      ],
+      "answer": [
+        "unless"
+      ],
+      "explanation": [
+        "句意是「除非你现在就走，否则会错过公交车」。",
+        "unless 意为「除非」，相当于 if... not。",
+        "if 表肯定条件，此处逻辑不通。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "条件状语从句",
+        "unless"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_8_1_3",
+      "kp_id": "cnm_j_yingyu_9b_8_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：As soon as he ___ (arrive) in Xining, he will call you.",
+      "options": [],
+      "answer": [
+        "arrives"
+      ],
+      "explanation": [
+        "as soon as 引导时间状语从句，主句用一般将来时。",
+        "从句用一般现在时表示将来，主语 he 是第三人称单数。",
+        "所以填 arrives，不能写 will arrive。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "状语从句",
+        "主将从现"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_9_1_1",
+      "kp_id": "cnm_j_yingyu_9b_9_1",
+      "type": "single",
+      "stem": "The bridge ___ in 1998, and it ___ by thousands of people every day now.",
+      "options": [
+        "was built; is used",
+        "is built; was used",
+        "was built; was used",
+        "is built; is used"
+      ],
+      "answer": [
+        "was built; is used"
+      ],
+      "explanation": [
+        "in 1998 是过去时间，桥是被建的，用一般过去时被动。",
+        "every day now 是现在时间，桥是被使用的，用一般现在时被动。",
+        "两空分别对应 was built 与 is used。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "时态语态综合"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_9_1_2",
+      "kp_id": "cnm_j_yingyu_9b_9_1",
+      "type": "single",
+      "stem": "Do you know the girl ___ won the English speech contest last week?",
+      "options": [
+        "who",
+        "which",
+        "what",
+        "when"
+      ],
+      "answer": [
+        "who"
+      ],
+      "explanation": [
+        "先行词 the girl 指人，关系代词用 who。",
+        "who 在从句中作主语，后面紧跟 won。",
+        "本句主句是 Do you know，容易误判为宾语从句，其实是定语从句。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "从句辨析",
+        "定语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_9b_9_1_3",
+      "kp_id": "cnm_j_yingyu_9b_9_1",
+      "type": "judge",
+      "stem": "在「I don't know where he lives.」中，where he lives 是宾语从句，用陈述语序。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "where he lives 作 know 的宾语，属于宾语从句。",
+        "从句中 he 是主语，lives 是谓语，为陈述语序。",
+        "若写成 where does he live 就是疑问语序，错误。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "宾语从句",
+        "语序"
+      ]
+    }
+  ]
+}

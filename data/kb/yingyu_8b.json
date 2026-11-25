@@ -1,0 +1,1536 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "8b",
+    "stage": "初中",
+    "grade": "八年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_yingyu_8b_1_1",
+      "name": "一般过去时与现在完成时的区别",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 1,
+      "chapter": "第一单元 What's the matter",
+      "section": "Unit 1 语法·时态辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·时态辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时强调过去某时的动作，与具体过去时间连用",
+        "现在完成时强调过去动作对现在的影响，不与具体过去时间连用",
+        "already 多用于肯定句，yet 多用于否定句和疑问句",
+        "just、ever、never 常与现在完成时连用"
+      ],
+      "confusions": [
+        "把 yesterday 与现在完成时连用",
+        "把 have been to 与 have gone to 混用",
+        "already 与 yet 的位置用错"
+      ],
+      "typical_types": [
+        "选择正确时态",
+        "改错",
+        "辨析 have been to 与 have gone to"
+      ],
+      "mastery_signs": [
+        "能凭时间状语判断用哪种时态",
+        "能说出 already 与 yet 的区别"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_1_2",
+      "name": "have been to 与 have gone to",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 1,
+      "chapter": "第一单元 What's the matter",
+      "section": "Unit 1 语法·现在完成时",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·完成时句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "have been to 表示曾经去过某地，人已回来",
+        "have gone to 表示已去某地，人不在此处",
+        "have been in 表示在某地待了多久",
+        "三者后接地点名词，不能接 home、here 等副词"
+      ],
+      "confusions": [
+        "把 have been to 与 have gone to 混为一谈",
+        "说 She has gone to Beijing twice，与「去过两次」矛盾",
+        "漏掉 have，只写 been to"
+      ],
+      "typical_types": [
+        "选择句型",
+        "根据语境判断",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能准确区分 been to 与 gone to",
+        "能用 have been in 表达居留时长"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_2_1",
+      "name": "现在完成时（二）：since 与 for",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 2,
+      "chapter": "第二单元 I'll help to clean up the city parks",
+      "section": "Unit 2 语法·since/for",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·since 与 for",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "since 后接时间点，如 since 2020、since last year",
+        "for 后接时间段，如 for three years、for two months",
+        "现在完成时可与 since、for 引导的时间状语连用",
+        "非延续性动词不能与 since、for 连用，如不能写 has bought for two years"
+      ],
+      "confusions": [
+        "把 since three years 当正确",
+        "把 for 2020 当正确",
+        "把 has died for two years 当正确"
+      ],
+      "typical_types": [
+        "选择 since 或 for",
+        "改错",
+        "用完成时表达持续"
+      ],
+      "mastery_signs": [
+        "能正确使用 since 和 for",
+        "能说出 2 个非延续性动词"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_2_2",
+      "name": "现在完成时的构成与过去分词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 2,
+      "chapter": "第二单元 I'll help to clean up the city parks",
+      "section": "Unit 2 语法·完成时构成",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·过去分词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "现在完成时结构是 have/has + 过去分词",
+        "主语是第三人称单数时用 has",
+        "规则动词的过去分词与过去式相同，加 -ed",
+        "不规则动词的过去分词要单独记，如 see→seen、do→done"
+      ],
+      "confusions": [
+        "把 He have finished 当正确",
+        "把 go 的过去分词写成 goed 或 went",
+        "写 have went 这类错误组合"
+      ],
+      "typical_types": [
+        "选择 have 或 has",
+        "写出过去分词",
+        "补全完成时句子"
+      ],
+      "mastery_signs": [
+        "能写出 10 个不规则过去分词",
+        "能正确使用 has 与 have"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_3_1",
+      "name": "could 表示请求与建议",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Could you please clean your room",
+      "section": "Unit 3 语法·could",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·could 的用法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Could you please...? 表示礼貌请求，后接动词原形",
+        "回答可用 Sure、Of course、Sorry, I can't",
+        "Could I...? 表示请求许可",
+        "could 在此不表示过去，而是委婉语气"
+      ],
+      "confusions": [
+        "在 please 后接 to do",
+        "回答时用 Yes, I could. 生硬",
+        "把 Could you 与 Would you like 的答语混用"
+      ],
+      "typical_types": [
+        "选择 could 或 can",
+        "完成对话",
+        "判断礼貌程度"
+      ],
+      "mastery_signs": [
+        "能用 Could you please 提出请求",
+        "能给出得体的应答"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_3_2",
+      "name": "would like 与 would rather",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 3,
+      "chapter": "第三单元 Could you please clean your room",
+      "section": "Unit 3 语法·would",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·would like",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "would like to do sth. 表示想要做某事",
+        "would like sth. 表示想要某物",
+        "would like sb. to do sth. 表示希望某人做某事",
+        "would rather do sth. 表示宁愿做某事"
+      ],
+      "confusions": [
+        "把 would like doing 当正确",
+        "在 would like 后漏掉 to",
+        "把 would rather 后接 to do"
+      ],
+      "typical_types": [
+        "选择 would like 的句式",
+        "完成句子",
+        "判断搭配正误"
+      ],
+      "mastery_signs": [
+        "能正确使用 would like 的三种句式",
+        "能区分 would like 与 would rather"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_4_1",
+      "name": "现在完成时（三）：already、yet、ever、never",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Why don't you talk to your parents",
+      "section": "Unit 4 语法·完成时副词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·完成时时间副词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "already 意为已经，用于肯定句，放在 have 之后",
+        "yet 意为还、已经，用于否定句和疑问句，放句末",
+        "ever 意为曾经，多用于疑问句",
+        "never 意为从未，本身含否定意义"
+      ],
+      "confusions": [
+        "把 already 放在句末",
+        "把 never 与 not 连用，写成 haven't never",
+        "把 ever 用于肯定陈述句"
+      ],
+      "typical_types": [
+        "选择 already 或 yet",
+        "完成对话",
+        "判断副词位置"
+      ],
+      "mastery_signs": [
+        "能正确使用 4 个完成时副词",
+        "能说出 never 与 not ever 的关系"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_4_2",
+      "name": "现在完成时（四）：短暂性动词与延续性动词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Why don't you talk to your parents",
+      "section": "Unit 4 语法·延续性动词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·短暂性动词转换",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "短暂性动词表示瞬间动作，不能与 since、for 连用",
+        "buy 可转换为 have，borrow 转换为 keep",
+        "die 转换为 be dead，leave 转换为 be away",
+        "join 转换为 be in 或 be a member of"
+      ],
+      "confusions": [
+        "写 has bought the bike for two years",
+        "写 has died for three years",
+        "写 has joined the club since 2020"
+      ],
+      "typical_types": [
+        "选择正确的转换形式",
+        "改错",
+        "同义句改写"
+      ],
+      "mastery_signs": [
+        "能说出 4 组短暂性动词的转换",
+        "能判断句子是否可用 for 短语"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_5_1",
+      "name": "过去进行时",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 5,
+      "chapter": "第五单元 What were you doing when the rainstorm came",
+      "section": "Unit 5 语法·过去进行时",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·过去进行时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "过去进行时结构是 was/were + doing，表示过去某时正在进行的动作",
+        "主语单数用 was，复数和 you 用 were",
+        "常与 at that time、at eight last night 连用",
+        "when 引导的从句常用一般过去时，主句常用过去进行时"
+      ],
+      "confusions": [
+        "漏掉 was/were，只写 He reading",
+        "把 when 与 while 的用法混淆",
+        "把过去进行时与一般过去时的时间状语弄混"
+      ],
+      "typical_types": [
+        "选择 was 或 were",
+        "看图描述",
+        "时态填空"
+      ],
+      "mastery_signs": [
+        "能描述过去某一时刻正在做的事",
+        "能区分 when 与 while 的从句时态"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_6_1",
+      "name": "状语从句（一）：when 与 while",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 6,
+      "chapter": "第六单元 An old man tried to move the mountains",
+      "section": "Unit 6 语法·when/while",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·when 与 while",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "when 可指时间点也可指时间段，从句动词可用短暂性或延续性",
+        "while 只指时间段，从句动词必须是延续性动词",
+        "while 从句常用进行时",
+        "when 从句动作可先于、同时或后于主句动作"
+      ],
+      "confusions": [
+        "把 while 与短暂性动词连用，如 while he arrived",
+        "把 when 与 while 完全等同",
+        "主从句时态搭配错误"
+      ],
+      "typical_types": [
+        "选择 when 或 while",
+        "合并句子",
+        "判断从句动词"
+      ],
+      "mastery_signs": [
+        "能正确区分 when 与 while",
+        "能用状语从句叙述一件事"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_7_1",
+      "name": "反意疑问句",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 7,
+      "chapter": "第七单元 What's the highest mountain in the world",
+      "section": "Unit 7 语法·反意疑问句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·反意疑问句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "反意疑问句由「陈述句 + 简短问句」构成，前肯后否、前否后肯",
+        "简短问句的主语用代词，不用名词",
+        "陈述句中有 never、hardly、nothing 等否定词时，问句用肯定形式",
+        "回答按事实作答，Yes 后接肯定，No 后接否定"
+      ],
+      "confusions": [
+        "把前否后肯的答语按汉语习惯回答",
+        "把 hardly 当作肯定词",
+        "简短问句重复主语名词"
+      ],
+      "typical_types": [
+        "补全反意疑问句",
+        "选择正确答语",
+        "判断肯定否定搭配"
+      ],
+      "mastery_signs": [
+        "能正确补全反意疑问句",
+        "能按事实回答前否后肯的问句"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_8_1",
+      "name": "形容词和副词的最高级（复习与拓展）",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 8,
+      "chapter": "第八单元 Have you read Treasure Island yet",
+      "section": "Unit 8 语法·最高级拓展",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·最高级用法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "最高级前一般加 the，副词最高级前可省略",
+        "one of the + 最高级 + 复数名词表示「最……之一」",
+        "最高级可用 by far、much 等修饰",
+        "比较级 + than any other + 单数名词 = 最高级"
+      ],
+      "confusions": [
+        "one of the 后接单数名词",
+        "最高级前有物主代词时再加 the，如 my the best friend",
+        "把比较级与最高级的范围混淆"
+      ],
+      "typical_types": [
+        "同义句转换",
+        "选择正确形式",
+        "用最高级描述"
+      ],
+      "mastery_signs": [
+        "能完成比较级与最高级的同义转换",
+        "能正确使用 one of the 结构"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_8b_9_1",
+      "name": "现在完成时与一般过去时的语境判断",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 9,
+      "chapter": "第九单元 Have you ever been to a museum",
+      "section": "Unit 9 语法·时态综合",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·完成时综合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "问「曾经做过某事」用 Have you ever done...?",
+        "答语中给出具体过去时间时改用一般过去时",
+        "现在完成时不与 yesterday、last year 等具体过去时间连用",
+        "经历类表达常用 have been to、have never done"
+      ],
+      "confusions": [
+        "在完成时句子中加入 last year",
+        "把 Have you ever been 与 Did you ever go 混用",
+        "答语时态与问句不一致却仍算正确"
+      ],
+      "typical_types": [
+        "完成对话",
+        "判断时态正误",
+        "改写句子"
+      ],
+      "mastery_signs": [
+        "能在对话中正确切换两种时态",
+        "能说出完成时的使用限制"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_8b_1_1_1",
+      "kp_id": "cnm_j_yingyu_8b_1_1",
+      "type": "single",
+      "stem": "— ___ you ever ___ to the Palace Museum? — Yes, I went there last summer.",
+      "options": [
+        "Have; been",
+        "Have; gone",
+        "Did; go",
+        "Do; go"
+      ],
+      "answer": [
+        "Have; been"
+      ],
+      "explanation": [
+        "ever 是现在完成时的标志词，问「曾经去过」。",
+        "have been to 表示曾经去过某地，人已回来。",
+        "答语用一般过去时并给出 last summer 这一具体时间。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "have been to"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_1_1_2",
+      "kp_id": "cnm_j_yingyu_8b_1_1",
+      "type": "single",
+      "stem": "— Where is your father? — He ___ to Shanghai. He will be back on Friday.",
+      "options": [
+        "has gone",
+        "has been",
+        "went",
+        "goes"
+      ],
+      "answer": [
+        "has gone"
+      ],
+      "explanation": [
+        "人不在这里，且还要回来，说明他去了上海。",
+        "have gone to 表示已去某地，人不在此处。",
+        "have been to 表示去过已回来，与语境不符。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "have gone to"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_1_1_3",
+      "kp_id": "cnm_j_yingyu_8b_1_1",
+      "type": "judge",
+      "stem": "现在完成时可以和 yesterday、last week 这类表示具体过去时间的状语连用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "现在完成时强调对现在的影响，不能与具体过去时间连用。",
+        "I have finished my homework yesterday. 是病句。",
+        "应改为 I finished my homework yesterday.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "时间状语"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_1_2_1",
+      "kp_id": "cnm_j_yingyu_8b_1_2",
+      "type": "single",
+      "stem": "My uncle ___ Beijing twice, so he knows the city very well.",
+      "options": [
+        "has been to",
+        "has gone to",
+        "has been in",
+        "went to"
+      ],
+      "answer": [
+        "has been to"
+      ],
+      "explanation": [
+        "twice 表示去过两次，人已回来且了解这座城市。",
+        "have been to 后接地点，表示曾经去过。",
+        "has gone to 表示去了还没回来，不能接次数。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "have been to",
+        "have gone to"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_1_2_2",
+      "kp_id": "cnm_j_yingyu_8b_1_2",
+      "type": "single",
+      "stem": "She ___ Shanghai for three years, and she likes the city very much.",
+      "options": [
+        "has been in",
+        "has been to",
+        "has gone to",
+        "went to"
+      ],
+      "answer": [
+        "has been in"
+      ],
+      "explanation": [
+        "for three years 表示一段时间，要与延续性表达连用。",
+        "have been in 表示在某地待了多久，符合句意。",
+        "has gone to 不能与 for 引导的时段连用。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "have been in",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_1_2_3",
+      "kp_id": "cnm_j_yingyu_8b_1_2",
+      "type": "fill",
+      "stem": "用适当的词填空：— Have you ever ___ to Hong Kong? — Yes, twice.",
+      "options": [],
+      "answer": [
+        "been"
+      ],
+      "explanation": [
+        "问句问「曾经去过香港吗」，用 have been to。",
+        "答语 twice 说明去过两次，人已经回来。",
+        "若用 gone，就不能再回答次数，因为人还不在。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "have been to"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_2_1_1",
+      "kp_id": "cnm_j_yingyu_8b_2_1",
+      "type": "single",
+      "stem": "We have learned English ___ more than five years, and we enjoy it.",
+      "options": [
+        "for",
+        "since",
+        "in",
+        "at"
+      ],
+      "answer": [
+        "for"
+      ],
+      "explanation": [
+        "more than five years 是一段时间，前面用 for。",
+        "since 后面要接时间点，如 since 2019。",
+        "所以写成 for more than five years。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "for",
+        "since"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_2_1_2",
+      "kp_id": "cnm_j_yingyu_8b_2_1",
+      "type": "single",
+      "stem": "My grandpa has lived in Xining ___ 1985, so he knows the city well.",
+      "options": [
+        "since",
+        "for",
+        "in",
+        "from"
+      ],
+      "answer": [
+        "since"
+      ],
+      "explanation": [
+        "1985 是一个具体时间点，前面用 since。",
+        "since 1985 意为「从 1985 年起」，与现在完成时连用。",
+        "若给出时间段，如 40 years，就要用 for。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "for",
+        "since"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_2_1_3",
+      "kp_id": "cnm_j_yingyu_8b_2_1",
+      "type": "judge",
+      "stem": "「He has bought the bike for two years.」是正确的句子，因为 buy 可以用完成时。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "buy 是短暂性动词，不能与 for two years 连用。",
+        "要改为 He has had the bike for two years.。",
+        "类似的还有 borrow→keep、die→be dead、join→be in。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "短暂性动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_2_2_1",
+      "kp_id": "cnm_j_yingyu_8b_2_2",
+      "type": "single",
+      "stem": "— ___ your sister finished her homework? — Not yet.",
+      "options": [
+        "Has",
+        "Have",
+        "Is",
+        "Does"
+      ],
+      "answer": [
+        "Has"
+      ],
+      "explanation": [
+        "主语 your sister 是第三人称单数，完成时用 has。",
+        "Not yet 意为「还没有」，用于回答现在完成时的问句。",
+        "现在完成时结构是 has + 过去分词 finished。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "has"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_2_2_2",
+      "kp_id": "cnm_j_yingyu_8b_2_2",
+      "type": "single",
+      "stem": "下面四个动词的过去分词形式全部正确的是（ ）",
+      "options": [
+        "seen, done, gone, written",
+        "saw, did, went, wrote",
+        "seed, doed, goed, writed",
+        "seen, done, went, written"
+      ],
+      "answer": [
+        "seen, done, gone, written"
+      ],
+      "explanation": [
+        "see 的过去分词是 seen，do 的是 done。",
+        "go 的过去分词是 gone，write 的是 written。",
+        "这些都属于不规则变化，要单独记忆。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "过去分词",
+        "不规则动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_2_2_3",
+      "kp_id": "cnm_j_yingyu_8b_2_2",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：They ___ (be) good friends since they were ten.",
+      "options": [],
+      "answer": [
+        "have been"
+      ],
+      "explanation": [
+        "since they were ten 表示从十岁起，用现在完成时。",
+        "主语 They 是复数，助动词用 have。",
+        "be 的过去分词是 been，所以填 have been。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "现在完成时",
+        "过去分词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_3_1_1",
+      "kp_id": "cnm_j_yingyu_8b_3_1",
+      "type": "single",
+      "stem": "— Could you please ___ your room? It's a mess. — Sure, Mum.",
+      "options": [
+        "clean",
+        "to clean",
+        "cleaning",
+        "cleans"
+      ],
+      "answer": [
+        "clean"
+      ],
+      "explanation": [
+        "Could you please...? 后接动词原形，表示礼貌请求。",
+        "此处 please 后直接跟动词 clean，不加 to。",
+        "答语 Sure 表示同意，符合语境。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "could",
+        "请求"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_3_1_2",
+      "kp_id": "cnm_j_yingyu_8b_3_1",
+      "type": "single",
+      "stem": "— Could I use your dictionary? — ___. Here you are.",
+      "options": [
+        "Of course",
+        "No, you couldn't",
+        "Yes, I could",
+        "You're welcome"
+      ],
+      "answer": [
+        "Of course"
+      ],
+      "explanation": [
+        "Could I...? 是请求许可，同意时可用 Of course、Sure。",
+        "Here you are 是把东西递给对方时的常用语。",
+        "No, you couldn't 过于生硬，不符合礼貌语境。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "could",
+        "情景交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_3_1_3",
+      "kp_id": "cnm_j_yingyu_8b_3_1",
+      "type": "judge",
+      "stem": "「Could you please to open the window?」是礼貌的请求句，语法上完全正确。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "Could you please 后面接动词原形，不能加 to。",
+        "正确说法是 Could you please open the window?。",
+        "同类表达 Would you please 后面也用动词原形。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "could",
+        "请求"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_3_2_1",
+      "kp_id": "cnm_j_yingyu_8b_3_2",
+      "type": "single",
+      "stem": "I'm thirsty. I would like ___ some orange juice.",
+      "options": [
+        "to drink",
+        "drink",
+        "drinking",
+        "drank"
+      ],
+      "answer": [
+        "to drink"
+      ],
+      "explanation": [
+        "would like to do sth. 表示想要做某事。",
+        "所以填 to drink，写成 would like to drink。",
+        "would like 后不能直接接动名词 drinking。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "would like"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_3_2_2",
+      "kp_id": "cnm_j_yingyu_8b_3_2",
+      "type": "single",
+      "stem": "Our teacher would like us ___ part in the school show.",
+      "options": [
+        "to take",
+        "take",
+        "taking",
+        "took"
+      ],
+      "answer": [
+        "to take"
+      ],
+      "explanation": [
+        "would like sb. to do sth. 表示希望某人做某事。",
+        "所以填 to take，写成 would like us to take part in。",
+        "take part in 意为参加活动，是固定短语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "would like"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_3_2_3",
+      "kp_id": "cnm_j_yingyu_8b_3_2",
+      "type": "fill",
+      "stem": "同义句转换：I want to go to the movies. → I would like ___ ___ to the movies.",
+      "options": [],
+      "answer": [
+        "to go"
+      ],
+      "explanation": [
+        "want to do 与 would like to do 意思相近。",
+        "所以改写为 I would like to go to the movies.。",
+        "would like 常缩写为 'd like，如 I'd like to go。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "would like",
+        "同义句"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_4_1_1",
+      "kp_id": "cnm_j_yingyu_8b_4_1",
+      "type": "single",
+      "stem": "— Have you finished your homework ___? — Yes, I've ___ finished it.",
+      "options": [
+        "yet; already",
+        "already; yet",
+        "yet; yet",
+        "already; already"
+      ],
+      "answer": [
+        "yet; already"
+      ],
+      "explanation": [
+        "yet 用于疑问句末，问「已经……了吗」。",
+        "already 用于肯定句，表示「已经」，放在 have 之后。",
+        "所以第一空 yet，第二空 already。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "already",
+        "yet"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_4_1_2",
+      "kp_id": "cnm_j_yingyu_8b_4_1",
+      "type": "single",
+      "stem": "I have ___ been to Tibet, but I hope to go there one day.",
+      "options": [
+        "never",
+        "ever",
+        "already",
+        "yet"
+      ],
+      "answer": [
+        "never"
+      ],
+      "explanation": [
+        "后半句 hope to go there one day 说明至今没去过。",
+        "never 意为「从未」，本身含否定意义。",
+        "不能写成 haven't never，双重否定不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "never"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_4_1_3",
+      "kp_id": "cnm_j_yingyu_8b_4_1",
+      "type": "judge",
+      "stem": "在现在完成时中，never 本身已经含否定意义，所以不能再与 not 连用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「I haven't never been there.」是双重否定，错误。",
+        "正确说法是 I have never been there.。",
+        "同理 hardly、nothing 等否定词也不能与 not 叠加。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "never",
+        "否定词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_4_2_1",
+      "kp_id": "cnm_j_yingyu_8b_4_2",
+      "type": "single",
+      "stem": "「我买这辆自行车已经两年了」的正确翻译是（ ）",
+      "options": [
+        "I have had this bike for two years.",
+        "I have bought this bike for two years.",
+        "I bought this bike for two years.",
+        "I have buy this bike for two years."
+      ],
+      "answer": [
+        "I have had this bike for two years."
+      ],
+      "explanation": [
+        "buy 是短暂性动词，不能与 for two years 连用。",
+        "buy 要转换为 have，用 have had this bike for two years。",
+        "写成 have bought 就是典型的短暂性动词误用。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "短暂性动词",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_4_2_2",
+      "kp_id": "cnm_j_yingyu_8b_4_2",
+      "type": "single",
+      "stem": "His grandpa ___ for three years, and the family still miss him.",
+      "options": [
+        "has been dead",
+        "has died",
+        "died",
+        "has been died"
+      ],
+      "answer": [
+        "has been dead"
+      ],
+      "explanation": [
+        "die 是短暂性动词，不能与 for three years 连用。",
+        "die 要转换为 be dead，用完成时就是 has been dead。",
+        "写成 has died for three years 是常见错误。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "短暂性动词",
+        "die"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_4_2_3",
+      "kp_id": "cnm_j_yingyu_8b_4_2",
+      "type": "fill",
+      "stem": "同义句转换：He borrowed the book two weeks ago. → He has ___ the book for two weeks.",
+      "options": [],
+      "answer": [
+        "kept"
+      ],
+      "explanation": [
+        "borrow 是短暂性动词，与 for two weeks 连用要换成 keep。",
+        "keep 的过去分词是 kept，所以填 has kept the book。",
+        "类似的还有 join→be in、leave→be away。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "短暂性动词",
+        "borrow"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_5_1_1",
+      "kp_id": "cnm_j_yingyu_8b_5_1",
+      "type": "single",
+      "stem": "— What were you doing at eight last night? — I ___ a shower.",
+      "options": [
+        "was taking",
+        "took",
+        "am taking",
+        "take"
+      ],
+      "answer": [
+        "was taking"
+      ],
+      "explanation": [
+        "at eight last night 是过去的具体时刻，用过去进行时。",
+        "主语 I 对应 be 动词 was，结构是 was + doing。",
+        "所以填 was taking，不能只写 took。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "过去进行时"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_5_1_2",
+      "kp_id": "cnm_j_yingyu_8b_5_1",
+      "type": "single",
+      "stem": "When the rainstorm came, the children ___ football on the playground.",
+      "options": [
+        "were playing",
+        "was playing",
+        "played",
+        "are playing"
+      ],
+      "answer": [
+        "were playing"
+      ],
+      "explanation": [
+        "when 从句用一般过去时，主句表示当时正在进行的动作。",
+        "主语 the children 是复数，be 动词用 were。",
+        "所以填 were playing，构成过去进行时。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "过去进行时",
+        "when"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_5_1_3",
+      "kp_id": "cnm_j_yingyu_8b_5_1",
+      "type": "judge",
+      "stem": "过去进行时表示过去某一时刻或某段时间内正在进行的动作，结构是 was/were + doing。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 At nine I was reading. 表示九点那一刻正在读书。",
+        "主语是单数用 was，复数和 you 用 were。",
+        "常与 at that time、at eight last night 等状语连用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "过去进行时"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_6_1_1",
+      "kp_id": "cnm_j_yingyu_8b_6_1",
+      "type": "single",
+      "stem": "___ I was walking down the street, I met an old friend.",
+      "options": [
+        "While",
+        "When",
+        "Since",
+        "Until"
+      ],
+      "answer": [
+        "While"
+      ],
+      "explanation": [
+        "while 引导时间状语从句，从句动词 walked 是延续性动作。",
+        "while 从句常用进行时，强调动作持续。",
+        "when 也可用，但 while 更强调「在……期间」。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "while",
+        "when"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_6_1_2",
+      "kp_id": "cnm_j_yingyu_8b_6_1",
+      "type": "single",
+      "stem": "He was reading a book ___ the phone rang.",
+      "options": [
+        "when",
+        "while",
+        "as",
+        "since"
+      ],
+      "answer": [
+        "when"
+      ],
+      "explanation": [
+        "rang 是短暂性动作，正好发生在读书的过程中。",
+        "when 可指时间点，从句动词可以是短暂性动词。",
+        "while 从句要求延续性动词，不能接 rang。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "while",
+        "when"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_6_1_3",
+      "kp_id": "cnm_j_yingyu_8b_6_1",
+      "type": "judge",
+      "stem": "while 引导的时间状语从句中，动词必须是延续性动词，不能是短暂性动词。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如可以说 while he was sleeping，但不能说 while he arrived。",
+        "因为 while 强调一段时间内动作持续。",
+        "短暂性动作用 when，如 when he arrived。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "while",
+        "延续性动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_7_1_1",
+      "kp_id": "cnm_j_yingyu_8b_7_1",
+      "type": "single",
+      "stem": "Tom likes playing basketball, ___ he?",
+      "options": [
+        "doesn't",
+        "does",
+        "isn't",
+        "hasn't"
+      ],
+      "answer": [
+        "doesn't"
+      ],
+      "explanation": [
+        "陈述句是肯定句，简短问句要用否定形式。",
+        "主句谓语 likes 是实义动词，简短问句借用助动词 doesn't。",
+        "主语 Tom 在问句中要用代词 he。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反意疑问句"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_7_1_2",
+      "kp_id": "cnm_j_yingyu_8b_7_1",
+      "type": "single",
+      "stem": "She hardly ever goes to the cinema, ___ she?",
+      "options": [
+        "does",
+        "doesn't",
+        "is",
+        "isn't"
+      ],
+      "answer": [
+        "does"
+      ],
+      "explanation": [
+        "hardly 是否定意义的副词，句子视为否定句。",
+        "前否后肯，所以简短问句用肯定形式 does。",
+        "若忽略 hardly，误判为肯定句就会错答 doesn't。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "反意疑问句",
+        "hardly"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_7_1_3",
+      "kp_id": "cnm_j_yingyu_8b_7_1",
+      "type": "fill",
+      "stem": "补全反意疑问句：You didn't go to the party, ___ you?",
+      "options": [],
+      "answer": [
+        "did"
+      ],
+      "explanation": [
+        "陈述句部分有 didn't，是否定句。",
+        "前否后肯，简短问句用肯定形式 did。",
+        "补全后为 You didn't go to the party, did you?。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "反意疑问句"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_8_1_1",
+      "kp_id": "cnm_j_yingyu_8b_8_1",
+      "type": "single",
+      "stem": "The Yangtze is ___ river in China, and it is one of the longest rivers in the world.",
+      "options": [
+        "the longest",
+        "longest",
+        "longer",
+        "the longer"
+      ],
+      "answer": [
+        "the longest"
+      ],
+      "explanation": [
+        "三者以上比较用最高级，longest 前要加 the。",
+        "in China 表示比较范围，符合最高级的用法。",
+        "one of the longest rivers 中 rivers 要用复数。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "最高级"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_8_1_2",
+      "kp_id": "cnm_j_yingyu_8b_8_1",
+      "type": "single",
+      "stem": "Zhou Enlai is one of ___ in the modern history of China.",
+      "options": [
+        "the greatest leaders",
+        "the greatest leader",
+        "the greater leaders",
+        "greatest leaders"
+      ],
+      "answer": [
+        "the greatest leaders"
+      ],
+      "explanation": [
+        "one of the + 最高级 + 复数名词是固定结构。",
+        "greatest 是最高级，leader 要用复数 leaders。",
+        "写成 one of the greatest leader 是常见错误。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "最高级",
+        "one of"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_8_1_3",
+      "kp_id": "cnm_j_yingyu_8b_8_1",
+      "type": "judge",
+      "stem": "「He is taller than any other student in his class.」与「He is the tallest in his class.」意思相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "比较级 + than any other + 单数名词，表达最高级含义。",
+        "any other student 表示班内其他任何一名学生。",
+        "两句都表示他是班上最高的。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "比较级",
+        "最高级",
+        "同义句"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_9_1_1",
+      "kp_id": "cnm_j_yingyu_8b_9_1",
+      "type": "single",
+      "stem": "— Have you ever been to an art museum? — Yes. I ___ there last year.",
+      "options": [
+        "went",
+        "have been",
+        "have gone",
+        "go"
+      ],
+      "answer": [
+        "went"
+      ],
+      "explanation": [
+        "答语中有 last year 这一具体过去时间，要用一般过去时。",
+        "所以用 went，不能用 have been。",
+        "现在完成时不能与 last year 这类时间状语连用。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "时态辨析",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_9_1_2",
+      "kp_id": "cnm_j_yingyu_8b_9_1",
+      "type": "single",
+      "stem": "— ___ you ___ your homework yet? — No, I'm still working on it.",
+      "options": [
+        "Have; finished",
+        "Did; finish",
+        "Do; finish",
+        "Are; finishing"
+      ],
+      "answer": [
+        "Have; finished"
+      ],
+      "explanation": [
+        "yet 用于疑问句末，是现在完成时的标志词。",
+        "答语 I'm still working on it 说明作业还没做完。",
+        "完成时结构是 have + 过去分词 finished。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "yet"
+      ]
+    },
+    {
+      "id": "q_yingyu_8b_9_1_3",
+      "kp_id": "cnm_j_yingyu_8b_9_1",
+      "type": "judge",
+      "stem": "「I have visited the museum last Sunday.」语法正确，因为参观发生在过去。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "last Sunday 是具体过去时间，不能与现在完成时连用。",
+        "应改为 I visited the museum last Sunday.。",
+        "若保留完成时，要去掉时间状语：I have visited the museum.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "一般过去时"
+      ]
+    }
+  ]
+}

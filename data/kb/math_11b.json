@@ -1,0 +1,2038 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_math_11b_1_1",
+      "name": "数列的概念与表示",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.1 数列的概念",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·数列概念",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "数列是按照一定顺序排列的一列数，每个数叫数列的项",
+        "aₙ 叫第 n 项，n 叫项数，通项公式给出第 n 项",
+        "数列是有序的，项数相同但排列顺序不同的两个数列一般不同",
+        "由递推关系 a₁ 与 aₙ₊₁=f(aₙ) 可确定整个数列"
+      ],
+      "confusions": [
+        "认为数列中各项可以任意排列",
+        "把项数与通项公式中的 n 混淆",
+        "忽略递推关系中 a₁ 的作用"
+      ],
+      "typical_types": [
+        "求数列的指定项",
+        "由前几项判断数列类型",
+        "写出通项公式"
+      ],
+      "mastery_signs": [
+        "能指出数列 1, 1, 2, 3, 5, 8, … 的第 8 项是 21",
+        "能由 a₁ = 3, aₙ₊₁ = aₙ + 4 算出 a₆ = 23"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_2",
+      "name": "由递推关系求通项",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.1 数列的概念",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·递推数列",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "递推关系给出相邻两项的联系，需先算出前几项再归纳",
+        "aₙ₊₁ = aₙ + d 型可累加成 aₙ = a₁ + (n-1)d",
+        "aₙ₊₁ = qaₙ 型可累乘得 aₙ = a₁qⁿ⁻¹",
+        "aₙ₊₁ = aₙ + f(n) 型可裂项求和后得到通项"
+      ],
+      "confusions": [
+        "递推下标错位，把 aₙ₊₁ 当成 aₙ",
+        "累加时漏掉初始的 a₁ 项",
+        "由前几项猜通项后不验证递推关系"
+      ],
+      "typical_types": [
+        "由递推关系求通项公式",
+        "由递推关系求指定项",
+        "裂项累加求通项"
+      ],
+      "mastery_signs": [
+        "能由 a₁ = 2, aₙ₊₁ = aₙ + 3 求出 aₙ = 3n - 1",
+        "能由 a₁ = 1, aₙ₊₁ = 2aₙ 求出 aₙ = 2ⁿ⁻¹"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_3",
+      "name": "等差数列的概念与通项公式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.2 等差数列",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·等差数列",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "相邻两项之差为同一常数的数列是等差数列，常数叫公差 d",
+        "通项公式 aₙ = a₁ + (n-1)d",
+        "由 aₘ, aₙ 求 d：(aₙ - aₘ)/(n - m)",
+        "中项性质：a, b, c 成等差数列则 2b = a + c"
+      ],
+      "confusions": [
+        "把「相邻两项之差为常数」记成「相邻两项之和为常数」",
+        "用 (aₙ - aₘ)/(n - m) 时把分子分母写反",
+        "由 a₃, a₇ 求 a₁ 时多减或少减了一项"
+      ],
+      "typical_types": [
+        "求等差数列的通项",
+        "由两项求公差",
+        "求等差数列的指定项"
+      ],
+      "mastery_signs": [
+        "能由 a₃ = 5, a₇ = 17 求出 a₁ = -1",
+        "能由 a₂ = 3, a₅ = 12 求出公差 d = 3"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_4",
+      "name": "等差数列的求和公式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.2 等差数列",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·等差数列求和",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Sₙ = n(a₁ + aₙ)/2 = na₁ + n(n-1)d/2",
+        "Sₙ = n(a₁ + aₙ)/2 中 aₙ 用通项 a₁ + (n-1)d 替换",
+        "奇数项等差数列有 Sₙ = n(a₁ + aₙ)/2 的对称结构",
+        "等差数列中 a₁ + aₙ = 2a₍ₙ₊₁₎/₂₎ 这类中项关系常用"
+      ],
+      "confusions": [
+        "求和公式中漏掉系数 1/2",
+        "把 Sₙ 写成 n(a₁ + aₙ) 忘记除以 2",
+        "求 Sₙ 时把 aₙ 的下标写成 n-1"
+      ],
+      "typical_types": [
+        "求等差数列前 n 项和",
+        "由 Sₙ 与通项求参数",
+        "求等差数列中项"
+      ],
+      "mastery_signs": [
+        "能求出 a₁ = 2, d = 3, n = 10 时 S₁₀ = 155",
+        "能由 a₁ = 5, a₁₀ = 32 求出 S₁₀ = 185"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_5",
+      "name": "等比数列的概念与通项公式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.3 等比数列",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·等比数列",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "从第 2 项起每项与前一项的比等于同一常数（不为 0），叫等比数列",
+        "通项公式 aₙ = a₁qⁿ⁻¹",
+        "由 aₘ, aₙ 求 q：qⁿ⁻ᵐ = aₙ/aₘ",
+        "等比中项性质：a, b, c 成等比数列则 b² = ac"
+      ],
+      "confusions": [
+        "把「后一项与前一项的比」记反成「前一项与后一项的比」",
+        "求 q 时把指数 n-m 写成 m-n",
+        "求等比中项时只写 b = √(ac)，漏掉负号的情况"
+      ],
+      "typical_types": [
+        "求等比数列的通项",
+        "由两项求公比",
+        "求等比中项"
+      ],
+      "mastery_signs": [
+        "能求出 a₁ = 3, q = 2 时 a₆ = 96",
+        "能由 a₃ = 4, a₆ = 32 求出 a₅ = 16"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_6",
+      "name": "等比数列的求和公式",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.3 等比数列",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_5",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·等比数列求和",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "q ≠ 1 时 Sₙ = a₁(1 - qⁿ)/(1 - q) = a₁(qⁿ - 1)/(q - 1)",
+        "q = 1 时 Sₙ = na₁，要单独讨论",
+        "由 Sₙ 与 aₙ 可联立求 a₁ 与 q",
+        "错位相减时把式子整体乘以 q 后相减"
+      ],
+      "confusions": [
+        "忘记讨论 q = 1 的情形",
+        "分子分母同时变号后忘改一个",
+        "错位相减时乘错公比"
+      ],
+      "typical_types": [
+        "求等比数列前 n 项和",
+        "由 Sₙ 与 aₙ 求首项公比",
+        "用错位相减求和"
+      ],
+      "mastery_signs": [
+        "能求出 a₁ = 2, q = 3 时 S₅ = 242",
+        "能求出 a₁ = 1, q = 2 时 S₆ = 63"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_7",
+      "name": "数学归纳法",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.4 数学归纳法",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考高频·数学归纳法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "数学归纳法两步：归纳基础与归纳步骤",
+        "归纳基础：验证当 n = 1 时命题成立",
+        "归纳步骤：假设 n = k 时成立，推出 n = k+1 时也成立",
+        "归纳基础与归纳步骤缺一不可"
+      ],
+      "confusions": [
+        "只验证 n = 1 就断言命题对所有 n 成立",
+        "归纳步骤中假设的对象与要证的对象不一致",
+        "归纳步骤中用归纳假设的方式写错"
+      ],
+      "typical_types": [
+        "写出归纳基础与归纳步骤",
+        "判断数学归纳法的使用是否完整",
+        "完成简单的归纳证明"
+      ],
+      "mastery_signs": [
+        "能说明「1+3+5+…+(2n-1) = n²」的归纳步骤中左边增加 2k+1",
+        "能指出只验证 n = 1 不足以证明命题成立"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_1_8",
+      "name": "数列求和的常用方法",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 数列",
+      "section": "1.2 等差数列 1.3 等比数列",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_1_6",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_math_11b_1_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·错位相减与分组求和",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "错位相减法适用于 Σk·qᵏ 型，先乘 q 再相减",
+        "分组求和适用于奇偶项规律不同的数列",
+        "裂项相消适用于 1/(k(k+1)) = 1/k - 1/(k+1)",
+        "求和前先判断数列类型，再选用对应公式"
+      ],
+      "confusions": [
+        "错位相减时乘错公比或相减顺序颠倒",
+        "把裂项公式 1/(k(k+1)) 写成 1/k + 1/(k+1)",
+        "分组求和时分组标准选错"
+      ],
+      "typical_types": [
+        "识别求和方法",
+        "用错位相减求 Σk·2ᵏ",
+        "用裂项相消求和"
+      ],
+      "mastery_signs": [
+        "能求出 1×2 + 2×2² + … + n×2ⁿ = (n-1)·2ⁿ⁺¹ + 2",
+        "能求出 Σk(k+1) = n(n+1)(n+2)/3"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_1",
+      "name": "导数的概念与几何意义",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.1 导数的概念及其意义",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_10a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·导数概念",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "导数是差商的极限 f'(x₀) = lim[h→0] (f(x₀+h) - f(x₀))/h",
+        "f'(x₀) 的几何意义是曲线 y = f(x) 在点 (x₀, f(x₀)) 处切线的斜率",
+        "f'(x₀) 只与 x₀ 有关，与取哪一点求导无关",
+        "y = |x| 在 x = 0 处左导数 -1、右导数 1，故不可导"
+      ],
+      "confusions": [
+        "把导数值与函数值混淆",
+        "认为导数是曲线上某点坐标",
+        "忽略左右导数不相等时不可导"
+      ],
+      "typical_types": [
+        "求导数的几何意义",
+        "判断某点是否可导",
+        "由差商极限求导数值"
+      ],
+      "mastery_signs": [
+        "能说出 f'(1) 是曲线 y = f(x) 在点 (1, f(1)) 处切线的斜率",
+        "能判断 f(x) = |x| 在 x = 0 处不可导"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_2",
+      "name": "由定义求导数",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.1 导数的概念及其意义",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·定义求导",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "由定义求 f'(x₀) 的步骤是写差商、化简、求极限",
+        "若 f'(x₀) = lim(h→0) (f(x₀+h) - f(x₀))/h 存在，则 f 在 x₀ 可导",
+        "差商式子中 h 不能约去后再取极限",
+        "多项式函数可先用差商化简再取极限"
+      ],
+      "confusions": [
+        "先把 h 代入极限值导致分母为 0",
+        "化简差商时把 h 当成常数",
+        "分母写成分母的差"
+      ],
+      "typical_types": [
+        "用定义求指定点导数",
+        "用定义求导函数",
+        "判断可导性"
+      ],
+      "mastery_signs": [
+        "能由 f'(2) = 5 求出 lim[h→0] (f(2+h) - f(2))/h = 5",
+        "能对 f(x) = x + 1 用定义求出 f'(2) = 1"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_3",
+      "name": "导数的运算法则",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.2 导数的运算",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·求导法则",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "(u ± v)' = u' ± v'，(uv)' = u'v + uv'",
+        "(u/v)' = (u'v - uv')/v²（v ≠ 0）",
+        "(u^α)' = αu^(α-1)，如 (x³)' = 3x²",
+        "复合函数用链式法则 (f(g(x)))' = f'(g(x))·g'(x)"
+      ],
+      "confusions": [
+        "乘积法则漏项，把 (uv)' 写成 u'v'",
+        "商法则分子写成 u'v' - uv'v'",
+        "链式法则漏乘内层导数 g'(x)"
+      ],
+      "typical_types": [
+        "求多项式函数的导数",
+        "求分式函数的导数",
+        "求复合函数的导数"
+      ],
+      "mastery_signs": [
+        "能求出 f(x) = x³ - 2x 的导数 3x² - 2",
+        "能求出 f(x) = x/(x+1) 的导数 1/(x+1)²"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_4",
+      "name": "导数与曲线的切线方程",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.2 导数的运算",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_3",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_math_11b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·切线方程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "曲线 y = f(x) 在点 (x₀, y₀) 处的切线斜率为 f'(x₀)",
+        "切线方程：y - y₀ = f'(x₀)(x - x₀)",
+        "若切线过已知点 (x₁, y₁)，需用 (y₁ - y₀)/(x₁ - x₀) = f'(x₀)",
+        "由导数判断直线与曲线的相切关系"
+      ],
+      "confusions": [
+        "把切线方程写成 y = f'(x₀)x 漏掉常数项",
+        "用切点坐标时把 f'(x₀) 写成 f(x₀)",
+        "判断相切时只解方程不看交点个数"
+      ],
+      "typical_types": [
+        "求曲线在某点的切线方程",
+        "求过已知点的切线",
+        "判断直线与曲线是否相切"
+      ],
+      "mastery_signs": [
+        "能求出曲线 y = x³ + x 在点 (0, 0) 处的切线 y = x",
+        "能求出曲线 y = x² 在点 (a, a²) 处的切线 y = 2ax - a²"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_5",
+      "name": "函数的单调性",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.3 导数在研究函数中的应用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_3",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_math_10a_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·单调性",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "f'(x) > 0 的区间上 f 单调递增，f'(x) < 0 的区间上 f 单调递减",
+        "f'(x) = 0 的点是驻点，可能是极值点也未必是极值点",
+        "f'(x) ≥ 0 恒成立（除个别点）时 f 在该区间单调递增",
+        "求单调区间先求导，令 f'(x) = 0 分段讨论"
+      ],
+      "confusions": [
+        "把单调递增与单调递减的区间写反",
+        "只写 f'(x) > 0 不求 f'(x) = 0 的根就写区间",
+        "把驻点一定当成极值点"
+      ],
+      "typical_types": [
+        "求函数的单调区间",
+        "由导数符号判断增减",
+        "由单调性比较大小"
+      ],
+      "mastery_signs": [
+        "能求出 f(x) = x² - 2x 的单调递减区间是 (-∞, 1)",
+        "能求出 f(x) = 2x³ - 3x² + 1 的单调递减区间是 (0, 1)"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_6",
+      "name": "函数的极值与最值",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.3 导数在研究函数中的应用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_5",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·极值与最值",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "极值是局部概念，导数由正变负处取极大值，由负变正处取极小值",
+        "极值点对应的函数值叫极值，极值点可能是端点",
+        "闭区间上求最值要比较所有驻点与端点的函数值",
+        "最值是全局概念，区间开时要用单调性或极限判断能否取到"
+      ],
+      "confusions": [
+        "把极值当成最值",
+        "只算驻点不比较端点值",
+        "由正变负与由负变正的极值类型判断反"
+      ],
+      "typical_types": [
+        "求函数的极值",
+        "求闭区间上的最值",
+        "利用极值求参数范围"
+      ],
+      "mastery_signs": [
+        "能求出 f(x) = x³ - 3x 的极小值点 x = 1、极小值 -2",
+        "能求出 f(x) = x² - 2x + 3 在 [0, 3] 上的最大值 6"
+      ]
+    },
+    {
+      "id": "cnm_s_math_11b_2_7",
+      "name": "导数的实际应用",
+      "subject": "数学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 一元函数的导数及其应用",
+      "section": "2.3 导数在研究函数中的应用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_math_11b_2_6",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_s_math_11b_2_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·导数应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "边际成本/边际收益是成本函数或收益函数的导数",
+        "变化率问题：v(t) = s'(t)，平均速度 = s(t)/t",
+        "最优化问题：建模写出自变量与目标函数，再求最值",
+        "实际问题中要写清自变量的取值范围"
+      ],
+      "confusions": [
+        "求导时把自变量写成与实际不符的量",
+        "忽略自变量范围导致最值点不在定义域内",
+        "把平均变化率与瞬时变化率混用"
+      ],
+      "typical_types": [
+        "求边际量与瞬时变化率",
+        "解决利润最大化问题",
+        "解决面积最值问题"
+      ],
+      "mastery_signs": [
+        "能由 C = 100 + 20x + 0.5x² 求出 C'(10) = 30",
+        "能由 L = -x² + 20x 求出利润最大时产量为 10"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_11b_1_01",
+      "kp_id": "cnm_s_math_11b_1_1",
+      "type": "single",
+      "stem": "数列 1, 1, 2, 3, 5, 8, 13, 21, … 的第 8 项是（ ）",
+      "options": [
+        "21",
+        "34",
+        "20",
+        "13"
+      ],
+      "answer": [
+        "21"
+      ],
+      "explanation": [
+        "按顺序数：第 1 项 1，第 2 项 1，第 3 项 2，第 4 项 3。",
+        "第 5 项 5，第 6 项 8，第 7 项 13，第 8 项 21。",
+        "故第 8 项是 21，选项正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "数列",
+        "项数"
+      ]
+    },
+    {
+      "id": "q_math_11b_1_02",
+      "kp_id": "cnm_s_math_11b_1_1",
+      "type": "fill",
+      "stem": "已知数列满足 a₁ = 3，aₙ₊₁ = aₙ + 4，则 a₆ = ____。",
+      "options": [],
+      "answer": [
+        "23"
+      ],
+      "explanation": [
+        "逐项递推：a₂ = 3 + 4 = 7，a₃ = 11，a₄ = 15。",
+        "继续得 a₅ = 19，a₆ = 19 + 4 = 23。",
+        "所以 a₆ = 23。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "递推关系",
+        "指定项"
+      ]
+    },
+    {
+      "id": "q_math_11b_1_03",
+      "kp_id": "cnm_s_math_11b_1_1",
+      "type": "judge",
+      "stem": "数列 1, 2, 3 与数列 3, 2, 1 是同一个数列。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "两个数列的项数都是 3，元素也都是 1、2、3。",
+        "但排列顺序不同，数列是有序的，第 1 项 1 与 3 不同。",
+        "所以二者不是同一个数列，命题错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数列的顺序性"
+      ]
+    },
+    {
+      "id": "q_math_11b_2_01",
+      "kp_id": "cnm_s_math_11b_1_2",
+      "type": "single",
+      "stem": "已知数列 {aₙ} 满足 a₁ = 2，aₙ₊₁ = aₙ + 3，则该数列的通项公式是（ ）",
+      "options": [
+        "aₙ = 3n - 1",
+        "aₙ = 3n + 1",
+        "aₙ = 3n - 3",
+        "aₙ = 3n"
+      ],
+      "answer": [
+        "aₙ = 3n - 1"
+      ],
+      "explanation": [
+        "aₙ₊₁ = aₙ + 3 型是等差数列，d = 3。",
+        "由 aₙ = a₁ + (n-1)d 得 aₙ = 2 + 3(n-1) = 3n - 1。",
+        "检验 n = 1 时 a₁ = 3×1 - 1 = 2，符合，故选 3n - 1。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "递推数列",
+        "通项公式"
+      ]
+    },
+    {
+      "id": "q_math_11b_2_02",
+      "kp_id": "cnm_s_math_11b_1_2",
+      "type": "fill",
+      "stem": "已知 a₁ = 1，aₙ₊₁ = 2aₙ，则该数列的通项公式 aₙ = ____。",
+      "options": [],
+      "answer": [
+        "2^(n-1)",
+        "2的n-1次方"
+      ],
+      "explanation": [
+        "a₁ = 1，a₂ = 2×1 = 2，a₃ = 2×2 = 4。",
+        "每项是前一项的 2 倍，故 aₙ = 1×2ⁿ⁻¹ = 2ⁿ⁻¹。",
+        "代入 n = 3 得 a₃ = 2² = 4，验证正确。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "递推数列",
+        "通项公式"
+      ]
+    },
+    {
+      "id": "q_math_11b_2_03",
+      "kp_id": "cnm_s_math_11b_1_2",
+      "type": "fill",
+      "stem": "已知 a₁ = 1，aₙ₊₁ = aₙ + 2n，则该数列的通项公式 aₙ = ____。",
+      "options": [],
+      "answer": [
+        "n² - n + 1",
+        "n^2-n+1"
+      ],
+      "explanation": [
+        "累加得 aₙ = 1 + (2×1 + 2×2 + … + 2(n-1)) = 1 + n(n-1)。",
+        "即 aₙ = n² - n + 1。",
+        "检验 n = 3：a₃ = 1 + 2 + 4 = 7，而 3² - 3 + 1 = 7，一致。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "累加",
+        "通项公式"
+      ]
+    },
+    {
+      "id": "q_math_11b_2_04",
+      "kp_id": "cnm_s_math_11b_1_2",
+      "type": "judge",
+      "stem": "由递推关系 aₙ₊₁ = 2aₙ (a₁ = 1) 猜出通项 aₙ = 2ⁿ⁻¹ 后，不作归纳验证也可直接用于解题。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "归纳步骤：设 n = k 时 aₖ = 2ᵏ⁻¹，则 aₖ₊₁ = 2aₖ = 2ᵏ = 2⁽ᵏ⁺¹⁾⁻¹。",
+        "再结合归纳基础 a₁ = 1 = 2⁰，通项才被严格证明。",
+        "猜出通项后必须补充归纳验证，命题错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "归纳验证",
+        "通项公式"
+      ]
+    },
+    {
+      "id": "q_math_11b_3_01",
+      "kp_id": "cnm_s_math_11b_1_3",
+      "type": "single",
+      "stem": "已知等差数列 {aₙ} 中，a₃ = 5，a₇ = 17，则 a₁ = （ ）",
+      "options": [
+        "-1",
+        "2",
+        "1",
+        "11"
+      ],
+      "answer": [
+        "-1"
+      ],
+      "explanation": [
+        "公差 d = (a₇ - a₃)/(7 - 3) = (17 - 5)/4 = 3。",
+        "由 a₃ = a₁ + 2d 得 a₁ = 5 - 2×3 = -1。",
+        "检验 a₇ = -1 + 6×3 = 17，成立。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等差数列",
+        "通项公式"
+      ]
+    },
+    {
+      "id": "q_math_11b_3_02",
+      "kp_id": "cnm_s_math_11b_1_3",
+      "type": "fill",
+      "stem": "等差数列 {aₙ} 中，已知 a₂ = 3，a₅ = 12，则公差 d = ____。",
+      "options": [],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "d = (a₅ - a₂)/(5 - 2) = (12 - 3)/3 = 3。",
+        "所以公差 d = 3。",
+        "验证：a₅ = 3 + 3×3 = 12，与题设相符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等差数列",
+        "公差"
+      ]
+    },
+    {
+      "id": "q_math_11b_3_03",
+      "kp_id": "cnm_s_math_11b_1_3",
+      "type": "fill",
+      "stem": "已知 2x - 1，x + 2，3x + 3 三个数成等差数列，则实数 x = ____。",
+      "options": [],
+      "answer": [
+        "2/3"
+      ],
+      "explanation": [
+        "三数成等差数列，则中间一项的 2 倍等于首末两项之和。",
+        "2(x + 2) = (2x - 1) + (3x + 3)，即 2x + 4 = 5x + 2。",
+        "解得 3x = 2，x = 2/3。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "等差中项"
+      ]
+    },
+    {
+      "id": "q_math_11b_3_04",
+      "kp_id": "cnm_s_math_11b_1_3",
+      "type": "judge",
+      "stem": "等差数列 {aₙ} 中，若 a₅ = 10，a₁ = 2，则 a₃ = 6。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "d = (a₅ - a₁)/(5 - 1) = (10 - 2)/4 = 2。",
+        "a₃ = a₁ + 2d = 2 + 2×2 = 6。",
+        "也可由中项性质 a₁ + a₅ = 2a₃ 得 a₃ = 6，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等差数列",
+        "指定项"
+      ]
+    },
+    {
+      "id": "q_math_11b_4_01",
+      "kp_id": "cnm_s_math_11b_1_4",
+      "type": "single",
+      "stem": "等差数列 {aₙ} 中，a₁ = 2，公差 d = 3，则前 10 项和 S₁₀ = （ ）",
+      "options": [
+        "155",
+        "1550",
+        "62",
+        "150"
+      ],
+      "answer": [
+        "155"
+      ],
+      "explanation": [
+        "a₁₀ = a₁ + 9d = 2 + 9×3 = 29。",
+        "S₁₀ = 10(a₁ + a₁₀)/2 = 10×(2 + 29)/2 = 5×31 = 155。",
+        "公式中的系数 1/2 不能漏，结果是 155。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等差数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_4_02",
+      "kp_id": "cnm_s_math_11b_1_4",
+      "type": "fill",
+      "stem": "等差数列 {aₙ} 中，已知 a₁ = 5，a₁₀ = 32，则前 10 项和 S₁₀ = ____。",
+      "options": [],
+      "answer": [
+        "185"
+      ],
+      "explanation": [
+        "S₁₀ = 10(a₁ + a₁₀)/2 = 10×(5 + 32)/2。",
+        "计算得 10×37/2 = 5×37 = 185。",
+        "所以 S₁₀ = 185。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等差数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_4_03",
+      "kp_id": "cnm_s_math_11b_1_4",
+      "type": "fill",
+      "stem": "已知等差数列 {aₙ} 的前 n 项和为 Sₙ = 2n² - n，则 a₅ = ____。",
+      "options": [],
+      "answer": [
+        "17"
+      ],
+      "explanation": [
+        "a₅ = S₅ - S₄ = (2×25 - 5) - (2×16 - 4) = 45 - 28 = 17。",
+        "也可先求通项 aₙ = Sₙ - Sₙ₋₁ = 4n - 3。",
+        "代入 n = 5 得 a₅ = 4×5 - 3 = 17。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "由和求项",
+        "等差数列"
+      ]
+    },
+    {
+      "id": "q_math_11b_4_04",
+      "kp_id": "cnm_s_math_11b_1_4",
+      "type": "judge",
+      "stem": "等差数列 {aₙ} 中，若 a₃ = 7，a₇ = 15，则前 10 项和 S₁₀ = 100。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "d = (15 - 7)/(7 - 3) = 2，a₁ = a₃ - 2d = 7 - 4 = 3。",
+        "a₁₀ = 3 + 9×2 = 21。",
+        "S₁₀ = 10×(3 + 21)/2 = 120，不是 100，命题错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等差数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_5_01",
+      "kp_id": "cnm_s_math_11b_1_5",
+      "type": "single",
+      "stem": "等比数列 {aₙ} 中，a₁ = 3，公比 q = 2，则 a₆ = （ ）",
+      "options": [
+        "96",
+        "48",
+        "64",
+        "192"
+      ],
+      "answer": [
+        "96"
+      ],
+      "explanation": [
+        "由 aₙ = a₁qⁿ⁻¹ 得 a₆ = 3×2⁵。",
+        "2⁵ = 32，所以 a₆ = 3×32 = 96。",
+        "指数是 n - 1 = 5 而不是 6，答案为 96。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等比数列",
+        "通项公式"
+      ]
+    },
+    {
+      "id": "q_math_11b_5_02",
+      "kp_id": "cnm_s_math_11b_1_5",
+      "type": "fill",
+      "stem": "等比数列 {aₙ} 中，已知 a₃ = 4，a₆ = 32，则 a₅ = ____。",
+      "options": [],
+      "answer": [
+        "16"
+      ],
+      "explanation": [
+        "由 a₆/a₃ = q³ 得 q³ = 32/4 = 8，所以 q = 2。",
+        "a₅ = a₃q² = 4×2² = 16。",
+        "验证 a₆ = 16×2 = 32，与题设一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "等比数列",
+        "公比"
+      ]
+    },
+    {
+      "id": "q_math_11b_5_03",
+      "kp_id": "cnm_s_math_11b_1_5",
+      "type": "single",
+      "stem": "数列 1, -2, 4, -8, 16, … 是等比数列，它的公比是（ ）",
+      "options": [
+        "-2",
+        "2",
+        "-1/2",
+        "4"
+      ],
+      "answer": [
+        "-2"
+      ],
+      "explanation": [
+        "后一项与前一项的比：(-2)/1 = -2。",
+        "再验算 4/(-2) = -2，(-8)/4 = -2，比值相同。",
+        "所以公比 q = -2。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "等比数列",
+        "公比"
+      ]
+    },
+    {
+      "id": "q_math_11b_5_04",
+      "kp_id": "cnm_s_math_11b_1_5",
+      "type": "judge",
+      "stem": "在等比数列 {aₙ} 中，若公比 q = -1，则各项依次为 a₁, -a₁, a₁, -a₁, …",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "由 aₙ₊₁ = q·aₙ = -aₙ 得第 3 项 a₃ = -a₂ = a₁。",
+        "第 4 项 a₄ = -a₃ = -a₁，符号依次交替。",
+        "故各项为 a₁, -a₁, a₁, -a₁, …，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "等比数列",
+        "公比"
+      ]
+    },
+    {
+      "id": "q_math_11b_6_01",
+      "kp_id": "cnm_s_math_11b_1_6",
+      "type": "single",
+      "stem": "等比数列 {aₙ} 中，a₁ = 2，公比 q = 3，则前 5 项和 S₅ = （ ）",
+      "options": [
+        "242",
+        "121",
+        "488",
+        "240"
+      ],
+      "answer": [
+        "242"
+      ],
+      "explanation": [
+        "q = 3 ≠ 1，用 Sₙ = a₁(qⁿ - 1)/(q - 1)。",
+        "S₅ = 2×(3⁵ - 1)/(3 - 1) = 2×(243 - 1)/2 = 242。",
+        "分子应是 qⁿ - 1 = 242，结果为 242。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等比数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_6_02",
+      "kp_id": "cnm_s_math_11b_1_6",
+      "type": "fill",
+      "stem": "等比数列 {aₙ} 中，a₁ = 1，公比 q = 2，则前 6 项和 S₆ = ____。",
+      "options": [],
+      "answer": [
+        "63"
+      ],
+      "explanation": [
+        "S₆ = 1×(2⁶ - 1)/(2 - 1) = 64 - 1 = 63。",
+        "也可直接相加 1 + 2 + 4 + 8 + 16 + 32 = 63。",
+        "所以 S₆ = 63。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等比数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_6_03",
+      "kp_id": "cnm_s_math_11b_1_6",
+      "type": "fill",
+      "stem": "等比数列 {aₙ} 中，a₁ = 1，公比 q = 1/2，则前 4 项和 S₄ = ____。",
+      "options": [],
+      "answer": [
+        "15/8",
+        "1.875"
+      ],
+      "explanation": [
+        "S₄ = 1×((1/2)⁴ - 1)/((1/2) - 1) = (1/16 - 1)/(-1/2)。",
+        "分子 1/16 - 1 = -15/16，除以 -1/2 得 15/8。",
+        "直接相加 1 + 1/2 + 1/4 + 1/8 = 15/8，一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等比数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_6_04",
+      "kp_id": "cnm_s_math_11b_1_6",
+      "type": "single",
+      "stem": "已知等比数列 {aₙ} 的前 n 项和 Sₙ = 2ⁿ - 1，则 a₅ = （ ）",
+      "options": [
+        "16",
+        "32",
+        "31",
+        "15"
+      ],
+      "answer": [
+        "16"
+      ],
+      "explanation": [
+        "a₅ = S₅ - S₄ = (2⁵ - 1) - (2⁴ - 1) = 31 - 15。",
+        "计算得 a₅ = 16。",
+        "注意 a₅ = S₅ - S₄，而不是直接取 S₅ = 31。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "由和求项",
+        "等比数列"
+      ]
+    },
+    {
+      "id": "q_math_11b_7_01",
+      "kp_id": "cnm_s_math_11b_1_7",
+      "type": "single",
+      "stem": "用数学归纳法证明「1 + 3 + 5 + … + (2n - 1) = n² 对任意正整数 n 成立」时，下列属于归纳步骤的是（ ）",
+      "options": [
+        "假设 n = k 时 1 + 3 + … + (2k - 1) = k²，推出 n = k + 1 时也成立",
+        "当 n = 1 时左边 = 1 = 1²，命题成立",
+        "检验 n = 2, 3, 4 时等式均成立",
+        "假设 n = k + 1 时成立，推出 n = k 时也成立"
+      ],
+      "answer": [
+        "假设 n = k 时 1 + 3 + … + (2k - 1) = k²，推出 n = k + 1 时也成立"
+      ],
+      "explanation": [
+        "归纳步骤要从 n = k 推出 n = k + 1，不能倒推。",
+        "还需验证 n = 1 时 1 = 1² 成立，这属于归纳基础。",
+        "故第 1 个选项才是归纳步骤。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数学归纳法",
+        "归纳步骤"
+      ]
+    },
+    {
+      "id": "q_math_11b_7_02",
+      "kp_id": "cnm_s_math_11b_1_7",
+      "type": "fill",
+      "stem": "数学归纳法的两个步骤是归纳基础和归纳步骤，其中归纳基础通常要验证当 n = ____ 时命题成立。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "归纳基础一般验证 n = 1 时命题成立。",
+        "此时左边 1 + 3 + … + (2×1 - 1) = 1 = 1² 确实成立。",
+        "所以填 1。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "归纳基础"
+      ]
+    },
+    {
+      "id": "q_math_11b_7_03",
+      "kp_id": "cnm_s_math_11b_1_7",
+      "type": "judge",
+      "stem": "用数学归纳法证明命题时，只要验证了 n = 1 和 n = 2 时命题成立，就可以断定命题对所有正整数 n 成立。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "数学归纳法需要归纳基础与归纳步骤两部分，缺一不可。",
+        "只验证 n = 1 和 n = 2 两个个别情形，不能推出对所有 n 成立。",
+        "例如 1 + 3 + … + (2n - 1) = n² 在 n = 1, 2 时成立，但 n = 3 时需另证。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "数学归纳法"
+      ]
+    },
+    {
+      "id": "q_math_11b_8_01",
+      "kp_id": "cnm_s_math_11b_1_8",
+      "type": "single",
+      "stem": "求和 1×2 + 2×2² + 3×2³ + … + n×2ⁿ 的结果是（ ）",
+      "options": [
+        "(n - 1)·2ⁿ⁺¹ + 2",
+        "(n + 1)·2ⁿ⁺¹ - 2",
+        "n·2ⁿ⁺¹",
+        "(n - 1)·2ⁿ + 2"
+      ],
+      "answer": [
+        "(n - 1)·2ⁿ⁺¹ + 2"
+      ],
+      "explanation": [
+        "错位相减：S = 1×2 + 2×2² + … + n×2ⁿ。",
+        "两边乘 2 相减得 S = 2 + 2² + … + 2ⁿ - n·2ⁿ⁺¹。",
+        "解得 S = (n - 1)·2ⁿ⁺¹ + 2。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "错位相减",
+        "数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_8_02",
+      "kp_id": "cnm_s_math_11b_1_8",
+      "type": "fill",
+      "stem": "求和 1×2 + 2×3 + 3×4 + … + n×(n + 1) 的结果是 ____。",
+      "options": [],
+      "answer": [
+        "n(n+1)(n+2)/3",
+        "n*(n+1)*(n+2)/3"
+      ],
+      "explanation": [
+        "由 k(k+1) = (k+1)² - k 可分组化为两个等差数列的和。",
+        "累加得 Σk(k+1) = n(n+1)(n+2)/3。",
+        "检验 n = 2 时 2 + 6 = 8，而 2×3×4/3 = 8，一致。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "分组求和",
+        "数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_8_03",
+      "kp_id": "cnm_s_math_11b_1_8",
+      "type": "single",
+      "stem": "求和 1/(1×2) + 1/(2×3) + 1/(3×4) + … + 1/(n×(n+1)) 的结果是（ ）",
+      "options": [
+        "n/(n + 1)",
+        "1/(n + 1)",
+        "n/(n - 1)",
+        "1 - 1/(n + 1)"
+      ],
+      "answer": [
+        "n/(n + 1)"
+      ],
+      "explanation": [
+        "用裂项公式 1/(k(k+1)) = 1/k - 1/(k+1)。",
+        "裂项后中间项相消，得 1 - 1/(n + 1)。",
+        "化简得 n/(n + 1)。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "裂项相消",
+        "数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_8_04",
+      "kp_id": "cnm_s_math_11b_1_8",
+      "type": "judge",
+      "stem": "求数列 1/2 + 1/6 + 1/12 + … + 1/(n(n+1)) 的和时，可以使用裂项相消法。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "因为 1/(k(k+1)) = 1/k - 1/(k+1) 成立。",
+        "代入得和为 1 - 1/(n+1) = n/(n+1)。",
+        "所以裂项相消法适用，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "裂项相消",
+        "数列求和"
+      ]
+    },
+    {
+      "id": "q_math_11b_9_01",
+      "kp_id": "cnm_s_math_11b_2_1",
+      "type": "single",
+      "stem": "函数 f(x) = x³ 的图象在点 (1, 1) 处的切线斜率是（ ）",
+      "options": [
+        "3",
+        "1",
+        "3x²",
+        "2"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "切线斜率等于 f'(1)，而 (x³)' = 3x²。",
+        "代入 x = 1 得 f'(1) = 3×1² = 3。",
+        "斜率是数值 3，不是导函数 3x²。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "导数的几何意义"
+      ]
+    },
+    {
+      "id": "q_math_11b_9_02",
+      "kp_id": "cnm_s_math_11b_2_1",
+      "type": "fill",
+      "stem": "曲线 y = f(x) 在点 (x₀, f(x₀)) 处的切线斜率等于 ____（用导数记号表示）。",
+      "options": [],
+      "answer": [
+        "f'(x₀)",
+        "f′(x₀)"
+      ],
+      "explanation": [
+        "导数的几何意义：曲线在某一点处切线的斜率。",
+        "如 f(x) = x³ 在 x = 1 处 f'(1) = 3，就是该点切线的斜率。",
+        "所以曲线 y = f(x) 在点 (x₀, f(x₀)) 处的切线斜率，就是 f'(x₀)。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "导数的几何意义"
+      ]
+    },
+    {
+      "id": "q_math_11b_9_03",
+      "kp_id": "cnm_s_math_11b_2_1",
+      "type": "single",
+      "stem": "函数 f(x) = |x| 在 x = 0 处的导数是（ ）",
+      "options": [
+        "不存在",
+        "0",
+        "1",
+        "-1"
+      ],
+      "answer": [
+        "不存在"
+      ],
+      "explanation": [
+        "左导数：h < 0 时 (|h| - 0)/h = (-h)/h = -1。",
+        "右导数：h > 0 时 (|h| - 0)/h = h/h = 1。",
+        "左右导数不相等，所以 x = 0 处不可导，导数不存在。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "左右导数",
+        "可导"
+      ]
+    },
+    {
+      "id": "q_math_11b_9_04",
+      "kp_id": "cnm_s_math_11b_2_1",
+      "type": "judge",
+      "stem": "若函数 f(x) 在点 x₀ 处的导数 f'(x₀) 存在，则 f(x) 在点 x₀ 处连续。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "可导必连续，这是导数与连续性的基本关系。",
+        "如 f(x) = x² 在 x = 1 处 f'(1) = 2 存在，f 在 x = 1 连续。",
+        "命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "可导与连续"
+      ]
+    },
+    {
+      "id": "q_math_11b_10_01",
+      "kp_id": "cnm_s_math_11b_2_2",
+      "type": "fill",
+      "stem": "已知 f'(2) = 5，则 lim(h→0) [f(2 + h) - f(2)]/h = ____。",
+      "options": [],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "该极限正是 f'(2) 的定义。",
+        "因为 f'(2) = 5 存在，所以该极限值为 5。",
+        "所以填 5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "导数定义"
+      ]
+    },
+    {
+      "id": "q_math_11b_10_02",
+      "kp_id": "cnm_s_math_11b_2_2",
+      "type": "single",
+      "stem": "用定义求函数 f(x) = x² 的导数 f'(2)，结果为（ ）",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "2x + 4"
+      ],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "差商为 [(2 + h)² - 2²]/h = (4h + h²)/h。",
+        "约去 h 得 4 + h，再令 h → 0 得 4。",
+        "所以 f'(2) = 4。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "定义求导",
+        "差商"
+      ]
+    },
+    {
+      "id": "q_math_11b_10_03",
+      "kp_id": "cnm_s_math_11b_2_2",
+      "type": "single",
+      "stem": "极限 lim(h→0) [(h + 1)² - 1]/h 的值是（ ）",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "不存在"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "分子展开：(h + 1)² - 1 = h² + 2h + 1 - 1 = h² + 2h。",
+        "差商 = (h² + 2h)/h = h + 2（h ≠ 0）。",
+        "令 h → 0 得极限为 2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "极限",
+        "差商"
+      ]
+    },
+    {
+      "id": "q_math_11b_10_04",
+      "kp_id": "cnm_s_math_11b_2_2",
+      "type": "judge",
+      "stem": "用定义求 f'(x₀) 时，可以先把 h = 0 代入差商式再求极限。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "差商 [f(x₀ + h) - f(x₀)]/h 在 h = 0 时分母为 0，无意义。",
+        "必须先化简差商，得到 h 的表达式后再令 h → 0。",
+        "命题错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "定义求导"
+      ]
+    },
+    {
+      "id": "q_math_11b_11_01",
+      "kp_id": "cnm_s_math_11b_2_3",
+      "type": "single",
+      "stem": "函数 f(x) = x³ - 2x 的导函数是（ ）",
+      "options": [
+        "3x² - 2",
+        "x² - 2",
+        "3x²",
+        "x³ - 2"
+      ],
+      "answer": [
+        "3x² - 2"
+      ],
+      "explanation": [
+        "由幂函数求导法则 (x³)' = 3x²。",
+        "所以 f'(x) = 3x² - 2×1 = 3x² - 2。",
+        "常数 - 2 的导数为 0，不能漏掉这一项。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "求导法则"
+      ]
+    },
+    {
+      "id": "q_math_11b_11_02",
+      "kp_id": "cnm_s_math_11b_2_3",
+      "type": "fill",
+      "stem": "函数 f(x) = x/(x + 1) 的导函数 f'(x) = ____。",
+      "options": [],
+      "answer": [
+        "1/(x+1)²",
+        "1/(x+1)^2"
+      ],
+      "explanation": [
+        "用商法则：(u/v)' = (u'v - uv')/v²，其中 u = x，v = x + 1。",
+        "分子 = 1×(x + 1) - x×1 = 1，分母 = (x + 1)²。",
+        "所以 f'(x) = 1/(x + 1)²。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "商法则"
+      ]
+    },
+    {
+      "id": "q_math_11b_11_03",
+      "kp_id": "cnm_s_math_11b_2_3",
+      "type": "single",
+      "stem": "函数 f(x) = (x² + 1)³ 的导函数是（ ）",
+      "options": [
+        "6x(x² + 1)²",
+        "3(x² + 1)²",
+        "2x(x² + 1)²",
+        "6(x² + 1)²"
+      ],
+      "answer": [
+        "6x(x² + 1)²"
+      ],
+      "explanation": [
+        "用链式法则：f'(x) = 3(x² + 1)²·(x² + 1)'。",
+        "内层导数 (x² + 1)' = 2x。",
+        "所以 f'(x) = 6x(x² + 1)²，不能漏乘内层导数 2x。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "链式法则"
+      ]
+    },
+    {
+      "id": "q_math_11b_11_04",
+      "kp_id": "cnm_s_math_11b_2_3",
+      "type": "judge",
+      "stem": "函数 f(x) = (2x³)/(x² + 1) 的导数满足 (u/v)' = u'v + uv'。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "商的求导法则为 (u/v)' = (u'v - uv')/v²，其中 v = x² + 1 ≠ 0。",
+        "如取 u = x²，v = x，则 (x²/x)' = (2x·x - x²·1)/x² = 1。",
+        "若按 u'v + uv' 会得到 2x·x + x²·1 = 3x²，明显错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "商法则"
+      ]
+    },
+    {
+      "id": "q_math_11b_12_01",
+      "kp_id": "cnm_s_math_11b_2_4",
+      "type": "single",
+      "stem": "曲线 y = x³ + x 在点 (0, 0) 处的切线方程是（ ）",
+      "options": [
+        "y = x",
+        "y = 0",
+        "y = 3x",
+        "y = x³ + x"
+      ],
+      "answer": [
+        "y = x"
+      ],
+      "explanation": [
+        "f'(x) = 3x² + 1，所以 f'(0) = 1。",
+        "切线方程 y - 0 = 1×(x - 0)，即 y = x。",
+        "常数项不能漏写，切线是 y = x。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "切线方程"
+      ]
+    },
+    {
+      "id": "q_math_11b_12_02",
+      "kp_id": "cnm_s_math_11b_2_4",
+      "type": "fill",
+      "stem": "曲线 y = x² 在点 (a, a²) 处的切线方程是 ____。",
+      "options": [],
+      "answer": [
+        "y = 2ax - a²",
+        "y=2ax-a²"
+      ],
+      "explanation": [
+        "f'(x) = 2x，故切点处切线斜率为 f'(a) = 2a。",
+        "由 y - a² = 2a(x - a) 整理得 y = 2ax - a²。",
+        "所以切线方程为 y = 2ax - a²。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "切线方程"
+      ]
+    },
+    {
+      "id": "q_math_11b_12_03",
+      "kp_id": "cnm_s_math_11b_2_4",
+      "type": "single",
+      "stem": "曲线 y = x² + 1 的切线经过点 (0, 0)，则切点坐标是（ ）",
+      "options": [
+        "(1, 2) 或 (-1, 2)",
+        "(1, 2)",
+        "(-1, 2)",
+        "(0, 1)"
+      ],
+      "answer": [
+        "(1, 2) 或 (-1, 2)"
+      ],
+      "explanation": [
+        "设切点为 (t, t² + 1)，则切线斜率为 f'(t) = 2t。",
+        "切线过 (0, 0)：0 - (t² + 1) = 2t(0 - t)，即 t² = 1。",
+        "解得 t = ±1，切点为 (1, 2) 或 (-1, 2)。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "切线方程",
+        "过已知点"
+      ]
+    },
+    {
+      "id": "q_math_11b_12_04",
+      "kp_id": "cnm_s_math_11b_2_4",
+      "type": "judge",
+      "stem": "曲线 y = f(x) 在点 (x₀, y₀) 处的切线方程为 y - y₀ = f'(x₀)(x - x₀)。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "这是点斜式方程，其中斜率取 f'(x₀)。",
+        "如 f(x) = x²，x₀ = 1 时 f'(1) = 2，切线为 y - 1 = 2(x - 1)。",
+        "整理得 y = 2x - 1，与公式一致，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "切线方程"
+      ]
+    },
+    {
+      "id": "q_math_11b_13_01",
+      "kp_id": "cnm_s_math_11b_2_5",
+      "type": "single",
+      "stem": "函数 f(x) = x² - 2x 的单调递减区间是（ ）",
+      "options": [
+        "(-∞, 1)",
+        "(1, +∞)",
+        "(-∞, 0)",
+        "(0, 1)"
+      ],
+      "answer": [
+        "(-∞, 1)"
+      ],
+      "explanation": [
+        "f'(x) = 2x - 2，令 f'(x) = 0 得 x = 1。",
+        "当 x < 1 时 f'(x) = 2(x - 1) < 0，函数单调递减。",
+        "故单调递减区间是 (-∞, 1)。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "单调区间"
+      ]
+    },
+    {
+      "id": "q_math_11b_13_02",
+      "kp_id": "cnm_s_math_11b_2_5",
+      "type": "fill",
+      "stem": "函数 f(x) = 2x³ - 3x² + 1 的单调递减区间是 ____。",
+      "options": [],
+      "answer": [
+        "(0, 1)"
+      ],
+      "explanation": [
+        "f'(x) = 6x² - 6x = 6x(x - 1)，令 f'(x) = 0 得 x = 0 或 x = 1。",
+        "当 0 < x < 1 时，6x > 0 而 x - 1 < 0，故 f'(x) < 0。",
+        "所以单调递减区间是 (0, 1)。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "单调区间"
+      ]
+    },
+    {
+      "id": "q_math_11b_13_03",
+      "kp_id": "cnm_s_math_11b_2_5",
+      "type": "single",
+      "stem": "函数 f(x) = x³ + 3x 的单调性是（ ）",
+      "options": [
+        "在 (-∞, +∞) 上单调递增",
+        "在 (-∞, 0) 上递增，在 (0, +∞) 上递减",
+        "在 (-∞, +∞) 上单调递减",
+        "在 (-1, 1) 上递减"
+      ],
+      "answer": [
+        "在 (-∞, +∞) 上单调递增"
+      ],
+      "explanation": [
+        "f'(x) = 3x² + 3，对任意 x 都有 f'(x) > 0。",
+        "所以函数在 (-∞, +∞) 上单调递增。",
+        "本题无驻点，不需要分段讨论。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "单调性"
+      ]
+    },
+    {
+      "id": "q_math_11b_13_04",
+      "kp_id": "cnm_s_math_11b_2_5",
+      "type": "judge",
+      "stem": "函数 f(x) = x² 在区间 (-1, 1) 上单调递增。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "f'(x) = 2x，在 (-1, 0) 上 f'(x) < 0，函数是递减的。",
+        "在 (0, 1) 上 f'(x) > 0，函数才是递增的。",
+        "整个 (-1, 1) 不是单调递增区间，命题错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "单调区间"
+      ]
+    },
+    {
+      "id": "q_math_11b_14_01",
+      "kp_id": "cnm_s_math_11b_2_6",
+      "type": "single",
+      "stem": "函数 f(x) = x³ - 3x 的极小值是（ ）",
+      "options": [
+        "-2",
+        "2",
+        "0",
+        "-1"
+      ],
+      "answer": [
+        "-2"
+      ],
+      "explanation": [
+        "f'(x) = 3x² - 3 = 0，得驻点 x = ±1。",
+        "在 x = 1 附近 f' 由负变正，所以 x = 1 是极小值点。",
+        "f(1) = 1³ - 3×1 = -2，极小值为 -2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "极值"
+      ]
+    },
+    {
+      "id": "q_math_11b_14_02",
+      "kp_id": "cnm_s_math_11b_2_6",
+      "type": "fill",
+      "stem": "函数 f(x) = x² - 2x + 3 在区间 [0, 3] 上的最大值是 ____。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "f'(x) = 2x - 2 = 0 得驻点 x = 1，此时 f(1) = 2。",
+        "再算端点：f(0) = 3，f(3) = 9 - 6 + 3 = 6。",
+        "比较 2、3、6，最大值是 6。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "闭区间最值"
+      ]
+    },
+    {
+      "id": "q_math_11b_14_03",
+      "kp_id": "cnm_s_math_11b_2_6",
+      "type": "fill",
+      "stem": "函数 f(x) = x² - 2x + 3 在区间 [0, 3] 上的最小值是 ____。",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "f(x) = (x - 1)² + 2，故 f(x) ≥ 2。",
+        "当 x = 1 时取到，且 1 ∈ [0, 3]。",
+        "所以最小值是 2，与 f(1) = 2 一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "闭区间最值"
+      ]
+    },
+    {
+      "id": "q_math_11b_14_04",
+      "kp_id": "cnm_s_math_11b_2_6",
+      "type": "judge",
+      "stem": "函数 f(x) = x³ - 3x 的极大值 2 就是该函数的最大值。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "x = -1 时 f(-1) = -1 + 3 = 2，这只是局部极大值。",
+        "当 x 趋于 +∞ 时 f(x) 也趋于 +∞，函数没有最大值。",
+        "极值是局部概念，不能当成全局最值，命题错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "极值与最值"
+      ]
+    },
+    {
+      "id": "q_math_11b_15_01",
+      "kp_id": "cnm_s_math_11b_2_7",
+      "type": "fill",
+      "stem": "某工厂的总成本为 C(x) = 100 + 20x + 0.5x²（x 为产量），则 C'(10) = ____。",
+      "options": [],
+      "answer": [
+        "30"
+      ],
+      "explanation": [
+        "C'(x) = 20 + 2×0.5x = 20 + x。",
+        "代入 x = 10 得 C'(10) = 20 + 10 = 30。",
+        "C'(10) 表示产量为 10 时的边际成本。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "边际成本",
+        "导数应用"
+      ]
+    },
+    {
+      "id": "q_math_11b_15_02",
+      "kp_id": "cnm_s_math_11b_2_7",
+      "type": "single",
+      "stem": "某商品产量为 x 时利润为 L(x) = -x² + 20x（x > 0），则利润最大时的产量是（ ）",
+      "options": [
+        "10",
+        "20",
+        "5",
+        "40"
+      ],
+      "answer": [
+        "10"
+      ],
+      "explanation": [
+        "L'(x) = -2x + 20 = 0，解得 x = 10。",
+        "L''(x) = -2 < 0，说明 x = 10 处取得极大值。",
+        "故利润最大时的产量是 10。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "最优化问题"
+      ]
+    },
+    {
+      "id": "q_math_11b_15_03",
+      "kp_id": "cnm_s_math_11b_2_7",
+      "type": "fill",
+      "stem": "用导数求函数 y = x - ln x（x > 0）的最小值，结果是 ____。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "y' = 1 - 1/x，令 y' = 0 得 x = 1。",
+        "当 0 < x < 1 时 y' < 0，当 x > 1 时 y' > 0。",
+        "所以 x = 1 时取最小值 y = 1 - ln 1 = 1。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "最优化问题",
+        "导数应用"
+      ]
+    },
+    {
+      "id": "q_math_11b_15_04",
+      "kp_id": "cnm_s_math_11b_2_7",
+      "type": "judge",
+      "stem": "若物体的位移函数是 s(t) = t²（单位：m），则 t = 3 s 时的瞬时速度为 6 m/s。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "瞬时速度 v(t) = s'(t)，而 s'(t) = 2t。",
+        "代入 t = 3 得 v(3) = 2×3 = 6 m/s。",
+        "注意平均速度 s(t)/t = t 与瞬时速度不同，命题正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "瞬时速度",
+        "导数应用"
+      ]
+    }
+  ]
+}

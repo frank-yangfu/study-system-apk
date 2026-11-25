@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "地理",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_dili_11b_1_1",
+      "name": "地球上的水与地貌",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 水循环与地貌",
+      "section": "1.1 水循环与水资源",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·水循环",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "水循环的类型有海陆间循环、海上内循环和陆地内循环",
+        "海陆间循环使陆地水得到更新，是最重要的一类",
+        "水循环各环节中蒸发与降水是主要环节",
+        "水资源总量与人均水资源量是衡量水资源的两个指标"
+      ],
+      "confusions": [
+        "认为陆地内循环能更新陆地水资源",
+        "把地下径流与地表径流混淆",
+        "忽略水污染对水资源量的影响"
+      ],
+      "typical_types": [
+        "水循环环节与类型判断",
+        "水资源问题分析",
+        "跨流域调水评价"
+      ],
+      "mastery_signs": [
+        "能判断某环节属于哪种水循环类型",
+        "能分析华北缺水的人为与自然原因"
+      ]
+    },
+    {
+      "id": "cnm_s_dili_11b_1_2",
+      "name": "常见地貌类型与形成",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 水循环与地貌",
+      "section": "1.2 地貌",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·地貌",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "流水地貌包括河谷与冲积平原",
+        "喀斯特地貌由可溶性岩石受流水溶蚀形成",
+        "风蚀地貌与风积地貌是干旱地区典型地貌",
+        "黄土高原的黄土是风力搬运堆积而成"
+      ],
+      "confusions": [
+        "把冲积平原说成由风力堆积形成",
+        "忽略喀斯特地貌的化学过程",
+        "认为风蚀地貌主要是搬运作用形成"
+      ],
+      "typical_types": [
+        "地貌类型判读",
+        "成因分析",
+        "地貌对人类活动的影响"
+      ],
+      "mastery_signs": [
+        "能区分流水侵蚀地貌与堆积地貌",
+        "能说明喀斯特地貌的形成过程"
+      ]
+    },
+    {
+      "id": "cnm_s_dili_11b_2_1",
+      "name": "农业生产与工业生产",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 人类与地理环境协调发展",
+      "section": "2.1 农业与工业区位",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·农业工业区位",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "农业区位因素包括自然因素与社会经济因素",
+        "社会经济因素中市场、交通、政策、劳动力影响显著",
+        "工业区位因素同样分自然与社会经济两类",
+        "工业集聚可以加强企业间信息交流和技术协作"
+      ],
+      "confusions": [
+        "认为自然因素对农业区位起决定作用",
+        "把集聚与扩散效应弄反",
+        "忽略科技对工业区位的影响"
+      ],
+      "typical_types": [
+        "区位因素分析",
+        "工业集聚与扩散",
+        "农业地域类型判断"
+      ],
+      "mastery_signs": [
+        "能分析某地发展某类农业的有利区位条件",
+        "能说明工业集聚的主要好处"
+      ]
+    },
+    {
+      "id": "cnm_s_dili_11b_2_2",
+      "name": "人地协调与可持续发展",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二章 人类与地理环境协调发展",
+      "section": "2.2 可持续发展",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·可持续发展",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "人地关系思想经历了崇拜自然、改造自然、征服自然到谋求人地协调的演变",
+        "可持续发展包括生态、经济、社会三个维度",
+        "资源、环境、发展三者相互联系相互制约",
+        "环境问题表现为环境污染、生态破坏与自然资源枯竭"
+      ],
+      "confusions": [
+        "认为经济增长必然以环境破坏为代价",
+        "把可持续发展等同于单纯保护环境",
+        "忽略公平性原则"
+      ],
+      "typical_types": [
+        "人地关系思想演变梳理",
+        "可持续发展原则分析",
+        "环境问题成因与对策"
+      ],
+      "mastery_signs": [
+        "能说出可持续发展三个维度的具体内容",
+        "能针对具体环境问题提出合理对策"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_dili_11b_1_1_01",
+      "kp_id": "cnm_s_dili_11b_1_1",
+      "type": "single",
+      "stem": "能使陆地水资源不断得到更新的水循环类型是（ ）",
+      "options": [
+        "海陆间循环",
+        "海上内循环",
+        "陆地内循环",
+        "三者的作用相同"
+      ],
+      "answer": [
+        "海陆间循环"
+      ],
+      "explanation": [
+        "海陆间循环把海洋水汽输送到陆地形成降水",
+        "从而使陆地水资源不断更新，是最重要的一类",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "水循环|类型"
+      ]
+    },
+    {
+      "id": "q_dili_11b_1_1_02",
+      "kp_id": "cnm_s_dili_11b_1_1",
+      "type": "fill",
+      "stem": "衡量一个国家或地区水资源丰富程度的主要指标有水资源总量和人均水资源 ____。",
+      "options": [],
+      "answer": [
+        "量"
+      ],
+      "explanation": [
+        "水资源总量反映总量，人均水资源量反映人均占有情况",
+        "两者共同衡量水资源的丰富程度",
+        "所以填「量」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "水资源|指标"
+      ]
+    },
+    {
+      "id": "q_dili_11b_1_1_03",
+      "kp_id": "cnm_s_dili_11b_1_1",
+      "type": "judge",
+      "stem": "陆地内循环能够使陆地水资源得到更新和补充。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "陆地内循环的水量规模小",
+        "不能使陆地水资源得到更新",
+        "只有海陆间循环能做到，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "水循环|陆地内循环"
+      ]
+    },
+    {
+      "id": "q_dili_11b_1_2_01",
+      "kp_id": "cnm_s_dili_11b_1_2",
+      "type": "single",
+      "stem": "云贵高原地表崎岖、地下水丰富却易缺水，主要因为该地广布（ ）",
+      "options": [
+        "喀斯特地貌",
+        "流水侵蚀地貌",
+        "风力堆积地貌",
+        "冰川地貌"
+      ],
+      "answer": [
+        "喀斯特地貌"
+      ],
+      "explanation": [
+        "云贵高原石灰岩广布，喀斯特地貌发育",
+        "地表水渗漏严重、地表崎岖",
+        "人畜饮水困难，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "地貌|喀斯特"
+      ]
+    },
+    {
+      "id": "q_dili_11b_1_2_02",
+      "kp_id": "cnm_s_dili_11b_1_2",
+      "type": "fill",
+      "stem": "黄土高原的黄土主要是由 ____ 搬运堆积而成的。",
+      "options": [],
+      "answer": [
+        "风力"
+      ],
+      "explanation": [
+        "黄土高原的黄土来自西北地区的荒漠与戈壁",
+        "经西北风搬运堆积形成",
+        "所以填「风力」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "地貌|黄土"
+      ]
+    },
+    {
+      "id": "q_dili_11b_1_2_03",
+      "kp_id": "cnm_s_dili_11b_1_2",
+      "type": "judge",
+      "stem": "喀斯特地貌的形成既涉及流水的侵蚀，也涉及溶蚀作用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "可溶性岩石如石灰岩被含二氧化碳的流水溶解",
+        "形成溶洞、峰林等独特景观",
+        "命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "喀斯特|形成"
+      ]
+    },
+    {
+      "id": "q_dili_11b_2_1_01",
+      "kp_id": "cnm_s_dili_11b_2_1",
+      "type": "single",
+      "stem": "某地因靠近大型市场而发展起蔬菜种植业，影响该农业区位选择的主导因素是（ ）",
+      "options": [
+        "市场",
+        "水源",
+        "土壤",
+        "劳动力"
+      ],
+      "answer": [
+        "市场"
+      ],
+      "explanation": [
+        "蔬菜易腐烂、不耐长途运输",
+        "市场需求决定生产类型与规模",
+        "所以市场是主导因素，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "农业区位|市场"
+      ]
+    },
+    {
+      "id": "q_dili_11b_2_1_02",
+      "kp_id": "cnm_s_dili_11b_2_1",
+      "type": "fill",
+      "stem": "工业集聚可以加强企业之间的信息交流和 ____ 协作。",
+      "options": [],
+      "answer": [
+        "技术"
+      ],
+      "explanation": [
+        "工业集聚使相关企业集中在一起",
+        "便于信息交流与技术协作，降低成本",
+        "所以填「技术」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "工业集聚|作用"
+      ]
+    },
+    {
+      "id": "q_dili_11b_2_1_03",
+      "kp_id": "cnm_s_dili_11b_2_1",
+      "type": "judge",
+      "stem": "在农业区位选择中，自然因素起决定性作用，社会经济因素不重要。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "自然因素是基础性因素，但社会经济因素影响日益增强",
+        "市场、交通、政策对农业布局影响明显",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "农业区位|因素"
+      ]
+    },
+    {
+      "id": "q_dili_11b_2_2_01",
+      "kp_id": "cnm_s_dili_11b_2_2",
+      "type": "single",
+      "stem": "可持续发展包括的三个维度是（ ）",
+      "options": [
+        "生态、经济、社会",
+        "经济、政治、文化",
+        "生态、科技、教育",
+        "资源、环境、发展"
+      ],
+      "answer": [
+        "生态、经济、社会"
+      ],
+      "explanation": [
+        "可持续发展包括生态、经济、社会三个方面的维度",
+        "三者相互联系、相互制约",
+        "答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "可持续发展|维度"
+      ]
+    },
+    {
+      "id": "q_dili_11b_2_2_02",
+      "kp_id": "cnm_s_dili_11b_2_2",
+      "type": "fill",
+      "stem": "人类与环境关系思想演变的最终目标是谋求人与 ____ 的协调。",
+      "options": [],
+      "answer": [
+        "自然"
+      ],
+      "explanation": [
+        "古代崇拜自然近代改造自然、征服自然",
+        "现代主张谋求人与自然的协调共生",
+        "所以填「自然」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "人地关系|协调"
+      ]
+    },
+    {
+      "id": "q_dili_11b_2_2_03",
+      "kp_id": "cnm_s_dili_11b_2_2",
+      "type": "judge",
+      "stem": "经济发展与环境保护必然相互对立，不可能同时实现。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "可持续发展正是要实现经济发展与环境保护的协调",
+        "通过转变发展方式与技术创新可以兼顾",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "可持续发展|经济与环境关系"
+      ]
+    }
+  ]
+}

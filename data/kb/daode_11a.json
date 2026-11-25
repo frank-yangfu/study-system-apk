@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "道德与法治",
+    "book_id": "11a",
+    "stage": "高中",
+    "grade": "高二上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_daode_11a_1_1",
+      "name": "法律与人民生活",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一单元  法律与生活",
+      "section": "1.1 法律的特征与作用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_10b_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·法律",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "法律是由国家制定或认可并由国家强制保证实施的规范",
+        "法律对全体社会成员具有普遍约束力",
+        "法律是维护社会秩序的强有力手段",
+        "法治是治国理政的基本方式"
+      ],
+      "confusions": [
+        "认为法律只约束犯罪分子",
+        "把法律与道德混为一谈",
+        "忽略法律的强制性"
+      ],
+      "typical_types": [
+        "法律特征辨析",
+        "法律作用分析",
+        "法律与道德关系"
+      ],
+      "mastery_signs": [
+        "能指出法律区别于道德的关键特征",
+        "能举例说明法律规范作用"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_11a_1_2",
+      "name": "民事权利与责任",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一单元  法律与生活",
+      "section": "1.2 权利与责任",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·民事权利",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "民法调整平等主体之间的人身关系和财产关系",
+        "民事权利包括人身权、财产权与知识产权",
+        "公民行使权利不得损害国家的、社会的、集体的利益",
+        "承担民事责任的方式有停止侵害、赔偿损失等"
+      ],
+      "confusions": [
+        "认为行使权利不需要边界",
+        "把民法与刑法调整对象混淆",
+        "认为侵权责任可以免除"
+      ],
+      "typical_types": [
+        "权利与义务关系",
+        "法律责任方式",
+        "具体案例分析"
+      ],
+      "mastery_signs": [
+        "能区分民法与刑法调整的法律关系",
+        "能判断具体行为属于哪种民事责任"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_11a_2_1",
+      "name": "宪法与国家机构",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二单元  国家权力机关",
+      "section": "2.1 宪法的基本原则与国家机构",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·宪法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宪法是国家的根本法，具有最高法律效力",
+        "我国是人民民主专政的社会主义国家",
+        "人民代表大会制度是我国的根本政治制度",
+        "全国人民代表大会是最高国家权力机关"
+      ],
+      "confusions": [
+        "认为宪法是普通法律之一",
+        "把全国人大与国务院职能混淆",
+        "忽略人民代表大会制度的重要性"
+      ],
+      "typical_types": [
+        "宪法地位辨析",
+        "国家机构职权比较",
+        "根本政治制度分析"
+      ],
+      "mastery_signs": [
+        "能说明宪法与其他法律的关系",
+        "能区分全国人大与全国人大常委会的职权"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_11a_2_2",
+      "name": "依法行政与权力监督",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二单元  国家权力机关",
+      "section": "2.2 依法行政与权力监督",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·依法行政",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "依法行政是法治国家最基本的要务",
+        "政府要坚持法定职责必须为、法无授权不可为",
+        "有效制约和监督权力是坚持和完善人民代表大会制度的保证",
+        "权力是把双刃剑，必须科学规范依法行使"
+      ],
+      "confusions": [
+        "认为政府可以任意决策",
+        "把政务公开与公民参与混为一谈",
+        "忽略对权力运行的制约"
+      ],
+      "typical_types": [
+        "依法行政要求分析",
+        "权力监督途径",
+        "权力运行评价"
+      ],
+      "mastery_signs": [
+        "能列举对政府权力进行监督的渠道",
+        "能说明权力不加制约会导致的后果"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_daode_11a_1_1_01",
+      "kp_id": "cnm_s_daode_11a_1_1",
+      "type": "single",
+      "stem": "法律区别于道德的最主要特征是（ ）",
+      "options": [
+        "由国家强制保证实施",
+        "对社会全体成员有约束力",
+        "由国家制定或认可",
+        "具有强制性"
+      ],
+      "answer": [
+        "由国家强制保证实施"
+      ],
+      "explanation": [
+        "法律由国家强制保证实施，具有强制性",
+        "道德靠社会舆论与内心信念维系",
+        "所以法律与道德的主要区别在强制方式，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "法律|特征"
+      ]
+    },
+    {
+      "id": "q_daode_11a_1_1_02",
+      "kp_id": "cnm_s_daode_11a_1_1",
+      "type": "fill",
+      "stem": "民法调整平等主体之间的人身关系和 ____ 关系。",
+      "options": [],
+      "answer": [
+        "财产"
+      ],
+      "explanation": [
+        "民法调整平等主体之间的人身关系与财产关系",
+        "刑法则调整犯罪行为",
+        "所以填「财产」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "民法|调整范围"
+      ]
+    },
+    {
+      "id": "q_daode_11a_1_1_03",
+      "kp_id": "cnm_s_daode_11a_1_1",
+      "type": "judge",
+      "stem": "法律只对违法犯罪行为人起作用，对普通公民没有约束力。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "法律对全体社会成员具有普遍约束力",
+        "人人都在法律保护之下，也都受法律约束",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "法律|普遍约束力"
+      ]
+    },
+    {
+      "id": "q_daode_11a_1_2_01",
+      "kp_id": "cnm_s_daode_11a_1_2",
+      "type": "single",
+      "stem": "公民在行使自由和权利时，正确的要求是（ ）",
+      "options": [
+        "不得损害国家、社会、集体利益和其他公民合法自由权利",
+        "只需考虑个人意愿",
+        "可以随意行使",
+        "完全放弃权利以免犯错"
+      ],
+      "answer": [
+        "不得损害国家、社会、集体利益和其他公民合法自由权利"
+      ],
+      "explanation": [
+        "自由和权利是相对的，有边界",
+        "行使权利不得损害他人与公共利益",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "权利行使|边界"
+      ]
+    },
+    {
+      "id": "q_daode_11a_1_2_02",
+      "kp_id": "cnm_s_daode_11a_1_2",
+      "type": "fill",
+      "stem": "承担民事责任的方式包括停止侵害、排除妨碍、消除危险、返还财产、____损失等。",
+      "options": [],
+      "answer": [
+        "赔偿"
+      ],
+      "explanation": [
+        "民事责任方式包括停止侵害、排除妨碍、消除危险、返还财产、赔偿损失等",
+        "赔偿损失是最常见的方式",
+        "所以填「赔偿」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "民事责任|方式"
+      ]
+    },
+    {
+      "id": "q_daode_11a_1_2_03",
+      "kp_id": "cnm_s_daode_11a_1_2",
+      "type": "judge",
+      "stem": "行为人侵害他人民事权益造成损害但有法定免责事由的，可以不承担民事责任。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "法律规定了正当防卫、紧急避险等免责事由",
+        "满足法定条件可以减轻或免除民事责任",
+        "命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "民事责任|免责事由"
+      ]
+    },
+    {
+      "id": "q_daode_11a_2_1_01",
+      "kp_id": "cnm_s_daode_11a_2_1",
+      "type": "single",
+      "stem": "我国的根本政治制度是（ ）",
+      "options": [
+        "人民代表大会制度",
+        "政治协商制度",
+        "民族区域自治制度",
+        "基层群众自治制度"
+      ],
+      "answer": [
+        "人民代表大会制度"
+      ],
+      "explanation": [
+        "人民代表大会制度是我国的根本政治制度",
+        "保障了人民当家作主",
+        "其他三项是基本政治制度，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "根本政治制度|人民代表大会"
+      ]
+    },
+    {
+      "id": "q_daode_11a_2_1_02",
+      "kp_id": "cnm_s_daode_11a_2_1",
+      "type": "fill",
+      "stem": "宪法是国家的 ____ 法，具有最高的法律效力。",
+      "options": [],
+      "answer": [
+        "根本"
+      ],
+      "explanation": [
+        "宪法是国家的根本法",
+        "规定国家最根本最重要问题",
+        "效力高于其他一切法律，填「根本」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "宪法|地位"
+      ]
+    },
+    {
+      "id": "q_daode_11a_2_1_03",
+      "kp_id": "cnm_s_daode_11a_2_1",
+      "type": "judge",
+      "stem": "全国人民代表大会是最高国家权力机关，全国人大常委会是最高国家权力机关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "全国人民代表大会是最高国家权力机关",
+        "全国人大常委会是其常设机关，行使部分职权",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "国家机构|职权"
+      ]
+    },
+    {
+      "id": "q_daode_11a_2_2_01",
+      "kp_id": "cnm_s_daode_11a_2_2",
+      "type": "single",
+      "stem": "依法行政对政府的要求是（ ）",
+      "options": [
+        "法定职责必须为，法无授权不可为",
+        "为了发展经济可以灵活变通",
+        "只要结果好可以超越权限",
+        "事无巨细都由政府包办"
+      ],
+      "answer": [
+        "法定职责必须为，法无授权不可为"
+      ],
+      "explanation": [
+        "依法行政要求政府在宪法法律范围内行使职权",
+        "做到法定职责必须为、法无授权不可为",
+        "有效防止权力滥用，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "依法行政|要求"
+      ]
+    },
+    {
+      "id": "q_daode_11a_2_2_02",
+      "kp_id": "cnm_s_daode_11a_2_2",
+      "type": "fill",
+      "stem": "公民对国家权力进行监督的渠道包括信访举报制度、人大代表联系群众制度、____制度等。",
+      "options": [],
+      "answer": [
+        "舆论监督"
+      ],
+      "explanation": [
+        "公民可通过信访举报、人大代表联系群众、舆论监督等渠道监督权力",
+        "舆论监督是社会公众最有效的监督方式",
+        "所以填「舆论监督」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "权力监督|渠道"
+      ]
+    },
+    {
+      "id": "q_daode_11a_2_2_03",
+      "kp_id": "cnm_s_daode_11a_2_2",
+      "type": "judge",
+      "stem": "权力只要存在就必然会产生腐败，关键在于是否有效制约和监督。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "权力是把双刃剑，不受制约会滋生腐败",
+        "建立健全权力监督机制才能防止权力滥用",
+        "命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "权力|监督"
+      ]
+    }
+  ]
+}

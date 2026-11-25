@@ -1,0 +1,1432 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "8b",
+    "stage": "初中",
+    "grade": "八年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_math_8b_1_1",
+      "name": "二次根式的概念与性质",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 1,
+      "chapter": "第一章 二次根式",
+      "section": "16.1 二次根式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·二次根式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "形如 √a（a≥0）的式子叫二次根式，a 叫被开方数",
+        "二次根式有意义的条件是被开方数非负，即 a≥0",
+        "(√a)² = a（a≥0）；√(a²) = |a|，当 a≥0 时等于 a，当 a<0 时等于 −a",
+        "√a 本身是一个非负数，即 √a≥0（双重非负性）"
+      ],
+      "confusions": [
+        "认为 √(a²) 一定等于 a，忘记 a<0 时要等于 −a",
+        "求二次根式有意义的条件时把 a≥0 写成 a>0",
+        "认为带根号的数都是无理数，如 √9 = 3 是有理数"
+      ],
+      "typical_types": [
+        "求二次根式有意义的条件",
+        "化简 √(a²)",
+        "二次根式的双重非负性"
+      ],
+      "mastery_signs": [
+        "能说出 √(x−3) 有意义需 x≥3",
+        "能化简 √((−5)²) = 5"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_1_2",
+      "name": "二次根式的运算",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 1,
+      "chapter": "第一章 二次根式",
+      "section": "16.2 二次根式的乘除 16.3 二次根式的加减",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·二次根式化简",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "二次根式乘法：√a·√b = √(ab)（a≥0，b≥0）",
+        "二次根式除法：√a÷√b = √(a/b)（a≥0，b>0）",
+        "加减法先把各根式化成最简二次根式，再合并被开方数相同的项",
+        "最简二次根式：被开方数不含分母，也不含能开得尽方的因数"
+      ],
+      "confusions": [
+        "把 √12 化成 2√3 时出错，或没化到最简就合并",
+        "√2+√3 直接算成 √5",
+        "分母有理化时分子忘记同乘"
+      ],
+      "typical_types": [
+        "二次根式的化简",
+        "二次根式的乘除运算",
+        "二次根式的加减与合并"
+      ],
+      "mastery_signs": [
+        "能把 √18 化成 3√2",
+        "能算出 √12−√3 = √3"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_2_1",
+      "name": "勾股定理及其应用",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 2,
+      "chapter": "第二章 勾股定理",
+      "section": "17.1 勾股定理 17.2 勾股定理的逆定理",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·勾股定理",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "直角三角形两直角边的平方和等于斜边的平方：a²+b² = c²",
+        "勾股定理的逆定理：若三角形三边满足 a²+b² = c²，则它是直角三角形",
+        "用勾股定理前必须确认是直角三角形，且 c 表示斜边",
+        "常见勾股数：3、4、5；5、12、13；8、15、17"
+      ],
+      "confusions": [
+        "没有确认直角就把最长边以外的边当斜边代入",
+        "认为三边满足 a²+b² = c² 就一定是直角三角形，忽略 c 必须是最大边",
+        "实际问题中不会把立体或平面图形转化为直角三角形"
+      ],
+      "typical_types": [
+        "已知两边求第三边",
+        "用逆定理判定直角三角形",
+        "实际问题（梯子、旗杆、最短路径）"
+      ],
+      "mastery_signs": [
+        "能由 6、8 求出斜边 10",
+        "能判断 5、12、13 构成直角三角形"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_3_1",
+      "name": "平行四边形的性质与判定",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 3,
+      "chapter": "第三章 平行四边形",
+      "section": "18.1 平行四边形的性质 18.2 平行四边形的判定",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·平行四边形",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "平行四边形的对边平行且相等，对角相等，邻角互补",
+        "平行四边形的对角线互相平分",
+        "判定方法：两组对边分别平行、两组对边分别相等、一组对边平行且相等、对角线互相平分",
+        "平行四边形是中心对称图形，对称中心是对角线的交点"
+      ],
+      "confusions": [
+        "判定时把「一组对边平行、另一组对边相等」当作条件，这不能判定",
+        "把对角线「互相平分」记成「相等」",
+        "利用性质求边长时忘记对边相等而导致方程列错"
+      ],
+      "typical_types": [
+        "平行四边形的性质计算",
+        "选择判定方法证明",
+        "与全等三角形结合"
+      ],
+      "mastery_signs": [
+        "能用对角线互相平分求线段长",
+        "能指出「一组对边平行另一组对边相等」不能判定"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_3_2",
+      "name": "矩形、菱形与正方形",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 3,
+      "chapter": "第三章 平行四边形",
+      "section": "18.2 特殊的平行四边形",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·特殊平行四边形",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "矩形的四个角都是直角，对角线相等",
+        "菱形的四条边都相等，对角线互相垂直且平分每一组对角",
+        "正方形既是矩形又是菱形，具有两者的全部性质",
+        "判定矩形：有一个角是直角的平行四边形，或对角线相等的平行四边形"
+      ],
+      "confusions": [
+        "矩形的对角线相等但不一定垂直，菱形对角线垂直但不一定相等",
+        "把「对角线相等的四边形」当作矩形，必须是平行四边形",
+        "菱形面积用底×高或对角线乘积的一半算错"
+      ],
+      "typical_types": [
+        "矩形菱形的性质计算",
+        "判定特殊平行四边形",
+        "面积与周长计算"
+      ],
+      "mastery_signs": [
+        "能由菱形对角线 6、8 求出面积 24",
+        "能说明矩形对角线相等"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_4_1",
+      "name": "变量与函数、一次函数图象",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 4,
+      "chapter": "第四章 一次函数",
+      "section": "19.1 函数 19.2 一次函数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·一次函数",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "在一个变化过程中，数值发生变化的量叫变量，始终不变的叫常量",
+        "函数是刻画两个变量之间对应关系的模型，对于 x 的每一个确定值，y 都有唯一确定的值对应",
+        "一次函数 y = kx+b（k≠0），当 b = 0 时是正比例函数",
+        "k>0 时 y 随 x 增大而增大，k<0 时 y 随 x 增大而减小"
+      ],
+      "confusions": [
+        "认为 y 与 x 有关系的式子都是函数，忽略「唯一确定」",
+        "忽略一次函数中 k≠0 的条件",
+        "画图象时把 k、b 的符号与图象经过的象限对应错"
+      ],
+      "typical_types": [
+        "函数概念的辨析",
+        "一次函数解析式与图象",
+        "判断增减性"
+      ],
+      "mastery_signs": [
+        "能判断 y = 2x+1 是一次函数",
+        "能说出 k<0 时图象下降"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_4_2",
+      "name": "一次函数与方程、不等式",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 4,
+      "chapter": "第四章 一次函数",
+      "section": "19.3 课题学习 选择方案",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·函数与方程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一次函数 y = kx+b 的图象与 x 轴交点的横坐标就是方程 kx+b = 0 的解",
+        "两个一次函数图象的交点坐标就是对应二元一次方程组的解",
+        "kx+b>0 的解集对应图象在 x 轴上方的部分",
+        "用一次函数选择方案：比较两个函数值的大小，找临界点"
+      ],
+      "confusions": [
+        "把交点坐标的横纵坐标与方程组的解对应错",
+        "解不等式时直接看图象却把上下方判断反",
+        "方案问题不讨论临界点前后的情况"
+      ],
+      "typical_types": [
+        "看图求方程的解",
+        "图象法解不等式",
+        "方案选择问题"
+      ],
+      "mastery_signs": [
+        "能由图象与 x 轴交点 (−2,0) 得方程解 x=−2",
+        "能比较两种收费方案"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_5_1",
+      "name": "平均数、中位数与众数",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 5,
+      "chapter": "第五章 数据的分析",
+      "section": "20.1 数据的集中趋势",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_6_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·统计量",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "算术平均数等于各数据之和除以数据个数，加权平均数要考虑权",
+        "中位数是把数据从小到大排列后最中间的数，偶数个时取中间两数的平均数",
+        "众数是一组数据中出现次数最多的数据，可以不唯一",
+        "平均数受极端值影响大，中位数和众数受极端值影响小"
+      ],
+      "confusions": [
+        "求中位数时忘记先排序，或偶数个时直接取中间靠前的数",
+        "认为众数只有一个，实际上可能有多个或没有",
+        "加权平均数中把权当作数据本身"
+      ],
+      "typical_types": [
+        "求平均数、中位数与众数",
+        "选择合适的统计量描述数据",
+        "加权平均数计算"
+      ],
+      "mastery_signs": [
+        "能求出 1、2、2、3、5 的中位数 2、众数 2",
+        "能算出加权平均分"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_5_2",
+      "name": "方差与数据的波动",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 5,
+      "chapter": "第五章 数据的分析",
+      "section": "20.2 数据的波动程度",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·方差",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "方差刻画一组数据的波动大小，方差越小数据越稳定",
+        "方差公式：s² = [(x₁−x̄)²+(x₂−x̄)²+…+(xₙ−x̄)²] ÷ n",
+        "方差、标准差都是衡量离散程度的量，单位与原数据不同（标准差相同）",
+        "比较两组数据时，平均数相近才适合比较方差"
+      ],
+      "confusions": [
+        "认为方差越大越稳定，把大小关系记反",
+        "计算方差时忘记除以数据个数 n",
+        "只比较平均数就下结论，忽略稳定性"
+      ],
+      "typical_types": [
+        "计算方差比较稳定性",
+        "根据方差做决策",
+        "方差与平均数的综合分析"
+      ],
+      "mastery_signs": [
+        "能算出 2、4、4、6 的方差 2",
+        "能说明方差小的成绩更稳定"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8b_3_3",
+      "name": "三角形的中位线",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级下册",
+      "book_id": "8b",
+      "chapter_no": 3,
+      "chapter": "第三章 平行四边形",
+      "section": "18.2 三角形的中位线",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·中位线定理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "连接三角形两边中点的线段叫三角形的中位线，一个三角形有 3 条中位线",
+        "三角形的中位线平行于第三边，并且等于第三边的一半",
+        "中位线定理的证明要借助平行四边形的判定，常延长中位线构造平行四边形",
+        "三角形中位线不同于三角形的中线，中位线连接两边的中点，中线连接顶点与对边中点"
+      ],
+      "confusions": [
+        "把中位线当成中线，两者端点完全不同",
+        "使用中位线定理时漏写「平行」这一半结论，只用长度关系",
+        "求周长时把中位线长度当作第三边长度"
+      ],
+      "typical_types": [
+        "用中位线求线段长",
+        "用中位线证明平行",
+        "中点四边形的周长与面积"
+      ],
+      "mastery_signs": [
+        "能由 BC=10 求出中位线 5",
+        "能说明中点四边形是平行四边形"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_8b_1_1_01",
+      "kp_id": "cnm_j_math_8b_1_1",
+      "type": "single",
+      "stem": "若二次根式 √(x−3) 有意义，则 x 的取值范围是（ ）",
+      "options": [
+        "x≥3",
+        "x>3",
+        "x≤3",
+        "x≥0"
+      ],
+      "answer": [
+        "x≥3"
+      ],
+      "explanation": [
+        "二次根式有意义要求被开方数非负，即 x−3≥0。",
+        "解得 x≥3；共 1 个条件。",
+        "检验：取 x = 3 时 √0 = 0 有意义；取 x = 2 时 √(−1) 无意义。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "二次根式有意义",
+        "被开方数非负"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_1_02",
+      "kp_id": "cnm_j_math_8b_1_1",
+      "type": "fill",
+      "stem": "化简 √((−7)²) 的结果是____。",
+      "options": [],
+      "answer": [
+        "7"
+      ],
+      "explanation": [
+        "先算被开方数：(−7)² = 49。",
+        "49 的算术平方根是 7，所以 √((−7)²) = 7。",
+        "一般地 √(a²) = |a|，取 a = −7 得 |−7| = 7，不能写成 −7。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "√(a²)=|a|",
+        "绝对值"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_1_03",
+      "kp_id": "cnm_j_math_8b_1_1",
+      "type": "single",
+      "stem": "在 √2、√9、√16、0 这四个数中，属于无理数的是（ ）",
+      "options": [
+        "√2",
+        "√9",
+        "√16",
+        "0"
+      ],
+      "answer": [
+        "√2"
+      ],
+      "explanation": [
+        "√9 = 3，√16 = 4，都是整数。",
+        "√2 ≈ 1.414 是无限不循环小数，属于无理数。",
+        "0 是有理数；所以 4 个数中只有 √2 是无理数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "无理数",
+        "开得尽与开不尽"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_1_04",
+      "kp_id": "cnm_j_math_8b_1_1",
+      "type": "single",
+      "stem": "若 √(a−2) + |b+3| = 0，则 a+b 的值是（ ）",
+      "options": [
+        "−1",
+        "1",
+        "5",
+        "−5"
+      ],
+      "answer": [
+        "−1"
+      ],
+      "explanation": [
+        "两个非负数之和为 0，只能各自为 0，共 2 个条件。",
+        "由 √(a−2) = 0 得 a = 2；由 |b+3| = 0 得 b = −3。",
+        "所以 a+b = 2+(−3) = −1；检验：√0+|0| = 0。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "非负数性质",
+        "双重非负性"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_2_01",
+      "kp_id": "cnm_j_math_8b_1_2",
+      "type": "single",
+      "stem": "计算 √12−√3 的结果是（ ）",
+      "options": [
+        "√3",
+        "3√3",
+        "√9",
+        "3"
+      ],
+      "answer": [
+        "√3"
+      ],
+      "explanation": [
+        "先把 √12 化成最简二次根式：√12 = 2√3。",
+        "原式 = 2√3−√3 = (2−1)√3。",
+        "所以结果为 √3；注意 √9 = 3 是错误化简，√12 不等于 √9。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "最简二次根式",
+        "合并同类根式"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_2_02",
+      "kp_id": "cnm_j_math_8b_1_2",
+      "type": "fill",
+      "stem": "计算 √8×√2 的结果是____。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "由二次根式乘法法则：√8×√2 = √(8×2)。",
+        "8×2 = 16，所以 √16 = 4。",
+        "检验：√8 = 2√2，则 2√2×√2 = 2×2 = 4，结果一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "二次根式乘法",
+        "化简"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_2_03",
+      "kp_id": "cnm_j_math_8b_1_2",
+      "type": "single",
+      "stem": "计算 (√5+2)(√5−2) 的结果是（ ）",
+      "options": [
+        "1",
+        "9",
+        "5",
+        "21"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "符合平方差公式 (a+b)(a−b) = a²−b²。",
+        "取 a = √5、b = 2，得 (√5)²−2² = 5−4。",
+        "所以结果为 1；注意 (√5)² = 5，不是 5 的平方根。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "平方差公式",
+        "二次根式乘法"
+      ]
+    },
+    {
+      "id": "q_math_8b_1_2_04",
+      "kp_id": "cnm_j_math_8b_1_2",
+      "type": "single",
+      "stem": "一个长方形的长是 √18 cm，宽是 √8 cm，则它的面积是（ ）",
+      "options": [
+        "12 cm²",
+        "6 cm²",
+        "26 cm²",
+        "4 cm²"
+      ],
+      "answer": [
+        "12 cm²"
+      ],
+      "explanation": [
+        "长方形面积 = 长×宽 = √18×√8。",
+        "√18×√8 = √(18×8) = √144。",
+        "√144 = 12，所以面积是 12 cm²；检验：√18 = 3√2、√8 = 2√2，积为 6×2 = 12。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "二次根式应用",
+        "面积计算",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_8b_2_1_01",
+      "kp_id": "cnm_j_math_8b_2_1",
+      "type": "single",
+      "stem": "在直角三角形中，两条直角边长分别是 6 和 8，则斜边的长是（ ）",
+      "options": [
+        "10",
+        "14",
+        "12",
+        "28"
+      ],
+      "answer": [
+        "10"
+      ],
+      "explanation": [
+        "由勾股定理得斜边的平方 = 6²+8²。",
+        "6² = 36，8² = 64，36+64 = 100。",
+        "所以斜边 = √100 = 10；3、4、5 的 2 倍正是 6、8、10 这组勾股数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "勾股定理",
+        "勾股数"
+      ]
+    },
+    {
+      "id": "q_math_8b_2_1_02",
+      "kp_id": "cnm_j_math_8b_2_1",
+      "type": "fill",
+      "stem": "三角形的三边长分别是 5、12、13，则这个三角形是____三角形。",
+      "options": [],
+      "answer": [
+        "直角",
+        "直角三角形"
+      ],
+      "explanation": [
+        "检验最长边 13 的平方：13² = 169。",
+        "另两边的平方和：5²+12² = 25+144 = 169。",
+        "因为 169 = 169，满足 a²+b² = c²，由逆定理知它是直角三角形。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "勾股定理逆定理",
+        "判定直角三角形"
+      ]
+    },
+    {
+      "id": "q_math_8b_2_1_03",
+      "kp_id": "cnm_j_math_8b_2_1",
+      "type": "single",
+      "stem": "一架长 10 米的梯子斜靠在竖直墙面上，梯子底端离墙 6 米，则梯子顶端离地面的高度是（ ）",
+      "options": [
+        "8 米",
+        "4 米",
+        "16 米",
+        "6 米"
+      ],
+      "answer": [
+        "8 米"
+      ],
+      "explanation": [
+        "梯子、墙面、地面构成直角三角形，梯子是斜边，长 10 米。",
+        "设高度为 h，由勾股定理得 h²+6² = 10²。",
+        "h² = 100−36 = 64，h = 8 米；检验：6²+8² = 36+64 = 100。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "勾股定理应用",
+        "梯子问题",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_8b_2_1_04",
+      "kp_id": "cnm_j_math_8b_2_1",
+      "type": "single",
+      "stem": "三角形的三边长分别是 4、5、6，则这个三角形是（ ）",
+      "options": [
+        "锐角三角形",
+        "直角三角形",
+        "钝角三角形",
+        "无法确定"
+      ],
+      "answer": [
+        "锐角三角形"
+      ],
+      "explanation": [
+        "最长边是 6，检验 6² = 36。",
+        "另两边平方和：4²+5² = 16+25 = 41。",
+        "因为 36<41，即最长边平方小于另两边平方和，所以是锐角三角形。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "勾股定理逆定理的推广",
+        "锐角三角形判定"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_1_01",
+      "kp_id": "cnm_j_math_8b_3_1",
+      "type": "single",
+      "stem": "在平行四边形 ABCD 中，∠A = 70°，则 ∠B 的度数是（ ）",
+      "options": [
+        "110°",
+        "70°",
+        "140°",
+        "90°"
+      ],
+      "answer": [
+        "110°"
+      ],
+      "explanation": [
+        "平行四边形的邻角互补，∠A 与 ∠B 是邻角。",
+        "∠B = 180°−70° = 110°。",
+        "检验：∠A+∠B = 70+110 = 180；∠C = ∠A = 70°、∠D = ∠B = 110°，对角相等。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平行四边形邻角互补",
+        "对角相等"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_1_02",
+      "kp_id": "cnm_j_math_8b_3_1",
+      "type": "fill",
+      "stem": "在平行四边形 ABCD 中，对角线 AC、BD 交于点 O。若 AC = 10 cm，则 AO = ____cm。",
+      "options": [],
+      "answer": [
+        "5",
+        "5cm"
+      ],
+      "explanation": [
+        "平行四边形的对角线互相平分。",
+        "所以 O 是 AC 的中点，AO = AC÷2。",
+        "AC = 10 cm，故 AO = 10÷2 = 5 cm；同理 BO = DO。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "对角线互相平分",
+        "中点"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_1_03",
+      "kp_id": "cnm_j_math_8b_3_1",
+      "type": "single",
+      "stem": "四边形 ABCD 中，AB∥CD。要使四边形 ABCD 是平行四边形，还需补充的条件是（ ）",
+      "options": [
+        "AB = CD",
+        "AD = BC",
+        "∠A = ∠B",
+        "AC = BD"
+      ],
+      "answer": [
+        "AB = CD"
+      ],
+      "explanation": [
+        "一组对边平行且相等的四边形是平行四边形（判定定理）。",
+        "已知 AB∥CD，再补 AB = CD 即可判定，共 2 个条件成立。",
+        "若补 AD = BC，则是「1 组对边平行、另 1 组对边相等」，不能判定平行四边形。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平行四边形判定",
+        "一组对边平行且相等"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_1_04",
+      "kp_id": "cnm_j_math_8b_3_1",
+      "type": "single",
+      "stem": "平行四边形的两条对角线长分别是 6 和 8，则它的一边长可能是（ ）",
+      "options": [
+        "3",
+        "7",
+        "8",
+        "1"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "平行四边形对角线互相平分，两条对角线一半分别是 3 和 4。",
+        "由三角形三边关系，边长 a 满足 4−3<a<4+3，即 1<a<7。",
+        "所以 a 只能取 3；7 和 1 都不能构成三角形，8 也超出范围。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "对角线互相平分",
+        "三边关系"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_2_01",
+      "kp_id": "cnm_j_math_8b_3_2",
+      "type": "single",
+      "stem": "矩形的两条对角线相交于点 O，若 AC = 10 cm，则 BO 的长是（ ）",
+      "options": [
+        "5 cm",
+        "10 cm",
+        "2.5 cm",
+        "无法确定"
+      ],
+      "answer": [
+        "5 cm"
+      ],
+      "explanation": [
+        "矩形的对角线互相平分且相等。",
+        "AC = BD = 10 cm，O 是对角线的中点。",
+        "所以 BO = BD÷2 = 10÷2 = 5 cm；同时 AO = CO = DO = 5 cm。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "矩形对角线相等",
+        "对角线互相平分"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_2_02",
+      "kp_id": "cnm_j_math_8b_3_2",
+      "type": "fill",
+      "stem": "菱形的两条对角线长分别是 6 cm 和 8 cm，则这个菱形的面积是____cm²。",
+      "options": [],
+      "answer": [
+        "24",
+        "24cm²"
+      ],
+      "explanation": [
+        "菱形面积等于两条对角线乘积的一半。",
+        "面积 = 6×8÷2 = 48÷2 = 24。",
+        "检验：菱形对角线互相垂直，可分成 4 个直角三角形，每个面积 3×4÷2 = 6，共 24。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "菱形面积",
+        "对角线乘积的一半"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_2_03",
+      "kp_id": "cnm_j_math_8b_3_2",
+      "type": "single",
+      "stem": "菱形的边长为 5 cm，一条对角线长为 6 cm，则另一条对角线长是（ ）",
+      "options": [
+        "8 cm",
+        "4 cm",
+        "10 cm",
+        "6 cm"
+      ],
+      "answer": [
+        "8 cm"
+      ],
+      "explanation": [
+        "菱形对角线互相垂直平分，把菱形分成 4 个全等直角三角形。",
+        "每个直角三角形斜边为边长 5 cm，一条直角边为 6÷2 = 3 cm。",
+        "另一条直角边 = √(5²−3²) = √16 = 4 cm，所以另一条对角线 = 2×4 = 8 cm。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "菱形对角线垂直",
+        "勾股定理",
+        "对角线的一半"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_2_04",
+      "kp_id": "cnm_j_math_8b_3_2",
+      "type": "single",
+      "stem": "正方形的一条对角线长是 6 cm，则它的面积是（ ）",
+      "options": [
+        "18 cm²",
+        "36 cm²",
+        "12 cm²",
+        "9 cm²"
+      ],
+      "answer": [
+        "18 cm²"
+      ],
+      "explanation": [
+        "正方形的两条对角线互相垂直平分且相等，都是 6 cm。",
+        "面积 = 对角线乘积的一半 = 6×6÷2。",
+        "所以面积 = 18 cm²；另法：边长 = 6÷√2 = 3√2，边长平方 = 18，结果一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正方形面积",
+        "对角线求面积"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_1_01",
+      "kp_id": "cnm_j_math_8b_4_1",
+      "type": "single",
+      "stem": "一次函数 y = −2x+3 中，y 随 x 的增大而（ ）",
+      "options": [
+        "减小",
+        "增大",
+        "不变",
+        "先增后减"
+      ],
+      "answer": [
+        "减小"
+      ],
+      "explanation": [
+        "一次函数 y = kx+b 的增减性由 k 的符号决定。",
+        "这里 k = −2<0，所以 y 随 x 的增大而减小。",
+        "检验：x = 0 时 y = 3；x = 1 时 y = 1，1<3，确实减少。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一次函数增减性",
+        "k 的符号"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_1_02",
+      "kp_id": "cnm_j_math_8b_4_1",
+      "type": "fill",
+      "stem": "一次函数 y = 3x−6 的图象与 x 轴交点的坐标是____。",
+      "options": [],
+      "answer": [
+        "(2,0)",
+        "(2，0)"
+      ],
+      "explanation": [
+        "与 x 轴交点处纵坐标 y = 0。",
+        "令 3x−6 = 0，得 3x = 6，x = 2。",
+        "所以交点坐标是 (2, 0)；检验：x = 2 时 y = 3×2−6 = 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "一次函数与 x 轴交点",
+        "解方程"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_1_03",
+      "kp_id": "cnm_j_math_8b_4_1",
+      "type": "single",
+      "stem": "已知一次函数 y = kx+b 的图象经过点 (0, 2) 和 (1, 5)，则 k、b 的值分别是（ ）",
+      "options": [
+        "k=3, b=2",
+        "k=2, b=3",
+        "k=3, b=5",
+        "k=5, b=2"
+      ],
+      "answer": [
+        "k=3, b=2"
+      ],
+      "explanation": [
+        "图象过点 (0,2)，代入得 b = 2，即与 y 轴交点纵坐标为 2。",
+        "再代入 (1,5)：5 = k×1+2，得 k = 3。",
+        "所以解析式为 y = 3x+2；检验：x = 1 时 y = 3+2 = 5，正确。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "待定系数法",
+        "求解析式"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_1_04",
+      "kp_id": "cnm_j_math_8b_4_1",
+      "type": "single",
+      "stem": "某出租车起步价 8 元（含 3 千米），超过 3 千米后每千米加收 2 元。车费 y（元）与行驶里程 x（千米，x>3）之间的函数关系是（ ）",
+      "options": [
+        "y=2x+2",
+        "y=2x+8",
+        "y=2x−3",
+        "y=8x+2"
+      ],
+      "answer": [
+        "y=2x+2"
+      ],
+      "explanation": [
+        "起步价 8 元只覆盖前 3 千米，超出部分为 (x−3) 千米。",
+        "超出部分的费用 = 2(x−3) = 2x−6。",
+        "总车费 y = 8+(2x−6) = 2x+2；检验：x = 3 时 y = 8 元，与起步价一致。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "分段计费",
+        "函数建模",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_2_01",
+      "kp_id": "cnm_j_math_8b_4_2",
+      "type": "single",
+      "stem": "一次函数 y = 2x−4 的图象与 x 轴交于点 A，则方程 2x−4 = 0 的解是（ ）",
+      "options": [
+        "x=2",
+        "x=−2",
+        "x=4",
+        "x=0"
+      ],
+      "answer": [
+        "x=2"
+      ],
+      "explanation": [
+        "图象与 x 轴交点的纵坐标为 0。",
+        "令 2x−4 = 0，解得 x = 2，交点 A 为 (2,0)。",
+        "所以方程的解就是交点横坐标 x = 2，这是函数与方程的联系。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "函数与方程",
+        "交点横坐标"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_2_02",
+      "kp_id": "cnm_j_math_8b_4_2",
+      "type": "fill",
+      "stem": "已知一次函数 y = kx+b 的图象经过点 (−2, 0)，则方程 kx+b = 0 的解是 x = ____。",
+      "options": [],
+      "answer": [
+        "-2",
+        "−2"
+      ],
+      "explanation": [
+        "kx+b = 0 的解就是图象与 x 轴交点的横坐标。",
+        "图象经过 (−2, 0)，说明 x = −2 时 y = 0。",
+        "所以方程的解是 x = −2；这与 k、b 的具体值无关。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "图象与方程解",
+        "交点横坐标"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_2_03",
+      "kp_id": "cnm_j_math_8b_4_2",
+      "type": "single",
+      "stem": "一次函数 y = 3x−6 的图象上，当 y>0 时 x 的取值范围是（ ）",
+      "options": [
+        "x>2",
+        "x<2",
+        "x>6",
+        "x<−2"
+      ],
+      "answer": [
+        "x>2"
+      ],
+      "explanation": [
+        "由 y>0 得 3x−6>0。",
+        "移项得 3x>6，两边同除以正数 3 得 x>2。",
+        "检验：取 x = 3，则 y = 9−6 = 3>0；取 x = 1，则 y = 3−6 = −3<0。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "函数与不等式",
+        "解不等式"
+      ]
+    },
+    {
+      "id": "q_math_8b_4_2_04",
+      "kp_id": "cnm_j_math_8b_4_2",
+      "type": "single",
+      "stem": "甲、乙两家公司的收费方案：甲公司每月固定 30 元、通话每分钟 0.2 元；乙公司无月租、通话每分钟 0.5 元。当每月通话时间超过多少分钟时，甲公司更划算？设通话 x 分钟，则（ ）",
+      "options": [
+        "超过 100 分钟",
+        "超过 60 分钟",
+        "超过 150 分钟",
+        "超过 200 分钟"
+      ],
+      "answer": [
+        "超过 100 分钟"
+      ],
+      "explanation": [
+        "甲公司费用 y₁ = 0.2x+30，乙公司费用 y₂ = 0.5x。",
+        "令 y₁<y₂，即 0.2x+30<0.5x，移项得 30<0.3x。",
+        "解得 x>100，所以通话超过 100 分钟时甲公司更划算。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "方案选择",
+        "函数与不等式",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_1_01",
+      "kp_id": "cnm_j_math_8b_5_1",
+      "type": "single",
+      "stem": "一组数据 1、2、2、3、5 的中位数和众数分别是（ ）",
+      "options": [
+        "2 和 2",
+        "2 和 3",
+        "3 和 2",
+        "2.5 和 2"
+      ],
+      "answer": [
+        "2 和 2"
+      ],
+      "explanation": [
+        "数据已按从小到大排列为 1、2、2、3、5，共 5 个数。",
+        "最中间的数是第 3 个，即中位数为 2。",
+        "出现次数最多的是 2（出现 2 次），所以众数也是 2。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "中位数",
+        "众数",
+        "先排序"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_1_02",
+      "kp_id": "cnm_j_math_8b_5_1",
+      "type": "fill",
+      "stem": "一组数据 3、5、7、9 的平均数是____。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "平均数等于各数据之和除以数据个数。",
+        "和 = 3+5+7+9 = 24，共 4 个数。",
+        "平均数 = 24÷4 = 6；检验：6 正好是首尾两数 3、9 的中位数，对称分布。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "算术平均数",
+        "求和"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_1_03",
+      "kp_id": "cnm_j_math_8b_5_1",
+      "type": "single",
+      "stem": "某小组 5 名同学的数学成绩分别是 90、85、95、80、100，则这组成绩的中位数是（ ）",
+      "options": [
+        "90",
+        "85",
+        "95",
+        "91"
+      ],
+      "answer": [
+        "90"
+      ],
+      "explanation": [
+        "先把数据从小到大排列：80、85、90、95、100。",
+        "共 5 个数，最中间的是第 3 个数。",
+        "所以中位数是 90；平均数 450÷5 = 90 恰好与之相同，但不能用平均数代替中位数概念。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "中位数",
+        "先排序"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_1_04",
+      "kp_id": "cnm_j_math_8b_5_1",
+      "type": "single",
+      "stem": "某班评优按笔试 60%、面试 40% 计算总成绩。小明笔试 90 分、面试 80 分，则他的总成绩是（ ）",
+      "options": [
+        "86 分",
+        "85 分",
+        "90 分",
+        "84 分"
+      ],
+      "answer": [
+        "86 分"
+      ],
+      "explanation": [
+        "加权平均数 = 各项成绩乘对应的权再求和。",
+        "90×60% = 54，80×40% = 32。",
+        "总成绩 = 54+32 = 86 分；若直接取平均 (90+80)÷2 = 85 就忽略了权重。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "加权平均数",
+        "权"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_2_01",
+      "kp_id": "cnm_j_math_8b_5_2",
+      "type": "single",
+      "stem": "数据 2、4、4、6 的方差是（ ）",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "8"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "先求平均数：(2+4+4+6)÷4 = 16÷4 = 4。",
+        "各数与平均数之差的平方：(2−4)² = 4，(4−4)² = 0，(4−4)² = 0，(6−4)² = 4。",
+        "方差 = (4+0+0+4)÷4 = 8÷4 = 2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方差公式",
+        "除以 n"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_2_02",
+      "kp_id": "cnm_j_math_8b_5_2",
+      "type": "fill",
+      "stem": "数据 1、3、5 的平均数是 3，则这组数据的方差是____。",
+      "options": [],
+      "answer": [
+        "8/3",
+        "2.67"
+      ],
+      "explanation": [
+        "平均数 x̄ = (1+3+5)÷3 = 9÷3 = 3。",
+        "各偏差平方：(1−3)² = 4，(3−3)² = 0，(5−3)² = 4。",
+        "方差 = (4+0+4)÷3 = 8÷3，约为 2.67。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "方差计算",
+        "平均数"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_2_03",
+      "kp_id": "cnm_j_math_8b_5_2",
+      "type": "single",
+      "stem": "甲、乙两名同学 5 次测试成绩的平均分都是 85 分，甲的方差为 2.5，乙的方差为 8.5，则成绩较稳定的是（ ）",
+      "options": [
+        "甲",
+        "乙",
+        "两人一样",
+        "无法确定"
+      ],
+      "answer": [
+        "甲"
+      ],
+      "explanation": [
+        "两人平均分相同，都等于 85，具备比较方差的前提。",
+        "甲的方差 2.5 小于乙的方差 8.5。",
+        "方差越小说明数据波动越小，所以甲的成绩更稳定。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方差越小越稳定",
+        "方差的大小关系"
+      ]
+    },
+    {
+      "id": "q_math_8b_5_2_04",
+      "kp_id": "cnm_j_math_8b_5_2",
+      "type": "single",
+      "stem": "某射击队要从甲、乙两人中选一人参赛，两人 10 次射击成绩的平均数都是 8.6 环，甲的方差 0.42，乙的方差 1.15。若要求成绩稳定，应选（ ）",
+      "options": [
+        "甲",
+        "乙",
+        "都可以",
+        "无法判断"
+      ],
+      "answer": [
+        "甲"
+      ],
+      "explanation": [
+        "两人平均成绩相同，都是 8.6 环。",
+        "甲的方差 0.42<乙的方差 1.15。",
+        "方差小说明波动小、成绩更稳定，所以选甲参赛。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "方差比较",
+        "决策",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_3_01",
+      "kp_id": "cnm_j_math_8b_3_3",
+      "type": "single",
+      "stem": "在 △ABC 中，点 D、E 分别是 AB、AC 的中点，若 BC = 10 cm，则 DE 的长是（ ）",
+      "options": [
+        "5 cm",
+        "10 cm",
+        "20 cm",
+        "2.5 cm"
+      ],
+      "answer": [
+        "5 cm"
+      ],
+      "explanation": [
+        "D、E 分别是 AB、AC 的中点，所以 DE 是 △ABC 的中位线。",
+        "由中位线定理，DE 平行于 BC 且等于 BC 的一半。",
+        "DE = 10÷2 = 5 cm；注意不是 10 cm，也不是 20 cm。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "中位线定理",
+        "等于第三边一半"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_3_02",
+      "kp_id": "cnm_j_math_8b_3_3",
+      "type": "fill",
+      "stem": "在 △ABC 中，D、E、F 分别是 AB、BC、CA 的中点，若 △ABC 的周长是 24 cm，则 △DEF 的周长是____cm。",
+      "options": [],
+      "answer": [
+        "12",
+        "12cm"
+      ],
+      "explanation": [
+        "DE、EF、FD 分别是 △ABC 的 3 条中位线。",
+        "DE = AC÷2，EF = AB÷2，FD = BC÷2，即每边都是原三角形对应边的一半。",
+        "所以 △DEF 的周长 = 24÷2 = 12 cm。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "三条中位线",
+        "周长关系"
+      ]
+    },
+    {
+      "id": "q_math_8b_3_3_03",
+      "kp_id": "cnm_j_math_8b_3_3",
+      "type": "single",
+      "stem": "顺次连接任意四边形各边中点所得到的四边形一定是（ ）",
+      "options": [
+        "平行四边形",
+        "矩形",
+        "菱形",
+        "正方形"
+      ],
+      "answer": [
+        "平行四边形"
+      ],
+      "explanation": [
+        "设四边形 ABCD 各边中点为 E、F、G、H，连接对角线 AC 作辅助线。",
+        "△ABC 中 EF 是中位线：EF∥AC 且 EF = AC÷2，长度是 AC 的 1/2。",
+        "△ADC 中 HG 是中位线：HG∥AC 且 HG = AC÷2，故 EF∥HG 且 EF = HG。",
+        "由 1 组对边平行且相等，得 EFGH 是平行四边形。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "中点四边形",
+        "中位线定理",
+        "平行四边形判定"
+      ]
+    }
+  ]
+}

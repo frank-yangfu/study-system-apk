@@ -1,0 +1,1732 @@
+{
+  "meta": {
+    "subject": "化学",
+    "book_id": "10a",
+    "stage": "高中",
+    "grade": "高一上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_huaxue_10a_1_1",
+      "name": "物质的分类（树状分类法）",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 物质及其变化",
+      "section": "第一节 物质的分类及转化",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9b_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·物质分类",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "纯净物只由一种物质组成，有固定组成和固定性质，如 O2、H2O、NaCl",
+        "混合物由两种或两种以上物质组成，如空气、海水、石灰水、合金",
+        "单质由同种元素组成，化合物由两种或两种以上元素组成",
+        "氧化物由两种元素组成且其中一种是氧元素，H2SO4、KClO3 含氧但不是氧化物",
+        "酸电离出的阳离子全部是 H+，碱电离出的阴离子全部是 OH-，盐由金属离子或 NH4+ 和酸根离子构成"
+      ],
+      "confusions": [
+        "认为含氧元素的化合物都是氧化物，H2SO4、KClO3 含氧却不是氧化物",
+        "把冰水混合物当作混合物，冰和水都是 H2O，属于纯净物",
+        "认为盐酸是纯净物，盐酸是氯化氢的水溶液，属于混合物",
+        "认为空气是纯净物，空气含氮气、氧气等多种物质"
+      ],
+      "typical_types": [
+        "判断某物质是纯净物还是混合物",
+        "给物质按树状分类法归类",
+        "判断某化合物是否属于氧化物、酸、碱或盐"
+      ],
+      "mastery_signs": [
+        "能正确判断冰水混合物、空气、硫酸铜溶液、氧化镁的物质类别",
+        "能判断某化合物是否属于氧化物、酸、碱或盐，并说出判断依据"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_1_2",
+      "name": "分散系与胶体",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 物质及其变化",
+      "section": "第一节 物质的分类及转化",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考高频·胶体",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分散系由分散质和分散剂组成，按分散质粒子直径分为溶液、胶体、浊液",
+        "溶液中小于 1 nm，胶体中为 1~100 nm，浊液中大于 100 nm",
+        "胶体的本质特征是丁达尔效应，用激光束照射出现一条光亮通路",
+        "胶体粒子带电，加入电解质或加热可促使胶体聚沉",
+        "Fe(OH)3 胶体制备：向沸水中逐滴加入饱和 FeCl3 溶液，加热至呈红褐色时停止",
+        "明矾溶于水生成胶体，吸附水中悬浮杂质而用于净水"
+      ],
+      "confusions": [
+        "把丁达尔效应当成胶体的专属判断依据",
+        "认为 Fe(OH)3 胶体是难溶的 Fe(OH)3 沉淀，胶体粒子很小能透过滤纸",
+        "认为明矾净水是过滤作用，实际是胶体的吸附作用"
+      ],
+      "typical_types": [
+        "用丁达尔效应区分溶液和胶体",
+        "描述 Fe(OH)3 胶体的制备过程",
+        "解释明矾净水的原理"
+      ],
+      "mastery_signs": [
+        "能写出现场 Fe(OH)3 胶体的实验操作步骤",
+        "能说出胶体聚沉的两种方法"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_1_3",
+      "name": "物质的转化关系",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 物质及其变化",
+      "section": "第一节 物质的分类及转化",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·物质转化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "各类物质之间存在相互转化关系：单质→氧化物→酸或碱→盐",
+        "金属单质与氧气反应生成氧化物，氧化物与水反应生成碱",
+        "非金属单质与氧气反应生成氧化物，氧化物与水反应生成酸",
+        "酸与碱反应生成盐和水，盐与酸反应生成新盐和新酸",
+        "转化能否实现要看是否符合客观规律，如铜不能与稀盐酸反应",
+        "常见转化链：Na→Na2O→NaOH→Na2CO3，CaO→Ca(OH)2→CaCO3，S→SO2→H2SO4"
+      ],
+      "confusions": [
+        "认为任何物质都能一步转化为另一种物质",
+        "把 CO 和 C 的转化关系写反，CO2 + C 在高温下生成 CO",
+        "忽略转化的条件，如 Fe 一步只能生成亚铁盐"
+      ],
+      "typical_types": [
+        "按要求写出实现转化的化学方程式",
+        "判断某一转化能否一步实现并说明理由"
+      ],
+      "mastery_signs": [
+        "能由给出的转化链选择合适的试剂",
+        "能解释铜不能与稀盐酸反应但能与硝酸反应的原因"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_1_4",
+      "name": "离子反应与离子方程式书写",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 物质及其变化",
+      "section": "第二节 离子反应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·离子方程式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "电解质是在水溶液里或熔融状态下能够导电的化合物，如 NaCl、HCl、NaOH",
+        "离子反应发生的实质是溶液中的自由移动离子重新组合",
+        "书写步骤：写（化学方程式）→拆（强酸、强碱、可溶盐拆成离子）→删→查",
+        "拆写范围：盐酸、硫酸、硝酸、NaOH、KOH、Ba(OH)2 和可溶性盐拆成离子",
+        "不拆写：单质、氧化物、气体、沉淀和难溶物，如 CaCO3、H2O、CO2、Cu",
+        "常见离子方程式：H+ + OH- = H2O，Ba2+ + SO4^2- = BaSO4↓，CaCO3 + 2H+ = Ca2+ + H2O + CO2↑"
+      ],
+      "confusions": [
+        "把 CaCO3 拆成 Ca2+ 和 CO3^2-，碳酸钙难溶不能拆",
+        "把盐酸写成 H2 + Cl2 形式，盐酸拆成 H+ 和 Cl-",
+        "只写方程式不检查元素和电荷守恒",
+        "把 Cu(OH)2 拆成离子，蓝色絮状沉淀不能拆"
+      ],
+      "typical_types": [
+        "写出指定反应的离子方程式",
+        "判断给出的离子方程式是否正确并说明理由"
+      ],
+      "mastery_signs": [
+        "能独立写出中和、沉淀、气体三类离子方程式",
+        "能指出同学书写中的拆分错误"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_1_5",
+      "name": "离子共存",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 物质及其变化",
+      "section": "第二节 离子反应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_1_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·离子共存",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "离子能大量共存的条件：无色溶液、生成沉淀、生成气体、生成弱电解质、不发生氧化还原反应",
+        "有色离子不能共存于无色溶液：Cu2+ 蓝色、Fe3+ 黄色、Fe2+ 浅绿色、MnO4- 紫红色",
+        "H+ 与 OH-、CO3^2-、HCO3-、S^2- 不能共存",
+        "Ba2+ 与 SO4^2-、Ca2+ 与 CO3^2- 不能共存",
+        "NH4+ 与 OH- 加热时生成 NH3 而不能共存",
+        "题目中的隐含条件常为无色、强酸性、强碱性或含某种氧化剂"
+      ],
+      "confusions": [
+        "忽略无色条件，把 Cu2+ 与 Cl- 判为可以共存",
+        "忽略酸性条件，在强酸性溶液中误判 CO3^2- 可以存在",
+        "把生成弱电解质的水忘记，误判 H+ 与 OH- 能共存"
+      ],
+      "typical_types": [
+        "判断一组离子在给定条件下能否大量共存",
+        "解释某两种离子不能共存的原因"
+      ],
+      "mastery_signs": [
+        "能逐条说出离子不能共存的三类原因",
+        "能在强酸性、无色条件下选出正确的离子组"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_1_6",
+      "name": "氧化还原反应",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一章 物质及其变化",
+      "section": "第三节 氧化还原反应",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_1_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·氧化还原",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "氧化还原反应的特征是反应前后有元素化合价发生变化，实质是电子的转移",
+        "氧化剂得电子、化合价降低、被还原；还原剂失电子、化合价升高、被氧化",
+        "判断口诀：升失氧还原剂氧化剂，化合价升高的是还原剂",
+        "守恒关系：电子守恒、化合价代数和守恒、电荷守恒",
+        "常见氧化剂：O2、Cl2、浓 HNO3、浓 H2SO4、KMnO4、Fe3+",
+        "常见还原剂：H2、C、CO、Fe、Zn 及活泼金属"
+      ],
+      "confusions": [
+        "把化合价升高和降低的物质对应关系记反",
+        "认为有氧气参与的反应不一定是氧化还原反应，CaO + CO2 不是",
+        "认为单质参与的化合反应中化合价一定升高，Cu + 2HCl 只升高不下降"
+      ],
+      "typical_types": [
+        "判断某反应是否属于氧化还原反应",
+        "指出氧化剂、还原剂并标出化合价变化",
+        "用电子守恒计算转移电子的物质的量"
+      ],
+      "mastery_signs": [
+        "能对陌生反应直接判断氧化剂和还原剂",
+        "能用电子守恒算出等质量镁、铝与酸反应产生氢气的质量比"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_2_1",
+      "name": "钠单质及其性质",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 海水中的重要元素——钠和氯",
+      "section": "第一节 钠及其化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_1_6",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·钠的性质",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "钠是银白色、质软、密度比水小比煤油大、熔点低的金属，保存在煤油中",
+        "钠与氧气在常温下缓慢反应生成白色 Na2O，点燃时剧烈反应生成淡黄色 Na2O2",
+        "钠与水反应：2Na + 2H2O = 2NaOH + H2↑",
+        "钠与水反应的现象可概括为浮、熔、游、响、红",
+        "钠投入盐溶液时先与水反应，不能置换出金属单质",
+        "焰色试验：透过蓝色钴玻璃观察，钠为黄色，钾为紫色，铜为绿色"
+      ],
+      "confusions": [
+        "认为钠保存在水中或酒精中，钠会与水和酒精反应",
+        "认为钠投入硫酸铜溶液能置换出铜，钠先与水反应",
+        "认为焰色试验是化学变化，它属于物理变化",
+        "认为钠与氧气反应只能生成 Na2O2，点燃时才生成 Na2O2"
+      ],
+      "typical_types": [
+        "描述钠与水反应的现象并写方程式",
+        "判断钠的保存方法是否正确",
+        "解释焰色试验的仪器和用途"
+      ],
+      "mastery_signs": [
+        "能说出钠与水反应五个现象对应的性质",
+        "能解释观察钾的焰色为什么要透过蓝色钴玻璃"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_2_2",
+      "name": "钠的化合物：Na2O2、Na2CO3 与 NaHCO3",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 海水中的重要元素——钠和氯",
+      "section": "第一节 钠及其化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·钠的化合物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Na2O 是白色固体、碱性氧化物，Na2O + H2O = 2NaOH",
+        "Na2O2 是淡黄色固体，属于过氧化物，2Na2O2 + 2H2O = 4NaOH + O2↑",
+        "2Na2O2 + 2CO2 = 2Na2CO3 + O2，可用于潜水艇和呼吸面具供氧",
+        "Na2CO3 溶解度大于 NaHCO3，热稳定性也大于 NaHCO3",
+        "2NaHCO3 ==(△)== Na2CO3 + H2O + CO2↑，NaHCO3 可作焙制糕点的膨松剂",
+        "鉴别 Na2CO3 与 NaHCO3 可加 CaCl2 溶液：前者产生白色沉淀，后者不产生"
+      ],
+      "confusions": [
+        "认为 Na2O2 是碱性氧化物，它属于过氧化物",
+        "鉴别 Na2CO3 与 NaHCO3 用稀盐酸，两者都产生气泡",
+        "认为 NaHCO3 的热稳定性比 Na2CO3 好，NaHCO3 受热易分解",
+        "忽略 Na2O2 与 CO2 反应放出的氧气，只记住与水的反应"
+      ],
+      "typical_types": [
+        "写出过氧化钠与水、二氧化碳反应的方程式",
+        "鉴别碳酸钠和碳酸氢钠并说明依据",
+        "说明过氧化钠用作供氧剂的原理"
+      ],
+      "mastery_signs": [
+        "能写出 Na2O2 与 CO2 反应的方程式并解释供氧原理",
+        "能根据现象判断白色固体是 Na2O 还是 Na2O2"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_2_3",
+      "name": "氯气的性质",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 海水中的重要元素——钠和氯",
+      "section": "第二节 氯及其化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·氯气",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "氯气是黄绿色、有刺激性气味、密度比空气大、能溶于水（1:2）的气体，有毒",
+        "氯气与金属反应：2Fe + 3Cl2 ==(点燃)== 2FeCl3，Cu + Cl2 ==(点燃)== CuCl2",
+        "氯气与水反应：Cl2 + H2O ⇌ HCl + HClO，新制氯水含 H2O、HClO、H+、Cl-、ClO-",
+        "氯气与碱反应：Cl2 + 2NaOH = NaCl + NaClO + H2O，用于吸收尾气和制漂白液",
+        "2Cl2 + 2Ca(OH)2 = CaCl2 + Ca(ClO)2 + 2H2O，用于制漂白粉",
+        "干燥氯气无漂白性，湿润氯气有漂白性，因为 HClO 具有强氧化性",
+        "实验室制法：MnO2 + 4HCl(浓) ==(△)== MnCl2 + Cl2↑ + 2H2O，尾气用 NaOH 溶液吸收"
+      ],
+      "confusions": [
+        "认为氯气有漂白性，漂白性来自 HClO 而不是氯气本身",
+        "认为铁在氯气中燃烧生成 FeCl2，氯气是强氧化剂生成 FeCl3",
+        "用排水法收集并用湿润布条验满，氯气能溶于水且有毒"
+      ],
+      "typical_types": [
+        "描述氯气与水、碱、金属反应的方程式和现象",
+        "选择尾气处理试剂并说明原因",
+        "解释氯气使石蕊试液先变红后褪色"
+      ],
+      "mastery_signs": [
+        "能解释氯水先变红后褪色的两个原因",
+        "能写出一个实验室制氯气并处理尾气的完整方案"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_2_4",
+      "name": "盐酸、漂白粉与氯离子的检验",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二章 海水中的重要元素——钠和氯",
+      "section": "第二节 氯及其化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·氯的化合物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "氯化氢是无色有刺激性气味的气体，盐酸是氯化氢的水溶液",
+        "浓盐酸有挥发性，打开瓶盖在瓶口出现白雾",
+        "检验 Cl-：先加稀硝酸酸化，再滴加 AgNO3 溶液，生成不溶于稀硝酸的白色沉淀",
+        "Ag+ + Cl- = AgCl↓，用稀硝酸酸化可排除碳酸根等离子的干扰",
+        "漂白粉是 Ca(ClO)2 与 CaCl2 的混合物，有效成分是 Ca(ClO)2",
+        "Ca(ClO)2 + CO2 + H2O = CaCO3↓ + 2HClO，HClO 见光分解：2HClO ==(光照)== 2HCl + O2↑",
+        "干燥的漂白粉没有漂白作用，潮湿环境才有漂白作用"
+      ],
+      "confusions": [
+        "检验氯离子时用稀盐酸酸化，会引入 Cl- 造成干扰",
+        "认为白雾是盐酸挥发形成的盐酸小液滴",
+        "认为漂白粉失效只是因为与空气中的 CO2 反应，HClO 见光分解也会使其失效"
+      ],
+      "typical_types": [
+        "设计氯离子的检验方案并说明步骤理由",
+        "解释漂白粉的漂白原理和失效原因",
+        "区分盐酸与氯化氢"
+      ],
+      "mastery_signs": [
+        "能写出检验氯离子的完整实验步骤",
+        "能说明为什么干燥氯气没有漂白性"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_3_1",
+      "name": "铁及其化合物",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 铁 金属材料",
+      "section": "第一节 铁及其化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·铁及其化合物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "铁是银白色固体，密度约 7.9 g/cm3，熔点高，能被磁铁吸引",
+        "铁在纯氧中燃烧生成黑色 Fe3O4：3Fe + 2O2 ==(点燃)== Fe3O4",
+        "铁与稀盐酸、稀硫酸反应生成亚铁盐：Fe + 2HCl = FeCl2 + H2↑，Fe2+ 溶液呈浅绿色",
+        "铁与盐溶液反应：Fe + CuSO4 = FeSO4 + Cu，Fe + 2FeCl3 = 3FeCl2",
+        "Fe2+ 与 Fe3+ 转化：2Fe3+ + Fe = 3Fe2+，2Fe2+ + Cl2 = 2Fe3+ + 2Cl-",
+        "Fe(OH)2 是白色沉淀，在空气中被氧化成红褐色 Fe(OH)3",
+        "4Fe(OH)2 + O2 + 2H2O = 4Fe(OH)3，检验 Fe3+ 用 KSCN 溶液，溶液变红"
+      ],
+      "confusions": [
+        "认为铁燃烧生成 Fe2O3，氧气中铁生成的是 Fe3O4",
+        "认为铁与盐酸生成 FeCl3，铁在非氧化性酸中只生成 +2 价",
+        "检验 Fe2+ 时直接加 KSCN，Fe2+ 不显色需再加氯水",
+        "认为 Fe(OH)2 是红褐色，红褐色的是 Fe(OH)3"
+      ],
+      "typical_types": [
+        "判断铁及其化合物转化的产物",
+        "设计 Fe2+ 和 Fe3+ 的检验方案",
+        "解释白色沉淀变红褐色的过程"
+      ],
+      "mastery_signs": [
+        "能写出铁与氧气反应的方程式并说明产物颜色",
+        "能设计检验 Fe2+ 的完整操作步骤"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_10a_3_2",
+      "name": "金属材料与合金",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 3,
+      "chapter": "第三章 铁 金属材料",
+      "section": "第二节 金属材料",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_10a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考高频·合金与冶炼",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "合金是金属与其他金属或非金属熔合形成的具有金属特性的混合物",
+        "合金的硬度一般比组成它的各成分金属大，熔点一般比各成分金属低",
+        "生铁含碳 2%~4.3%，硬而脆；钢含碳 0.03%~2%，坚韧有弹性；合金钢含铬、镍等元素",
+        "常见合金：焊锡（Pb-Sn，熔点低）、黄铜（Cu-Zn）、青铜（Cu-Sn）、硬铝（Al 合金）、钛合金",
+        "铝是地壳中含量最高的金属元素，表面形成致密氧化铝薄膜 4Al + 3O2 = 2Al2O3",
+        "铁的冶炼方法：热分解法、湿法炼铜（Fe + CuSO4 = FeSO4 + Cu）、高炉炼铁（CO 还原 Fe2O3）"
+      ],
+      "confusions": [
+        "认为合金是纯净物，合金含有两种或两种以上成分",
+        "认为合金的熔点比成分金属高，合金熔点一般更低",
+        "认为铝制品表面氧化铝薄膜会继续氧化铝，薄膜致密能保护内部铝",
+        "混淆生铁与钢的区别在于碳的含量不同"
+      ],
+      "typical_types": [
+        "判断某材料是否属于合金并说明依据",
+        "比较合金与成分金属的硬度、熔点",
+        "说明炼铜方法并写出方程式"
+      ],
+      "mastery_signs": [
+        "能解释合金硬度大、熔点低的原因",
+        "能说出生活中常见合金的成分和用途"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_huaxue_10a_1_01",
+      "kp_id": "cnm_s_huaxue_10a_1_1",
+      "type": "single",
+      "stem": "冰水混合物、空气、石灰水、海水这四种物质中，属于纯净物的是（ ）",
+      "options": [
+        "冰水混合物",
+        "空气",
+        "石灰水",
+        "海水"
+      ],
+      "answer": [
+        "冰水混合物"
+      ],
+      "explanation": [
+        "冰和水都是 H2O，冰水混合物只含一种物质，属于纯净物。",
+        "空气含氮气、氧气、稀有气体等多种物质，属于混合物。",
+        "石灰水是氢氧化钙的水溶液，海水含多种盐类，都属于混合物。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "物质分类"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_02",
+      "kp_id": "cnm_s_huaxue_10a_1_1",
+      "type": "single",
+      "stem": "硫酸、硫酸铜、氢氧化钠、氧化镁这四种物质中，既属于纯净物又属于氧化物的是（ ）",
+      "options": [
+        "硫酸",
+        "硫酸铜",
+        "氢氧化钠",
+        "氧化镁"
+      ],
+      "answer": [
+        "氧化镁"
+      ],
+      "explanation": [
+        "氧化镁由镁、氧两种元素组成，且只有一种元素是氧元素。",
+        "硫酸由氢、硫、氧三种元素组成，含氧但不是氧化物。",
+        "硫酸铜含三种元素，氢氧化钠含三种元素，都不是氧化物。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "氧化物判断"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_03",
+      "kp_id": "cnm_s_huaxue_10a_1_1",
+      "type": "fill",
+      "stem": "在 H2O、H2SO4、NaOH、O2 四种物质中，属于氧化物且属于纯净物的是____（填化学式）。",
+      "options": [],
+      "answer": [
+        "H2O",
+        "H2O "
+      ],
+      "explanation": [
+        "氧化物必须由两种元素组成，其中一种是氧元素。",
+        "H2O 由氢、氧两种元素组成，属于氧化物。",
+        "H2SO4 和 NaOH 都含三种元素，O2 是单质，都不符合。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "氧化物"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_04",
+      "kp_id": "cnm_s_huaxue_10a_1_1",
+      "type": "single",
+      "stem": "实验室用大理石与稀盐酸制取二氧化碳后，所得液体中含有氯化钙、氯化氢和水三种物质。关于这种液体，下列说法正确的是（ ）",
+      "options": [
+        "它属于混合物",
+        "它属于纯净物",
+        "它属于化合物",
+        "它属于碱溶液"
+      ],
+      "answer": [
+        "它属于混合物"
+      ],
+      "explanation": [
+        "这种液体含氯化钙、氯化氢和水三种物质，属于混合物。",
+        "混合物既不是纯净物也不是化合物，不能用酸碱盐来分类。",
+        "它是溶液，具有均一性和稳定性，各部分性质相同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "物质分类",
+        "混合物"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_05",
+      "kp_id": "cnm_s_huaxue_10a_1_2",
+      "type": "single",
+      "stem": "区分某无色透明液体是氯化铁溶液还是氢氧化铁胶体，最简便的方法是（ ）",
+      "options": [
+        "用一束光照射液体，观察是否出现一条光亮通路",
+        "加入盐酸，看是否有沉淀生成",
+        "测量液体的 pH",
+        "加入硫酸钠溶液，看是否有沉淀生成"
+      ],
+      "answer": [
+        "用一束光照射液体，观察是否出现一条光亮通路"
+      ],
+      "explanation": [
+        "胶体粒子直径为 1~100 nm，能使光束形成光亮通路，即丁达尔效应。",
+        "溶液中粒子直径小于 1 nm，不会出现光亮通路。",
+        "两种液体都能与酸或硫酸钠反应，不能用来区分。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "胶体",
+        "丁达尔效应"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_06",
+      "kp_id": "cnm_s_huaxue_10a_1_2",
+      "type": "fill",
+      "stem": "制备氢氧化铁胶体时，向沸水中逐滴加入饱和____溶液，加热到液体呈红褐色时停止加热。",
+      "options": [],
+      "answer": [
+        "氯化铁",
+        "FeCl3",
+        "三氯化铁"
+      ],
+      "explanation": [
+        "氯化铁在沸水中水解，生成 Fe(OH)3 胶体。",
+        "不能写成碱与盐的复分解，因为那会生成 Fe(OH)3 沉淀。",
+        "胶体粒子很小，能透过滤纸，可用此法与沉淀分离。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "胶体制备"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_07",
+      "kp_id": "cnm_s_huaxue_10a_1_2",
+      "type": "judge",
+      "stem": "判断：丁达尔效应是区分溶液和胶体最简便的方法，可以用来区分胶体和浊液。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "丁达尔效应只适用于胶体，浊液会阻挡光线形成光柱不明显。",
+        "区分溶液和胶体可用丁达尔效应，这是最简便的方法。",
+        "所以后半句错误，浊液可用过滤或沉降的方法区分。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "丁达尔效应"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_08",
+      "kp_id": "cnm_s_huaxue_10a_1_2",
+      "type": "single",
+      "stem": "明矾溶于水后可以用来给浑浊的河水净水，原理是（ ）",
+      "options": [
+        "明矾的吸附作用",
+        "明矾在水中形成胶体，胶体粒子吸附水中悬浮杂质并使其沉降",
+        "明矾与水反应生成沉淀，杂质被沉淀带走",
+        "明矾能够杀灭水中的细菌"
+      ],
+      "answer": [
+        "明矾在水中形成胶体，胶体粒子吸附水中悬浮杂质并使其沉降"
+      ],
+      "explanation": [
+        "明矾溶于水形成氢氧化铝胶体，胶体表面积大。",
+        "胶体粒子带电，能吸附水中的悬浮杂质并使其聚沉。",
+        "吸附作用和聚沉是胶体的重要性质，不是过滤作用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "胶体",
+        "净水"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_09",
+      "kp_id": "cnm_s_huaxue_10a_1_3",
+      "type": "single",
+      "stem": "由 Na → Na2O → NaOH → Na2CO3 的转化链，每一步应选用的试剂依次是（ ）",
+      "options": [
+        "O2、H2O、CO2",
+        "O2、H2O、Na2CO3",
+        "H2O、O2、CO2",
+        "CO2、H2O、O2"
+      ],
+      "answer": [
+        "O2、H2O、CO2"
+      ],
+      "explanation": [
+        "4Na + O2 = 2Na2O，钠在常温下与氧气反应生成氧化钠。",
+        "Na2O + H2O = 2NaOH，氧化钠是碱性氧化物。",
+        "2NaOH + CO2 = Na2CO3 + H2O，氢氧化钠与二氧化碳反应生成碳酸钠。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物质转化"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_10",
+      "kp_id": "cnm_s_huaxue_10a_1_3",
+      "type": "fill",
+      "stem": "石灰石煅烧得到生石灰，再与水反应可制得熟石灰，反应的化学方程式是____。",
+      "options": [],
+      "answer": [
+        "CaO+H2O=Ca(OH)2",
+        "CaO + H2O = Ca(OH)2",
+        "CaO+H2O=Ca(OH)2 "
+      ],
+      "explanation": [
+        "生石灰的主要成分是氧化钙，CaO + H2O = Ca(OH)2。",
+        "该反应放出大量热，是制取熟石灰的原理。",
+        "熟石灰再通入二氧化碳即得碳酸钙：Ca(OH)2 + CO2 = CaCO3↓ + H2O。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物质转化",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_11",
+      "kp_id": "cnm_s_huaxue_10a_1_3",
+      "type": "single",
+      "stem": "由 CaCO3 高温煅烧得到 CaO、CaO 加水得到 Ca(OH)2、Fe 与酸碱反应得到 Fe(OH)3、Na 与水反应得到 NaOH，这四种转化中不能一步实现的是（ ）",
+      "options": [
+        "CaCO3 → CaO（高温煅烧）",
+        "CaO → Ca(OH)2（加水）",
+        "Fe → Fe(OH)3",
+        "Na → NaOH（与水反应）"
+      ],
+      "answer": [
+        "Fe → Fe(OH)3"
+      ],
+      "explanation": [
+        "铁与盐酸或盐溶液反应只能生成 Fe2+，不能直接得到氢氧化铁。",
+        "生成 Fe(OH)3 要先得到 Fe3+ 的盐，再加碱溶液。",
+        "其余三项都能一步完成，CaCO3 高温分解生成 CaO 和 CO2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "物质转化"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_12",
+      "kp_id": "cnm_s_huaxue_10a_1_3",
+      "type": "judge",
+      "stem": "判断：在一定条件下各类物质之间可以相互转化，转化能否实现取决于是否符合客观规律。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "物质之间存在单质、氧化物、酸碱盐之间的转化关系。",
+        "但转化必须符合反应原理，比如铜与稀盐酸不反应。",
+        "所以该说法正确，既要会转化，也要会判断可行性。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物质转化"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_13",
+      "kp_id": "cnm_s_huaxue_10a_1_4",
+      "type": "single",
+      "stem": "氢氧化钠溶液与盐酸反应的离子方程式是（ ）",
+      "options": [
+        "NaOH + HCl = NaCl + H2O",
+        "H+ + OH- = H2O",
+        "Na+ + Cl- = NaCl",
+        "2H+ + 2OH- = 2H2O"
+      ],
+      "answer": [
+        "H+ + OH- = H2O"
+      ],
+      "explanation": [
+        "盐酸拆成 H+ 和 Cl-，氢氧化钠拆成 Na+ 和 OH-。",
+        "钠离子和氯离子在反应前后没有变化，是旁观离子，应删去。",
+        "系数应为 1:1:1，D 选项系数没有约简。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "离子方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_14",
+      "kp_id": "cnm_s_huaxue_10a_1_4",
+      "type": "fill",
+      "stem": "硫酸铜溶液与氢氧化钠溶液反应的离子方程式是____。",
+      "options": [],
+      "answer": [
+        "Cu2+ + 2OH- = Cu(OH)2↓",
+        "Cu2++2OH-=Cu(OH)2↓",
+        "Cu2+ + 2OH- = Cu(OH)2↓ "
+      ],
+      "explanation": [
+        "硫酸铜拆成 Cu2+ 和 SO4^2-，氢氧化钠拆成 Na+ 和 OH-。",
+        "生成物中的 Cu(OH)2 难溶，保留化学式并标沉淀符号。",
+        "两边电荷分别为 +2 和 -2，原子个数也相等。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "离子方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_15",
+      "kp_id": "cnm_s_huaxue_10a_1_4",
+      "type": "judge",
+      "stem": "判断：书写离子方程式时，稀盐酸、稀硫酸、氢氧化钠溶液和硝酸钾溶液中的溶质都要拆写成离子的形式。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "盐酸、硫酸、硝酸是强酸，氢氧化钠是强碱，都要拆成离子。",
+        "硝酸钾是可溶性盐，拆成 K+ 和 NO3-。",
+        "而单质、氧化物、气体和沉淀一律不拆，如 CaCO3 保持化学式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "离子方程式",
+        "拆分规则"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_16",
+      "kp_id": "cnm_s_huaxue_10a_1_4",
+      "type": "single",
+      "stem": "CaCO3 + 2H+ = Ca2+ + H2O + CO2↑、Cu + 2H+ = Cu2+ + H2↑、Fe + 2H+ = Fe3+ + H2↑、Ba2+ + SO4^2- = BaSO4↓，这四个离子方程式中书写正确的是（ ）",
+      "options": [
+        "CaCO3 + 2H+ = Ca2+ + H2O + CO2↑",
+        "Cu + 2H+ = Cu2+ + H2↑",
+        "Fe + 2H+ = Fe3+ + H2↑",
+        "Ba2+ + SO4^2- = BaSO4↓"
+      ],
+      "answer": [
+        "CaCO3 + 2H+ = Ca2+ + H2O + CO2↑"
+      ],
+      "explanation": [
+        "碳酸钙难溶不拆，盐酸拆成 H+ 和 Cl-，氯离子被删去。",
+        "B 错在铜排在氢后不与稀硫酸反应，C 错在铁生成 Fe2+。",
+        "D 错在氢氧化钡与硫酸铜还生成 Cu(OH)2 沉淀。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "离子方程式",
+        "正误判断"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_17",
+      "kp_id": "cnm_s_huaxue_10a_1_5",
+      "type": "single",
+      "stem": "在强酸性溶液中能大量共存的离子组是（ ）",
+      "options": [
+        "Na+、K+、NO3-、Cl-",
+        "H+、CO3^2-、K+、Na+",
+        "Ba2+、SO4^2-、Cl-、NO3-",
+        "Cu2+、K+、NO3-、Cl-"
+      ],
+      "answer": [
+        "Na+、K+、NO3-、Cl-"
+      ],
+      "explanation": [
+        "A 组四种离子彼此不反应，也不生成沉淀、气体或弱电解质。",
+        "B 组 H+ 与 CO3^2- 生成 CO2 和水，C 组 Ba2+ 与 SO4^2- 生成 BaSO4 沉淀。",
+        "D 组含 Cu2+，溶液显蓝色，不符合无色溶液的条件。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "离子共存"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_18",
+      "kp_id": "cnm_s_huaxue_10a_1_5",
+      "type": "single",
+      "stem": "某无色溶液中一定不含下列哪种离子（ ）",
+      "options": [
+        "Cu2+",
+        "Na+",
+        "Cl-",
+        "NO3-"
+      ],
+      "answer": [
+        "Cu2+"
+      ],
+      "explanation": [
+        "Cu2+ 在水溶液中显蓝色，题目说明溶液是无色的。",
+        "Fe3+ 显黄色、Fe2+ 显浅绿色，也都不可能大量存在。",
+        "Na+、Cl-、NO3- 无色，彼此之间也不发生反应，可以共存。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "离子共存",
+        "有色离子"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_19",
+      "kp_id": "cnm_s_huaxue_10a_1_5",
+      "type": "fill",
+      "stem": "在强酸性溶液中，CO3^2- 不能与 H+ 大量共存，反应的离子方程式是____。",
+      "options": [],
+      "answer": [
+        "CO3^2-+2H+=CO2↑+H2O",
+        "CO3^2- + 2H+ = CO2↑ + H2O",
+        "CO3^2-+2H+=H2O+CO2↑"
+      ],
+      "explanation": [
+        "碳酸根是弱酸根，在强酸性溶液中与 H+ 反应。",
+        "CO3^2- + 2H+ = CO2↑ + H2O，生成气体和水。",
+        "反应后碳酸根被消耗，所以二者不能大量共存。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "离子共存",
+        "离子方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_20",
+      "kp_id": "cnm_s_huaxue_10a_1_5",
+      "type": "judge",
+      "stem": "判断：Na+、K+、NO3-、Cl- 四种离子在无色溶液中可以大量共存。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "四种离子本身都是无色的，在溶液中不发生反应。",
+        "它们之间既不生成沉淀、气体或弱电解质，也不发生氧化还原。",
+        "所以该说法正确，可以大量共存。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "离子共存"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_21",
+      "kp_id": "cnm_s_huaxue_10a_1_6",
+      "type": "single",
+      "stem": "在反应 2Na + Cl2 ==(点燃)== 2NaCl 中，氯气和钠分别（ ）",
+      "options": [
+        "氯气是氧化剂，钠是还原剂",
+        "氯气是还原剂，钠是氧化剂",
+        "都是氧化剂",
+        "都是还原剂"
+      ],
+      "answer": [
+        "氯气是氧化剂，钠是还原剂"
+      ],
+      "explanation": [
+        "氯元素的化合价由 0 降到 -1，得到电子，是氧化剂。",
+        "钠元素的化合价由 0 升到 +1，失去电子，是还原剂。",
+        "口诀是升失氧还原剂氧化剂，化合价升高对应还原剂。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "氧化还原",
+        "氧化剂还原剂"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_22",
+      "kp_id": "cnm_s_huaxue_10a_1_6",
+      "type": "single",
+      "stem": "CaCO3 高温分解生成 CaO 和 CO2、CaO 与水反应生成 Ca(OH)2、Na 与水反应生成 NaOH 和 H2、NaOH 与盐酸反应生成 NaCl 和 H2O，这四个反应中属于氧化还原反应的是（ ）",
+      "options": [
+        "CaCO3 ==(高温)== CaO + CO2↑",
+        "CaO + H2O = Ca(OH)2",
+        "2Na + 2H2O = 2NaOH + H2↑",
+        "NaOH + HCl = NaCl + H2O"
+      ],
+      "answer": [
+        "2Na + 2H2O = 2NaOH + H2↑"
+      ],
+      "explanation": [
+        "钠由 0 价升到 +1，氢由 +1 降到 0，有化合价变化。",
+        "A 中各元素化合价前后不变，是分解反应但不是氧化还原反应。",
+        "B 和 D 也是化合价不变的非氧化还原反应。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "氧化还原判断"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_23",
+      "kp_id": "cnm_s_huaxue_10a_1_6",
+      "type": "fill",
+      "stem": "在 Fe + 2HCl = FeCl2 + H2↑ 的反应中，0.2 mol 铁完全反应时转移电子的物质的量为____ mol。",
+      "options": [],
+      "answer": [
+        "0.4",
+        "0.4 mol",
+        "0.4mol"
+      ],
+      "explanation": [
+        "铁由 0 价升到 +2 价，每摩尔铁失去 2 mol 电子。",
+        "0.2 mol 铁失去的电子为 0.2 × 2 = 0.4 mol。",
+        "这些电子由氢离子得到，生成 0.2 mol H2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "电子守恒",
+        "计算"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_1_24",
+      "kp_id": "cnm_s_huaxue_10a_1_6",
+      "type": "single",
+      "stem": "等质量的镁和铝分别与足量稀盐酸反应，生成氢气的质量之比是（ ）",
+      "options": [
+        "1:1",
+        "3:4",
+        "4:3",
+        "2:3"
+      ],
+      "answer": [
+        "3:4"
+      ],
+      "explanation": [
+        "设质量均为 24 g，镁生成 24÷24=1 mol H2。",
+        "铝生成 24÷54×3=4/3 mol H2，因为 2Al + 6HCl = 2AlCl3 + 3H2↑。",
+        "氢气质量比等于物质的量之比，1 : 4/3 = 3 : 4。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "电子守恒",
+        "计算"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_01",
+      "kp_id": "cnm_s_huaxue_10a_2_1",
+      "type": "single",
+      "stem": "用镊子夹取一小块金属钠，放入盛有水的烧杯中，观察到钠浮在水面上、熔成小球、四处游动、发出嘶嘶响声，溶液变红色。上述现象能说明钠（ ）",
+      "options": [
+        "密度比水小，熔点低，硬度小，与水反应生成碱",
+        "密度比水大，熔点高，能浮在水面",
+        "不与水反应，只是溶解在水中",
+        "熔点高于水的沸点，所以熔成小球"
+      ],
+      "answer": [
+        "密度比水小，熔点低，硬度小，与水反应生成碱"
+      ],
+      "explanation": [
+        "钠浮在水面说明钠的密度比水小。",
+        "钠熔成小球说明钠熔点低，且钠硬度小。",
+        "溶液变红说明反应生成了 NaOH，方程式 2Na + 2H2O = 2NaOH + H2↑。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "钠的性质"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_02",
+      "kp_id": "cnm_s_huaxue_10a_2_1",
+      "type": "fill",
+      "stem": "把一小块钠放在敞口的烧杯中，几周后烧杯内壁出现白色固体，其主要成分是____（填化学式）。",
+      "options": [],
+      "answer": [
+        "Na2O",
+        "Na2O "
+      ],
+      "explanation": [
+        "钠在常温下与氧气缓慢反应，生成白色氧化钠。",
+        "4Na + O2 = 2Na2O，常温反应缓慢。",
+        "若点燃钠则剧烈燃烧生成淡黄色的过氧化钠 Na2O2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "钠与氧气反应"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_03",
+      "kp_id": "cnm_s_huaxue_10a_2_1",
+      "type": "judge",
+      "stem": "判断：焰色试验是化学变化，可以用来检验物质中是否含有钠元素。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "焰色试验是元素原子受热发出的特征光，属于物理变化。",
+        "它可以用来检验元素，不能检验离子或单质。",
+        "观察钾的焰色时要透过蓝色钴玻璃，滤去黄光干扰。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "焰色试验"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_04",
+      "kp_id": "cnm_s_huaxue_10a_2_1",
+      "type": "single",
+      "stem": "把一小块钠投入硫酸铜溶液中，观察到的现象是（ ）",
+      "options": [
+        "钠浮在水面熔成小球游动，溶液中有蓝色沉淀生成，没有红色固体",
+        "钠沉入溶液底部，析出红色固体",
+        "钠与硫酸铜反应，析出红色固体并生成蓝色气体",
+        "钠在溶液中溶解，溶液变为无色"
+      ],
+      "answer": [
+        "钠浮在水面熔成小球游动，溶液中有蓝色沉淀生成，没有红色固体"
+      ],
+      "explanation": [
+        "钠先与水反应：2Na + 2H2O = 2NaOH + H2↑。",
+        "生成的 NaOH 再与 CuSO4 反应，生成蓝色 Cu(OH)2 沉淀。",
+        "钠不能置换出铜，所以没有红色固体析出。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "钠与盐溶液"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_05",
+      "kp_id": "cnm_s_huaxue_10a_2_2",
+      "type": "single",
+      "stem": "鉴别某无色溶液是碳酸钠溶液还是碳酸氢钠溶液，可选用的试剂是（ ）",
+      "options": [
+        "稀盐酸",
+        "澄清石灰水",
+        "氯化钙溶液",
+        "硝酸钠溶液"
+      ],
+      "answer": [
+        "氯化钙溶液"
+      ],
+      "explanation": [
+        "Na2CO3 + CaCl2 = CaCO3↓ + 2NaCl，产生白色沉淀。",
+        "NaHCO3 与 CaCl2 在常温下不生成沉淀，两者现象不同可以鉴别。",
+        "稀盐酸和澄清石灰水与两者反应都出现相同现象，不能鉴别。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "钠的化合物",
+        "鉴别"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_06",
+      "kp_id": "cnm_s_huaxue_10a_2_2",
+      "type": "fill",
+      "stem": "过氧化钠与二氧化碳反应可以用于潜水艇供氧，该反应的化学方程式是____。",
+      "options": [],
+      "answer": [
+        "2Na2O2+2CO2=2Na2CO3+O2",
+        "2Na2O2 + 2CO2 = 2Na2CO3 + O2",
+        "2Na2O2+2CO2=2Na2CO3+O2 "
+      ],
+      "explanation": [
+        "过氧化钠与二氧化碳反应生成碳酸钠并放出氧气。",
+        "方程式两边 Na 4 个、C 2 个、O 8 个，配平正确。",
+        "潜水艇中 Na2O2 与呼出的 CO2 反应，吸收 CO2 同时提供 O2。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "过氧化钠",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_07",
+      "kp_id": "cnm_s_huaxue_10a_2_2",
+      "type": "single",
+      "stem": "把一小块淡黄色固体投入试管中的水中，立即有气泡放出且溶液温度明显升高。该固体的化学式是（ ）",
+      "options": [
+        "Na2O",
+        "Na2O2",
+        "Na2CO3",
+        "NaOH"
+      ],
+      "answer": [
+        "Na2O2"
+      ],
+      "explanation": [
+        "淡黄色是过氧化钠 Na2O2 的特征颜色，氧化钠是白色固体。",
+        "2Na2O2 + 2H2O = 4NaOH + O2↑，反应放热并放出氧气。",
+        "该反应可用于呼吸面具和潜水艇中供氧。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "过氧化钠"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_08",
+      "kp_id": "cnm_s_huaxue_10a_2_2",
+      "type": "single",
+      "stem": "碳酸氢钠受热分解的化学方程式是（ ）",
+      "options": [
+        "2NaHCO3 ==(△)== Na2CO3 + H2O + CO2↑",
+        "NaHCO3 ==(△)== NaOH + CO2↑",
+        "Na2CO3 ==(△)== Na2O + CO2↑",
+        "2NaHCO3 ==(△)== 2NaOH + 2CO2↑"
+      ],
+      "answer": [
+        "2NaHCO3 ==(△)== Na2CO3 + H2O + CO2↑"
+      ],
+      "explanation": [
+        "碳酸氢钠受热易分解，碳酸钠受热不分解。",
+        "配平后两边 Na 2 个、H 2 个、C 1 个、O 6 个，完全相等。",
+        "利用这一差异可鉴别两种盐，也是焙制糕点蓬松的原因。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "碳酸氢钠",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_09",
+      "kp_id": "cnm_s_huaxue_10a_2_3",
+      "type": "single",
+      "stem": "把干燥的氯气通入盛有干燥有色布条的集气瓶，布条不褪色；再把氯气通入盛有湿润有色布条的集气瓶，布条褪色。出现差异的原因是（ ）",
+      "options": [
+        "干燥氯气没有漂白性，HClO 具有强氧化性才有漂白作用",
+        "干燥氯气的漂白性比湿润氯气强",
+        "氯气本身有漂白性，湿润后被稀释所以效果更好",
+        "氯气与有色布条反应生成有色物质"
+      ],
+      "answer": [
+        "干燥氯气没有漂白性，HClO 具有强氧化性才有漂白作用"
+      ],
+      "explanation": [
+        "干燥条件下氯气不能生成 HClO，所以不显漂白性。",
+        "Cl2 + H2O ⇌ HCl + HClO，HClO 具有强氧化性。",
+        "HClO 的漂白是氧化漂白，生成物不稳定，褪色后不会恢复。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "氯气",
+        "漂白性"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_10",
+      "kp_id": "cnm_s_huaxue_10a_2_3",
+      "type": "single",
+      "stem": "把氯气通入紫色石蕊试液中，溶液先变红后褪色。溶液变红的原因是（ ）",
+      "options": [
+        "氯气与水反应生成的盐酸使石蕊变红",
+        "氯气本身显红色",
+        "石蕊试液本身被氯气氧化显红色",
+        "氯气溶于水使溶液显红色"
+      ],
+      "answer": [
+        "氯气与水反应生成的盐酸使石蕊变红"
+      ],
+      "explanation": [
+        "Cl2 + H2O ⇌ HCl + HClO，盐酸是强酸使石蕊变红。",
+        "随后生成的 HClO 有强氧化性，把石蕊氧化褪色。",
+        "所以先变红后褪色是两个反应先后造成的结果。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "氯水",
+        "石蕊"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_11",
+      "kp_id": "cnm_s_huaxue_10a_2_3",
+      "type": "fill",
+      "stem": "工业上用氯气和石灰乳反应制取漂白粉，该反应的化学方程式是____。",
+      "options": [],
+      "answer": [
+        "2Cl2+2Ca(OH)2=CaCl2+Ca(ClO)2+2H2O",
+        "2Cl2 + 2Ca(OH)2 = CaCl2 + Ca(ClO)2 + 2H2O",
+        "2Cl2+2Ca(OH)2=CaCl2+Ca(ClO)2+2H2O "
+      ],
+      "explanation": [
+        "氯气与石灰乳中的氢氧化钙反应生成次氯酸钙和氯化钙。",
+        "方程式两边 Cl 4 个、Ca 2 个、H 4 个、O 4 个，配平正确。",
+        "漂白粉的有效成分是 Ca(ClO)2，用于漂白和消毒。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "漂白粉",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_12",
+      "kp_id": "cnm_s_huaxue_10a_2_3",
+      "type": "judge",
+      "stem": "判断：铁丝在氯气中燃烧生成氯化亚铁 FeCl2，反应中放出棕褐色的烟。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "氯气是强氧化剂，铁在氯气中生成 FeCl3 而不是 FeCl2。",
+        "2Fe + 3Cl2 ==(点燃)== 2FeCl3，生成棕褐色的烟。",
+        "铁在氧气中燃烧才生成黑色的 Fe3O4，两者产物不同要分清。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "氯气与金属反应"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_13",
+      "kp_id": "cnm_s_huaxue_10a_2_4",
+      "type": "single",
+      "stem": "检验某无色溶液中是否含有氯离子，正确的操作是（ ）",
+      "options": [
+        "先滴加稀硝酸酸化，再滴加硝酸银溶液，出现白色沉淀",
+        "直接滴加硝酸银溶液，出现白色沉淀",
+        "先滴加稀盐酸酸化，再滴加硝酸银溶液，出现白色沉淀",
+        "先滴加硝酸钡溶液，再滴加硝酸银溶液，出现白色沉淀"
+      ],
+      "answer": [
+        "先滴加稀硝酸酸化，再滴加硝酸银溶液，出现白色沉淀"
+      ],
+      "explanation": [
+        "稀盐酸会引入 Cl-，使检验结果失去意义，所以要用稀硝酸酸化。",
+        "Ag+ + Cl- = AgCl↓，生成的白色沉淀不溶于稀硝酸。",
+        "先酸化还可排除 CO3^2- 等离子的干扰。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "氯离子检验"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_14",
+      "kp_id": "cnm_s_huaxue_10a_2_4",
+      "type": "fill",
+      "stem": "次氯酸见光易分解生成盐酸和氧气，该反应的化学方程式是____。",
+      "options": [],
+      "answer": [
+        "2HClO=2HCl+O2↑",
+        "2HClO ==(光照)== 2HCl + O2↑",
+        "2HClO=2HCl+O2↑ "
+      ],
+      "explanation": [
+        "次氯酸不稳定，在光照条件下分解生成盐酸和氧气。",
+        "方程式两边 H 2 个、Cl 2 个、O 2 个，配平正确。",
+        "漂白粉久置失效也与这个反应有关。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "次氯酸",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_15",
+      "kp_id": "cnm_s_huaxue_10a_2_4",
+      "type": "single",
+      "stem": "把漂白粉敞口放置在潮湿空气中，一段时间后失去漂白作用，原因是（ ）",
+      "options": [
+        "漂白粉与空气中的 CO2 和水反应生成 HClO，HClO 见光分解",
+        "漂白粉被空气中的氧气氧化了",
+        "漂白粉中的 CaCl2 吸水失效",
+        "漂白粉中的 Ca(ClO)2 与 CO2 反应生成了 CaCO3 沉淀就完全失效"
+      ],
+      "answer": [
+        "漂白粉与空气中的 CO2 和水反应生成 HClO，HClO 见光分解"
+      ],
+      "explanation": [
+        "Ca(ClO)2 + CO2 + H2O = CaCO3↓ + 2HClO，生成次氯酸。",
+        "次氯酸不稳定，见光分解 2HClO = 2HCl + O2↑ 而失效。",
+        "干燥的漂白粉没有漂白作用，必须有水参与才有效果。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "漂白粉",
+        "失效原因"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_2_16",
+      "kp_id": "cnm_s_huaxue_10a_2_4",
+      "type": "judge",
+      "stem": "判断：打开浓盐酸试剂瓶时，瓶口出现白雾，说明浓盐酸具有挥发性。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "浓盐酸易挥发，挥发出的氯化氢气体遇到空气中的水汽。",
+        "HCl 溶于水形成盐酸小液滴，悬浮在瓶口形成白雾。",
+        "所以该说法正确，浓盐酸要密封保存。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "浓盐酸"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_01",
+      "kp_id": "cnm_s_huaxue_10a_3_1",
+      "type": "single",
+      "stem": "细铁丝在纯氧中剧烈燃烧、火星四射，生成黑色固体。该黑色固体的化学式是（ ）",
+      "options": [
+        "Fe2O3",
+        "Fe3O4",
+        "FeO",
+        "Fe(OH)3"
+      ],
+      "answer": [
+        "Fe3O4"
+      ],
+      "explanation": [
+        "3Fe + 2O2 ==(点燃)== Fe3O4，生成黑色的四氧化三铁。",
+        "Fe2O3 是红棕色粉末，是铁在空气中缓慢氧化或锈蚀的产物。",
+        "铁丝在氧气中不会生成 Fe2O3，注意与铁锈区分。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "铁与氧气反应"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_02",
+      "kp_id": "cnm_s_huaxue_10a_3_1",
+      "type": "fill",
+      "stem": "检验溶液中是否含有 Fe3+，常用试剂是____溶液，现象是溶液变红色。",
+      "options": [],
+      "answer": [
+        "KSCN",
+        "硫氰化钾",
+        "KSCN 溶液"
+      ],
+      "explanation": [
+        "Fe3+ 遇到 SCN- 发生显色反应，溶液变血红色。",
+        "Fe2+ 遇 KSCN 不变色，可用于区分 Fe2+ 和 Fe3+。",
+        "检验 Fe2+ 时应先加 KSCN 不变红，再加氯水后变红。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "铁离子检验"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_03",
+      "kp_id": "cnm_s_huaxue_10a_3_1",
+      "type": "judge",
+      "stem": "判断：白色的 Fe(OH)2 沉淀在空气中久置，会逐渐变成红褐色的 Fe(OH)3。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Fe(OH)2 是白色沉淀，容易被空气中的氧气氧化。",
+        "4Fe(OH)2 + O2 + 2H2O = 4Fe(OH)3，生成红褐色的氢氧化铁。",
+        "所以制备 Fe(OH)2 时要隔绝空气，否则难以观察到白色沉淀。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "氢氧化亚铁"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_04",
+      "kp_id": "cnm_s_huaxue_10a_3_1",
+      "type": "single",
+      "stem": "向氯化铁溶液中加入过量铁粉，充分反应后溶液中存在的阳离子是（ ）",
+      "options": [
+        "只有 Fe2+",
+        "Fe2+ 和 Fe3+",
+        "只有 Fe3+",
+        "Fe2+ 和 Fe"
+      ],
+      "answer": [
+        "只有 Fe2+"
+      ],
+      "explanation": [
+        "2Fe + 2FeCl3 = 3FeCl2，铁把 Fe3+ 全部还原成 Fe2+。",
+        "因为铁粉过量，Fe3+ 已被完全消耗，溶液中只剩 Fe2+。",
+        "溶液呈浅绿色，与 Fe2+ 的颜色一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "铁离子转化"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_05",
+      "kp_id": "cnm_s_huaxue_10a_3_2",
+      "type": "single",
+      "stem": "焊锡由铅和锡熔合而成，其熔点比铅和锡都低，常用于焊接电子元件。焊锡在物质分类上属于（ ）",
+      "options": [
+        "纯净物",
+        "混合物",
+        "单质",
+        "氧化物"
+      ],
+      "answer": [
+        "混合物"
+      ],
+      "explanation": [
+        "焊锡含铅和锡两种成分，是合金，属于混合物。",
+        "合金具有金属特性，硬度比成分金属大、熔点比成分金属低。",
+        "铅锡合金熔点低，正是用作焊接剂的原因。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "合金"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_06",
+      "kp_id": "cnm_s_huaxue_10a_3_2",
+      "type": "single",
+      "stem": "铝制品长期放在潮湿空气中，表面形成一层致密的氧化铝薄膜，这层薄膜的主要作用是（ ）",
+      "options": [
+        "保护内部的铝不再被氧化",
+        "使铝制品表面更美观",
+        "加快铝与氧气反应",
+        "增大铝的密度"
+      ],
+      "answer": [
+        "保护内部的铝不再被氧化"
+      ],
+      "explanation": [
+        "4Al + 3O2 = 2Al2O3，氧化铝薄膜致密、坚硬。",
+        "致密薄膜隔绝了氧气和水，阻止内部铝继续被氧化。",
+        "所以铝制品可以长期使用，铝的抗腐蚀性很强。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "铝的防护"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_07",
+      "kp_id": "cnm_s_huaxue_10a_3_2",
+      "type": "fill",
+      "stem": "用铁从硫酸铜溶液中置换出铜的方法，在工业上称为____炼铜法。",
+      "options": [],
+      "answer": [
+        "湿法",
+        "湿法炼铜"
+      ],
+      "explanation": [
+        "湿法炼铜：Fe + CuSO4 = FeSO4 + Cu。",
+        "该方法适用于含铜量较低、成分复杂的矿石。",
+        "富铜矿石则常用火法炼铜，高炉炼铁用一氧化碳还原。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "金属冶炼"
+      ]
+    },
+    {
+      "id": "q_huaxue_10a_3_08",
+      "kp_id": "cnm_s_huaxue_10a_3_2",
+      "type": "judge",
+      "stem": "判断：合金的硬度一般比组成它的各成分金属大，而熔点一般比各成分金属低。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "合金的原子排列方式发生改变，硬度比成分金属大。",
+        "合金的熔点通常低于成分金属，如焊锡的熔点低于铅和锡。",
+        "所以该说法正确，这两点是合金常被使用的重要原因。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "合金"
+      ]
+    }
+  ]
+}

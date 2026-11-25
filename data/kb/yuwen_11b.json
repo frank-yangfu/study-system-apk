@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yuwen_11b_1_1",
+      "name": "当代文化参与与古典诗歌",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一单元 文化与诗歌",
+      "section": "1.1 文化参与与诗歌鉴赏",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11a_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·文化参与",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《拿来主义》主张对外国文化取其精华去其糟粕",
+        "《青纱帐的红领巾》体现革命传统精神",
+        "《atent》诗歌注重炼字与意境",
+        "新诗发展经历朦胧诗到先锋诗的变化"
+      ],
+      "confusions": [
+        "把《拿来主义》作者记错",
+        "认为《拿来主义》主张全盘照搬",
+        "忽略诗歌鉴赏中炼字的作用"
+      ],
+      "typical_types": [
+        "文化态度辨析",
+        "诗歌炼字赏析",
+        "名著阅读"
+      ],
+      "mastery_signs": [
+        "能说明《拿来主义》比喻义与现实针对性",
+        "能分析某句炼字的具体效果"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_11b_1_2",
+      "name": "小说与戏剧鉴赏",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一单元 文学创作",
+      "section": "1.2 小说戏剧",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·小说戏剧",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《祝福》通过祥林嫂的悲剧批判封建礼教",
+        "《边城》写翠翠与傩送的爱情悲剧",
+        "《雷雨》是曹禺的第一部话剧",
+        "《哈姆雷特》被誉为莎士比亚四大悲剧之首"
+      ],
+      "confusions": [
+        "记错《雷雨》作者",
+        "把祥林嫂的悲剧归因于个人性格",
+        "忽略《哈姆雷特》的主题复杂性"
+      ],
+      "typical_types": [
+        "人物形象分析",
+        "主题与结构分析",
+        "经典名篇理解"
+      ],
+      "mastery_signs": [
+        "能分析祥林嫂性格中的麻木与反抗",
+        "能说明《哈姆雷特》的主题层次"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_11b_2_1",
+      "name": "古代散文与论述类文本",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二单元 阅读与鉴赏",
+      "section": "2.1 古代散文与论述类",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·古代散文论述",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《六国论》借史论今论证赂秦之害",
+        "《过秦论》分析秦亡之因",
+        "《五代史伶官传序》以史证理说明忧劳兴国",
+        "论述类文本要注意作者立场与文本语境"
+      ],
+      "confusions": [
+        "把《六国论》与《过秦论》混淆",
+        "记错《伶官传序》作者",
+        "把论述类文本当作抒情散文读"
+      ],
+      "typical_types": [
+        "文言语段翻译与理解",
+        "论证结构梳理",
+        "作者观点提取"
+      ],
+      "mastery_signs": [
+        "能梳理《过秦论》的论证层次",
+        "能指出《六国论》借古讽今的特点"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_11b_2_2",
+      "name": "语言文字运用与写作",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第三单元 语言文字与写作",
+      "section": "3.1 语言与写作",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·语言与写作",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "病句类型判断要看主干与枝叶",
+        "衔接要关注话题统一与逻辑递进",
+        "表达得体要注意对象、场合与语体",
+        "写作要学会模仿与创造"
+      ],
+      "confusions": [
+        "病句只看表面词语不看主干",
+        "衔接只加关联词不顾逻辑",
+        "把口语表达用于正式文书"
+      ],
+      "typical_types": [
+        "病句类型精准判断",
+        "衔接与得体分析",
+        "写作方法运用"
+      ],
+      "mastery_signs": [
+        "能指出某句是成分残缺还是成分赘余",
+        "能修改一句不得体的表达"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_11b_3_1",
+      "name": "文化传承与创新",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 3,
+      "chapter": "第四单元 文化传承",
+      "section": "4.1 文化与经典",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·文化传承",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《红楼梦》是中国古典小说的巅峰之作",
+        "《史记》开创纪传体通史体例",
+        "《论语》是语录体散文",
+        "文化传承要取其精华去其糟粕"
+      ],
+      "confusions": [
+        "记错《红楼梦》作者",
+        "把《论语》当作史书",
+        "忽略经典作品的时代价值"
+      ],
+      "typical_types": [
+        "经典作品内容概括",
+        "作家作品常识",
+        "文化态度辨析"
+      ],
+      "mastery_signs": [
+        "能说出《红楼梦》的作者与主要人物",
+        "能说明《史记》体例的开创意义"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_11b_3_2",
+      "name": "综合复习与语言运用",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 3,
+      "chapter": "第五单元 综合复习",
+      "section": "5.1 综合复习",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_11b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·综合复习",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "古诗文默写要逐字准确",
+        "现代文阅读要按题型找对应方法",
+        "作文要审准题立意准确",
+        "名句积累要按主题归类"
+      ],
+      "confusions": [
+        "默写错别字频出",
+        "审题偏差导致立意错误",
+        "积累零散不成体系"
+      ],
+      "typical_types": [
+        "综合题型方法应用",
+        "默写易错字辨析",
+        "审题与立意分析"
+      ],
+      "mastery_signs": [
+        "能列出自己积累中易错的字词",
+        "能说明审题时最常出现的偏差"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_11b_1_1_01",
+      "kp_id": "cnm_s_yuwen_11b_1_1",
+      "type": "single",
+      "stem": "《拿来主义》的作者是（ ）",
+      "options": [
+        "鲁迅",
+        "茅盾",
+        "巴金",
+        "周作人"
+      ],
+      "answer": [
+        "鲁迅"
+      ],
+      "explanation": [
+        "《拿来主义》作者鲁迅，写于1934年",
+        "用比喻的方式提出对待外国文化的态度",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "拿来主义|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_1_1_02",
+      "kp_id": "cnm_s_yuwen_11b_1_1",
+      "type": "fill",
+      "stem": "《拿来主义》对外国文化的正确态度是取其精华，去其 ____。",
+      "options": [],
+      "answer": [
+        "糟粕"
+      ],
+      "explanation": [
+        "鲁迅主张有选择地吸收外国文化",
+        "既不全盘否定也不盲目崇拜",
+        "所以填「糟粕」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "拿来主义|态度"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_1_1_03",
+      "kp_id": "cnm_s_yuwen_11b_1_1",
+      "type": "judge",
+      "stem": "《拿来主义》主张对外国文化全盘接收，不加选择。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "鲁迅用送礼与吃鱼比喻说明要取其精华去其糟粕",
+        "全盘接收正是他批判的倾向",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "拿来主义|观点"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_1_2_01",
+      "kp_id": "cnm_s_yuwen_11b_1_2",
+      "type": "single",
+      "stem": "《祝福》中祥林嫂悲剧的深层社会根源是（ ）",
+      "options": [
+        "封建礼教与封建等级观念",
+        "她本人性格软弱",
+        "她与婆婆的关系",
+        "她偶然生病"
+      ],
+      "answer": [
+        "封建礼教与封建等级观念"
+      ],
+      "explanation": [
+        "祥林嫂的遭遇折射出封建礼教对底层妇女的压迫",
+        "个人性格与婆媳矛盾只是表层原因",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "祝福|主题"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_1_2_02",
+      "kp_id": "cnm_s_yuwen_11b_1_2",
+      "type": "fill",
+      "stem": "《雷雨》的作者是 ____，这是他的第一部话剧。",
+      "options": [],
+      "answer": [
+        "曹禺"
+      ],
+      "explanation": [
+        "《雷雨》作者曹禺，写于1933年",
+        "通过周朴园家庭的冲突揭露旧家庭与社会的黑暗",
+        "所以填「曹禺」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "雷雨|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_1_2_03",
+      "kp_id": "cnm_s_yuwen_11b_1_2",
+      "type": "judge",
+      "stem": "《哈姆雷特》是莎士比亚四大悲剧中艺术成就最高的一部。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "《哈姆雷特》被誉为莎士比亚四大悲剧之首",
+        "其中哈姆雷特的犹豫与延宕塑造了经典形象",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "哈姆雷特|地位"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_2_1_01",
+      "kp_id": "cnm_s_yuwen_11b_2_1",
+      "type": "single",
+      "stem": "《六国论》的作者是（ ）",
+      "options": [
+        "苏洵",
+        "苏轼",
+        "韩愈",
+        "柳宗元"
+      ],
+      "answer": [
+        "苏洵"
+      ],
+      "explanation": [
+        "《六国论》作者苏洵，是其《权书》中的一篇",
+        "借战国六国赂秦而亡讽喻北宋",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "六国论|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_2_1_02",
+      "kp_id": "cnm_s_yuwen_11b_2_1",
+      "type": "fill",
+      "stem": "《过秦论》作者贾谊，文中分析秦亡的原因是 ____。",
+      "options": [],
+      "answer": [
+        "仁义不施而攻守之势异也"
+      ],
+      "explanation": [
+        "《过秦论》末句指出秦亡根本原因是仁义不施而攻守之势异也",
+        "由借古讽今转为直陈当今",
+        "所以填这个短语"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "过秦论|秦亡原因"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_2_1_03",
+      "kp_id": "cnm_s_yuwen_11b_2_1",
+      "type": "judge",
+      "stem": "《六国论》是一篇纯粹的记叙文，主要记述六国历史。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《六国论》是议论文章，以论代史借古讽今",
+        "全文以议论为主而非记叙",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "六国论|文体"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_2_2_01",
+      "kp_id": "cnm_s_yuwen_11b_2_2",
+      "type": "single",
+      "stem": "判断病句时最有效的方法是（ ）",
+      "options": [
+        "先看句子主干是否搭配得当，再看枝叶",
+        "只看有没有错别字",
+        "只看句子是否很长",
+        "凭语感"
+      ],
+      "answer": [
+        "先看句子主干是否搭配得当，再看枝叶"
+      ],
+      "explanation": [
+        "病句多因主干搭配不当或成分残缺造成",
+        "先查主干可快速定位病因",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "病句|判断方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_2_2_02",
+      "kp_id": "cnm_s_yuwen_11b_2_2",
+      "type": "fill",
+      "stem": "表达得体要特别注意交际的 ____ 与场合。",
+      "options": [],
+      "answer": [
+        "对象"
+      ],
+      "explanation": [
+        "得体语言要符合特定对象与场合的需要",
+        "如对长辈与对同学用语不同",
+        "所以填「对象」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语言表达|得体"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_2_2_03",
+      "kp_id": "cnm_s_yuwen_11b_2_2",
+      "type": "judge",
+      "stem": "在正式申请书里使用大量口语和网络用语是得体的表现。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "得体要求符合语体与场合",
+        "正式文书应用规范书面语",
+        "口语化会削弱正式性，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "语言表达|得体"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_3_1_01",
+      "kp_id": "cnm_s_yuwen_11b_3_1",
+      "type": "single",
+      "stem": "《红楼梦》的作者是（ ）",
+      "options": [
+        "曹雪芹",
+        "罗贯中",
+        "吴承恩",
+        "施耐庵"
+      ],
+      "answer": [
+        "曹雪芹"
+      ],
+      "explanation": [
+        "《红楼梦》作者曹雪芹",
+        "后四十回一般认为由高鹗续写",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "红楼梦|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_3_1_02",
+      "kp_id": "cnm_s_yuwen_11b_3_1",
+      "type": "fill",
+      "stem": "我国第一部纪传体通史是《 ____ 》。",
+      "options": [],
+      "answer": [
+        "史记"
+      ],
+      "explanation": [
+        "《史记》由司马迁撰写，开创纪传体通史体例",
+        "鲁迅称其为史家之绝唱",
+        "所以填「史记」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "史记|体裁"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_3_1_03",
+      "kp_id": "cnm_s_yuwen_11b_3_1",
+      "type": "judge",
+      "stem": "《论语》是我国第一部编年体史书。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《论语》是语录体散文，记录孔子及其弟子言行",
+        "我国第一部编年体史书是《春秋》",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "论语|体裁"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_3_2_01",
+      "kp_id": "cnm_s_yuwen_11b_3_2",
+      "type": "single",
+      "stem": "古诗文默写考查的重点是（ ）",
+      "options": [
+        "逐字准确，错字一字即不得分",
+        "意思相近即可",
+        "字数不限",
+        "只看是否出自课内"
+      ],
+      "answer": [
+        "逐字准确，错字一字即不得分"
+      ],
+      "explanation": [
+        "默写考查字词的准确书写",
+        "「停车坐爱枫林晚」的「坐」写成「座」即错",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "默写|要求"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_3_2_02",
+      "kp_id": "cnm_s_yuwen_11b_3_2",
+      "type": "fill",
+      "stem": "作文审题时最常见的偏差是立意 ____ 与题意不符。",
+      "options": [],
+      "answer": [
+        "偏离"
+      ],
+      "explanation": [
+        "审题要抓住题目限制与关键词",
+        "立意偏离题意是失分主因",
+        "所以填「偏离」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "作文|审题"
+      ]
+    },
+    {
+      "id": "q_yuwen_11b_3_2_03",
+      "kp_id": "cnm_s_yuwen_11b_3_2",
+      "type": "judge",
+      "stem": "作文只要语言华丽、结构新颖，就能取得高分。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "作文评分首先看是否切合题意与内容充实",
+        "语言形式只是其中一项",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "作文|评分"
+      ]
+    }
+  ]
+}

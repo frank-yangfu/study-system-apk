@@ -1,0 +1,573 @@
+{
+  "meta": {
+    "subject": "历史",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高三上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_lishi_12a_1_1",
+      "name": "从中华文明起源到秦汉大一统",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一单元 从中华文明起源到秦汉统一",
+      "section": "1.1 早期国家与统一多民族国家奠基",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_11b_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·中华文明起源与秦汉",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "距今约五千年的良渚遗址已出现国家形态的文明要素",
+        "夏朝是我国历史上第一个王朝",
+        "商朝的青铜文明达到很高水平",
+        "秦朝创立中央集权制度并统一文字货币度量衡",
+        "汉承秦制，汉武帝推恩令与尊崇儒术巩固大一统"
+      ],
+      "confusions": [
+        "把禅让制当作世袭制",
+        "认为秦朝实行的是分封制",
+        "把汉武帝的推恩令与削藩混为一谈"
+      ],
+      "typical_types": [
+        "文明起源与早期国家分析",
+        "秦汉制度措施与意义分析",
+        "史料实证"
+      ],
+      "mastery_signs": [
+        "能说明秦朝郡县制相对于分封制的进步性",
+        "能列举汉武帝巩固大一统的主要措施"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12a_1_2",
+      "name": "三国两晋南北朝到隋唐",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第二单元 从三国两晋南北朝到隋唐",
+      "section": "1.2 分裂中孕育统一与繁荣",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·魏晋隋唐",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "魏晋南北朝时期民族交融为隋唐繁荣奠定基础",
+        "北魏孝文帝改革推动民族交融",
+        "隋朝创立三省六部制与科举制",
+        "唐朝出现贞观之治与开元盛世",
+        "唐朝实行均田制与租庸调制"
+      ],
+      "confusions": [
+        "认为江南开发始于唐朝",
+        "把安史之乱当作唐朝建立标志",
+        "认为科举制是隋文帝设进士科才正式确立"
+      ],
+      "typical_types": [
+        "分裂时期民族交融分析",
+        "隋唐制度创新与盛世原因分析",
+        "历史阶段特征归纳"
+      ],
+      "mastery_signs": [
+        "能说明孝文帝改革对民族交融的推动",
+        "能分析安史之乱成为唐朝由盛转衰转折点的原因"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12a_2_1",
+      "name": "从宋元到明清的统治与变革",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第三单元 从宋元到明清",
+      "section": "2.1 统一多民族国家的巩固与发展",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·宋元明清",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宋朝收精兵削实权制钱谷，防范藩镇与宦官",
+        "元朝设行省制度并设宣政院管辖西藏",
+        "明朝废丞相设内阁，郑和七下西洋",
+        "清朝设军机处，驻藏大臣与伊犁将军管辖边疆",
+        "1684年设台湾府，1885年台湾建省"
+      ],
+      "confusions": [
+        "认为宋朝的收精兵是为了加强皇权",
+        "把内阁当作法定中央机构",
+        "认为清朝的军机处有决策权"
+      ],
+      "typical_types": [
+        "中央集权演进分析",
+        "边疆治理措施分析",
+        "对外关系成就评价"
+      ],
+      "mastery_signs": [
+        "能说明军机处设置标志君主专制达到顶峰",
+        "能列举清朝巩固统一多民族国家的措施"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12a_2_2",
+      "name": "近代中国与世界的剧变",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第四单元 中国与世界的近代化",
+      "section": "2.1 近代化的探索与西方冲击",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·近代中国",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "鸦片战争改变了中国社会发展的轨道",
+        "洋务运动以自强求富为口号，是中国近代化开端",
+        "维新变法主张君主立宪，戊戌变法失败",
+        "辛亥革命推翻君主专制制度",
+        "新文化运动动摇了封建思想统治"
+      ],
+      "confusions": [
+        "认为洋务运动使中国实现了近代化",
+        "把戊戌变法说成恢复了帝制",
+        "忽略新文化运动的民主科学旗帜"
+      ],
+      "typical_types": [
+        "近代化历程阶段分析",
+        "社会变革原因分析",
+        "历史意义评价"
+      ],
+      "mastery_signs": [
+        "能按层次说明近代中国向西方学习的历程",
+        "能比较洋务运动与维新变法的差异"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12a_3_1",
+      "name": "现代中国的奋斗与建设成就",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第五单元 中国特色社会主义建设道路",
+      "section": "3.1 革命建设与伟大复兴",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·现代中国",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "新民主主义革命经历了国共合作、土地革命、抗日战争、解放战争四个阶段",
+        "1949年新中国成立标志新民主主义革命基本胜利",
+        "一五计划与一化三改奠定了社会主义工业化基础",
+        "1978年十一届三中全会开启改革开放",
+        "新时代中国特色社会主义进入新时代"
+      ],
+      "confusions": [
+        "把抗战胜利归因于苏联出兵",
+        "认为一五计划是社会主义改造",
+        "把新时代与改革开放混为一谈"
+      ],
+      "typical_types": [
+        "革命历程梳理",
+        "建设成就与失误分析",
+        "新时代特征归纳"
+      ],
+      "mastery_signs": [
+        "能说明十一届三中全会的历史转折意义",
+        "能梳理社会主义改造的完成过程"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_lishi_12a_1_1_01",
+      "kp_id": "cnm_s_lishi_12a_1_1",
+      "type": "single",
+      "stem": "秦朝在地方推行的行政制度是（ ）",
+      "options": [
+        "郡县制",
+        "分封制",
+        "行省制",
+        "三省六部制"
+      ],
+      "answer": [
+        "郡县制"
+      ],
+      "explanation": [
+        "秦统一六国后废分封、设郡县",
+        "郡守县令由皇帝直接任免，不得世袭",
+        "加强了中央对地方的直接控制，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "秦朝|郡县制"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_1_1_02",
+      "kp_id": "cnm_s_lishi_12a_1_1",
+      "type": "fill",
+      "stem": "汉武帝为解决王国问题而推行的措施是 ____ 令。",
+      "options": [],
+      "answer": [
+        "推恩"
+      ],
+      "explanation": [
+        "汉武帝采纳主父偃建议推行推恩令",
+        "使王国越分越小，中央集权加强",
+        "所以填「推恩」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "汉武帝|推恩令"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_1_1_03",
+      "kp_id": "cnm_s_lishi_12a_1_1",
+      "type": "judge",
+      "stem": "秦朝统一文字货币度量衡的主要目的是促进各地经济文化交流，与政治控制无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "统一措施便利了政令推行，巩固了国家统一",
+        "同时促进了经济文化交流",
+        "政治目的与经济文化意义并存，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "秦朝统一|意义"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_1_2_01",
+      "kp_id": "cnm_s_lishi_12a_1_2",
+      "type": "single",
+      "stem": "隋朝正式确立科举制的标志是（ ）",
+      "options": [
+        "隋炀帝设进士科",
+        "隋文帝开始用分科考试选拔官员",
+        "唐太宗增加考试科目",
+        "武则天创立殿试"
+      ],
+      "answer": [
+        "隋炀帝设进士科"
+      ],
+      "explanation": [
+        "隋文帝开始用分科考试选拔官员",
+        "隋炀帝设进士科标志科举制正式确立",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "科举制|确立标志"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_1_2_02",
+      "kp_id": "cnm_s_lishi_12a_1_2",
+      "type": "fill",
+      "stem": "唐朝由盛转衰的转折点是 ____ 之乱。",
+      "options": [],
+      "answer": [
+        "安史"
+      ],
+      "explanation": [
+        "唐玄宗后期爆发安史之乱",
+        "此后中央集权削弱、藩镇割据，盛世结束",
+        "所以填「安史」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "安史之乱|转折点"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_1_2_03",
+      "kp_id": "cnm_s_lishi_12a_1_2",
+      "type": "judge",
+      "stem": "唐朝的均田制和租庸调制使农民负担大为减轻，赋役负担相对均衡。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "均田制保证农民有地可耕，租庸调制以庸代丁",
+        "农民负担相对减轻，有利于社会安定",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "唐朝|赋役制度"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_2_1_01",
+      "kp_id": "cnm_s_lishi_12a_2_1",
+      "type": "single",
+      "stem": "明朝废除丞相后设立的协助皇帝处理政务的机构是（ ）",
+      "options": [
+        "内阁",
+        "军机处",
+        "枢密院",
+        "中书省"
+      ],
+      "answer": [
+        "内阁"
+      ],
+      "explanation": [
+        "明太祖废丞相后，皇帝政务负担加重",
+        "明成祖设内阁作为顾问机构 helping 皇帝处理政务",
+        "军机处是清朝机构，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "明朝|内阁"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_2_1_02",
+      "kp_id": "cnm_s_lishi_12a_2_1",
+      "type": "fill",
+      "stem": "元朝设立 ____ 院直接统辖西藏的军政事务。",
+      "options": [],
+      "answer": [
+        "宣政"
+      ],
+      "explanation": [
+        "元朝设宣政院管理西藏",
+        "标志西藏正式成为中国的行政区域",
+        "所以填「宣政」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "元朝|宣政院"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_2_1_03",
+      "kp_id": "cnm_s_lishi_12a_2_1",
+      "type": "judge",
+      "stem": "清朝军机处的设立使军机大臣成为国家权力中心。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "军机大臣只是皇帝的秘书，跪受笔录",
+        "军机处没有决策权，一切听命于皇帝",
+        "这正说明君主专制达到顶峰，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "军机处|权力"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_2_2_01",
+      "kp_id": "cnm_s_lishi_12a_2_2",
+      "type": "single",
+      "stem": "中国近代化（器物层面）的开端是（ ）",
+      "options": [
+        "洋务运动",
+        "戊戌变法",
+        "辛亥革命",
+        "新文化运动"
+      ],
+      "answer": [
+        "洋务运动"
+      ],
+      "explanation": [
+        "洋务运动以自强求富为口号，学习西方技术",
+        "是中国近代化的开端",
+        "戊戌变法与辛亥革命进入制度层面，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "洋务运动|近代化"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_2_2_02",
+      "kp_id": "cnm_s_lishi_12a_2_2",
+      "type": "fill",
+      "stem": "新文化运动以 ____ 与科学为旗帜，动摇了封建思想的统治地位。",
+      "options": [],
+      "answer": [
+        "民主"
+      ],
+      "explanation": [
+        "新文化运动高举民主与科学两面大旗",
+        "民主即资产阶级民主思想",
+        "它动摇了封建思想的统治地位，填「民主」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "新文化运动|旗帜"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_2_2_03",
+      "kp_id": "cnm_s_lishi_12a_2_2",
+      "type": "judge",
+      "stem": "戊戌变法推翻了封建君主专制制度。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "戊戌变法仅持续一百零三天即告失败",
+        "它没有推翻帝制，推翻帝制的是辛亥革命",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "戊戌变法|影响"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_3_1_01",
+      "kp_id": "cnm_s_lishi_12a_3_1",
+      "type": "single",
+      "stem": "标志着新民主主义革命基本胜利的历史事件是（ ）",
+      "options": [
+        "1949年中华人民共和国成立",
+        "1911年辛亥革命",
+        "1945年抗日战争胜利",
+        "1978年十一届三中全会"
+      ],
+      "answer": [
+        "1949年中华人民共和国成立"
+      ],
+      "explanation": [
+        "1949年10月1日中华人民共和国成立",
+        "标志着新民主主义革命基本胜利",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "新民主主义革命|胜利标志"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_3_1_02",
+      "kp_id": "cnm_s_lishi_12a_3_1",
+      "type": "fill",
+      "stem": "1978年中共十一届三中全会作出了 ____ 的伟大决策。",
+      "options": [],
+      "answer": [
+        "改革开放"
+      ],
+      "explanation": [
+        "十一届三中全会重新确立解放思想实事求是的思想路线",
+        "作出把工作中心转移到经济建设上来、实行改革开放的决策",
+        "所以填「改革开放」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "十一届三中全会|决策"
+      ]
+    },
+    {
+      "id": "q_lishi_12a_3_1_03",
+      "kp_id": "cnm_s_lishi_12a_3_1",
+      "type": "judge",
+      "stem": "一五计划与三大改造是同一件事。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "一五计划是集中力量发展重工业的基本建设计划",
+        "三大改造是1953到1956年对农业、手工业和资本主义工商业的改造",
+        "二者任务不同，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一五计划|三大改造"
+      ]
+    }
+  ]
+}

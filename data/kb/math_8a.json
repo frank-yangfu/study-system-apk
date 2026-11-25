@@ -1,0 +1,1602 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "8a",
+    "stage": "初中",
+    "grade": "八年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_math_8a_1_1",
+      "name": "三角形的边角关系",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 1,
+      "chapter": "第一章 三角形",
+      "section": "11.1 与三角形有关的线段 11.2 与三角形有关的角",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yuwen_7a_6_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·三角形内角和",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "三角形任意两边之和大于第三边，两边之差小于第三边",
+        "三角形三个内角的和等于 180°，直角三角形的两个锐角互余",
+        "三角形的一个外角等于与它不相邻的两个内角的和",
+        "三角形按角分为锐角三角形、直角三角形、钝角三角形；按边分为三边不等的三角形和等腰三角形"
+      ],
+      "confusions": [
+        "判断三条线段能否组成三角形时只看两边之和，忘了两边之差",
+        "把三角形的外角当成与它相邻的内角的补角之外还要再减，混淆外角与内角",
+        "等腰三角形中给出两边长度求周长时不分类讨论"
+      ],
+      "typical_types": [
+        "三角形三边关系的判断",
+        "内角和与外角求角",
+        "等腰三角形分类讨论"
+      ],
+      "mastery_signs": [
+        "能判断 3、4、9 不能组成三角形",
+        "能由 ∠A=50° 算出外角 130°"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_1_2",
+      "name": "多边形及其内角和",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 1,
+      "chapter": "第一章 三角形",
+      "section": "11.3 多边形及其内角和",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·多边形内角和",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "由 n 条线段首尾顺次相接组成的图形叫多边形，n 边形有 n 个顶点、n 条边",
+        "n 边形的内角和等于 (n−2)×180°",
+        "任意多边形的外角和等于 360°，与边数无关",
+        "正 n 边形的每个内角为 (n−2)×180°÷n"
+      ],
+      "confusions": [
+        "把内角和公式记成 (n−1)×180° 或 n×180°",
+        "认为边数越多外角和越大，忘记外角和恒为 360°",
+        "由内角和求边数时忘记除以 180° 后再加 2"
+      ],
+      "typical_types": [
+        "多边形内角和计算",
+        "由内角和求边数",
+        "正多边形每个内角的度数"
+      ],
+      "mastery_signs": [
+        "能算出五边形内角和 540°",
+        "能由内角和 1080° 求出边数 8"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_2_1",
+      "name": "全等三角形及其判定",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 2,
+      "chapter": "第二章 全等三角形",
+      "section": "12.1 全等三角形 12.2 三角形全等的判定",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·全等判定",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "能完全重合的两个三角形叫全等三角形，全等三角形的对应边相等、对应角相等",
+        "判定方法：SSS、SAS、ASA、AAS，直角三角形还可加 HL",
+        "没有 SSA 判定：两边及其中一边的对角对应相等时两三角形不一定全等",
+        "全等三角形的对应角平分线、对应中线、对应高都相等"
+      ],
+      "confusions": [
+        "把 SSA 当判定方法，误认为两边一夹角之外的组合也能判定",
+        "写全等符号时对应顶点顺序写反，如把 △ABC≌△DEF 写成 △ABC≌△EFD",
+        "公共边、对顶角这些隐藏条件没有发现"
+      ],
+      "typical_types": [
+        "选择判定方法证明全等",
+        "由全等推出对应边角相等",
+        "开放型添加条件"
+      ],
+      "mastery_signs": [
+        "能指出「两边及一边对角」不能判定全等",
+        "能用 SAS 证明 △ABC≌△DEF"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_2_2",
+      "name": "角平分线的性质",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 2,
+      "chapter": "第二章 全等三角形",
+      "section": "12.3 角的平分线的性质",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·角平分线",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "角平分线上的点到角两边的距离相等",
+        "到角两边距离相等的点在角的平分线上",
+        "用角平分线性质证线段相等时，必须写清「距离」即垂线段的长度",
+        "三角形的三条角平分线交于一点，这点到三边距离相等"
+      ],
+      "confusions": [
+        "把「到角两边距离相等」误用为「到角两边端点距离相等」",
+        "证线段相等时没有画出垂直符号，条件不完整",
+        "认为角平分线上的点到角两边任意点的距离都相等"
+      ],
+      "typical_types": [
+        "用角平分线性质求距离",
+        "判定点在角平分线上",
+        "角平分线与面积"
+      ],
+      "mastery_signs": [
+        "能由角平分线上一点到一边距离为 3 求出到另一边距离也是 3",
+        "能补全垂线段证明线段相等"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_3_1",
+      "name": "轴对称与线段垂直平分线",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 3,
+      "chapter": "第三章 轴对称",
+      "section": "13.1 轴对称 13.2 画轴对称图形",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·轴对称与作图",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "把图形沿一条直线折叠，直线两旁的部分能够互相重合，这个图形叫轴对称图形",
+        "轴对称图形与两个图形成轴对称的含义不同：前者是一个图形自身的对称性",
+        "线段垂直平分线上的点与这条线段两个端点的距离相等",
+        "对称轴是对应点连线的垂直平分线"
+      ],
+      "confusions": [
+        "把轴对称图形与两个图形成轴对称混为一谈",
+        "认为轴对称图形的对称轴唯一，实际上可以有无数条",
+        "垂直平分线性质中把「到两端点距离相等」误写成「到直线距离相等」"
+      ],
+      "typical_types": [
+        "识别轴对称图形",
+        "轴对称作图",
+        "垂直平分线求线段长"
+      ],
+      "mastery_signs": [
+        "能说出圆的对称轴有无数条",
+        "能由垂直平分线上的点求 PA=PB"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_3_2",
+      "name": "等腰三角形与等边三角形",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 3,
+      "chapter": "第三章 轴对称",
+      "section": "13.3 等腰三角形 13.4 课题学习 最短路径问题",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·等腰三角形",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "等腰三角形的两个底角相等（等边对等角）",
+        "等腰三角形顶角的平分线、底边上的中线、底边上的高互相重合（三线合一）",
+        "有两个角相等的三角形是等腰三角形（等角对等边）",
+        "等边三角形的三个内角都相等，都等于 60°"
+      ],
+      "confusions": [
+        "等腰三角形已知一个角求另外两角时不讨论顶角与底角两种情形",
+        "利用三线合一时对应关系写错，把顶角平分线对到底角",
+        "等腰三角形已知两个边长求周长时忽略三边关系检验"
+      ],
+      "typical_types": [
+        "等腰三角形求角求边长",
+        "三线合一的证明",
+        "最短路径（将军饮马）"
+      ],
+      "mastery_signs": [
+        "能由底角 70° 求出顶角 40°",
+        "能分两种情况求出周长 20 或 22"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_4_1",
+      "name": "幂的运算与整式乘法",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 4,
+      "chapter": "第四章 整式的乘法与因式分解",
+      "section": "14.1 整式的乘法",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7a_4_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·幂的运算",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "同底数幂相乘：aᵐ·aⁿ=aᵐ⁺ⁿ；幂的乘方：(aᵐ)ⁿ=aᵐⁿ；积的乘方：(ab)ⁿ=aⁿbⁿ",
+        "同底数幂相除：aᵐ÷aⁿ=aᵐ⁻ⁿ（a≠0，m>n）",
+        "单项式乘多项式、多项式乘多项式用分配律，注意符号",
+        "整式乘法的结果为多项式，项数相乘前要先定符号"
+      ],
+      "confusions": [
+        "同底数幂相乘时把指数相乘，如 a²·a³ 写成 a⁶",
+        "幂的乘方与同底数幂相乘混淆",
+        "多项式乘法展开时漏项或符号出错"
+      ],
+      "typical_types": [
+        "幂的运算化简",
+        "多项式乘法展开",
+        "化简求值"
+      ],
+      "mastery_signs": [
+        "能算出 a²·a³ = a⁵",
+        "能展开 (x+2)(x−3) = x²−x−6"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_4_2",
+      "name": "乘法公式",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 4,
+      "chapter": "第四章 整式的乘法与因式分解",
+      "section": "14.2 乘法公式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·平方差与完全平方",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "平方差公式：(a+b)(a−b)=a²−b²",
+        "完全平方公式：(a±b)²=a²±2ab+b²",
+        "完全平方公式中间项要带上 2 倍，且符号由 a、b 的符号决定",
+        "乘法公式既可正用也可逆用，用于简便计算和因式分解"
+      ],
+      "confusions": [
+        "把 (a+b)² 算成 a²+b²，漏掉 2ab",
+        "平方差公式中把 (a+b)(a−b) 的符号用错",
+        "简便计算时不会将 99×101 化成 (100−1)(100+1)"
+      ],
+      "typical_types": [
+        "用公式计算",
+        "简便运算",
+        "公式的逆用与变形"
+      ],
+      "mastery_signs": [
+        "能算出 (x+3)(x−3) = x²−9",
+        "能算出 99×101 = 9999"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_4_3",
+      "name": "因式分解",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 4,
+      "chapter": "第四章 整式的乘法与因式分解",
+      "section": "14.3 因式分解",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·因式分解",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "把一个多项式化成几个整式的积的形式叫因式分解",
+        "因式分解的基本方法：提公因式法、平方差公式法、完全平方公式法",
+        "因式分解必须进行到每个因式都不能再分解为止",
+        "公因式的系数取各项系数的最大公因数，字母取相同字母的最低次幂"
+      ],
+      "confusions": [
+        "提公因式时漏掉只在一项中出现的字母或漏掉常数项 1",
+        "把因式分解写成整式乘法，如把 x²−1 写成 (x+1)(x−1) 后又展开",
+        "分解不彻底，如 x⁴−1 只分解成 (x²+1)(x²−1)"
+      ],
+      "typical_types": [
+        "提公因式法分解",
+        "公式法分解",
+        "因式分解的应用与求值"
+      ],
+      "mastery_signs": [
+        "能把 6x²−9x 分解为 3x(2x−3)",
+        "能把 x⁴−1 分解为 (x²+1)(x+1)(x−1)"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_5_1",
+      "name": "分式的概念与性质",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 5,
+      "chapter": "第五章 分式",
+      "section": "15.1 分式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_4_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·分式有意义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "形如 A/B（A、B 是整式，B 中含字母且 B≠0）的式子叫分式",
+        "分式有意义分母不为 0，分式值为 0 需分子为 0 且分母不为 0",
+        "分式的基本性质：分子分母同乘（除以）同一个不等于 0 的整式，分式的值不变",
+        "约分是把分子分母的公因式约去，结果要是最简分式"
+      ],
+      "confusions": [
+        "求分式值为 0 时只让分子为 0，忘记检验分母不为 0",
+        "约分时把分子分母中的项直接约掉，如把 (x+2)/(x+4) 约成 2/4",
+        "分式有意义与分式值为 0 的条件混淆"
+      ],
+      "typical_types": [
+        "分式有意义的条件",
+        "分式值为 0 的条件",
+        "约分与通分"
+      ],
+      "mastery_signs": [
+        "能说出 x≠2 时分式 1/(x−2) 有意义",
+        "能求出 (x²−1)/(x+1) 值为 0 时 x=1"
+      ]
+    },
+    {
+      "id": "cnm_j_math_8a_5_2",
+      "name": "分式的运算与分式方程",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "八年级上册",
+      "book_id": "8a",
+      "chapter_no": 5,
+      "chapter": "第五章 分式",
+      "section": "15.2 分式的运算 15.3 分式方程",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·分式方程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分式乘除：分子乘分子、分母乘分母，除法转化为乘倒数",
+        "分式加减：同分母直接加减分子，异分母先通分",
+        "解分式方程的关键是去分母，两边同乘最简公分母",
+        "去分母可能产生增根，必须检验：使分母为 0 的根是增根，要舍去"
+      ],
+      "confusions": [
+        "解分式方程后忘记检验，把增根当作解",
+        "通分时漏乘分子或者符号出错",
+        "分式化简求值时先把数代入再化简，导致计算复杂易错"
+      ],
+      "typical_types": [
+        "分式的化简求值",
+        "解分式方程",
+        "分式方程的实际应用"
+      ],
+      "mastery_signs": [
+        "能解出 1/x = 2/(x+1) 得 x=1",
+        "能指出 x=2 是 1/(x−2) 方程的增根"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_8a_1_1_01",
+      "kp_id": "cnm_j_math_8a_1_1",
+      "type": "single",
+      "stem": "长度分别为 3 cm、4 cm、9 cm 的三条线段，能否首尾顺次相接组成一个三角形？结论是（ ）",
+      "options": [
+        "不能，因为 3+4<9",
+        "能，因为 3+4>9 不成立但两边之差小于第三边",
+        "能，因为都是正数",
+        "不能，因为 3+9>4"
+      ],
+      "answer": [
+        "不能，因为 3+4<9"
+      ],
+      "explanation": [
+        "组成三角形的条件是任意两边之和大于第三边。",
+        "检验最短两边：3+4 = 7，而 7<9，不满足条件。",
+        "所以这三条线段不能组成三角形；另外 3+9 = 12>4 说明只需检验最短两边之和。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "三边关系",
+        "最短两边之和"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_1_02",
+      "kp_id": "cnm_j_math_8a_1_1",
+      "type": "fill",
+      "stem": "在 △ABC 中，∠A = 50°，∠B = 60°，则 ∠C = ____°。",
+      "options": [],
+      "answer": [
+        "70",
+        "70°"
+      ],
+      "explanation": [
+        "三角形内角和等于 180°。",
+        "∠C = 180°−50°−60° = 70°。",
+        "检验：50+60+70 = 180，符合内角和定理。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "三角形内角和",
+        "求角"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_1_03",
+      "kp_id": "cnm_j_math_8a_1_1",
+      "type": "single",
+      "stem": "等腰三角形的两条边长分别是 4 cm 和 9 cm，则它的周长是（ ）",
+      "options": [
+        "22 cm",
+        "17 cm",
+        "22 cm 或 17 cm",
+        "18 cm"
+      ],
+      "answer": [
+        "22 cm"
+      ],
+      "explanation": [
+        "若腰为 4，则三边为 4、4、9，4+4 = 8<9，不能组成三角形。",
+        "若腰为 9，则三边为 9、9、4，9+4 = 13>9，可以组成三角形。",
+        "所以周长 = 9+9+4 = 22 cm；17 cm 是不检验三边关系时的错误答案。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "等腰三角形",
+        "分类讨论",
+        "三边关系检验"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_1_04",
+      "kp_id": "cnm_j_math_8a_1_1",
+      "type": "single",
+      "stem": "在 △ABC 中，∠A = 40°，∠B = 75°，则 ∠ACD（△ABC 的一个外角，顶点为 C）的度数是（ ）",
+      "options": [
+        "115°",
+        "65°",
+        "105°",
+        "140°"
+      ],
+      "answer": [
+        "115°"
+      ],
+      "explanation": [
+        "三角形的外角等于与它不相邻的两个内角之和。",
+        "∠ACD = ∠A+∠B = 40°+75° = 115°。",
+        "用内角和验证：∠ACB = 180°−115° = 65°，外角 180°−65° = 115°，一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "外角定理",
+        "求外角"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_2_01",
+      "kp_id": "cnm_j_math_8a_1_2",
+      "type": "single",
+      "stem": "一个多边形的内角和是 1080°，则这个多边形的边数是（ ）",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "设边数为 n，由内角和公式得 (n−2)×180° = 1080°。",
+        "两边同除以 180°：n−2 = 6。",
+        "所以 n = 8，即这是一个八边形；检验：(8−2)×180° = 1080°。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "内角和公式",
+        "求边数"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_2_02",
+      "kp_id": "cnm_j_math_8a_1_2",
+      "type": "fill",
+      "stem": "正五边形的每一个内角的度数是____°。",
+      "options": [],
+      "answer": [
+        "108",
+        "108°"
+      ],
+      "explanation": [
+        "五边形的内角和为 (5−2)×180° = 540°。",
+        "正五边形每个内角相等，540°÷5 = 108°。",
+        "检验：每个外角为 180°−108° = 72°，五个外角之和 72°×5 = 360°，正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "正多边形",
+        "内角与外交"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_2_03",
+      "kp_id": "cnm_j_math_8a_1_2",
+      "type": "single",
+      "stem": "一个多边形的每一个外角都是 45°，则它的内角和是（ ）",
+      "options": [
+        "1080°",
+        "1440°",
+        "360°",
+        "900°"
+      ],
+      "answer": [
+        "1080°"
+      ],
+      "explanation": [
+        "多边形的外角和恒为 360°，与边数无关。",
+        "边数 n = 360°÷45° = 8。",
+        "内角和 = (8−2)×180° = 6×180° = 1080°。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "外角和恒为360°",
+        "内角和计算"
+      ]
+    },
+    {
+      "id": "q_math_8a_1_2_04",
+      "kp_id": "cnm_j_math_8a_1_2",
+      "type": "single",
+      "stem": "小明沿一个正六边形花坛的边沿走了一圈，每经过一个顶点处都转过一个外角。他共转过的角度是（ ）",
+      "options": [
+        "360°",
+        "720°",
+        "540°",
+        "180°"
+      ],
+      "answer": [
+        "360°"
+      ],
+      "explanation": [
+        "正六边形每个内角为 (6−2)×180°÷6 = 120°。",
+        "每个顶点处转过的外角为 180°−120° = 60°，共 6 次。",
+        "转过总角度 60°×6 = 360°，这正是任意多边形外角和恒为 360° 的直观解释。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "外角和",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_1_01",
+      "kp_id": "cnm_j_math_8a_2_1",
+      "type": "single",
+      "stem": "在 △ABC 与 △DEF 中，已知 AB = DE，∠B = ∠E，BC = EF，则判定两个三角形全等的依据是（ ）",
+      "options": [
+        "SAS",
+        "SSS",
+        "ASA",
+        "SSA"
+      ],
+      "answer": [
+        "SAS"
+      ],
+      "explanation": [
+        "已知 AB = DE、BC = EF，且 ∠B = ∠E 是这 2 条边的夹角。",
+        "两边及其夹角分别相等，符合 SAS 判定，即 2 边夹 1 角。",
+        "若写成 SSA，则是 2 边及其中 1 边的对角，如 AB、BC 配 ∠A，不能判定。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "全等判定",
+        "SAS",
+        "SSA 不是判定"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_1_02",
+      "kp_id": "cnm_j_math_8a_2_1",
+      "type": "fill",
+      "stem": "在 △ABC 与 △DEF 中，已知 ∠A = ∠D，∠B = ∠E，AC = DF，则判定 △ABC≌△DEF 的依据是____。",
+      "options": [],
+      "answer": [
+        "AAS",
+        "AAS全等",
+        "角角边"
+      ],
+      "explanation": [
+        "已知 ∠A = ∠D、∠B = ∠E 两组角相等，还给出边 AC = DF。",
+        "AC 是 ∠B 的对边，DF 是 ∠E 的对边，即 2 角加其中 1 角的对边。",
+        "符合 AAS 判定，故 △ABC≌△DEF，依据是 AAS（2 角 1 边）。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "AAS 判定",
+        "对应边识别"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_1_03",
+      "kp_id": "cnm_j_math_8a_2_1",
+      "type": "single",
+      "stem": "在 △ABC 与 △DEF 中，已知 AB = DE，BC = EF，∠A = ∠D（即两边及其中一边的对角对应相等），这两个三角形（ ）",
+      "options": [
+        "不一定全等",
+        "一定全等，依据 SSS",
+        "一定全等，依据 SAS",
+        "一定全等，依据 ASA"
+      ],
+      "answer": [
+        "不一定全等"
+      ],
+      "explanation": [
+        "已知的是两边 AB、BC 与其中一边 BC 的对角 ∠A，属于 SSA 组合。",
+        "SSA 不是判定方法：固定两边 4、5，使 5 所对的角为 30°，可画出 2 个不同三角形。",
+        "所以两个三角形不一定全等，须再补 1 个条件（如夹角 ∠B = ∠E）才行。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "SSA 反例",
+        "全等判定条件"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_1_04",
+      "kp_id": "cnm_j_math_8a_2_1",
+      "type": "single",
+      "stem": "在 △ABC 中，AB = AC，AD 平分 ∠BAC 交 BC 于点 D。若 BC = 6 cm，则 BD 的长是（ ）",
+      "options": [
+        "3 cm",
+        "6 cm",
+        "2 cm",
+        "4 cm"
+      ],
+      "answer": [
+        "3 cm"
+      ],
+      "explanation": [
+        "由 AB = AC、AD 平分 ∠BAC、AD 为公共边，可证 △ABD≌△ACD（SAS）。",
+        "由全等得 BD = CD，即 D 是 BC 的中点，BD = CD = BC÷2。",
+        "所以 BD = 6÷2 = 3 cm；检验：3+3 = 6，与 BC = 6 cm 相符。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "等腰三角形",
+        "全等证明",
+        "中点"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_2_01",
+      "kp_id": "cnm_j_math_8a_2_2",
+      "type": "single",
+      "stem": "在 △ABC 中，∠C = 90°，AD 平分 ∠BAC 交 BC 于点 D，DE⊥AB 于点 E。若 DC = 3，则 DE 的长是（ ）",
+      "options": [
+        "3",
+        "6",
+        "1.5",
+        "无法确定"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "AD 是 ∠BAC 的平分线，点 D 在角平分线上，且 DC⊥AC、DE⊥AB。",
+        "角平分线上的点到角两边的距离相等，故 DE = DC = 3。",
+        "已知 DC = 3，所以 DE = 3，与 AB 的长度无关。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "角平分线性质",
+        "点到角两边距离"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_2_02",
+      "kp_id": "cnm_j_math_8a_2_2",
+      "type": "fill",
+      "stem": "在 △ABC 中，∠B = ∠C，AD 平分 ∠BAC，DE⊥AB 于 E，DF⊥AC 于 F。若 DE = 4，则 DF = ____。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "AD 平分 ∠BAC，E 在 AB 上、F 在 AC 上，且 DE⊥AB、DF⊥AC。",
+        "由角平分线上的点到角两边距离相等，得 DE = DF = 4。",
+        "已知 DE = 4，所以 DF = 4，无需再证全等。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "角平分线性质",
+        "距离相等"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_2_03",
+      "kp_id": "cnm_j_math_8a_2_2",
+      "type": "single",
+      "stem": "在 △ABC 中，∠C = 90°，AD 平分 ∠BAC 交 BC 于点 D，DE⊥AB 于 E。若 AB = 10，DE = 3，AC = 6，则 △ABD 的面积是（ ）",
+      "options": [
+        "15",
+        "30",
+        "9",
+        "18"
+      ],
+      "answer": [
+        "15"
+      ],
+      "explanation": [
+        "△ABD 以 AB = 10 为底，高是 D 到 AB 的距离，即 DE = 3。",
+        "面积 = 10×3÷2 = 15。",
+        "另法检验：BC = √(10²−6²) = 8，S△ABC = 6×8÷2 = 24，24−9 = 15。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "角平分线应用",
+        "三角形面积"
+      ]
+    },
+    {
+      "id": "q_math_8a_2_2_04",
+      "kp_id": "cnm_j_math_8a_2_2",
+      "type": "single",
+      "stem": "点 P 在 ∠AOB 的内部，且 P 到 OA、OB 的距离都是 5 cm，则点 P 的位置是（ ）",
+      "options": [
+        "在 ∠AOB 的角平分线上",
+        "在 OA 边上",
+        "在 OB 边上",
+        "无法确定"
+      ],
+      "answer": [
+        "在 ∠AOB 的角平分线上"
+      ],
+      "explanation": [
+        "已知点 P 到 OA、OB 的距离都是 5 cm，即 2 条距离相等。",
+        "到角两边距离相等的点在角的平分线上（性质定理的逆定理）。",
+        "所以 P 在 ∠AOB 的平分线上；若只说「到两端点距离都是 5 cm」，结论不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "角平分线判定",
+        "距离相等"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_1_01",
+      "kp_id": "cnm_j_math_8a_3_1",
+      "type": "single",
+      "stem": "正方形、平行四边形、等腰三角形、角这四个图形中，一定是轴对称图形的有（ ）",
+      "options": [
+        "3 个",
+        "4 个",
+        "2 个",
+        "1 个"
+      ],
+      "answer": [
+        "3 个"
+      ],
+      "explanation": [
+        "正方形有 4 条对称轴，等腰三角形有 1 条，角有 1 条，共 3 个是轴对称图形。",
+        "平行四边形（非菱形、非矩形）没有对称轴，无论怎么折都不能重合。",
+        "所以 4 个图形中轴对称图形有 3 个，选 3 个。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "轴对称图形",
+        "平行四边形不是轴对称"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_1_02",
+      "kp_id": "cnm_j_math_8a_3_1",
+      "type": "fill",
+      "stem": "线段 AB 的垂直平分线交 AB 于点 O，点 P 在垂直平分线上。若 PA = 7 cm，则 PB = ____cm。",
+      "options": [],
+      "answer": [
+        "7",
+        "7cm"
+      ],
+      "explanation": [
+        "点 P 在线段 AB 的垂直平分线上，PA = 7 cm。",
+        "垂直平分线上的点与线段两个端点的距离相等，即 PB = PA = 7。",
+        "检验：OA = OB 且 PO⊥AB，由勾股定理 PA² = PO²+OA² = PB²，故 PB = 7 cm。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "垂直平分线性质",
+        "线段相等"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_1_03",
+      "kp_id": "cnm_j_math_8a_3_1",
+      "type": "single",
+      "stem": "点 A(3, −2) 关于 x 轴对称的点的坐标是（ ）",
+      "options": [
+        "(3, 2)",
+        "(−3, −2)",
+        "(−3, 2)",
+        "(2, 3)"
+      ],
+      "answer": [
+        "(3, 2)"
+      ],
+      "explanation": [
+        "关于 x 轴对称，横坐标不变、纵坐标互为相反数。",
+        "横坐标仍为 3，纵坐标 −2 变为 2，得 (3, 2)。",
+        "检验：两点连线垂直于 x 轴，中点 (3,0) 在 x 轴上，符合对称要求。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "坐标与轴对称",
+        "x 轴对称"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_1_04",
+      "kp_id": "cnm_j_math_8a_3_1",
+      "type": "single",
+      "stem": "在 △ABC 中，边 AB、AC 的垂直平分线交于点 P。若 PA = 5 cm，则点 P 到点 B、C 的距离之和是（ ）",
+      "options": [
+        "10 cm",
+        "5 cm",
+        "15 cm",
+        "无法确定"
+      ],
+      "answer": [
+        "10 cm"
+      ],
+      "explanation": [
+        "P 在 AB 的垂直平分线上，所以 PA = PB = 5 cm。",
+        "P 在 AC 的垂直平分线上，所以 PA = PC = 5 cm。",
+        "故 PB+PC = 5+5 = 10 cm，点 P 是三角形的外心。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "垂直平分线性质",
+        "双条件推理"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_2_01",
+      "kp_id": "cnm_j_math_8a_3_2",
+      "type": "single",
+      "stem": "等腰三角形的一个内角是 70°，则它的另外两个内角的度数是（ ）",
+      "options": [
+        "55°和 55°，或 70°和 40°",
+        "55°和 55°",
+        "70°和 40°",
+        "65°和 45°"
+      ],
+      "answer": [
+        "55°和 55°，或 70°和 40°"
+      ],
+      "explanation": [
+        "70° 可能是顶角：两个底角为 (180°−70°)÷2 = 55°。",
+        "70° 也可能是底角：另一个底角也是 70°，顶角为 180°−140° = 40°。",
+        "所以有两组答案：55°、55° 或 70°、40°，不能只写一种。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "等腰三角形",
+        "分类讨论",
+        "顶角与底角"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_2_02",
+      "kp_id": "cnm_j_math_8a_3_2",
+      "type": "fill",
+      "stem": "在 △ABC 中，AB = AC，∠A = 40°，则 ∠B = ____°。",
+      "options": [],
+      "answer": [
+        "70",
+        "70°"
+      ],
+      "explanation": [
+        "等腰三角形两个底角相等，即 ∠B = ∠C。",
+        "由内角和得 ∠B+∠C = 180°−40° = 140°。",
+        "所以 ∠B = 140°÷2 = 70°；检验：40+70+70 = 180。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "等边对等角",
+        "内角和"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_2_03",
+      "kp_id": "cnm_j_math_8a_3_2",
+      "type": "single",
+      "stem": "在 △ABC 中，AB = AC，AD⊥BC 于点 D。若 BD = 4 cm，则 BC 的长是（ ）",
+      "options": [
+        "8 cm",
+        "4 cm",
+        "2 cm",
+        "无法确定"
+      ],
+      "answer": [
+        "8 cm"
+      ],
+      "explanation": [
+        "AB = AC 时，底边上的高与底边上的中线重合（三线合一）。",
+        "所以 D 是 BC 的中点，BD = CD = 4 cm。",
+        "故 BC = 4+4 = 8 cm。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "三线合一",
+        "底边中线"
+      ]
+    },
+    {
+      "id": "q_math_8a_3_2_04",
+      "kp_id": "cnm_j_math_8a_3_2",
+      "type": "single",
+      "stem": "等边三角形 ABC 的边长是 6 cm，点 D 是 BC 的中点，则 AD 的长是（ ）",
+      "options": [
+        "3√3 cm",
+        "3 cm",
+        "6 cm",
+        "√3 cm"
+      ],
+      "answer": [
+        "3√3 cm"
+      ],
+      "explanation": [
+        "等边三角形每个内角都是 60°，AD 是底边 BC 上的高。",
+        "BD = 6÷2 = 3 cm，在直角三角形 ABD 中 AB = 6。",
+        "由勾股定理 AD² = 6²−3² = 36−9 = 27，AD = √27 = 3√3 cm。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "等边三角形",
+        "勾股定理",
+        "三线合一"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_1_01",
+      "kp_id": "cnm_j_math_8a_4_1",
+      "type": "single",
+      "stem": "计算 a²·a³ 的结果是（ ）",
+      "options": [
+        "a⁵",
+        "a⁶",
+        "2a⁵",
+        "a⁹"
+      ],
+      "answer": [
+        "a⁵"
+      ],
+      "explanation": [
+        "同底数幂相乘，底数 a 不变、指数相加（法则见指数 2 与 3）。",
+        "a²·a³ = a^(2+3) = a⁵，指数 2+3 = 5。",
+        "错选 a⁶ 是把指数相乘了，只有幂的乘方 (a²)³ 才等于 a⁶。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "同底数幂相乘",
+        "指数相加"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_1_02",
+      "kp_id": "cnm_j_math_8a_4_1",
+      "type": "fill",
+      "stem": "计算 (−2x²y)³ 的结果是____。",
+      "options": [],
+      "answer": [
+        "-8x^6y^3",
+        "−8x⁶y³",
+        "-8x6y3"
+      ],
+      "explanation": [
+        "积的乘方等于各因式分别乘方：(−2x²y)³ = (−2)³·(x²)³·y³。",
+        "(−2)³ = −8，(x²)³ = x⁶，y³ 不变。",
+        "所以结果为 −8x⁶y³；注意负号也要参与 3 次方，得负数。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "积的乘方",
+        "幂的乘方",
+        "符号"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_1_03",
+      "kp_id": "cnm_j_math_8a_4_1",
+      "type": "single",
+      "stem": "计算 2x(x−3) 的结果是（ ）",
+      "options": [
+        "2x²−6x",
+        "2x²−3",
+        "2x²−6",
+        "x²−6x"
+      ],
+      "answer": [
+        "2x²−6x"
+      ],
+      "explanation": [
+        "单项式乘多项式，用 2x 分别乘括号内的每一项。",
+        "2x·x = 2x²，2x·(−3) = −6x。",
+        "所以结果是 2x²−6x；漏乘 −3 会得到 2x²，是错误的。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "单项式乘多项式",
+        "分配律"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_1_04",
+      "kp_id": "cnm_j_math_8a_4_1",
+      "type": "single",
+      "stem": "计算 (x+2)(x−3) 的结果是（ ）",
+      "options": [
+        "x²−x−6",
+        "x²+x−6",
+        "x²−6",
+        "x²−x+6"
+      ],
+      "answer": [
+        "x²−x−6"
+      ],
+      "explanation": [
+        "多项式乘多项式，逐项相乘：x·x = x²，x·(−3) = −3x，2·x = 2x，2·(−3) = −6。",
+        "合并同类项：−3x+2x = −x。",
+        "所以结果 = x²−x−6；检验：取 x = 0，左边 2×(−3) = −6，右边 −6，一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "多项式乘法",
+        "合并同类项"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_2_01",
+      "kp_id": "cnm_j_math_8a_4_2",
+      "type": "single",
+      "stem": "计算 (x+3)(x−3) 的结果是（ ）",
+      "options": [
+        "x²−9",
+        "x²+9",
+        "x²−6x+9",
+        "x²−3"
+      ],
+      "answer": [
+        "x²−9"
+      ],
+      "explanation": [
+        "这是平方差公式：(a+b)(a−b) = a²−b²。",
+        "取 a = x、b = 3，得 x²−3² = x²−9。",
+        "检验：取 x = 4，左边 7×1 = 7，右边 16−9 = 7，一致。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平方差公式"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_2_02",
+      "kp_id": "cnm_j_math_8a_4_2",
+      "type": "fill",
+      "stem": "计算 99×101 的值是____。",
+      "options": [],
+      "answer": [
+        "9999"
+      ],
+      "explanation": [
+        "把两数写成平方差形式：99×101 = (100−1)(100+1)。",
+        "由平方差公式得 100²−1² = 10000−1。",
+        "所以结果是 9999，比直接竖式乘法简便。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "平方差公式",
+        "简便计算"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_2_03",
+      "kp_id": "cnm_j_math_8a_4_2",
+      "type": "single",
+      "stem": "计算 (2a−b)² 的结果是（ ）",
+      "options": [
+        "4a²−4ab+b²",
+        "4a²+b²",
+        "4a²−2ab+b²",
+        "2a²−4ab+b²"
+      ],
+      "answer": [
+        "4a²−4ab+b²"
+      ],
+      "explanation": [
+        "完全平方公式：(a−b)² = a²−2ab+b²。",
+        "此处 2a 整体为第一项：(2a)² = 4a²，中间项 −2·2a·b = −4ab。",
+        "所以结果为 4a²−4ab+b²；漏掉中间项写成 4a²+b² 是典型错误。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完全平方公式",
+        "中间项 2ab"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_2_04",
+      "kp_id": "cnm_j_math_8a_4_2",
+      "type": "single",
+      "stem": "若 x+y = 5，xy = 6，则 x²+y² 的值是（ ）",
+      "options": [
+        "13",
+        "25",
+        "37",
+        "11"
+      ],
+      "answer": [
+        "13"
+      ],
+      "explanation": [
+        "由完全平方公式得 (x+y)² = x²+2xy+y²。",
+        "代入数据：25 = x²+y²+2×6 = x²+y²+12。",
+        "所以 x²+y² = 25−12 = 13；检验：x = 2、y = 3 时 4+9 = 13。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "完全平方公式变形",
+        "整体代入"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_3_01",
+      "kp_id": "cnm_j_math_8a_4_3",
+      "type": "single",
+      "stem": "把 6x²−9x 因式分解的结果是（ ）",
+      "options": [
+        "3x(2x−3)",
+        "3x(2x−9)",
+        "3(2x²−3x)",
+        "x(6x−9)"
+      ],
+      "answer": [
+        "3x(2x−3)"
+      ],
+      "explanation": [
+        "系数 6 与 9 的最大公因数是 3，字母 x 的最低次幂是 x。",
+        "公因式为 3x，6x²÷3x = 2x，−9x÷3x = −3。",
+        "所以 6x²−9x = 3x(2x−3)；检验：3x·2x−3x·3 = 6x²−9x。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "提公因式",
+        "公因式确定"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_3_02",
+      "kp_id": "cnm_j_math_8a_4_3",
+      "type": "fill",
+      "stem": "把 x²−4 因式分解的结果是____。",
+      "options": [],
+      "answer": [
+        "(x+2)(x-2)",
+        "(x-2)(x+2)",
+        "(x+2)(x−2)"
+      ],
+      "explanation": [
+        "x²−4 = x²−2²，符合平方差的形式。",
+        "由平方差公式得 x²−2² = (x+2)(x−2)。",
+        "检验：展开 (x+2)(x−2) = x²−2x+2x−4 = x²−4，还原正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平方差公式",
+        "因式分解"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_3_03",
+      "kp_id": "cnm_j_math_8a_4_3",
+      "type": "single",
+      "stem": "把 x⁴−1 因式分解，正确且彻底的结果是（ ）",
+      "options": [
+        "(x²+1)(x+1)(x−1)",
+        "(x²+1)(x²−1)",
+        "(x+1)⁴",
+        "(x²−1)²"
+      ],
+      "answer": [
+        "(x²+1)(x+1)(x−1)"
+      ],
+      "explanation": [
+        "先用平方差：x⁴−1 = (x²+1)(x²−1)。",
+        "其中 x²−1 还能继续分解为 (x+1)(x−1)。",
+        "所以彻底分解为 (x²+1)(x+1)(x−1)；x²+1 在实数范围内不能再分解。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "因式分解彻底",
+        "两次平方差"
+      ]
+    },
+    {
+      "id": "q_math_8a_4_3_04",
+      "kp_id": "cnm_j_math_8a_4_3",
+      "type": "single",
+      "stem": "已知 a+b = 4，a−b = 2，则 a²−b² 的值是（ ）",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "6"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "由平方差公式得 a²−b² = (a+b)(a−b)。",
+        "代入数据：4×2 = 8。",
+        "检验：解得 a = 3、b = 1，则 9−1 = 8，结果一致。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "平方差公式逆用",
+        "整体代入"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_1_01",
+      "kp_id": "cnm_j_math_8a_5_1",
+      "type": "single",
+      "stem": "分式 1/(x−2) 有意义的条件是（ ）",
+      "options": [
+        "x≠2",
+        "x=2",
+        "x>2",
+        "x≠0"
+      ],
+      "answer": [
+        "x≠2"
+      ],
+      "explanation": [
+        "分式有意义的条件是分母不为 0。",
+        "令 x−2≠0，解得 x≠2。",
+        "检验：当 x = 3 时 1/(3−2) = 1 有意义；当 x = 2 时分母为 0，无意义。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "分式有意义",
+        "分母不为0"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_1_02",
+      "kp_id": "cnm_j_math_8a_5_1",
+      "type": "fill",
+      "stem": "若分式 (x²−1)/(x+1) 的值为 0，则 x 的值是____。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "分式值为 0 需分子为 0 且分母不为 0。",
+        "由 x²−1 = 0 得 x = 1 或 x = −1；由 x+1≠0 得 x≠−1。",
+        "所以只能取 x = 1；x = −1 会使分母为 0，必须舍去。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "分式值为0",
+        "检验分母"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_1_03",
+      "kp_id": "cnm_j_math_8a_5_1",
+      "type": "single",
+      "stem": "把分式 (x²−4)/(x−2) 约分，结果是（ ）",
+      "options": [
+        "x+2",
+        "x−2",
+        "x²−2",
+        "1"
+      ],
+      "answer": [
+        "x+2"
+      ],
+      "explanation": [
+        "分子用平方差公式分解：x²−4 = (x+2)(x−2)。",
+        "分子分母约去公因式 (x−2)，得 (x+2)/1。",
+        "所以结果为 x+2；注意这里 x≠2 是约分的前提。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "约分",
+        "因式分解"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_1_04",
+      "kp_id": "cnm_j_math_8a_5_1",
+      "type": "single",
+      "stem": "若分式 (x−3)/(x+1) 的值为 0，则 x 的值是（ ）",
+      "options": [
+        "3",
+        "−1",
+        "3 或 −1",
+        "0"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "分子为 0：x−3 = 0，得 x = 3。",
+        "分母不为 0：x+1≠0，即 x≠−1，x = 3 满足这一条件。",
+        "所以 x = 3；若答案是 −1，说明只考虑了分子而忽略了分母的限制。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "分式值为0",
+        "分母限制"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_2_01",
+      "kp_id": "cnm_j_math_8a_5_2",
+      "type": "single",
+      "stem": "计算 1/x + 2/x 的结果是（ ）",
+      "options": [
+        "3/x",
+        "3/x²",
+        "2/x",
+        "3/(2x)"
+      ],
+      "answer": [
+        "3/x"
+      ],
+      "explanation": [
+        "同分母分式相加，分母不变、分子相加。",
+        "1/x+2/x = (1+2)/x = 3/x。",
+        "检验：取 x = 2，左边 1/2+2/2 = 0.5+1 = 1.5，右边 3/2 = 1.5，一致。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "同分母分式加法"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_2_02",
+      "kp_id": "cnm_j_math_8a_5_2",
+      "type": "fill",
+      "stem": "解方程 1/x = 2/(x+1)，则 x = ____。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "两边同乘最简公分母 x(x+1)：得 x+1 = 2x。",
+        "移项得 x = 1。",
+        "检验：x = 1 时分母 1 和 2 都不为 0，且左边 1/1 = 1，右边 2/2 = 1，成立。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分式方程",
+        "交叉相乘",
+        "检验"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_2_03",
+      "kp_id": "cnm_j_math_8a_5_2",
+      "type": "single",
+      "stem": "计算 (x/(x−1))−1 的结果是（ ）",
+      "options": [
+        "1/(x−1)",
+        "(x−1)/(x−1)",
+        "x/(x−1)",
+        "−1/(x−1)"
+      ],
+      "answer": [
+        "1/(x−1)"
+      ],
+      "explanation": [
+        "把 1 写成 (x−1)/(x−1)，通分到同一分母。",
+        "x/(x−1)−(x−1)/(x−1) = (x−x+1)/(x−1)。",
+        "所以结果为 1/(x−1)；检验：取 x = 2，左边 2/1−1 = 1，右边 1/1 = 1。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "分式减法",
+        "通分"
+      ]
+    },
+    {
+      "id": "q_math_8a_5_2_04",
+      "kp_id": "cnm_j_math_8a_5_2",
+      "type": "single",
+      "stem": "某工程由甲队单独做需要 20 天完成，由乙队单独做需要 30 天完成。两队合作，需要多少天完成？设需要 x 天，则所列方程是（ ）",
+      "options": [
+        "(1/20+1/30)x=1",
+        "(20+30)x=1",
+        "1/20+1/30=1",
+        "x/20+x/30=0"
+      ],
+      "answer": [
+        "(1/20+1/30)x=1"
+      ],
+      "explanation": [
+        "把总工程量看作 1，甲队每天完成 1/20，乙队每天完成 1/30。",
+        "两队合作每天完成 1/20+1/30，x 天完成的总量为 (1/20+1/30)x。",
+        "由工作总量为 1 得方程 (1/20+1/30)x = 1，解得 x = 12 天。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "分式方程应用",
+        "工程问题",
+        "生活情境"
+      ]
+    }
+  ]
+}

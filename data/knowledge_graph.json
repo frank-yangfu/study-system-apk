@@ -1,0 +1,1054 @@
+{
+  "meta": {
+    "subject": "数学",
+    "stage": "初中",
+    "curriculum_variant": "pep2024",
+    "textbook": "新人教版 2024",
+    "city": "西宁",
+    "version": "2.0.0",
+    "note": "册次目录；知识点与题目按学科拆到 data/kb/<学科slug>_<册次>.json"
+  },
+  "books": [
+    {
+      "id": "1a",
+      "name": "一年级上册",
+      "grade": "一年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "1b",
+      "name": "一年级下册",
+      "grade": "一年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "2a",
+      "name": "二年级上册",
+      "grade": "二年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "2b",
+      "name": "二年级下册",
+      "grade": "二年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "3a",
+      "name": "三年级上册",
+      "grade": "三年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "3b",
+      "name": "三年级下册",
+      "grade": "三年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "4a",
+      "name": "四年级上册",
+      "grade": "四年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "4b",
+      "name": "四年级下册",
+      "grade": "四年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "5a",
+      "name": "五年级上册",
+      "grade": "五年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "5b",
+      "name": "五年级下册",
+      "grade": "五年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "6a",
+      "name": "六年级上册",
+      "grade": "六年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "6b",
+      "name": "六年级下册",
+      "grade": "六年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "数学"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "数学"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "数学"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "数学"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "数学"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "数学"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "数学"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "数学"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "数学"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "数学"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "数学"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "数学"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "数学"
+    },
+    {
+      "id": "1a",
+      "name": "一年级上册",
+      "grade": "一年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "1b",
+      "name": "一年级下册",
+      "grade": "一年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "2a",
+      "name": "二年级上册",
+      "grade": "二年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "2b",
+      "name": "二年级下册",
+      "grade": "二年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "3a",
+      "name": "三年级上册",
+      "grade": "三年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "3b",
+      "name": "三年级下册",
+      "grade": "三年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "4a",
+      "name": "四年级上册",
+      "grade": "四年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "4b",
+      "name": "四年级下册",
+      "grade": "四年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "5a",
+      "name": "五年级上册",
+      "grade": "五年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "5b",
+      "name": "五年级下册",
+      "grade": "五年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "6a",
+      "name": "六年级上册",
+      "grade": "六年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "6b",
+      "name": "六年级下册",
+      "grade": "六年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "语文"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "语文"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "语文"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "语文"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "语文"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "语文"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "语文"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "语文"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "语文"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "语文"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "语文"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "语文"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "语文"
+    },
+    {
+      "id": "3a",
+      "name": "三年级上册",
+      "grade": "三年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "3b",
+      "name": "三年级下册",
+      "grade": "三年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "4a",
+      "name": "四年级上册",
+      "grade": "四年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "4b",
+      "name": "四年级下册",
+      "grade": "四年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "5a",
+      "name": "五年级上册",
+      "grade": "五年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "5b",
+      "name": "五年级下册",
+      "grade": "五年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "6a",
+      "name": "六年级上册",
+      "grade": "六年级",
+      "term": "上册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "6b",
+      "name": "六年级下册",
+      "grade": "六年级",
+      "term": "下册",
+      "stage": "小学",
+      "subject": "英语"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "英语"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "英语"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "英语"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "英语"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "英语"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "英语"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "英语"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "英语"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "英语"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "英语"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "英语"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "英语"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "物理"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "物理"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "物理"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "物理"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "物理"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "物理"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "物理"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "物理"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "物理"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "物理"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "化学"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "化学"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "化学"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "化学"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "化学"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "化学"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "化学"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "化学"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "生物"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "生物"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "生物"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "生物"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "生物"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "生物"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "生物"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "生物"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "生物"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "生物"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "生物"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "生物"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "历史"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "历史"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "历史"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "历史"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "历史"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "历史"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "历史"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "历史"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "历史"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "历史"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "历史"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "历史"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "地理"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "地理"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "地理"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "地理"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "地理"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "地理"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "地理"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "地理"
+    },
+    {
+      "id": "7a",
+      "name": "七年级上册",
+      "grade": "七年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "7b",
+      "name": "七年级下册",
+      "grade": "七年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "8a",
+      "name": "八年级上册",
+      "grade": "八年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "8b",
+      "name": "八年级下册",
+      "grade": "八年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "9a",
+      "name": "九年级上册",
+      "grade": "九年级",
+      "term": "上册",
+      "stage": "初中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "9b",
+      "name": "九年级下册",
+      "grade": "九年级",
+      "term": "下册",
+      "stage": "初中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "10a",
+      "name": "高一上册",
+      "grade": "高一",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "10b",
+      "name": "高一下册",
+      "grade": "高一",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "11a",
+      "name": "高二上册",
+      "grade": "高二",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "11b",
+      "name": "高二下册",
+      "grade": "高二",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "12a",
+      "name": "高三上册",
+      "grade": "高三",
+      "term": "上册",
+      "stage": "高中",
+      "subject": "道德与法治"
+    },
+    {
+      "id": "12b",
+      "name": "高三下册",
+      "grade": "高三",
+      "term": "下册",
+      "stage": "高中",
+      "subject": "道德与法治"
+    }
+  ],
+  "knowledge_points": []
+}

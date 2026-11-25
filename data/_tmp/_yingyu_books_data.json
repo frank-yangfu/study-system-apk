@@ -1,0 +1,2948 @@
+[
+  {
+    "meta": {
+      "subject": "英语",
+      "book_id": "6a",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "version": "2.0.0"
+    },
+    "kps": [
+      {
+        "ch": 1,
+        "n": 1,
+        "name": "一般现在时的用法与第三人称单数",
+        "freq": "high",
+        "tag": "小学高频·一般现在时三单",
+        "chapter": "第一单元 How do you go to school?",
+        "section": "Unit 1 语法·一般现在时",
+        "must_know": [
+          "一般现在时表示经常发生的动作或习惯，如 I go to school by bike.",
+          "主语是 he、she、it 或单数人名时，行为动词要加 -s 或 -es。",
+          "go 以 o 结尾加 -es 变 goes，watch 以 ch 结尾加 -es 变 watches。",
+          "常与 everyday、usually、on Mondays 等时间状语连用。"
+        ],
+        "confusions": [
+          "He go to school by bus 漏掉动词三单的 -es。",
+          "My sister watch TV 中 watch 未变成 watches。",
+          "把 does 后面的动词也加 -s，写成 Does he likes…。"
+        ],
+        "typical_types": [
+          "动词三单形式填空",
+          "选择正确动词形式",
+          "判断三单变化正误"
+        ],
+        "mastery_signs": [
+          "能写出 go、watch、study 的三单形式",
+          "能用一般现在时描述日常习惯"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "My brother ___ to school by bike every day, but I ___ on foot.",
+            "options": [
+              "goes; go",
+              "go; goes",
+              "goes; goes",
+              "go; go"
+            ],
+            "answer": [
+              "goes; go"
+            ],
+            "explanation": [
+              "主语 My brother 是第三人称单数，go 加 -es 写成 goes。",
+              "主语 I 不是三单，动词用原形 go，即 I go on foot。",
+              "every day 表示每天，说明句子用一般现在时。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "一般现在时",
+              "三单"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：Lily ___ (watch) TV after dinner every evening.",
+            "options": [],
+            "answer": [
+              "watches"
+            ],
+            "explanation": [
+              "主语 Lily 是第三人称单数，动词要用三单形式。",
+              "watch 以 ch 结尾，加 -es 变成 watches。",
+              "every evening 表示经常性动作，用一般现在时。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "calculation_slip",
+            "tags": [
+              "一般现在时",
+              "三单"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在句子「Does your father work in a hospital?」中，实义动词 work 要加 -s 写成 works。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "助动词 Does 已经体现三单，后面实义动词必须用原形 work。",
+              "正确句子是 Does your father work in a hospital?。",
+              "陈述句才是 My father works in a hospital.，三单加 -s。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "一般现在时",
+              "疑问句"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 2,
+        "n": 1,
+        "name": "频率副词 always、usually、often、sometimes、never",
+        "freq": "mid",
+        "tag": "小学中频·频率副词",
+        "chapter": "第二单元 How often do you exercise?",
+        "section": "Unit 2 语法·频率副词",
+        "must_know": [
+          "频率高低顺序是 always > usually > often > sometimes > never。",
+          "频率副词放在实义动词前、be 动词后，如 He always gets up early.",
+          "never 表示「从不」，本身含否定意义，不能再与 not 连用。",
+          "How often 提问频率，答语用 once a week、twice a month 等。"
+        ],
+        "confusions": [
+          "把 always 放在实义动词后面，写成 He gets always up early。",
+          "写成 I don't never eat junk food，not 与 never 重复。",
+          "把 How often 的答语写成 For two hours。"
+        ],
+        "typical_types": [
+          "频率副词排序",
+          "频率副词位置判断",
+          "How often 答语选择"
+        ],
+        "mastery_signs": [
+          "能按频率高低排列五个副词",
+          "能正确回答 How often 的提问"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— How often do you play basketball? — ___. I play it every Saturday.",
+            "options": [
+              "Once a week",
+              "For two hours",
+              "At six o'clock",
+              "By bus"
+            ],
+            "answer": [
+              "Once a week"
+            ],
+            "explanation": [
+              "every Saturday 说明每周一次，答语用 Once a week。",
+              "How often 提问频率，要用次数作答。",
+              "For two hours 回答 How long，At six 回答 When。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "careless_reading",
+            "tags": [
+              "频率副词",
+              "情景交际"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "选出频率副词排序正确的一项（从高到低）：",
+            "options": [
+              "always, usually, often, sometimes, never",
+              "never, sometimes, often, usually, always",
+              "usually, always, often, never, sometimes",
+              "often, always, sometimes, never, usually"
+            ],
+            "answer": [
+              "always, usually, often, sometimes, never"
+            ],
+            "explanation": [
+              "always 意为总是，频率最高，接近百分之百。",
+              "sometimes 意为有时，never 意从不，频率为百分之零。",
+              "正确顺序为 always > usually > often > sometimes > never。"
+            ],
+            "difficulty": 1,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "频率副词"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用适当的频率副词填空：Tom is ___ late for school. He always arrives on time.（他从不迟到）",
+            "options": [],
+            "answer": [
+              "never"
+            ],
+            "explanation": [
+              "后半句 always arrives on time 说明他从不迟到。",
+              "never 放在 be 动词 is 之后，写成 is never late。",
+              "never 已含否定意义，不能再写成 isn't never late。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "strategy_error",
+            "tags": [
+              "频率副词",
+              "否定意义"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 3,
+        "n": 1,
+        "name": "情态动词 can 表示能力与请求",
+        "freq": "high",
+        "tag": "小学高频·情态动词 can",
+        "chapter": "第三单元 Can you play the guitar?",
+        "section": "Unit 3 语法·情态动词 can",
+        "must_know": [
+          "can 表示能力，意为「能、会」，如 I can swim.",
+          "can 没有人称变化，he can 不能写成 he cans。",
+          "can 后接动词原形，如 She can sing，不能写 can to sing。",
+          "Can you...? 用来提出请求，肯定回答 Yes, I can，否定 No, I can't。"
+        ],
+        "confusions": [
+          "把 He can plays basketball 写成三单形式。",
+          "在 can 后加 to，如 I can to dance。",
+          "用 Yes, I do 回答 Can you...?。"
+        ],
+        "typical_types": [
+          "can 后动词形式填空",
+          "情景交际问答",
+          "判断 can 用法正误"
+        ],
+        "mastery_signs": [
+          "能用 can 说出自己会的技能",
+          "能正确回答 Can you...? 问句"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— Can your sister play the piano? — ___. She takes piano lessons every week.",
+            "options": [
+              "Yes, she can",
+              "No, she can't",
+              "Yes, she does",
+              "No, she isn't"
+            ],
+            "answer": [
+              "Yes, she can"
+            ],
+            "explanation": [
+              "每周上钢琴课说明她会弹钢琴，作肯定回答。",
+              "Can 提问要用 can 回答，即 Yes, she can.。",
+              "Yes, she does 回答的是 Does she...? 句型。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "strategy_error",
+            "tags": [
+              "情态动词",
+              "情景交际"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内词的适当形式填空：My little brother can ___ (ride) a bike now.",
+            "options": [],
+            "answer": [
+              "ride"
+            ],
+            "explanation": [
+              "情态动词 can 后必须接动词原形，填 ride。",
+              "不能写成 can rides 或 can to ride。",
+              "同理 I can swim、She can draw 都用原形。"
+            ],
+            "difficulty": 1,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "情态动词",
+              "动词原形"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「Lucy can sings English songs.」是正确的，因为 Lucy 是第三人称单数。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "can 没有人称和数的变化，不能加 -s。",
+              "正确写法是 Lucy can sing English songs.。",
+              "只有主语是三单且没有情态动词时，实义动词才加 -s。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "情态动词",
+              "三单"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 4,
+        "n": 1,
+        "name": "现在进行时入门：be + 动词-ing",
+        "freq": "high",
+        "tag": "小学高频·现在进行时",
+        "chapter": "第四单元 What are you doing?",
+        "section": "Unit 4 语法·现在进行时",
+        "must_know": [
+          "现在进行时表示此刻正在发生，结构是 am/is/are + 动词-ing。",
+          "I 用 am，he/she/it 用 is，you/we/they 用 are。",
+          "动词加 -ing：read→reading、run→running、write→writing。",
+          "常与 now、Look!、Listen! 等提示词连用。"
+        ],
+        "confusions": [
+          "漏掉 be 动词，写成 He reading a book。",
+          "把 run 的现在分词写成 runing，漏掉双写 n。",
+          "把 write 的现在分词写成 writeing，没去 e。"
+        ],
+        "typical_types": [
+          "be 动词选择",
+          "动词-ing 形式拼写",
+          "看图描述正在做的事"
+        ],
+        "mastery_signs": [
+          "能写出常见动词的-ing形式",
+          "能用现在进行时描述正在发生的动作"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "Look! The children ___ football on the playground now.",
+            "options": [
+              "are playing",
+              "is playing",
+              "play",
+              "plays"
+            ],
+            "answer": [
+              "are playing"
+            ],
+            "explanation": [
+              "Look! 和 now 提示动作正在发生，用现在进行时。",
+              "主语 The children 是复数，be 动词用 are。",
+              "play 直接加 -ing 变 playing，写成 are playing。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "现在进行时",
+              "be动词"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：Listen! My sister ___ (sing) in her room.",
+            "options": [],
+            "answer": [
+              "is singing"
+            ],
+            "explanation": [
+              "Listen! 提示动作正在发生，要用现在进行时。",
+              "主语 My sister 是第三人称单数，be 动词用 is。",
+              "sing 加 -ing 变 singing，答案是 is singing。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "strategy_error",
+            "tags": [
+              "现在进行时"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "动词 run 的现在分词形式是 runing。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "run 是重读闭音节，末尾辅音 n 要双写再加 -ing。",
+              "正确形式是 running，如 The boy is running.。",
+              "类似的还有 swim→swimming、sit→sitting。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "calculation_slip",
+            "tags": [
+              "现在进行时",
+              "动词-ing"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 5,
+        "n": 1,
+        "name": "方位介词 in、on、under、behind、near",
+        "freq": "high",
+        "tag": "小学高频·方位介词",
+        "chapter": "第五单元 Where is my car?",
+        "section": "Unit 5 语法·方位介词",
+        "must_know": [
+          "in 表示在内部，如 in the box；on 表示在表面，如 on the desk。",
+          "under 表示在正下方，如 under the chair。",
+          "behind 表示在后面，near 表示在附近。",
+          "There is/are 可用来描述某处有某物，如 There is a cat under the bed."
+        ],
+        "confusions": [
+          "把「在树上（果实）」on the tree 写成 in the tree。",
+          "把 under the desk 误写成 below the desk 表示正下方。",
+          "写成 There are a book on the desk，be 动词未就近一致。"
+        ],
+        "typical_types": [
+          "介词填空",
+          "看图选介词",
+          "描述物品位置"
+        ],
+        "mastery_signs": [
+          "能用五个介词描述物品位置",
+          "能听懂 Where is...? 的问句"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— Where is my schoolbag? — It's ___ the desk. I put it on the chair just now.",
+            "options": [
+              "on",
+              "in",
+              "under",
+              "near"
+            ],
+            "answer": [
+              "on"
+            ],
+            "explanation": [
+              "后半句说放在椅子上，说明书包在椅子表面。",
+              "表示接触表面用介词 on，如 on the chair。",
+              "in 表示内部，under 表示下方，均不合语境。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "careless_reading",
+            "tags": [
+              "方位介词",
+              "情景交际"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "There ___ a football and two books ___ the floor.",
+            "options": [
+              "is; on",
+              "are; on",
+              "is; in",
+              "are; in"
+            ],
+            "answer": [
+              "is; on"
+            ],
+            "explanation": [
+              "There be 句型就近一致，靠近 be 的是 a football，用 is。",
+              "足球和书放在地板表面，介词用 on the floor。",
+              "若先说 two books，则 be 动词要改为 are。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "方位介词",
+              "there be"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用适当的介词填空：The cat is hiding ___ the bed, so you can't see it.（在床下面）",
+            "options": [],
+            "answer": [
+              "under"
+            ],
+            "explanation": [
+              "猫藏在床下，应用 under the bed。",
+              "under 强调在物体的正下方并与物体有垂直关系。",
+              "on 表示在表面，behind 表示在后面，都不合句意。"
+            ],
+            "difficulty": 1,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "方位介词"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "subject": "英语",
+      "book_id": "6b",
+      "stage": "小学",
+      "grade": "六年级下册",
+      "version": "2.0.0"
+    },
+    "kps": [
+      {
+        "ch": 1,
+        "n": 1,
+        "name": "一般过去时：规则与不规则动词过去式",
+        "freq": "high",
+        "tag": "小学高频·一般过去时",
+        "chapter": "第一单元 How was your weekend?",
+        "section": "Unit 1 语法·一般过去时",
+        "must_know": [
+          "一般过去时表示过去发生的动作，常与 yesterday、last week 连用。",
+          "规则动词加 -ed，如 play→played、visit→visited。",
+          "不规则动词需单独记，如 go→went、do→did、have→had、see→saw。",
+          "否定句用 didn't + 动词原形，如 I didn't go to school yesterday."
+        ],
+        "confusions": [
+          "把 go 的过去式写成 goed，应为 went。",
+          "写成 I didn't went，didn't 后动词要用原形 go。",
+          "看到 yesterday 仍用一般现在时。"
+        ],
+        "typical_types": [
+          "动词过去式填空",
+          "选择正确时态",
+          "否定句改写"
+        ],
+        "mastery_signs": [
+          "能写出常见不规则动词的过去式",
+          "能用过去时描述上周末活动"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— What ___ you do last Sunday? — I ___ to the park with my friends.",
+            "options": [
+              "did; went",
+              "do; go",
+              "did; go",
+              "do; went"
+            ],
+            "answer": [
+              "did; went"
+            ],
+            "explanation": [
+              "last Sunday 表示过去，疑问句用助动词 did。",
+              "go 的过去式是不规则变化 went，不能用 goed。",
+              "正确句子是 What did you do? I went to the park."
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "knowledge_gap",
+            "tags": [
+              "一般过去时",
+              "不规则动词"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：Lily ___ (visit) her grandparents last weekend.",
+            "options": [],
+            "answer": [
+              "visited"
+            ],
+            "explanation": [
+              "last weekend 表示过去，动词用一般过去时。",
+              "visit 是规则动词，直接加 -ed 变成 visited。",
+              "同类还有 play→played、watch→watched。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "calculation_slip",
+            "tags": [
+              "一般过去时",
+              "规则动词"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「I didn't saw a film yesterday.」是正确的，因为 saw 是 see 的过去式。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "助动词 didn't 后面必须接动词原形 see。",
+              "正确写法是 I didn't see a film yesterday.。",
+              "肯定句才用过去式 saw，如 I saw a film."
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "一般过去时",
+              "否定句"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 2,
+        "n": 1,
+        "name": "形容词比较级：-er 与 more 的用法",
+        "freq": "high",
+        "tag": "小学高频·形容词比较级",
+        "chapter": "第二单元 Did you go shopping?",
+        "section": "Unit 2 语法·形容词比较级",
+        "must_know": [
+          "比较级用于两者比较，常与 than 连用，如 taller than me。",
+          "单音节词一般加 -er，如 tall→taller、short→shorter。",
+          "以辅音加 y 结尾变 y 为 i 加 -er，如 happy→happier。",
+          "多音节词前加 more，如 beautiful→more beautiful；不规则 good→better。"
+        ],
+        "confusions": [
+          "写成 more taller，双重比较级。",
+          "把 happy 的比较级写成 happyer。",
+          "比较级后漏掉 than，如 This box is heavier that one。"
+        ],
+        "typical_types": [
+          "比较级形式填空",
+          "选择正确比较级",
+          "两者比较造句"
+        ],
+        "mastery_signs": [
+          "能写出 tall、happy、good 的比较级",
+          "能用 than 完成两者比较"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "My brother is ___ than me, but I am ___ at English than him.",
+            "options": [
+              "taller; better",
+              "taller; gooder",
+              "tall; better",
+              "more taller; better"
+            ],
+            "answer": [
+              "taller; better"
+            ],
+            "explanation": [
+              "tall 是单音节词，比较级加 -er 变 taller。",
+              "good 是不规则变化，比较级是 better，不能写 gooder。",
+              "句中两处都有 than，必须用比较级形式。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "比较级",
+              "不规则变化"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内形容词的适当形式填空：This flower is ___ (beautiful) than that one.",
+            "options": [],
+            "answer": [
+              "more beautiful"
+            ],
+            "explanation": [
+              "beautiful 是多音节形容词，比较级前加 more。",
+              "句中出现 than，说明要用比较级而非原级。",
+              "不能写成 more beautifuler，这是双重比较级。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "比较级",
+              "多音节词"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "形容词 happy 的比较级是 happyer。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "happy 以辅音字母加 y 结尾，要变 y 为 i 再加 -er。",
+              "正确形式是 happier，如 She is happier today.。",
+              "同类变化还有 easy→easier、heavy→heavier。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "calculation_slip",
+            "tags": [
+              "比较级",
+              "拼写规则"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 3,
+        "n": 1,
+        "name": "There be 句型及其一般过去时",
+        "freq": "mid",
+        "tag": "小学中频·there be 句型",
+        "chapter": "第三单元 Where did you go?",
+        "section": "Unit 3 语法·There be",
+        "must_know": [
+          "There be 表示「某地有某物」，be 动词与后面名词单复数一致。",
+          "There is a book on the desk. 桌上有本书。",
+          "一般过去时用 There was（单数）和 There were（复数）。",
+          "There be 句型遵循就近原则，如 There is some milk and two eggs."
+        ],
+        "confusions": [
+          "写成 There have a book，误用 have。",
+          "把 There were 与单数名词搭配，如 There were a cat。",
+          "忽略就近原则，写成 There are some milk。"
+        ],
+        "typical_types": [
+          "be 动词选择",
+          "过去式填空",
+          "就近原则判断"
+        ],
+        "mastery_signs": [
+          "能区分 There is 与 There are",
+          "能用 There was/were 描述过去"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "There ___ a small village near the river ten years ago, but now there ___ a big town.",
+            "options": [
+              "was; is",
+              "is; was",
+              "were; is",
+              "was; are"
+            ],
+            "answer": [
+              "was; is"
+            ],
+            "explanation": [
+              "ten years ago 表示过去，a small village 是单数，用 was。",
+              "now 表示现在，a big town 是单数，用 is。",
+              "There be 句型不能用 have 或 has 代替。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "there be",
+              "时态"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用 be 动词的适当形式填空：There ___ some students on the playground just now.",
+            "options": [],
+            "answer": [
+              "were"
+            ],
+            "explanation": [
+              "just now 表示刚才，句子用一般过去时。",
+              "some students 是复数，be 动词用 were。",
+              "若主语是 a student，则要用 was。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "careless_reading",
+            "tags": [
+              "there be",
+              "过去时"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在句子「There is some milk and two eggs in the fridge.」中，be 动词应该用 are，因为有两样东西。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "There be 句型遵循就近原则，看靠近 be 的名词。",
+              "靠近 be 的是不可数名词 some milk，视为单数，用 is。",
+              "若改写为 There are two eggs and some milk，才用 are。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "strategy_error",
+            "tags": [
+              "there be",
+              "就近原则"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 4,
+        "n": 1,
+        "name": "一般将来时 be going to 结构",
+        "freq": "high",
+        "tag": "小学高频·一般将来时",
+        "chapter": "第四单元 It's time to travel",
+        "section": "Unit 4 语法·be going to",
+        "must_know": [
+          "be going to + 动词原形表示打算或将要做某事。",
+          "主语 I 用 am going to，he/she/it 用 is going to，复数用 are going to。",
+          "常与 tomorrow、next week、this afternoon 等时间状语连用。",
+          "否定式在 be 后加 not，疑问式把 be 提前，如 Are you going to...?"
+        ],
+        "confusions": [
+          "写成 I am going to goes，to 后用三单。",
+          "漏掉 be 动词，写成 I going to visit。",
+          "把 be going to 后接动词-ing 形式。"
+        ],
+        "typical_types": [
+          "be going to 填空",
+          "计划描述",
+          "疑问否定转换"
+        ],
+        "mastery_signs": [
+          "能用 be going to 说出周末计划",
+          "能正确完成否定和疑问形式"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— What are you going to do tomorrow? — I ___ visit my uncle in Beijing.",
+            "options": [
+              "am going to",
+              "is going to",
+              "are going to",
+              "going to"
+            ],
+            "answer": [
+              "am going to"
+            ],
+            "explanation": [
+              "主语 I 搭配 be 动词 am，写成 am going to。",
+              "be going to 后接动词原形 visit，不加 -s。",
+              "tomorrow 表示将来，正好用 be going to 结构。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "一般将来时",
+              "be going to"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：We are going to ___ (have) a picnic next Sunday.",
+            "options": [],
+            "answer": [
+              "have"
+            ],
+            "explanation": [
+              "be going to 后面必须接动词原形，填 have。",
+              "不能写成 are going to has 或 are going to having。",
+              "next Sunday 表示将来，用一般将来时。"
+            ],
+            "difficulty": 1,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "一般将来时",
+              "动词原形"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「She is going to swims tomorrow.」是正确的，因为 she 是第三人称单数。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "be going to 后的动词一律用原形，不受主语人称影响。",
+              "正确写法是 She is going to swim tomorrow.。",
+              "三单变化只出现在一般现在时的实义动词上。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "一般将来时",
+              "动词原形"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "subject": "英语",
+      "book_id": "10a",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "version": "2.0.0"
+    },
+    "kps": [
+      {
+        "ch": 1,
+        "n": 1,
+        "name": "初高中衔接核心词汇：survey、add up、calm down",
+        "freq": "high",
+        "tag": "高中高频·衔接词汇",
+        "chapter": "第一单元 Unit 1 Teenage Life",
+        "section": "Unit 1 词汇·衔接词汇（一）",
+        "must_know": [
+          "survey 作名词意为调查，如 carry out a survey 进行一次调查。",
+          "add up 意为合计、加起来，如 Add up these numbers.",
+          "calm down 意为平静下来，如 Calm down and think carefully.",
+          "concern 作动词意为使担忧，be concerned about 意为关心。"
+        ],
+        "confusions": [
+          "把 add up 误理解为加上去而忽略合计含义。",
+          "把 calm down 写成 calmly down。",
+          "把 concerned 后介词写成 with 表示关心（应为 about）。"
+        ],
+        "typical_types": [
+          "词义选择",
+          "短语填空",
+          "词汇辨析"
+        ],
+        "mastery_signs": [
+          "能用 survey、add up、calm down 造句",
+          "能区分 concern 的常用搭配"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "The teacher asked us to ___ a survey about students' reading habits last week.",
+            "options": [
+              "carry out",
+              "carry on",
+              "carry off",
+              "carry away"
+            ],
+            "answer": [
+              "carry out"
+            ],
+            "explanation": [
+              "carry out a survey 意为进行一次调查，是固定搭配。",
+              "carry on 意为继续，carry away 意为带走，均不合语境。",
+              "句意为老师让我们做一项关于阅读习惯的调查。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "knowledge_gap",
+            "tags": [
+              "词汇",
+              "固定搭配"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内所给词的适当形式填空：Please ___ (calm) down and tell me what happened.",
+            "options": [],
+            "answer": [
+              "calm"
+            ],
+            "explanation": [
+              "calm down 是动词短语，意为平静下来。",
+              "本句是祈使句，please 后接动词原形 calm。",
+              "不能写成 calmly，calmly 是副词。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "词汇",
+              "短语"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "短语 be concerned about 意为对……感到担忧或关心。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "be concerned about 是固定搭配，意为关心、担忧。",
+              "如 We are concerned about the environment.。",
+              "concerned 是形容词，由动词 concern 变化而来。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "词汇",
+              "搭配"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 1,
+        "n": 2,
+        "name": "初高中衔接核心词汇：动词短语与词形变化",
+        "freq": "high",
+        "tag": "高中高频·衔接词汇",
+        "chapter": "第一单元 Unit 1 Teenage Life",
+        "section": "Unit 1 词汇·衔接词汇（二）",
+        "must_know": [
+          "suffer from 意为遭受、患（病），如 suffer from headaches。",
+          "recover 意为恢复，名词形式是 recovery。",
+          "ignore 意为忽视，过去式和过去分词都是 ignored。",
+          "power 作名词可表示力量、电力，powerful 是形容词。"
+        ],
+        "confusions": [
+          "把 suffer 后直接加疾病名词而漏掉 from。",
+          "把 recover 的名词写成 recoverment。",
+          "把 ignore 的过去式写成 ignoreed。"
+        ],
+        "typical_types": [
+          "词形变化填空",
+          "短语搭配选择",
+          "词义判断"
+        ],
+        "mastery_signs": [
+          "能写出 recover 的名词形式",
+          "能正确使用 suffer from"
+        ],
+        "questions": [
+          {
+            "type": "fill",
+            "stem": "用括号内所给词的适当形式填空：He is still suffering from the illness, but he is making a slow ___ (recover).",
+            "options": [],
+            "answer": [
+              "recovery"
+            ],
+            "explanation": [
+              "空前有不定冠词 a 和形容词 slow，需填名词。",
+              "recover 的名词形式是 recovery。",
+              "make a slow recovery 意为慢慢康复。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "knowledge_gap",
+            "tags": [
+              "词汇",
+              "词形变化"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "Many teenagers ___ from stress before important examinations.",
+            "options": [
+              "suffer",
+              "suffers",
+              "suffered from",
+              "suffering"
+            ],
+            "answer": [
+              "suffer"
+            ],
+            "explanation": [
+              "主语 Many teenagers 是复数，动词用原形 suffer。",
+              "suffer from 意为遭受，后接 stress 作宾语。",
+              "陈述一般性事实用一般现在时。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "词汇",
+              "主谓一致"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "ignore 的过去式和过去分词都是 ignored。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "ignore 是规则动词，过去式与过去分词加 -d 变 ignored。",
+              "如 He ignored my advice. 他忽视了我的建议。",
+              "现在分词是 ignoring，去 e 加 -ing。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "词汇",
+              "词形变化"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 2,
+        "n": 1,
+        "name": "一般现在时与现在进行时的基本区别",
+        "freq": "high",
+        "tag": "高中高频·时态辨析",
+        "chapter": "第二单元 Unit 2 Travelling Around",
+        "section": "Unit 2 语法·时态辨析（一）",
+        "must_know": [
+          "一般现在时表示习惯性动作或客观事实，如 The earth moves around the sun.",
+          "现在进行时表示说话时正在发生的动作，结构是 am/is/are + doing。",
+          "一般现在时常与 often、every day 连用；现在进行时常与 now、at present 连用。",
+          "表位置时 be 动词的现在进行时可表示临时状态，如 He is living with his uncle."
+        ],
+        "confusions": [
+          "看到 now 仍用一般现在时。",
+          "把 The earth moves 写成 The earth is moving 表客观事实。",
+          "进行时中漏掉 be 动词。"
+        ],
+        "typical_types": [
+          "时态选择填空",
+          "时间状语判断",
+          "动词适当形式填空"
+        ],
+        "mastery_signs": [
+          "能根据时间状语判断时态",
+          "能说出两种时态的基本区别"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— Where is Tom? — He ___ for his trip to Xi'an. He leaves tonight.",
+            "options": [
+              "is packing",
+              "packs",
+              "packed",
+              "will pack"
+            ],
+            "answer": [
+              "is packing"
+            ],
+            "explanation": [
+              "Where is Tom 问的是此刻，回答用现在进行时。",
+              "主语 He 搭配 is，pack 加 -ing 变 packing。",
+              "is packing for his trip 意为正在为旅行收拾行李。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "strategy_error",
+            "tags": [
+              "时态",
+              "现在进行时"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：The sun ___ (rise) in the east every day.",
+            "options": [],
+            "answer": [
+              "rises"
+            ],
+            "explanation": [
+              "表示客观真理用一般现在时。",
+              "主语 The sun 是第三人称单数，rise 加 -s 变 rises。",
+              "every day 也提示经常性动作，不能用现在进行时。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "时态",
+              "一般现在时"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「The earth is moving around the sun.」是描述客观事实的正确表达。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "客观事实要用一般现在时，写成 The earth moves around the sun.。",
+              "现在进行时表示暂时动作，不能用于客观真理。",
+              "类似的还有 Water boils at 100℃.。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "时态",
+              "客观真理"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 2,
+        "n": 2,
+        "name": "一般现在时的主谓一致与频率表达",
+        "freq": "mid",
+        "tag": "高中中频·时态与主谓一致",
+        "chapter": "第二单元 Unit 2 Travelling Around",
+        "section": "Unit 2 语法·时态辨析（二）",
+        "must_know": [
+          "主语为第三人称单数时，谓语动词加 -s 或 -es。",
+          "动词原形结尾为 o、ch、sh、s、x 时加 -es，如 go→goes。",
+          "频率副词的位置是实义动词前、be 动词后。",
+          "every other day 表示每隔一天，如 I go swimming every other day."
+        ],
+        "confusions": [
+          "主语第三人称单数漏加 -s。",
+          "把 always 放在实义动词后面。",
+          "把 every other day 误解为每天。"
+        ],
+        "typical_types": [
+          "动词三单填空",
+          "频率副词位置判断",
+          "时间表达辨析"
+        ],
+        "mastery_signs": [
+          "能正确写出动词三单形式",
+          "能准确使用频率表达"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "My uncle ___ in Beijing, but he ___ to Shanghai twice a month.",
+            "options": [
+              "lives; travels",
+              "live; travel",
+              "lives; travel",
+              "live; travels"
+            ],
+            "answer": [
+              "lives; travels"
+            ],
+            "explanation": [
+              "主语 My uncle 是第三人称单数，两个谓语动词都加 -s。",
+              "live→lives，travel→travels。",
+              "twice a month 表示频率，用一般现在时。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "时态",
+              "主谓一致"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：She always ___ (carry) an umbrella in case of rain.",
+            "options": [],
+            "answer": [
+              "carries"
+            ],
+            "explanation": [
+              "主语 She 是第三人称单数，动词用三单形式。",
+              "carry 以辅音加 y 结尾，变 y 为 i 加 -es 得 carries。",
+              "频率副词 always 放在实义动词 carries 之前。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "calculation_slip",
+            "tags": [
+              "时态",
+              "三单拼写"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "短语 every other day 的意思是每天。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "every other day 意为每隔一天，而不是每天。",
+              "每天应说 every day 或 every single day。",
+              "如 I visit my grandparents every other week."
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "时态",
+              "频率表达"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 3,
+        "n": 1,
+        "name": "定语从句关系代词 who、whom、whose",
+        "freq": "high",
+        "tag": "高中高频·定语从句关系代词",
+        "chapter": "第三单元 Unit 3 Sports and Fitness",
+        "section": "Unit 3 语法·关系代词（一）",
+        "must_know": [
+          "定语从句修饰名词，被修饰的词叫先行词，如 the boy who helped me。",
+          "who 指人，在从句中作主语或宾语；whom 指人，作宾语。",
+          "whose 表示所属关系，既可指人也可指物，如 the boy whose father is a doctor。",
+          "关系代词在限制性定语从句中作宾语时可以省略。"
+        ],
+        "confusions": [
+          "把先行词是人时用 which 引导。",
+          "把 whose 与 who's 混淆。",
+          "从句中已有人称代词又重复关系代词。"
+        ],
+        "typical_types": [
+          "关系代词选择",
+          "合并句子",
+          "关系词正误判断"
+        ],
+        "mastery_signs": [
+          "能根据先行词和从句成分选对关系代词",
+          "能写出 whose 引导的定语从句"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "The athlete ___ won the gold medal is from our school.",
+            "options": [
+              "who",
+              "which",
+              "whom",
+              "whose"
+            ],
+            "answer": [
+              "who"
+            ],
+            "explanation": [
+              "先行词 The athlete 指人，排除 which。",
+              "关系词在从句中作主语 won the gold medal，用 who。",
+              "whom 只能作宾语，whose 表所属，均不合题意。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "定语从句",
+              "关系代词"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "I once lived in a house ___ roof was damaged in the storm.",
+            "options": [
+              "whose",
+              "which",
+              "that",
+              "where"
+            ],
+            "answer": [
+              "whose"
+            ],
+            "explanation": [
+              "先行词 a house 与 roof 是所属关系，意为房子的屋顶。",
+              "表示所属用 whose，既可指人也可指物。",
+              "which 和 that 不能在从句中作定语修饰 roof。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "定语从句",
+              "whose"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在定语从句「The man whom I met yesterday is a coach.」中，whom 在从句中作宾语。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "从句 I met yesterday 中主语是 I，met 后缺宾语。",
+              "whom 指人且作宾语，也可以省略或换成 who。",
+              "先行词是 The man，指人，不能用 which。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "定语从句",
+              "whom"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 3,
+        "n": 2,
+        "name": "定语从句关系代词 which、that 与介词+which",
+        "freq": "high",
+        "tag": "高中高频·定语从句关系代词",
+        "chapter": "第三单元 Unit 3 Sports and Fitness",
+        "section": "Unit 3 语法·关系代词（二）",
+        "must_know": [
+          "which 指物，在从句中作主语或宾语，如 the book which I bought。",
+          "that 既可指人也可指物，但不能引导非限制性定语从句。",
+          "介词后可接 which 或 whom，如 the house in which he lives。",
+          "先行词被最高级、序数词或 all、everything 修饰时，常用 that。"
+        ],
+        "confusions": [
+          "在非限制性定语从句中使用 that。",
+          "把介词放在 which 后写成 which in。",
+          "先行词被最高级修饰时用 which。"
+        ],
+        "typical_types": [
+          "关系代词选择",
+          "介词+关系代词填空",
+          "限制性与非限制性判断"
+        ],
+        "mastery_signs": [
+          "能区分 which 与 that 的用法",
+          "能写出介词+which 结构"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "This is the most interesting book ___ I have ever read.",
+            "options": [
+              "that",
+              "which",
+              "what",
+              "who"
+            ],
+            "answer": [
+              "that"
+            ],
+            "explanation": [
+              "先行词 book 被最高级 most interesting 修饰，关系代词用 that。",
+              "that 在从句中作 read 的宾语。",
+              "what 不能引导定语从句，who 只能指人。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "strategy_error",
+            "tags": [
+              "定语从句",
+              "that"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用适当的关系词填空：The company ___ my father works was founded in 1990.（在……公司工作，用介词 in）",
+            "options": [],
+            "answer": [
+              "in which",
+              "where"
+            ],
+            "explanation": [
+              "先行词 The company 指物，从句中缺地点状语。",
+              "用 in which 引导，相当于 where。",
+              "介词 in 与 works 搭配，work in the company。"
+            ],
+            "difficulty": 4,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "定语从句",
+              "介词+which"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "非限制性定语从句中可以用 that 引导。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "非限制性定语从句不能用 that 引导。",
+              "指物用 which，指人用 who 或 whom，如 My brother, who lives in Beijing, is a doctor.。",
+              "that 只能引导限制性定语从句。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "定语从句",
+              "非限制性"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 4,
+        "n": 1,
+        "name": "动词不定式作宾语与宾语补足语",
+        "freq": "high",
+        "tag": "高中高频·不定式",
+        "chapter": "第四单元 Unit 4 Natural Disasters",
+        "section": "Unit 4 语法·不定式（一）",
+        "must_know": [
+          "不定式基本形式是 to + 动词原形，如 to learn、to go。",
+          "want、decide、hope、plan 后常接不定式作宾语，如 decide to leave。",
+          "ask、tell、want、advise 后可接宾语 + 不定式作宾补，如 ask me to help。",
+          "make、let、have 以及感官动词后的宾补用不带 to 的不定式，如 let him go。"
+        ],
+        "confusions": [
+          "把 decide to leave 写成 decide leaving。",
+          "把 let him go 写成 let him to go。",
+          "把 ask me help 漏掉 to。"
+        ],
+        "typical_types": [
+          "不定式填空",
+          "宾补结构选择",
+          "动词搭配辨析"
+        ],
+        "mastery_signs": [
+          "能判断动词后接不定式还是动名词",
+          "能正确使用省略 to 的宾补结构"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "The teacher told us ___ quiet in the library.",
+            "options": [
+              "to keep",
+              "keep",
+              "keeping",
+              "kept"
+            ],
+            "answer": [
+              "to keep"
+            ],
+            "explanation": [
+              "tell sb. to do sth. 是固定结构，意为告诉某人做某事。",
+              "tell 后接宾语 us，宾补用不定式 to keep。",
+              "不能写成 told us keep 或 told us keeping。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "knowledge_gap",
+            "tags": [
+              "不定式",
+              "宾语补足语"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：My parents don't let me ___ (stay) out late at night.",
+            "options": [],
+            "answer": [
+              "stay"
+            ],
+            "explanation": [
+              "let sb. do sth. 是固定结构，宾补用不带 to 的不定式。",
+              "let me stay out late 意为让我在外待到很晚。",
+              "同类动词还有 make、have 和感官动词 see、hear。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "不定式",
+              "省略to"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "We decided ___ a trip to the mountains during the holiday.",
+            "options": [
+              "to take",
+              "take",
+              "taking",
+              "taken"
+            ],
+            "answer": [
+              "to take"
+            ],
+            "explanation": [
+              "decide 后接不定式作宾语，即 decide to do sth.。",
+              "take a trip 意为去旅行，写成 decide to take a trip。",
+              "不能写成 decide taking a trip。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "不定式",
+              "宾语"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 4,
+        "n": 2,
+        "name": "动词不定式作目的状语与结果状语",
+        "freq": "mid",
+        "tag": "高中中频·不定式",
+        "chapter": "第四单元 Unit 4 Natural Disasters",
+        "section": "Unit 4 语法·不定式（二）",
+        "must_know": [
+          "不定式作目的状语意为为了，如 He got up early to catch the train.",
+          "so as to 和 in order to 也表示目的，否定式是 in order not to。",
+          "too...to... 结构表示太……而不能，如 too young to drive。",
+          "enough to do 表示足够……可以做，如 old enough to go to school。"
+        ],
+        "confusions": [
+          "把目的状语写成 for catch the train。",
+          "把 too...to... 中的 to 后接动名词。",
+          "否定目的状语写成 in order to not。"
+        ],
+        "typical_types": [
+          "目的状语填空",
+          "too...to... 转换",
+          "结构辨析"
+        ],
+        "mastery_signs": [
+          "能用不定式表达目的",
+          "能正确使用 too...to... 结构"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "She got up very early ___ the first bus to the airport.",
+            "options": [
+              "to catch",
+              "catching",
+              "caught",
+              "for catch"
+            ],
+            "answer": [
+              "to catch"
+            ],
+            "explanation": [
+              "早起的目的是赶首班车，用不定式作目的状语。",
+              "to catch the first bus 意为为了赶上首班车。",
+              "for 后要接名词或动名词，不能直接接动词原形。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "不定式",
+              "目的状语"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：The box is too heavy for the little boy ___ (carry).",
+            "options": [],
+            "answer": [
+              "to carry"
+            ],
+            "explanation": [
+              "too + 形容词 + to do 表示太……而不能做。",
+              "too heavy to carry 意为太重而搬不动。",
+              "to 后接动词原形 carry，不能接 carrying。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "不定式",
+              "too...to"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "不定式作目的状语的否定形式是 in order to not do sth.。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "in order to 的否定式是 in order not to do sth.。",
+              "not 要放在 to 之前，而不是 to 之后。",
+              "如 He left early in order not to be late."
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "不定式",
+              "否定形式"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 5,
+        "n": 1,
+        "name": "简单句基本句型：主谓、主谓宾、主系表",
+        "freq": "high",
+        "tag": "高中高频·基本句型",
+        "chapter": "第五单元 Unit 5 Languages Around the World",
+        "section": "Unit 5 语法·简单句句型（一）",
+        "must_know": [
+          "主谓结构（S+V）：The sun rises. 太阳升起。",
+          "主谓宾结构（S+V+O）：I like English. 我喜欢英语。",
+          "主系表结构（S+V+P）：She is happy. 系动词后接表语。",
+          "常见系动词有 be、look、feel、become、seem，后接形容词作表语。"
+        ],
+        "confusions": [
+          "把系动词后接副词，如 She looks beautifully。",
+          "把不及物动词后直接加宾语，如 happen something。",
+          "混淆主语和谓语。"
+        ],
+        "typical_types": [
+          "划分句子成分",
+          "判断句型",
+          "补全句子"
+        ],
+        "mastery_signs": [
+          "能识别三种基本句型",
+          "能正确使用系动词+形容词"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "句子「The soup tastes delicious.」属于哪种基本句型？",
+            "options": [
+              "主系表",
+              "主谓",
+              "主谓宾",
+              "主谓双宾"
+            ],
+            "answer": [
+              "主系表"
+            ],
+            "explanation": [
+              "tastes 是系动词，意为尝起来，后接形容词 delicious 作表语。",
+              "主语 The soup + 系动词 tastes + 表语 delicious。",
+              "系动词后不能接副词，如不能说 tastes deliciously。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "基本句型",
+              "系动词"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "下列句子属于「主谓宾」结构的是（ ）",
+            "options": [
+              "I bought a new dictionary.",
+              "The baby is sleeping.",
+              "He looks tired.",
+              "The weather became cold."
+            ],
+            "answer": [
+              "I bought a new dictionary."
+            ],
+            "explanation": [
+              "I 是主语，bought 是谓语，a new dictionary 是宾语。",
+              "The baby is sleeping. 是主谓结构，没有宾语。",
+              "He looks tired. 和 The weather became cold. 是主系表结构。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "基本句型",
+              "句子成分"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在「The flowers smell sweet.」中，smell 是系动词，后接形容词 sweet 作表语。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "smell 意为闻起来，是系动词，后接形容词作表语。",
+              "sweet 是形容词，作表语说明主语的特征。",
+              "同类系动词还有 look、feel、sound、taste。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "基本句型",
+              "系动词"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 5,
+        "n": 2,
+        "name": "简单句基本句型：双宾语与宾补结构",
+        "freq": "high",
+        "tag": "高中高频·基本句型",
+        "chapter": "第五单元 Unit 5 Languages Around the World",
+        "section": "Unit 5 语法·简单句句型（二）",
+        "must_know": [
+          "主谓双宾结构（S+V+IO+DO）：She gave me a book.",
+          "间接宾语指人，直接宾语指物，也可改为 gave a book to me。",
+          "主谓宾宾补结构（S+V+O+C）：We made him captain.",
+          "常接宾补的动词有 make、find、call、name、keep，如 keep the room clean。"
+        ],
+        "confusions": [
+          "把双宾语句改写时介词用错，如 give a book for me。",
+          "把宾补误当作宾语，如 We found the book interesting 中 interesting 是宾补。",
+          "把 keep the room cleanly 中的 cleanly 用作宾补。"
+        ],
+        "typical_types": [
+          "句型判断",
+          "双宾语改写",
+          "宾补填空"
+        ],
+        "mastery_signs": [
+          "能区分双宾语和宾补结构",
+          "能完成 give 句型的介词改写"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "句子「My father bought me a bike.」中，me 和 a bike 分别是（ ）",
+            "options": [
+              "间接宾语和直接宾语",
+              "直接宾语和间接宾语",
+              "宾语和宾补",
+              "主语和宾语"
+            ],
+            "answer": [
+              "间接宾语和直接宾语"
+            ],
+            "explanation": [
+              "buy 后可接双宾语，me 指人是间接宾语。",
+              "a bike 指物是直接宾语。",
+              "也可改写为 My father bought a bike for me.，介词用 for。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "基本句型",
+              "双宾语"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内词的适当形式填空：We must keep our classroom ___ (clean).",
+            "options": [],
+            "answer": [
+              "clean"
+            ],
+            "explanation": [
+              "keep + 宾语 + 形容词作宾补，表示使……保持某种状态。",
+              "clean 是形容词，作宾补说明 classroom 的状态。",
+              "不能写成 cleanly，副词不能作宾补。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "基本句型",
+              "宾补"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「They call him Tom.」属于主谓宾宾补结构。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "They 是主语，call 是谓语，him 是宾语。",
+              "Tom 是宾补，补充说明宾语 him 的名字。",
+              "call、name、make 常接宾语和宾补。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "基本句型",
+              "宾补"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "meta": {
+      "subject": "英语",
+      "book_id": "10b",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "version": "2.0.0"
+    },
+    "kps": [
+      {
+        "ch": 1,
+        "n": 1,
+        "name": "定语从句关系副词 when、where、why",
+        "freq": "high",
+        "tag": "高中高频·关系副词",
+        "chapter": "第一单元 Unit 1 Cultural Heritage",
+        "section": "Unit 1 语法·关系副词",
+        "must_know": [
+          "先行词是时间名词且在从句中作时间状语，用 when，如 the day when we met。",
+          "先行词是地点名词且在从句中作地点状语，用 where，如 the place where he lives。",
+          "先行词是 reason 且在从句中作原因状语，用 why，如 the reason why he left。",
+          "关系副词在从句中作状语，相当于介词 + which。"
+        ],
+        "confusions": [
+          "先行词是时间就用 when，忽略从句中缺的是主语还是宾语。",
+          "把 the reason why 写成 the reason because。",
+          "where 从句中又加多余的 there。"
+        ],
+        "typical_types": [
+          "关系词选择",
+          "关系副词与介词+which 转换",
+          "错误判断"
+        ],
+        "mastery_signs": [
+          "能区分 when、where、why 的先行词",
+          "能判断从句缺的是状语还是主宾"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "I will never forget the day ___ I first visited the Great Wall.",
+            "options": [
+              "when",
+              "which",
+              "that",
+              "what"
+            ],
+            "answer": [
+              "when"
+            ],
+            "explanation": [
+              "先行词 the day 是时间名词。",
+              "从句 I first visited the Great Wall 结构完整，缺时间状语，用 when。",
+              "when 相当于 on which，即 on the day。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "定语从句",
+              "关系副词"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用适当的关系词填空：This is the factory ___ my father has worked for twenty years.",
+            "options": [],
+            "answer": [
+              "where",
+              "in which"
+            ],
+            "explanation": [
+              "先行词 the factory 是地点名词，从句结构完整。",
+              "从句缺地点状语，用 where，相当于 in which。",
+              "work in the factory，所以介词用 in。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "定语从句",
+              "where"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在「The reason why he was late is clear.」中，why 引导定语从句修饰 reason。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "先行词 reason 表原因，从句 he was late 结构完整。",
+              "从句缺原因状语，用 why 引导，相当于 for which。",
+              "不能写成 the reason because he was late。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "定语从句",
+              "why"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 1,
+        "n": 2,
+        "name": "关系副词与关系代词的辨析",
+        "freq": "high",
+        "tag": "高中高频·关系词辨析",
+        "chapter": "第一单元 Unit 1 Cultural Heritage",
+        "section": "Unit 1 语法·关系词辨析",
+        "must_know": [
+          "判断用关系副词还是关系代词，关键看从句缺什么成分。",
+          "从句缺主语或宾语，用关系代词 which、that、who。",
+          "从句主宾齐全只缺状语，用关系副词 when、where、why。",
+          "如 the house which he bought 中 bought 缺宾语，用 which。"
+        ],
+        "confusions": [
+          "看到地点名词就一律用 where。",
+          "从句缺宾语却填 where。",
+          "把 where 从句中再加一个宾语代词。"
+        ],
+        "typical_types": [
+          "关系词填空",
+          "句子成分分析",
+          "关系词正误判断"
+        ],
+        "mastery_signs": [
+          "能通过从句缺成分判断关系词",
+          "能区分 where 与 which 的用法"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "The museum ___ we visited last week was built in 1920.",
+            "options": [
+              "which",
+              "where",
+              "when",
+              "what"
+            ],
+            "answer": [
+              "which"
+            ],
+            "explanation": [
+              "先行词 The museum 是地点名词，但 visited 后缺宾语。",
+              "从句缺宾语要用关系代词 which 或 that。",
+              "where 在从句中作状语，不能作 visited 的宾语。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "strategy_error",
+            "tags": [
+              "定语从句",
+              "关系词辨析"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "The city ___ he was born is famous for its old walls.",
+            "options": [
+              "where",
+              "which",
+              "that",
+              "who"
+            ],
+            "answer": [
+              "where"
+            ],
+            "explanation": [
+              "先行词 The city 是地点名词，从句 he was born 结构完整。",
+              "从句缺地点状语，用 where，相当于 in which。",
+              "be born in the city，所以介词用 in。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "定语从句",
+              "where"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在「The year when he graduated was 2010.」中，when 可作关系副词引导定语从句。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "先行词 The year 是时间名词，从句 he graduated 结构完整。",
+              "从句缺时间状语，用 when 引导，相当于 in which。",
+              "若从句是 he spent，缺宾语则要用 which 或 that。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "定语从句",
+              "when"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 2,
+        "n": 1,
+        "name": "主语从句：that、whether、疑问词引导",
+        "freq": "high",
+        "tag": "高中高频·主语从句",
+        "chapter": "第二单元 Unit 2 Wildlife Protection",
+        "section": "Unit 2 语法·名词性从句（一）",
+        "must_know": [
+          "主语从句在句中作主语，常用 it 作形式主语以避免头重脚轻。",
+          "It is clear that... 中 that 从句是真正的主语。",
+          "whether 引导主语从句表示是否，如 Whether he will come is uncertain.",
+          "主语从句用陈述语序，即主语在前谓语在后。"
+        ],
+        "confusions": [
+          "主语从句中误用疑问句语序。",
+          "把 whether 写成 if 放在句首引导主语从句。",
+          "that 引导主语从句时省略 that 造成句子不完整。"
+        ],
+        "typical_types": [
+          "主语从句填空",
+          "形式主语 it 转换",
+          "语序判断"
+        ],
+        "mastery_signs": [
+          "能用 it 作形式主语改写句子",
+          "能正确使用 whether 引导主语从句"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "___ he will attend the meeting is still uncertain.",
+            "options": [
+              "Whether",
+              "If",
+              "That",
+              "What"
+            ],
+            "answer": [
+              "Whether"
+            ],
+            "explanation": [
+              "句首主语从句表示是否，用 Whether 引导。",
+              "if 不能引导置于句首的主语从句。",
+              "whether... is uncertain 意为是否……还不确定。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "名词性从句",
+              "主语从句"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用 it 作形式主语改写句子：That he passed the exam surprised us all. → ___ surprised us all that he passed the exam.",
+            "options": [],
+            "answer": [
+              "It"
+            ],
+            "explanation": [
+              "that 从句作主语太长，用形式主语 it 置于句首。",
+              "真正的主语 that he passed the exam 放在句末。",
+              "改写后为 It surprised us all that he passed the exam."
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "strategy_error",
+            "tags": [
+              "名词性从句",
+              "形式主语"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "主语从句中要用陈述语序，如 What he said is true。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "名词性从句一律用陈述语序，即主语在前谓语在后。",
+              "What he said is true. 中 he said 是陈述语序。",
+              "不能写成 What did he say is true."
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "名词性从句",
+              "语序"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 2,
+        "n": 2,
+        "name": "宾语从句与表语从句",
+        "freq": "high",
+        "tag": "高中高频·宾语从句",
+        "chapter": "第二单元 Unit 2 Wildlife Protection",
+        "section": "Unit 2 语法·名词性从句（二）",
+        "must_know": [
+          "宾语从句常跟在 know、think、say、believe 等动词后，用陈述语序。",
+          "由一般疑问句变来的宾语从句用 if 或 whether 引导，如 I wonder if he will come.",
+          "由特殊疑问句变来的宾语从句保留疑问词，如 I don't know where he lives.",
+          "表语从句位于系动词后，如 The problem is that we lack time."
+        ],
+        "confusions": [
+          "宾语从句中保留疑问语序，如 I don't know where does he live。",
+          "把 if 与 whether 混用于所有场合（如介词后只能用 whether）。",
+          "主句过去时，从句该用相应过去时态却忘记。"
+        ],
+        "typical_types": [
+          "宾语从句填空",
+          "直接引语变间接引语",
+          "语序判断"
+        ],
+        "mastery_signs": [
+          "能正确写出宾语从句的陈述语序",
+          "能用 if/whether 引导宾语从句"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— Do you know ___? — Next Friday afternoon.",
+            "options": [
+              "when the sports meeting will be held",
+              "when will the sports meeting be held",
+              "when the sports meeting is held",
+              "when is the sports meeting held"
+            ],
+            "answer": [
+              "when the sports meeting will be held"
+            ],
+            "explanation": [
+              "答语 Next Friday afternoon 表将来，从句用将来时。",
+              "宾语从句须用陈述语序：when + 主语 + 谓语。",
+              "when will the meeting be held 是疑问语序，不能用于从句。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "名词性从句",
+              "宾语从句"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用适当的连接词填空：I wonder ___ you can help me with my English.（是否）",
+            "options": [],
+            "answer": [
+              "if",
+              "whether"
+            ],
+            "explanation": [
+              "表示是否，宾语从句可用 if 或 whether 引导。",
+              "I wonder if you can help me 意为我想知道你能否帮我。",
+              "宾语从句中主语 you 在前，谓语 can help 在后，是陈述语序。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "名词性从句",
+              "宾语从句"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「The problem is that we have no enough time.」中，that 引导表语从句。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "is 是系动词，后面 that we have no enough time 是表语从句。",
+              "that 引导陈述内容，本身无实义，一般不省略。",
+              "表语从句也用陈述语序。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "名词性从句",
+              "表语从句"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 3,
+        "n": 1,
+        "name": "现在完成时与过去时的区别",
+        "freq": "high",
+        "tag": "高中高频·动词时态",
+        "chapter": "第三单元 Unit 3 Times change!",
+        "section": "Unit 3 语法·时态（一）",
+        "must_know": [
+          "现在完成时 have/has done 表示过去动作对现在的影响，如 I have lost my key.",
+          "一般过去时只说明过去发生，与现在无关，如 I lost my key yesterday.",
+          "already、yet、ever、never、just 常与现在完成时连用。",
+          "yesterday、last year、in 2020 等明确过去时间状语不与现在完成时连用。"
+        ],
+        "confusions": [
+          "把 have been 与 have gone 混用。",
+          "现在完成时与 yesterday 连用。",
+          "第三人称单数用 have 而不是 has。"
+        ],
+        "typical_types": [
+          "时态选择填空",
+          "时间状语判断",
+          "have been/gone 辨析"
+        ],
+        "mastery_signs": [
+          "能区分现在完成时与一般过去时",
+          "能正确使用 have been to"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "— Where is your brother? — He ___ to the library. He will be back soon.",
+            "options": [
+              "has gone",
+              "has been",
+              "went",
+              "goes"
+            ],
+            "answer": [
+              "has gone"
+            ],
+            "explanation": [
+              "has gone to 表示去了某地还没回来，符合 will be back soon。",
+              "has been to 表示去过某地已经回来，不合题意。",
+              "此处强调对现在的影响，用现在完成时。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "时态",
+              "现在完成时"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：I ___ (finish) my homework already, so I can go out now.",
+            "options": [],
+            "answer": [
+              "have finished"
+            ],
+            "explanation": [
+              "already 常与现在完成时连用。",
+              "主语 I 搭配 have，finish 的过去分词是 finished。",
+              "have finished 说明作业已完成，对现在有影响。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "时态",
+              "现在完成时"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「I have seen this film last year.」是正确的现在完成时表达。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "last year 是明确的过去时间状语，不能与现在完成时连用。",
+              "正确说法是 I saw this film last year.。",
+              "若用现在完成时应说 I have seen this film."
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "strategy_error",
+            "tags": [
+              "时态",
+              "时间状语"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 3,
+        "n": 2,
+        "name": "被动语态的基本结构与时态变化",
+        "freq": "high",
+        "tag": "高中高频·被动语态",
+        "chapter": "第三单元 Unit 3 Times change!",
+        "section": "Unit 3 语法·语态",
+        "must_know": [
+          "被动语态结构是 be + 过去分词，如 English is spoken in many countries.",
+          "一般现在时被动：am/is/are done；一般过去时被动：was/were done。",
+          "一般将来时被动：will be done；现在完成时被动：have/has been done。",
+          "主动变被动时，宾语变主语，谓语变 be done，原主语可用 by 引出。"
+        ],
+        "confusions": [
+          "把被动语态写成 is spokened。",
+          "被动语态中漏掉 be 动词。",
+          "把 will be done 写成 will done。"
+        ],
+        "typical_types": [
+          "主动变被动",
+          "被动语态填空",
+          "时态与语态结合"
+        ],
+        "mastery_signs": [
+          "能写出各时态的被动形式",
+          "能完成主动与被动的转换"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "The Great Wall ___ by millions of tourists every year.",
+            "options": [
+              "is visited",
+              "visits",
+              "visited",
+              "will visit"
+            ],
+            "answer": [
+              "is visited"
+            ],
+            "explanation": [
+              "主语 The Great Wall 是动作 visit 的承受者，用被动语态。",
+              "every year 表示一般现在时，被动形式为 is visited。",
+              "visit 的过去分词是 visited，不是 visiteded。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "语态",
+              "被动语态"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用括号内动词的适当形式填空：The problem ___ (solve) yesterday afternoon.",
+            "options": [],
+            "answer": [
+              "was solved"
+            ],
+            "explanation": [
+              "主语 The problem 是动作 solve 的承受者，用被动语态。",
+              "yesterday afternoon 表示过去，被动形式为 was solved。",
+              "solve 的过去分词是 solved。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "语态",
+              "过去时被动"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「The work will finish tomorrow.」是一般将来时的正确被动语态。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "一般将来时被动语态结构是 will be + 过去分词。",
+              "正确写法是 The work will be finished tomorrow.。",
+              "The work will finish 是主动形式，主语成了动作执行者。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "语态",
+              "将来时被动"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 4,
+        "n": 1,
+        "name": "主谓一致：and、or、either...or 连接的主语",
+        "freq": "high",
+        "tag": "高中高频·主谓一致",
+        "chapter": "第四单元 Unit 4 Making the news",
+        "section": "Unit 4 语法·主谓一致（一）",
+        "must_know": [
+          "and 连接两个并列主语通常表示复数，谓语用复数，如 Tom and Jerry are friends.",
+          "or、either...or、neither...nor、not only...but also 遵循就近原则。",
+          "Neither you nor he knows the answer. 谓语与靠近的 he 一致。",
+          "and 连接的两个名词指同一人同一物时，谓语用单数。"
+        ],
+        "confusions": [
+          "either...or 结构中谓语与较远主语一致。",
+          "把 The writer and teacher 看作两个人。",
+          "and 连接时谓语仍用单数。"
+        ],
+        "typical_types": [
+          "谓语动词选择",
+          "就近原则判断",
+          "主谓一致改错"
+        ],
+        "mastery_signs": [
+          "能应用就近原则判断谓语",
+          "能区分 and 连接时的单复数"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "Neither the students nor the teacher ___ the answer to this question.",
+            "options": [
+              "knows",
+              "know",
+              "are knowing",
+              "have known"
+            ],
+            "answer": [
+              "knows"
+            ],
+            "explanation": [
+              "neither...nor 遵循就近原则，谓语与靠近的 the teacher 一致。",
+              "the teacher 是第三人称单数，谓语用 knows。",
+              "若改为 Neither the teacher nor the students，则用 know。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "strategy_error",
+            "tags": [
+              "主谓一致",
+              "就近原则"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "The writer and teacher ___ coming to our school tomorrow.",
+            "options": [
+              "is",
+              "are",
+              "were",
+              "will"
+            ],
+            "answer": [
+              "is"
+            ],
+            "explanation": [
+              "writer and teacher 指同一个人，身兼作家和老师。",
+              "只有一个冠词 The，表示同一人，谓语用单数 is。",
+              "若是 The writer and the teacher，则指两个人，用 are。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "主谓一致",
+              "同一人"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在「Either you or he is right.」中，谓语与靠近的主语 he 保持一致。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "either...or 遵循就近原则，谓语与 he 一致。",
+              "he 是第三人称单数，所以谓语用 is。",
+              "若改为 Either he or you，则谓语用 are。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "主谓一致",
+              "就近原则"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 4,
+        "n": 2,
+        "name": "主谓一致：不可数名词、集合名词与分数修饰",
+        "freq": "mid",
+        "tag": "高中中频·主谓一致",
+        "chapter": "第四单元 Unit 4 Making the news",
+        "section": "Unit 4 语法·主谓一致（二）",
+        "must_know": [
+          "不可数名词作主语视为单数，如 Water is important.",
+          "信息 information、建议 advice、进步 progress 都是不可数名词。",
+          "分数或百分数修饰名词时，谓语与所修饰的名词一致。",
+          "Two thirds of the water is polluted. 谓语与 water 一致用单数。"
+        ],
+        "confusions": [
+          "把 information 当作可数名词加 -s。",
+          "分数修饰名词时谓语与分数本身一致。",
+          "把 advice 的复数写成 advices。"
+        ],
+        "typical_types": [
+          "谓语动词选择",
+          "不可数名词判断",
+          "分数主谓一致"
+        ],
+        "mastery_signs": [
+          "能识别常见不可数名词",
+          "能判断分数修饰时的谓语单复数"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "Two thirds of the water in this river ___ seriously polluted.",
+            "options": [
+              "is",
+              "are",
+              "were",
+              "have been"
+            ],
+            "answer": [
+              "is"
+            ],
+            "explanation": [
+              "分数修饰名词时，谓语与所修饰名词一致。",
+              "water 是不可数名词，视为单数，谓语用 is。",
+              "若为 Two thirds of the students，则谓语用 are。"
+            ],
+            "difficulty": 3,
+            "diagnostic": true,
+            "focus": "strategy_error",
+            "tags": [
+              "主谓一致",
+              "分数"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用 be 动词的适当形式填空：The useful information ___ very important for our research.",
+            "options": [],
+            "answer": [
+              "is"
+            ],
+            "explanation": [
+              "information 是不可数名词，没有复数形式。",
+              "不可数名词作主语视为单数，be 动词用 is。",
+              "不能写成 informations are。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "主谓一致",
+              "不可数名词"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「Sixty percent of the students are from the countryside.」中，谓语用 are 是正确的。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "百分数修饰名词时，谓语与名词 students 一致。",
+              "students 是复数，所以谓语用 are。",
+              "若名词是 water，则要用 is。"
+            ],
+            "difficulty": 3,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "主谓一致",
+              "百分数"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 5,
+        "n": 1,
+        "name": "时间状语从句与条件状语从句",
+        "freq": "high",
+        "tag": "高中高频·状语从句",
+        "chapter": "第五单元 Unit 5 First aid",
+        "section": "Unit 5 语法·状语从句（一）",
+        "must_know": [
+          "时间状语从句用 when、while、as、as soon as、until 引导。",
+          "while 后常接延续性动作，when 可接瞬间或延续动作。",
+          "条件状语从句用 if、unless 引导，如 If it rains, we will stay home.",
+          "时间或条件状语从句中用一般现在时表示将来，主句用将来时。"
+        ],
+        "confusions": [
+          "在时间状语从句中用 will 表将来。",
+          "把 unless 理解为 if。",
+          "把 as soon as 后的动词用将来时。"
+        ],
+        "typical_types": [
+          "连词选择",
+          "时态搭配",
+          "状语从句翻译"
+        ],
+        "mastery_signs": [
+          "能正确使用 when 与 while",
+          "能掌握主将从现原则"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "I will call you as soon as I ___ at the airport.",
+            "options": [
+              "arrive",
+              "will arrive",
+              "arrived",
+              "am arriving"
+            ],
+            "answer": [
+              "arrive"
+            ],
+            "explanation": [
+              "as soon as 引导时间状语从句，遵循主将从现。",
+              "主句 will call 是将来时，从句用一般现在时 arrive。",
+              "不能写成 as soon as I will arrive。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "状语从句",
+              "主将从现"
+            ]
+          },
+          {
+            "type": "single",
+            "stem": "___ you don't hurry, you will miss the early train.",
+            "options": [
+              "If",
+              "Unless",
+              "Though",
+              "Before"
+            ],
+            "answer": [
+              "If"
+            ],
+            "explanation": [
+              "如果不快点就会错过早班车，用 If 引导条件状语从句。",
+              "If 意为如果，引导真实条件句。",
+              "Unless 意为除非，本身含否定意义，不合句意。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "状语从句",
+              "条件"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "在「While I was reading, my brother was playing computer games.」中，while 引导时间状语从句。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "正确"
+            ],
+            "explanation": [
+              "while 引导时间状语从句，强调两个动作同时进行。",
+              "从句 was reading 与主句 was playing 都是延续性动作。",
+              "while 后常接进行时或延续性动词。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "状语从句",
+              "while"
+            ]
+          }
+        ]
+      },
+      {
+        "ch": 5,
+        "n": 2,
+        "name": "原因、结果与让步状语从句",
+        "freq": "mid",
+        "tag": "高中中频·状语从句",
+        "chapter": "第五单元 Unit 5 First aid",
+        "section": "Unit 5 语法·状语从句（二）",
+        "must_know": [
+          "原因状语从句用 because、as、since 引导，because 语气最强。",
+          "结果状语从句用 so...that、such...that 引导，如 so tired that...。",
+          "让步状语从句用 although、though、even if 引导。",
+          "though/although 不能与 but 连用，但可与 yet 连用。"
+        ],
+        "confusions": [
+          "写成 Although he is young, but he is brave。",
+          "把 so...that 与 such...that 混用。",
+          "把 because 与 so 连用在同一句中。"
+        ],
+        "typical_types": [
+          "连词选择",
+          "so/such 辨析",
+          "复合句改错"
+        ],
+        "mastery_signs": [
+          "能正确使用 although 引导让步从句",
+          "能区分 so...that 与 such...that"
+        ],
+        "questions": [
+          {
+            "type": "single",
+            "stem": "___ he is only ten years old, he can speak three languages fluently.",
+            "options": [
+              "Although",
+              "But",
+              "Because",
+              "So"
+            ],
+            "answer": [
+              "Although"
+            ],
+            "explanation": [
+              "前后是让步关系，用 Although 引导让步状语从句。",
+              "Although he is only ten years old 意为虽然他只有十岁。",
+              "Although 不能与 but 连用，但可与 yet 连用。"
+            ],
+            "difficulty": 2,
+            "diagnostic": true,
+            "focus": "concept_confusion",
+            "tags": [
+              "状语从句",
+              "让步"
+            ]
+          },
+          {
+            "type": "fill",
+            "stem": "用 so 或 such 填空：The box is ___ heavy that I can't lift it.",
+            "options": [],
+            "answer": [
+              "so"
+            ],
+            "explanation": [
+              "so + 形容词 + that 表示如此……以至于。",
+              "heavy 是形容词，前面用 so。",
+              "若修饰名词则用 such，如 such a heavy box。"
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "knowledge_gap",
+            "tags": [
+              "状语从句",
+              "结果"
+            ]
+          },
+          {
+            "type": "judge",
+            "stem": "句子「Because it was raining, so we stayed at home.」是正确的。",
+            "options": [
+              "正确",
+              "错误"
+            ],
+            "answer": [
+              "错误"
+            ],
+            "explanation": [
+              "because 和 so 不能同时出现在同一句中。",
+              "正确说法是 Because it was raining, we stayed at home.。",
+              "或 It was raining, so we stayed at home."
+            ],
+            "difficulty": 2,
+            "diagnostic": false,
+            "focus": "concept_confusion",
+            "tags": [
+              "状语从句",
+              "原因"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

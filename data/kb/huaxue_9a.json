@@ -1,0 +1,790 @@
+{
+  "meta": {
+    "subject": "化学",
+    "book_id": "9a",
+    "stage": "初中",
+    "grade": "九年级",
+    "term": "上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_huaxue_9a_1_1",
+      "name": "物理变化与化学变化",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一单元 走进化学世界",
+      "section": "1.1 物质的变化和性质",
+      "prerequisites": [],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "基础必会",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "没有生成新物质的变化叫物理变化，如冰融化、纸张撕碎",
+        "生成新物质的变化叫化学变化，也叫化学反应，如木柴燃烧、铁生锈",
+        "化学变化常伴随发光、放热、变色、放出气体、生成沉淀等现象",
+        "化学变化的本质特征是有新物质生成"
+      ],
+      "confusions": [
+        "把伴随现象当成判断依据：有发光放热的不一定是化学变化，如灯泡发光是物理变化",
+        "认为爆炸都是化学变化：气球爆炸是物理变化，火药爆炸是化学变化"
+      ],
+      "typical_types": [
+        "判断某个变化是物理变化还是化学变化",
+        "解释化学变化的本质特征"
+      ],
+      "mastery_signs": [
+        "能举出 2 个物理变化和 2 个化学变化的例子并说明理由",
+        "能说出化学变化的本质特征是有新物质生成，并据此判断铁生锈属于化学变化"
+      ]
+    },
+    {
+      "id": "cnm_j_huaxue_9a_2_1",
+      "name": "氧气的性质与用途",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二单元 我们周围的空气",
+      "section": "2.1 氧气",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "氧气是无色无味、不易溶于水的气体，密度比空气略大",
+        "氧气支持燃烧，具有助燃性，能跟木炭、硫、铁丝等发生反应",
+        "硫在氧气中燃烧发出蓝紫色火焰，生成有刺激性气味的二氧化硫",
+        "铁丝在氧气中剧烈燃烧、火星四射，生成黑色固体四氧化三铁"
+      ],
+      "confusions": [
+        "认为氧气可以燃烧：氧气是助燃性，不是可燃性",
+        "忘记硫燃烧生成的是二氧化硫气体而不是烟"
+      ],
+      "typical_types": [
+        "描述物质在氧气中燃烧的现象",
+        "区分可燃性与助燃性"
+      ],
+      "mastery_signs": [
+        "能准确描述碳、硫、铁丝在氧气中燃烧的现象",
+        "能区分可燃性与助燃性，说明氧气本身不燃烧但能支持燃烧"
+      ]
+    },
+    {
+      "id": "cnm_j_huaxue_9a_2_2",
+      "name": "实验室制取氧气",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二单元 我们周围的空气",
+      "section": "2.3 制取氧气",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·实验重点",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "实验室常用过氧化氢溶液和二氧化锰（催化剂）制取氧气",
+        "高锰酸钾受热分解也能制取氧气，试管口要放一团棉花",
+        "收集氧气用排水法或向上排空气法",
+        "催化剂能改变反应速率，但自身的质量和化学性质在反应前后不变"
+      ],
+      "confusions": [
+        "认为催化剂不参与反应：催化剂参与了反应过程，只是反应前后不变",
+        "高锰酸钾制氧气时试管口忘记略向下倾斜，导致冷凝水回流炸裂试管"
+      ],
+      "typical_types": [
+        "选择制取氧气的发生装置和收集装置",
+        "解释催化剂的作用"
+      ],
+      "mastery_signs": [
+        "能写出过氧化氢分解的文字表达式，说明每个仪器的作用",
+        "能根据反应物状态和反应条件选择发生装置，并根据溶解性选择收集装置"
+      ]
+    },
+    {
+      "id": "cnm_j_huaxue_9a_3_1",
+      "name": "分子与原子",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 3,
+      "chapter": "第三单元 物质构成的奥秘",
+      "section": "3.2 分子和原子",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "分子是保持物质化学性质的最小粒子",
+        "原子是化学变化中的最小粒子",
+        "分子在不停地运动，温度越高运动越快",
+        "分子之间有间隔：气体间隔最大，固体最小"
+      ],
+      "confusions": [
+        "认为化学变化中分子不会变：化学变化的本质是分子分裂成原子，原子重新组合成新分子",
+        "混淆『分子大、原子小』：不能笼统比较，只能说由原子构成的分子比构成它的原子大"
+      ],
+      "typical_types": [
+        "用分子、原子的观点解释物理变化和化学变化",
+        "解释闻到花香、酒精挥发等生活现象"
+      ],
+      "mastery_signs": [
+        "能用分子原子的观点解释水的蒸发与水的分解的区别",
+        "能用分子在不断运动、分子之间有间隔解释闻到花香和酒精挥发"
+      ]
+    },
+    {
+      "id": "cnm_j_huaxue_9a_3_2",
+      "name": "元素与化学式",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 3,
+      "chapter": "第三单元 物质构成的奥秘",
+      "section": "3.3 元素",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "元素是质子数相同的一类原子的总称",
+        "地壳中含量最多的元素是氧，其次是硅",
+        "水的化学式是 H2O，由氢元素和氧元素组成",
+        "化学式表示一种物质的组成以及每个分子里原子的个数"
+      ],
+      "confusions": [
+        "混淆元素与原子：元素是宏观概念只讲种类不讲个数，原子是微观粒子既讲种类又讲个数",
+        "把二氧化氮写成 NO2 却说它由氮气和氧气组成：应说由氮元素和氧元素组成"
+      ],
+      "typical_types": [
+        "写出常见物质的化学式",
+        "说出化学式中各符号的意义"
+      ],
+      "mastery_signs": [
+        "能正确写出水、二氧化碳、氧气等常见物质的化学式并说明含义",
+        "能由水的化学式 H2O 说明它由氢、氧元素组成且每个分子含 2 个氢原子"
+      ]
+    },
+    {
+      "id": "cnm_j_huaxue_9a_5_1",
+      "name": "质量守恒定律",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 5,
+      "chapter": "第五单元 化学方程式",
+      "section": "5.1 质量守恒定律",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "参加化学反应的各物质质量总和等于反应后生成的各物质质量总和",
+        "化学反应前后原子的种类、数目、质量都不变",
+        "化学方程式要配平，配平后各元素原子个数左右相等"
+      ],
+      "confusions": [
+        "认为 10 克水变成 10 克水蒸气符合质量守恒：质量守恒定律只适用于化学变化",
+        "忘记气体参加或生成的反应要计入质量：蜡烛燃烧质量减轻是因为二氧化碳跑掉了"
+      ],
+      "typical_types": [
+        "用质量守恒定律解释实验现象",
+        "推断反应物或生成物的质量"
+      ],
+      "mastery_signs": [
+        "能用质量守恒定律解释镁条燃烧后固体质量增加的原因",
+        "能由质量守恒定律推断某反应物或生成物的质量"
+      ]
+    },
+    {
+      "id": "cnm_j_huaxue_9a_6_1",
+      "name": "二氧化碳的制取与性质",
+      "subject": "化学",
+      "stage": "初中",
+      "grade": "九年级",
+      "book_id": "9a",
+      "chapter_no": 6,
+      "chapter": "第六单元 碳和碳的氧化物",
+      "section": "6.2 二氧化碳制取的研究",
+      "prerequisites": [
+        {
+          "id": "cnm_j_huaxue_9a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·实验重点",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "实验室用大理石或石灰石（主要成分碳酸钙）与稀盐酸反应制取二氧化碳",
+        "二氧化碳密度比空气大、能溶于水，用向上排空气法收集",
+        "二氧化碳能使澄清石灰水变浑浊，生成碳酸钙沉淀",
+        "二氧化碳不能燃烧也不支持燃烧，可用于灭火"
+      ],
+      "confusions": [
+        "用稀硫酸代替稀盐酸：硫酸与碳酸钙生成的硫酸钙微溶，会覆盖在表面使反应停止",
+        "认为二氧化碳有毒：二氧化碳无毒但不能供给呼吸"
+      ],
+      "typical_types": [
+        "写出实验室制取二氧化碳的化学方程式",
+        "选择收集装置并说明理由"
+      ],
+      "mastery_signs": [
+        "能完整写出制取二氧化碳的化学方程式并说明收集方法",
+        "能写出实验室制取二氧化碳的化学方程式并说明用向上排空气法的理由"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_huaxue_9a_1_01",
+      "kp_id": "cnm_j_huaxue_9a_1_1",
+      "type": "single",
+      "stem": "把白糖加水搅拌后完全溶解，得到的糖水再加热蒸干又得到白糖。整个过程中发生的属于（ ）",
+      "options": [
+        "只有物理变化",
+        "只有化学变化",
+        "先化学变化后物理变化",
+        "先物理变化后物理变化"
+      ],
+      "answer": [
+        "只有物理变化"
+      ],
+      "explanation": [
+        "白糖溶解是糖分子分散到水中，没有生成新物质。",
+        "蒸干水分糖重新析出，也没有生成新物质。",
+        "两步都没有新物质生成，都是物理变化。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "物理变化"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_1_02",
+      "kp_id": "cnm_j_huaxue_9a_1_1",
+      "type": "judge",
+      "stem": "判断：灯泡通电后发光放热，这是化学变化。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "灯泡发光放热，但钨丝还是钨丝，没有生成新物质。",
+        "判断化学变化的唯一标准是有没有新物质生成。",
+        "所以这是物理变化，该说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "化学变化判断"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_1_03",
+      "kp_id": "cnm_j_huaxue_9a_1_1",
+      "type": "fill",
+      "stem": "木柴燃烧生成二氧化碳和水，这类有新物质生成的变化叫作____变化。",
+      "answer": [
+        "化学",
+        "化学反应",
+        "化学变化"
+      ],
+      "explanation": [
+        "木柴燃烧生成二氧化碳和水等新物质。",
+        "有新物质生成的变化是化学变化，如铁在潮湿空气中生锈。",
+        "所以应填：化学变化。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "化学变化"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_2_01",
+      "kp_id": "cnm_j_huaxue_9a_2_1",
+      "type": "single",
+      "stem": "细铁丝在氧气中剧烈燃烧，观察到的现象是（ ）",
+      "options": [
+        "发出蓝紫色火焰，生成刺激性气味的气体",
+        "剧烈燃烧、火星四射，生成黑色固体",
+        "发出明亮的蓝紫色火焰，生成白色固体",
+        "安静燃烧，发出淡蓝色火焰"
+      ],
+      "answer": [
+        "剧烈燃烧、火星四射，生成黑色固体"
+      ],
+      "explanation": [
+        "铁丝在氧气中剧烈燃烧、火星四射，放出大量热。",
+        "生成黑色的四氧化三铁固体。",
+        "蓝紫色火焰是硫在氧气中燃烧的现象，不要混淆。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "氧气性质",
+        "现象描述"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_2_02",
+      "kp_id": "cnm_j_huaxue_9a_2_1",
+      "type": "judge",
+      "stem": "判断：氧气可以作燃料，因为它能支持燃烧。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "氧气支持燃烧，具有的是助燃性。",
+        "能作燃料的物质要具有可燃性，氧气不能燃烧。",
+        "所以氧气不能作燃料，该说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "助燃性"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_2_03",
+      "kp_id": "cnm_j_huaxue_9a_2_1",
+      "type": "fill",
+      "stem": "硫在氧气中燃烧发出明亮的____色火焰，生成有刺激性气味的气体二氧化硫。",
+      "answer": [
+        "蓝紫",
+        "蓝紫色"
+      ],
+      "explanation": [
+        "硫在空气中燃烧发出淡蓝色火焰。",
+        "在氧气中燃烧更剧烈，发出明亮的蓝紫色火焰。",
+        "生成的气体是二氧化硫，有刺激性气味。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "硫燃烧现象"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_2_04",
+      "kp_id": "cnm_j_huaxue_9a_2_2",
+      "type": "single",
+      "stem": "实验室用过氧化氢溶液制氧气时加入少量二氧化锰，二氧化锰的作用是（ ）",
+      "options": [
+        "增加氧气的产量",
+        "加快反应速率，本身质量和化学性质不变",
+        "使生成的氧气更纯净",
+        "作反应物，被消耗掉"
+      ],
+      "answer": [
+        "加快反应速率，本身质量和化学性质不变"
+      ],
+      "explanation": [
+        "二氧化锰是该反应的催化剂。",
+        "催化剂能改变反应速率，本身质量和化学性质反应前后不变。",
+        "所以它的作用是加快反应速率而不是增加产量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "催化剂"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_2_05",
+      "kp_id": "cnm_j_huaxue_9a_2_2",
+      "type": "fill",
+      "stem": "用高锰酸钾制氧气时，试管口要放一团棉花，防止加热时____进入导管。",
+      "answer": [
+        "高锰酸钾粉末",
+        "粉末"
+      ],
+      "explanation": [
+        "高锰酸钾是紫黑色粉末，取 3 克加热时会随气流飞扬。",
+        "所以在试管口放 1 团棉花，挡住飞起的粉末。",
+        "防止粉末进入导管，堵塞导管或把水槽里的水染成紫色。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "实验细节"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_3_01",
+      "kp_id": "cnm_j_huaxue_9a_3_1",
+      "type": "single",
+      "stem": "水结成冰后，下列说法正确的是（ ）",
+      "options": [
+        "水分子被破坏了",
+        "水分子之间的间隔变大了",
+        "水分子变成了别的分子",
+        "水分子不再运动"
+      ],
+      "answer": [
+        "水分子之间的间隔变大了"
+      ],
+      "explanation": [
+        "水结冰是物理变化，水分子本身没有变。",
+        "变化的是分子之间的间隔，冰的间隔比水大。",
+        "所以正确说法是分子间隔变大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "分子性质"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_3_02",
+      "kp_id": "cnm_j_huaxue_9a_3_1",
+      "type": "single",
+      "stem": "酒精挥发是物理变化，用分子的观点解释，原因是（ ）",
+      "options": [
+        "酒精分子被破坏了",
+        "酒精分子运动到空气中，分子本身没有变",
+        "酒精分子变成了其他分子",
+        "酒精分子之间发生了化学反应"
+      ],
+      "answer": [
+        "酒精分子运动到空气中，分子本身没有变"
+      ],
+      "explanation": [
+        "挥发是酒精分子不断运动扩散到空气中的过程。",
+        "分子本身没有变，所以没有生成新物质。",
+        "这就是物理变化的微观解释。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "分子运动"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_3_03",
+      "kp_id": "cnm_j_huaxue_9a_3_1",
+      "type": "fill",
+      "stem": "化学变化中，分子会分裂成____，原子再重新组合成新的分子。",
+      "answer": [
+        "原子"
+      ],
+      "explanation": [
+        "化学变化的本质：分子先分裂成原子。",
+        "例如水分子分解成氢原子和氧原子。",
+        "原子再重新组合成新分子，如氢原子和氧原子组成水分子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "化学变化本质"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_3_04",
+      "kp_id": "cnm_j_huaxue_9a_3_2",
+      "type": "single",
+      "stem": "地壳中含量最多的元素是（ ）",
+      "options": [
+        "硅",
+        "铁",
+        "氧",
+        "铝"
+      ],
+      "answer": [
+        "氧"
+      ],
+      "explanation": [
+        "地壳中元素含量前四位是氧、硅、铝、铁。",
+        "氧元素含量约占地壳质量的一半，排在第一。",
+        "所以含量最多的元素是氧。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "元素含量"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_3_05",
+      "kp_id": "cnm_j_huaxue_9a_3_2",
+      "type": "single",
+      "stem": "关于水（H2O）的组成，下列说法正确的是（ ）",
+      "options": [
+        "水由氢气和氧气组成",
+        "水由氢元素和氧元素组成",
+        "水由两个氢原子和一个氧原子构成",
+        "水由水分子和氧分子混合而成"
+      ],
+      "answer": [
+        "水由氢元素和氧元素组成"
+      ],
+      "explanation": [
+        "描述宏观物质组成用元素，水由氢、氧两种元素组成。",
+        "H2O 中两个氢原子一个氧原子说的是一个水分子的构成。",
+        "说水由氢气和氧气组成是常见错误，混入了气体概念。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "化学式意义"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_3_06",
+      "kp_id": "cnm_j_huaxue_9a_3_2",
+      "type": "fill",
+      "stem": "用化学符号填写：二氧化碳的化学式是____。",
+      "answer": [
+        "CO2",
+        "co2",
+        "CO２"
+      ],
+      "explanation": [
+        "二氧化碳由碳元素和氧元素组成。",
+        "每个二氧化碳分子含一个碳原子、两个氧原子。",
+        "所以化学式写作 CO2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "化学式"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_5_01",
+      "kp_id": "cnm_j_huaxue_9a_5_1",
+      "type": "single",
+      "stem": "6.4 克某物质在氧气中完全燃烧，生成 8.8 克二氧化碳和 3.6 克水，参加反应的氧气质量是（ ）",
+      "options": [
+        "2.4 克",
+        "4.8 克",
+        "6.0 克",
+        "8.8 克"
+      ],
+      "answer": [
+        "6.0 克"
+      ],
+      "explanation": [
+        "根据质量守恒定律：参加反应各物质质量总和等于生成各物质质量总和。",
+        "生成物总质量为 8.8 + 3.6 = 12.4 克。",
+        "参加反应的氧气质量 = 12.4 - 6.4 = 6.0 克。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "质量守恒",
+        "计算"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_5_02",
+      "kp_id": "cnm_j_huaxue_9a_5_1",
+      "type": "judge",
+      "stem": "判断：10 克水加热变成 10 克水蒸气，符合质量守恒定律。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "质量守恒定律只适用于化学变化。",
+        "水变成水蒸气是物理变化，不涉及该定律。",
+        "所以不能用质量守恒定律解释，该说法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "适用范围"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_5_03",
+      "kp_id": "cnm_j_huaxue_9a_5_1",
+      "type": "fill",
+      "stem": "化学反应前后，原子的种类、数目和质量都不变，这是____定律的微观解释。",
+      "answer": [
+        "质量守恒",
+        "质量守恒定律"
+      ],
+      "explanation": [
+        "化学反应前后原子种类不变、数目不变。",
+        "原子质量也不变，所以物质总质量不变。",
+        "这就是质量守恒定律的微观本质。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "质量守恒"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_6_01",
+      "kp_id": "cnm_j_huaxue_9a_6_1",
+      "type": "single",
+      "stem": "实验室制取二氧化碳应选用的一组试剂是（ ）",
+      "options": [
+        "石灰石和稀硫酸",
+        "大理石和稀盐酸",
+        "碳酸钠和稀盐酸",
+        "石灰石和稀硝酸"
+      ],
+      "answer": [
+        "大理石和稀盐酸"
+      ],
+      "explanation": [
+        "大理石主要成分是碳酸钙，与稀盐酸反应速率适中。",
+        "稀硫酸与碳酸钙生成微溶的硫酸钙覆盖表面，反应会停止。",
+        "所以应选大理石和稀盐酸。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "二氧化碳制取"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_6_02",
+      "kp_id": "cnm_j_huaxue_9a_6_1",
+      "type": "single",
+      "stem": "检验一瓶无色气体是否是二氧化碳，最简便的方法是（ ）",
+      "options": [
+        "把燃着的木条伸入瓶中，火焰熄灭",
+        "向瓶中倒入澄清石灰水，振荡后变浑浊",
+        "闻气体的气味",
+        "把瓶子倒扣在水中观察液面上升"
+      ],
+      "answer": [
+        "向瓶中倒入澄清石灰水，振荡后变浑浊"
+      ],
+      "explanation": [
+        "二氧化碳能使澄清石灰水变浑浊，这是它的特征反应。",
+        "火焰熄灭只能说明不支持燃烧，氮气也会熄灭。",
+        "所以应该用澄清石灰水检验。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "气体检验"
+      ]
+    },
+    {
+      "id": "q_huaxue_9a_6_03",
+      "kp_id": "cnm_j_huaxue_9a_6_1",
+      "type": "fill",
+      "stem": "向澄清石灰水中通入二氧化碳，会生成不溶于水的白色沉淀____（填化学式）。",
+      "answer": [
+        "CaCO3",
+        "CaCO３"
+      ],
+      "explanation": [
+        "二氧化碳与氢氧化钙反应生成碳酸钙和水。",
+        "碳酸钙是不溶于水的白色沉淀。",
+        "化学式写作 CaCO3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "石灰水",
+        "化学式"
+      ],
+      "options": []
+    },
+    {
+      "id": "q_huaxue_9a_2_06",
+      "kp_id": "cnm_j_huaxue_9a_2_2",
+      "type": "single",
+      "stem": "用排水法收集氧气时，观察到集气瓶口有大气泡向外冒出，说明（ ）",
+      "options": [
+        "氧气没收集满，继续收集",
+        "氧气已收集满，可取出集气瓶",
+        "装置漏气了",
+        "反应停止了"
+      ],
+      "answer": [
+        "氧气已收集满，可取出集气瓶"
+      ],
+      "explanation": [
+        "排水法收集时，瓶内的水被氧气逐渐排出。",
+        "瓶口有大气泡向外冒，说明瓶里的水已排完。",
+        "即氧气已收集满，可盖玻璃片取出。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "气体收集"
+      ]
+    }
+  ]
+}

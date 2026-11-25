@@ -1,0 +1,1269 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "6a",
+    "stage": "小学",
+    "grade": "六年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_math_6a_1_1",
+      "name": "分数乘整数与分数乘分数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 1,
+      "chapter": "第一章 分数乘法",
+      "section": "1.1 分数乘整数 1.2 分数乘分数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_6_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·分数乘法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分数乘整数：分子与整数相乘作分子，分母不变，能约分的先约分",
+        "分数乘分数：分子乘分子、分母乘分母，如 1/2×1/3=1/6",
+        "能约分的先约分再计算更简便",
+        "求一个数的几分之几是多少，用乘法计算"
+      ],
+      "confusions": [
+        "分母与整数相乘，如把 2/5×3 算成 6/15",
+        "约分时只约一个分数内部的分子分母却当成约分了",
+        "把「求一个数的几分之几」当成除法"
+      ],
+      "typical_types": [
+        "分数乘整数的计算",
+        "分数乘分数的计算",
+        "求一个数的几分之几"
+      ],
+      "mastery_signs": [
+        "能算 2/5×3=6/5",
+        "能算 1/2×1/3=1/6"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_1_2",
+      "name": "分数乘法应用与倒数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 1,
+      "chapter": "第一章 分数乘法",
+      "section": "1.3 分数乘法应用 1.4 倒数的认识",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·分数乘法应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "求一个数的几分之几是多少，用这个数乘几分之几，如 60 千克的 1/2 是 60×1/2=30 千克",
+        "两个数乘积是 1，这两个数互为倒数，如 3 的倒数是 1/3",
+        "1 的倒数是 1，0 没有倒数",
+        "连续求一个数的几分之几时，找准单位「1」逐次相乘"
+      ],
+      "confusions": [
+        "找错单位「1」，乘除混用",
+        "认为 0 有倒数",
+        "求带分数倒数时忘了先化成假分数"
+      ],
+      "typical_types": [
+        "求一个数的几分之几",
+        "求一个数的倒数",
+        "连续求一个数的几分之几"
+      ],
+      "mastery_signs": [
+        "能算出 60 千克的 1/2 是 30 千克",
+        "能说出 3 和 1/3 互为倒数，0 没有倒数"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_2_1",
+      "name": "位置与方向（二）",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 2,
+      "chapter": "第二章 位置与方向（二）",
+      "section": "2.1 位置与方向",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·方向与距离",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "描述位置需要方向和距离两个条件",
+        "以北或南为基准，偏向东或西，如北偏东 30°",
+        "从观测点看目标方向相反：东偏北变为西偏南",
+        "画图时先确定观测点，再量角度、标距离"
+      ],
+      "confusions": [
+        "忘记说清以哪个方向为基准",
+        "把北偏东画成南偏东",
+        "方向对了但漏说距离"
+      ],
+      "typical_types": [
+        "用方向和距离描述位置",
+        "根据描述画出位置",
+        "相对位置的描述"
+      ],
+      "mastery_signs": [
+        "能用「北偏东 30°，距离 500 米」描述位置",
+        "能画出南偏西 40° 的方向线"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_3_1",
+      "name": "分数除以整数与一个数除以分数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 3,
+      "chapter": "第三章 分数除法",
+      "section": "3.1 分数除法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·分数除法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分数除以整数（0 除外），等于分数乘这个整数的倒数",
+        "甲数除以乙数（0 除外），等于甲数乘乙数的倒数",
+        "除号变乘号的同时，除数要变成它的倒数",
+        "已知一个数的几分之几是多少求这个数，用除法或列方程"
+      ],
+      "confusions": [
+        "除号变乘号后忘记把除数变成倒数",
+        "把被除数也写成倒数",
+        "把「已知一个数的几分之几求这个数」错用乘法"
+      ],
+      "typical_types": [
+        "分数除法计算",
+        "已知部分求整体",
+        "分数混合运算"
+      ],
+      "mastery_signs": [
+        "能算 2/3÷1/3=2",
+        "能由「一个数的 1/4 是 5」求出这个数是 20"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_4_1",
+      "name": "比的意义与化简",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 4,
+      "chapter": "第四章 比",
+      "section": "4.1 比的意义 4.2 比的基本性质",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·比的意义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两个数的比表示两个数相除，前项÷后项=比值",
+        "比的基本性质：前项和后项同乘或同除以相同的数（0 除外），比值不变",
+        "化简比要化成最简整数比，如 12:18=2:3",
+        "比的后项不能为 0"
+      ],
+      "confusions": [
+        "把化简比算成求比值，把 12:18 写成 2/3",
+        "比的后项写成 0",
+        "化简比时同加减而不是同乘除"
+      ],
+      "typical_types": [
+        "写出两个量的比",
+        "化简比",
+        "求比值"
+      ],
+      "mastery_signs": [
+        "能把 12:18 化简成 2:3，比值 2/3",
+        "能写出男生 24 人、女生 16 人的比 24:16=3:2"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_4_2",
+      "name": "按比例分配",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 4,
+      "chapter": "第四章 比",
+      "section": "4.3 按比例分配",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·按比例分配",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "把一个量按比分配，先求总份数，再算每份的量",
+        "如按 3:2 分 60 个，总份数 3+2=5，每份 60÷5=12 个",
+        "也可以先求出各部分占总量的几分之几再乘",
+        "检验时把各部分相加要等于总量"
+      ],
+      "confusions": [
+        "总份数算错，用比的前后项相加前漏加一项",
+        "把总量直接除以比的某一项",
+        "忘记检验各部分之和是否等于总量"
+      ],
+      "typical_types": [
+        "按比分配问题",
+        "由比和某一部分求总量",
+        "按比例分配的检验"
+      ],
+      "mastery_signs": [
+        "能把 60 个按 3:2 分成 36 个和 24 个",
+        "能求出按 5:4 分后两部分相差 4 份对应 8 个的总量 72"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_5_1",
+      "name": "圆的认识与圆的周长",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 5,
+      "chapter": "第五章 圆",
+      "section": "5.1 圆的认识 5.2 圆的周长",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·圆的周长",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "圆中心的一点叫圆心 O，连接圆心和圆上任意一点的线段叫半径 r，通过圆心且两端都在圆上的线段叫直径 d",
+        "同圆或等圆中 d=2r，圆有无数条半径和直径",
+        "圆的周长公式 C=πd 或 C=2πr，π 取 3.14",
+        "半圆的周长=πr+d（即圆周长的一半加直径）"
+      ],
+      "confusions": [
+        "把 C=πd 与 C=2πr 混用，d 和 r 代错",
+        "半圆周长忘记加直径，只算 πr",
+        "认为半径越长面积公式相同就照搬"
+      ],
+      "typical_types": [
+        "圆的半径直径关系",
+        "已知直径或半径求周长",
+        "半圆周长计算"
+      ],
+      "mastery_signs": [
+        "能算出直径 10cm 的圆周长 31.4cm",
+        "能算出半径 3m 的圆周长 18.84m"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_5_2",
+      "name": "圆的面积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 5,
+      "chapter": "第五章 圆",
+      "section": "5.3 圆的面积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·圆的面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "圆的面积公式 S=πr²",
+        "已知直径求面积要先除以 2 求半径",
+        "圆环面积=πR²-πr²=π(R²-r²)",
+        "求半圆面积=πr²÷2"
+      ],
+      "confusions": [
+        "忘记先平方再乘 π，把 πr² 算成 π×r×2",
+        "已知直径直接代入 S=πd²",
+        "圆环面积用 π(R-r)² 计算"
+      ],
+      "typical_types": [
+        "圆的面积计算",
+        "圆环面积",
+        "半圆面积"
+      ],
+      "mastery_signs": [
+        "能算出 r=3 时圆面积 28.26",
+        "能算出 R=5、r=3 的圆环面积 50.24"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_6_1",
+      "name": "百分数的意义与互化",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 6,
+      "chapter": "第六章 百分数（一）",
+      "section": "6.1 百分数的意义 6.2 百分数与分数、小数互化",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·百分数意义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "表示一个数是另一个数的百分之几的数叫百分数，百分数又叫百分率或百分比",
+        "百分数只表示两个数的倍比关系，不带单位名称",
+        "百分数化小数：去掉百分号，小数点向左移两位；小数化百分数：小数点向右移两位再加百分号",
+        "百分数化分数：写成分母是 100 的分数再约分"
+      ],
+      "confusions": [
+        "认为百分数可以带单位",
+        "百分数化小数时移动位数弄反",
+        "把 45% 写成分数 45/100 后忘记约分成 9/20"
+      ],
+      "typical_types": [
+        "百分数的意义判断",
+        "百分数与分数小数互化",
+        "百分率如合格率的理解"
+      ],
+      "mastery_signs": [
+        "能说出 18% 表示一个数是另一个数的 18/100",
+        "能把 0.25 化成 25%、把 3/4 化成 75%"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_6_2",
+      "name": "百分数与分数应用题",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 6,
+      "chapter": "第六章 百分数（一）",
+      "section": "6.3 百分数应用（求百分率与求比一个数多（少）百分之几）",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·百分数应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "求一个数是另一个数的百分之几，用一个数除以另一个数再化成百分数",
+        "求百分率如达标率=达标人数÷总人数×100%",
+        "求比一个数多（少）百分之几：相差数÷单位「1」的量",
+        "已知比一个数多（少）百分之几的数，求这个数用除法或方程"
+      ],
+      "confusions": [
+        "找错单位「1」，把除数选错",
+        "忘记乘 100% 或忘写百分号",
+        "把「多百分之几」直接理解成「多的数」"
+      ],
+      "typical_types": [
+        "求一个数是另一个数的百分之几",
+        "求达标率等百分率",
+        "求比一个数多（少）百分之几"
+      ],
+      "mastery_signs": [
+        "能算出 24 人中 21 人达标，达标率 87.5%",
+        "能算出男生比女生多 2 人时多 12.5%"
+      ]
+    },
+    {
+      "id": "cnm_p_math_6a_7_1",
+      "name": "扇形统计图",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 7,
+      "chapter": "第七章 扇形统计图",
+      "section": "7.1 扇形统计图",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_6a_6_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·扇形统计图",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "扇形统计图用整个圆表示总量，用扇形表示各部分占总量的百分比",
+        "扇形统计图能清楚地看出各部分与总量之间的关系",
+        "各扇形百分比之和是 100%",
+        "扇形越大，该部分占总量的比例越大"
+      ],
+      "confusions": [
+        "把扇形统计图当成表示具体数量的图",
+        "认为各部分百分比之和可以不是 100%",
+        "百分比大的扇形对应数量一定多（需结合总量判断）"
+      ],
+      "typical_types": [
+        "根据扇形统计图回答百分比问题",
+        "由总量和百分比求具体数量",
+        "三种统计图的选择"
+      ],
+      "mastery_signs": [
+        "能由「总量 200 元、某项占 25%」算出 50 元",
+        "能说明扇形统计图反映部分与总量的关系"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_6a_1_1_01",
+      "kp_id": "cnm_p_math_6a_1_1",
+      "type": "single",
+      "stem": "计算 2/5×3，结果是（ ）",
+      "options": [
+        "6/5",
+        "6/15",
+        "2/15",
+        "5/6"
+      ],
+      "answer": [
+        "6/5"
+      ],
+      "explanation": [
+        "分数乘整数，分子与整数相乘。",
+        "2×3=6 作分子，分母 5 不变。",
+        "得 6/5，即 1 又 1/5。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分数乘整数",
+        "分母不变"
+      ]
+    },
+    {
+      "id": "q_math_6a_1_1_02",
+      "kp_id": "cnm_p_math_6a_1_1",
+      "type": "fill",
+      "stem": "计算 1/2×1/3=____。",
+      "options": [],
+      "answer": [
+        "1/6"
+      ],
+      "explanation": [
+        "分子乘分子：1×1=1。",
+        "分母乘分母：2×3=6。",
+        "得 1/6。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分数乘分数"
+      ]
+    },
+    {
+      "id": "q_math_6a_1_1_03",
+      "kp_id": "cnm_p_math_6a_1_1",
+      "type": "single",
+      "stem": "一桶水重 12 千克，用去它的 1/4，用去多少千克？",
+      "options": [
+        "3 千克",
+        "4 千克",
+        "8 千克",
+        "48 千克"
+      ],
+      "answer": [
+        "3 千克"
+      ],
+      "explanation": [
+        "求 12 的 1/4 是多少，用乘法。",
+        "12×1/4=3。",
+        "所以用去 3 千克。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "求一个数的几分之几"
+      ]
+    },
+    {
+      "id": "q_math_6a_1_2_01",
+      "kp_id": "cnm_p_math_6a_1_2",
+      "type": "fill",
+      "stem": "60 千克的 1/2 是____千克。",
+      "options": [],
+      "answer": [
+        "30"
+      ],
+      "explanation": [
+        "求 60 的 1/2，列式 60×1/2。",
+        "60÷2=30。",
+        "所以是 30 千克。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "求一个数的几分之几"
+      ]
+    },
+    {
+      "id": "q_math_6a_1_2_02",
+      "kp_id": "cnm_p_math_6a_1_2",
+      "type": "single",
+      "stem": "下面关于倒数的说法，正确的是（ ）",
+      "options": [
+        "3 和 1/3 互为倒数",
+        "0 的倒数是 0",
+        "1 的倒数是 0",
+        "真分数的倒数都小于 1"
+      ],
+      "answer": [
+        "3 和 1/3 互为倒数"
+      ],
+      "explanation": [
+        "3×1/3=1，乘积是 1 互为倒数。",
+        "0 不能作除数且 0×任何数都不等于 1，0 没有倒数。",
+        "1 的倒数是 1；真分数小于 1，其倒数大于 1。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "倒数",
+        "0 没有倒数"
+      ]
+    },
+    {
+      "id": "q_math_6a_1_2_03",
+      "kp_id": "cnm_p_math_6a_1_2",
+      "type": "single",
+      "stem": "小红看一本 120 页的故事书，第一天看了全书的 1/3，第二天看了全书的 1/4，两天一共看了多少页？",
+      "options": [
+        "70 页",
+        "50 页",
+        "40 页",
+        "90 页"
+      ],
+      "answer": [
+        "70 页"
+      ],
+      "explanation": [
+        "第一天：120×1/3=40 页。",
+        "第二天：120×1/4=30 页。",
+        "共 40+30=70 页。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "求一个数的几分之几",
+        "两步应用"
+      ]
+    },
+    {
+      "id": "q_math_6a_2_1_01",
+      "kp_id": "cnm_p_math_6a_2_1",
+      "type": "single",
+      "stem": "小明家在学校北偏东 30° 方向、距离 600 米处。以小明家为观测点，学校在小明家的（ ）",
+      "options": [
+        "南偏西 30° 方向 600 米处",
+        "北偏东 30° 方向 600 米处",
+        "南偏东 30° 方向 600 米处",
+        "西偏北 30° 方向 600 米处"
+      ],
+      "answer": [
+        "南偏西 30° 方向 600 米处"
+      ],
+      "explanation": [
+        "观测点互换，方向要取相反方向。",
+        "北偏东的相反方向是南偏西，角度不变。",
+        "距离不变仍是 600 米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "相对位置",
+        "方向相反"
+      ]
+    },
+    {
+      "id": "q_math_6a_2_1_02",
+      "kp_id": "cnm_p_math_6a_2_1",
+      "type": "fill",
+      "stem": "灯塔在轮船北偏东 40° 方向、距离 25 千米处。轮船在灯塔____偏____40° 方向、距离____千米处。",
+      "options": [],
+      "answer": [
+        "南，西，25",
+        "南偏西40°方向25千米"
+      ],
+      "explanation": [
+        "观测点换成灯塔，方向取相反。",
+        "北偏东的相反是南偏西，角度 40° 不变。",
+        "距离不变，仍是 25 千米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "相对位置",
+        "南偏西"
+      ]
+    },
+    {
+      "id": "q_math_6a_2_1_03",
+      "kp_id": "cnm_p_math_6a_2_1",
+      "type": "judge",
+      "stem": "描述一个位置，只说「距离观测点 500 米」就足够确定它的位置了。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "确定位置需要方向和距离两个条件。",
+        "只说距离，500 米处有无数个点。",
+        "还必须说明方向，如北偏东 30°。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "方向与距离",
+        "两要素"
+      ]
+    },
+    {
+      "id": "q_math_6a_3_1_01",
+      "kp_id": "cnm_p_math_6a_3_1",
+      "type": "single",
+      "stem": "计算 2/3÷1/3，结果是（ ）",
+      "options": [
+        "2",
+        "2/9",
+        "1/2",
+        "3/2"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "除以一个数等于乘它的倒数。",
+        "2/3×3/1=2。",
+        "所以 2/3÷1/3=2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分数除法",
+        "乘倒数"
+      ]
+    },
+    {
+      "id": "q_math_6a_3_1_02",
+      "kp_id": "cnm_p_math_6a_3_1",
+      "type": "fill",
+      "stem": "一个数的 1/4 是 5，这个数是____。",
+      "options": [],
+      "answer": [
+        "20"
+      ],
+      "explanation": [
+        "已知部分求整体用除法。",
+        "5÷1/4=5×4=20。",
+        "检验：20×1/4=5，正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "已知部分求整体",
+        "除法"
+      ]
+    },
+    {
+      "id": "q_math_6a_3_1_03",
+      "kp_id": "cnm_p_math_6a_3_1",
+      "type": "judge",
+      "stem": "计算分数除法时，除号变乘号后，除数要变成它的倒数，被除数不变。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "法则：甲÷乙=甲×乙的倒数（乙不为 0）。",
+        "如 2/3÷1/3=2/3×3=2，变的只有除数。",
+        "被除数不变，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "分数除法法则",
+        "除数变倒数"
+      ]
+    },
+    {
+      "id": "q_math_6a_4_1_01",
+      "kp_id": "cnm_p_math_6a_4_1",
+      "type": "fill",
+      "stem": "把 12:18 化成最简整数比是____，比值是____。",
+      "options": [],
+      "answer": [
+        "2:3，2/3",
+        "2:3，三分之二"
+      ],
+      "explanation": [
+        "12 和 18 的最大公因数是 6。",
+        "前项后项同除以 6 得 2:3。",
+        "比值=2÷3=2/3。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "化简比",
+        "比值"
+      ]
+    },
+    {
+      "id": "q_math_6a_4_1_02",
+      "kp_id": "cnm_p_math_6a_4_1",
+      "type": "single",
+      "stem": "六(1)班男生 24 人、女生 16 人，男生与女生人数的最简整数比是（ ）",
+      "options": [
+        "3:2",
+        "2:3",
+        "24:16",
+        "3/2"
+      ],
+      "answer": [
+        "3:2"
+      ],
+      "explanation": [
+        "男生:女生=24:16。",
+        "24 和 16 的最大公因数是 8。",
+        "同除以 8 得 3:2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "写比",
+        "化简比"
+      ]
+    },
+    {
+      "id": "q_math_6a_4_1_03",
+      "kp_id": "cnm_p_math_6a_4_1",
+      "type": "judge",
+      "stem": "比的后项可以是 0，比如 5:0 表示 5 除以 0。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "比的后项相当于除法中的除数。",
+        "0 不能作除数。",
+        "所以比的后项不能是 0，说法错误。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比的后项",
+        "除数不为 0"
+      ]
+    },
+    {
+      "id": "q_math_6a_4_2_01",
+      "kp_id": "cnm_p_math_6a_4_2",
+      "type": "fill",
+      "stem": "把 60 个橘子按 3:2 分给甲、乙两队，甲队分得____个，乙队分得____个。",
+      "options": [],
+      "answer": [
+        "36，24"
+      ],
+      "explanation": [
+        "总份数 3+2=5 份。",
+        "每份 60÷5=12 个。",
+        "甲 3×12=36，乙 2×12=24。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "按比例分配",
+        "总份数"
+      ]
+    },
+    {
+      "id": "q_math_6a_4_2_02",
+      "kp_id": "cnm_p_math_6a_4_2",
+      "type": "single",
+      "stem": "甲、乙两数的比是 5:4，甲数比乙数多 8，乙数是多少？",
+      "options": [
+        "32",
+        "40",
+        "24",
+        "48"
+      ],
+      "answer": [
+        "32"
+      ],
+      "explanation": [
+        "5:4 相差 1 份。",
+        "1 份是 8。",
+        "乙 4 份=4×8=32。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "比与差",
+        "求份数"
+      ]
+    },
+    {
+      "id": "q_math_6a_4_2_03",
+      "kp_id": "cnm_p_math_6a_4_2",
+      "type": "fill",
+      "stem": "把 90 本图书按 5:4 分给六(1)、六(2)班，六(1)班分得____本，六(2)班分得____本。",
+      "options": [],
+      "answer": [
+        "50，40"
+      ],
+      "explanation": [
+        "总份数 5+4=9。",
+        "每份 90÷9=10 本。",
+        "六(1)班 5×10=50 本，六(2)班 4×10=40 本。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "按比例分配",
+        "图书分配"
+      ]
+    },
+    {
+      "id": "q_math_6a_5_1_01",
+      "kp_id": "cnm_p_math_6a_5_1",
+      "type": "single",
+      "stem": "一个圆的直径是 10cm，它的周长是（ ）（π 取 3.14）",
+      "options": [
+        "31.4cm",
+        "314cm",
+        "3.14cm",
+        "15.7cm"
+      ],
+      "answer": [
+        "31.4cm"
+      ],
+      "explanation": [
+        "C=πd。",
+        "C=3.14×10=31.4。",
+        "单位是厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆的周长",
+        "C=πd"
+      ]
+    },
+    {
+      "id": "q_math_6a_5_1_02",
+      "kp_id": "cnm_p_math_6a_5_1",
+      "type": "fill",
+      "stem": "一个圆的半径是 3 米，它的周长是____米（π 取 3.14）。",
+      "options": [],
+      "answer": [
+        "18.84"
+      ],
+      "explanation": [
+        "C=2πr。",
+        "C=2×3.14×3。",
+        "=6.28×3=18.84 米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆的周长",
+        "C=2πr"
+      ]
+    },
+    {
+      "id": "q_math_6a_5_1_03",
+      "kp_id": "cnm_p_math_6a_5_1",
+      "type": "judge",
+      "stem": "同一个圆中，直径长度是半径的 2 倍。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "d=2r 是同圆中的固定关系。",
+        "如 r=3cm 时 d=6cm。",
+        "所以说法正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "d=2r",
+        "半径直径"
+      ]
+    },
+    {
+      "id": "q_math_6a_5_2_01",
+      "kp_id": "cnm_p_math_6a_5_2",
+      "type": "fill",
+      "stem": "一个圆的半径是 3cm，它的面积是____平方厘米（π 取 3.14）。",
+      "options": [],
+      "answer": [
+        "28.26"
+      ],
+      "explanation": [
+        "S=πr²。",
+        "S=3.14×3²=3.14×9。",
+        "=28.26 平方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆面积",
+        "πr²"
+      ]
+    },
+    {
+      "id": "q_math_6a_5_2_02",
+      "kp_id": "cnm_p_math_6a_5_2",
+      "type": "single",
+      "stem": "一个圆的直径是 8 米，它的面积是多少平方米？（π 取 3.14）",
+      "options": [
+        "50.24",
+        "25.12",
+        "100.48",
+        "200.96"
+      ],
+      "answer": [
+        "50.24"
+      ],
+      "explanation": [
+        "先求半径：8÷2=4 米。",
+        "S=3.14×4²=3.14×16。",
+        "=50.24 平方米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "圆面积",
+        "先求半径"
+      ]
+    },
+    {
+      "id": "q_math_6a_5_2_03",
+      "kp_id": "cnm_p_math_6a_5_2",
+      "type": "fill",
+      "stem": "一个圆环，外圆半径 R=5cm，内圆半径 r=3cm，圆环面积是____平方厘米（π 取 3.14）。",
+      "options": [],
+      "answer": [
+        "50.24"
+      ],
+      "explanation": [
+        "S=π(R²-r²)。",
+        "=3.14×(25-9)=3.14×16。",
+        "=50.24 平方厘米。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "圆环面积",
+        "π(R²-r²)"
+      ]
+    },
+    {
+      "id": "q_math_6a_6_1_01",
+      "kp_id": "cnm_p_math_6a_6_1",
+      "type": "single",
+      "stem": "下面关于百分数的说法，正确的是（ ）",
+      "options": [
+        "百分数后面不能带单位名称",
+        "百分数后面可以带单位名称",
+        "一吨棉花的 30% 就是一吨的 30% 吨",
+        "百分数表示一个数是另一个数的几倍"
+      ],
+      "answer": [
+        "百分数后面不能带单位名称"
+      ],
+      "explanation": [
+        "百分数只表示两个数的倍比关系。",
+        "倍比关系不能带单位。",
+        "如 30% 不能写成 30% 吨。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "百分数意义",
+        "不带单位"
+      ]
+    },
+    {
+      "id": "q_math_6a_6_1_02",
+      "kp_id": "cnm_p_math_6a_6_1",
+      "type": "fill",
+      "stem": "把 0.25 化成百分数是____，把 3/4 化成百分数是____。",
+      "options": [],
+      "answer": [
+        "25%，75%"
+      ],
+      "explanation": [
+        "0.25 的小数点右移两位加 %，得 25%。",
+        "3/4=75/100=75%。",
+        "也可以用 3÷4=0.75 再化百分数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "百分数互化",
+        "0.25 与 3/4"
+      ]
+    },
+    {
+      "id": "q_math_6a_6_1_03",
+      "kp_id": "cnm_p_math_6a_6_1",
+      "type": "fill",
+      "stem": "把 45% 化成最简分数是____。",
+      "options": [],
+      "answer": [
+        "9/20"
+      ],
+      "explanation": [
+        "45%=45/100。",
+        "45 和 100 的最大公因数是 5。",
+        "约分得 9/20。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "百分数化分数",
+        "约分"
+      ]
+    },
+    {
+      "id": "q_math_6a_6_2_01",
+      "kp_id": "cnm_p_math_6a_6_2",
+      "type": "single",
+      "stem": "六(2)班有 24 名学生，其中 21 人体育达标，这个班的体育达标率是多少？",
+      "options": [
+        "87.5%",
+        "21%",
+        "24%",
+        "12.5%"
+      ],
+      "answer": [
+        "87.5%"
+      ],
+      "explanation": [
+        "达标率=达标人数÷总人数×100%。",
+        "21÷24=0.875。",
+        "0.875×100%=87.5%。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "达标率",
+        "÷总人数×100%"
+      ]
+    },
+    {
+      "id": "q_math_6a_6_2_02",
+      "kp_id": "cnm_p_math_6a_6_2",
+      "type": "fill",
+      "stem": "六(3)班男生 22 人，女生 18 人，男生比女生多____%（百分号前保留一位小数时填 22.2，一般取整数填 22）。",
+      "options": [],
+      "answer": [
+        "22.2",
+        "22"
+      ],
+      "explanation": [
+        "相差数是 22-18=4 人。",
+        "单位「1」是女生 18 人。",
+        "4÷18≈0.222=22.2%。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "多百分之几",
+        "单位 1"
+      ]
+    },
+    {
+      "id": "q_math_6a_6_2_03",
+      "kp_id": "cnm_p_math_6a_6_2",
+      "type": "single",
+      "stem": "一本书打八折后售价 24 元，原价是多少元？（提示：八折即原价的 80%）",
+      "options": [
+        "30 元",
+        "32 元",
+        "26 元",
+        "40 元"
+      ],
+      "answer": [
+        "30 元"
+      ],
+      "explanation": [
+        "原价的 80% 是 24 元。",
+        "原价=24÷80%=24÷0.8。",
+        "=30 元。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "折扣问题",
+        "除法求原价"
+      ]
+    },
+    {
+      "id": "q_math_6a_7_1_01",
+      "kp_id": "cnm_p_math_6a_7_1",
+      "type": "single",
+      "stem": "某班图书角共有 200 本图书，扇形统计图中「故事书」扇形占 25%，故事书有多少本？",
+      "options": [
+        "50 本",
+        "25 本",
+        "80 本",
+        "150 本"
+      ],
+      "answer": [
+        "50 本"
+      ],
+      "explanation": [
+        "部分量=总量×百分比。",
+        "200×25%=200×0.25。",
+        "=50 本。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "扇形统计图",
+        "总量×百分比"
+      ]
+    },
+    {
+      "id": "q_math_6a_7_1_02",
+      "kp_id": "cnm_p_math_6a_7_1",
+      "type": "judge",
+      "stem": "扇形统计图中，所有扇形表示的百分比之和是 100%。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "整个圆表示总量 100%。",
+        "各部分合起来是总量。",
+        "所以百分比之和是 100%。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "百分比之和",
+        "100%"
+      ]
+    },
+    {
+      "id": "q_math_6a_7_1_03",
+      "kp_id": "cnm_p_math_6a_7_1",
+      "type": "single",
+      "stem": "要反映学校花坛里各种花的株数占花坛总株数的百分比，最适合的统计图是（ ）",
+      "options": [
+        "扇形统计图",
+        "条形统计图",
+        "折线统计图",
+        "统计表"
+      ],
+      "answer": [
+        "扇形统计图"
+      ],
+      "explanation": [
+        "要反映的是部分占总量的百分比。",
+        "扇形统计图专门表现部分与总量的关系。",
+        "条形图强调数量多少，折线图强调变化趋势。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "统计图选择",
+        "部分与总量"
+      ]
+    }
+  ]
+}

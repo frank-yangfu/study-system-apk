@@ -1,0 +1,1443 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "3b",
+    "stage": "小学",
+    "grade": "三年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yingyu_3b_1_1",
+      "name": "国家与国籍：Where are you from?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 1,
+      "chapter": "第一单元 Welcome back to school",
+      "section": "Unit 1 Part A Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_6_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·国籍问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "问对方来自哪里用 Where are you from?，答语 I'm from + 国家",
+        "国家名：China 中国、the UK 英国、the USA 美国、Canada 加拿大",
+        "Australia 澳大利亚，首字母要大写",
+        "国家名是专有名词，首字母必须大写"
+      ],
+      "confusions": [
+        "答语漏掉 from，说成 I'm China",
+        "把 the UK、the USA 前面的 the 漏掉",
+        "把 China 与 Canada 的拼写混淆"
+      ],
+      "typical_types": [
+        "补全国籍问答",
+        "国家与国籍配对",
+        "判断专有名词大小写"
+      ],
+      "mastery_signs": [
+        "能对 Where are you from? 答 I'm from China.",
+        "能拼写 China、Canada、the UK、the USA"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_1_2",
+      "name": "打招呼与 This is ... 介绍他人",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 1,
+      "chapter": "第一单元 Welcome back to school",
+      "section": "Unit 1 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·介绍他人",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "This is ... 也可以用来介绍别人，如 This is my friend Amy.",
+        "Nice to meet you. 是初次见面的问候，答语 Nice to meet you, too.",
+        "Welcome back to school! 意为「欢迎回到学校！」",
+        "介绍他人时先说 This is，不能用 He is my friend Amy 的混搭"
+      ],
+      "confusions": [
+        "把介绍他人的 This is 与介绍物品的混淆，认为不通用",
+        "对 Nice to meet you. 答 You're welcome.",
+        "Welcome back 漏掉 back，说成 Welcome to school"
+      ],
+      "typical_types": [
+        "情景选择介绍用语",
+        "补全见面问候对话",
+        "判断交际用语是否得体"
+      ],
+      "mastery_signs": [
+        "能用 This is ... 介绍朋友",
+        "能对 Nice to meet you. 正确应答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_2_1",
+      "name": "家庭成员词汇",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 2,
+      "chapter": "第二单元 My family",
+      "section": "Unit 2 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·家庭成员",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "家庭成员：father 爸爸、mother 妈妈、brother 兄弟、sister 姐妹",
+        "还有 grandfather 爷爷、grandmother 奶奶、family 家庭",
+        "口语中 father 常说 dad，mother 常说 mum",
+        "brother 既可指哥哥也可指弟弟"
+      ],
+      "confusions": [
+        "把 uncle（叔叔）当成 father",
+        "把 sister 的拼写写成 siter",
+        "认为 brother 只能指哥哥"
+      ],
+      "typical_types": [
+        "看中文选家庭成员单词",
+        "家庭成员关系判断",
+        "补全介绍家人的句子"
+      ],
+      "mastery_signs": [
+        "能拼写 father、mother、brother、sister",
+        "能说 This is my family."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_2_2",
+      "name": "Who's that ...? 问答与人称代词",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 2,
+      "chapter": "第二单元 My family",
+      "section": "Unit 2 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·人物问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Who's that man? 意为「那个男人是谁？」，答语 He's my father.",
+        "Who's that woman? 答语 She's my mother.",
+        "man 指男性，woman 指女性，复数分别是 men、women",
+        "he 指男性，she 指女性，不能混用"
+      ],
+      "confusions": [
+        "答女性时用 He's，答男性时用 She's",
+        "把 Who's 写成 Whose（谁的）",
+        "把 woman 的复数写成 womans"
+      ],
+      "typical_types": [
+        "补全人物问答",
+        "选择正确的人称代词",
+        "判断 Who's 与 Whose 的区别"
+      ],
+      "mastery_signs": [
+        "能对 Who's that woman? 答 She's my mother.",
+        "能区分 he 与 she 的指代"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_3_1",
+      "name": "动物与形容词：tall/short/fat/thin",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 3,
+      "chapter": "第三单元 At the zoo",
+      "section": "Unit 3 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·形容词描述",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "形容词：tall 高的、short 矮的（短的）、fat 胖的、thin 瘦的",
+        "还有 long 长的、big 大的、small 小的",
+        "描述动物用 It's + 形容词，如 It's so tall.",
+        "short 既可指「矮」也可指「短」，要看修饰的对象"
+      ],
+      "confusions": [
+        "把 thin（瘦）与 fat（胖）弄反",
+        "描述长颈鹿说 It's so short，与事实不符",
+        "认为 short 只能表示「矮」，不会用于「短」"
+      ],
+      "typical_types": [
+        "选择恰当的形容词",
+        "形容词反义词配对",
+        "补全动物描述句"
+      ],
+      "mastery_signs": [
+        "能说出 tall/short、fat/thin、long/short 三对反义词",
+        "能用 It's so tall. 描述长颈鹿"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_3_2",
+      "name": "It has ... 描述动物外形",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 3,
+      "chapter": "第三单元 At the zoo",
+      "section": "Unit 3 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·外形描述",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "It has ... 意为「它有……」，has 是 have 的第三人称单数形式",
+        "It has a long nose. 意为「它有长鼻子」",
+        "It has small eyes and big ears. 多个特征用 and 连接",
+        "主语是 I、you、we、they 时用 have，主语是 it、he、she 时用 has"
+      ],
+      "confusions": [
+        "把 It has 写成 It have",
+        "多个特征并列时漏掉 and",
+        "把 a long nose 写成 long nose，漏掉冠词"
+      ],
+      "typical_types": [
+        "补全 has/have",
+        "动物外形描述选择",
+        "判断主谓一致"
+      ],
+      "mastery_signs": [
+        "能说 It has a long nose and big ears.",
+        "能区分 I have 与 It has"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_4_1",
+      "name": "方位介词 in/on/under",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Where is my car?",
+      "section": "Unit 4 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·方位介词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "in 意为「在……里面」，on 意为「在……上面」，under 意为「在……下面」",
+        "Where is ...? 问位置，答语 It's + 介词短语",
+        "Where is my car? 答 It's under the chair.",
+        "方位介词后要接名词短语，如 on the desk"
+      ],
+      "confusions": [
+        "把 in 与 on 混用，说成 in the desk",
+        "答位置时漏掉 the，说成 under chair",
+        "把 under（在下面）与 on（在上面）弄反"
+      ],
+      "typical_types": [
+        "看图选择方位介词",
+        "补全位置问答",
+        "判断介词使用是否正确"
+      ],
+      "mastery_signs": [
+        "能用 in/on/under 说出物品位置",
+        "能对 Where is my car? 正确作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_4_2",
+      "name": "Is it ...? 一般疑问句与简答",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Where is my car?",
+      "section": "Unit 4 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·一般疑问句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Is it in your bag? 意为「它在你的包里吗？」，是一般疑问句",
+        "肯定简答 Yes, it is.，否定简答 No, it isn't.",
+        "isn't 是 is not 的缩写",
+        "一般疑问句把 is 提到句首，句末用问号"
+      ],
+      "confusions": [
+        "否定简答写成 No, it is.",
+        "把 Yes, it is. 写成 Yes, it's.",
+        "疑问句语调与陈述句混淆，句末用句号"
+      ],
+      "typical_types": [
+        "选择正确的简答",
+        "补全一般疑问句",
+        "判断简答是否规范"
+      ],
+      "mastery_signs": [
+        "能对 Is it on the desk? 答 Yes, it is. / No, it isn't.",
+        "能写出 isn't 的完整形式"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_5_1",
+      "name": "水果词汇与 Do you like ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 5,
+      "chapter": "第五单元 Do you like pears?",
+      "section": "Unit 5 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·水果与喜好",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "水果单词：pear 梨、apple 苹果、orange 橙子、banana 香蕉",
+        "还有 grape 葡萄、watermelon 西瓜、strawberry 草莓",
+        "Do you like ...? 问喜好，肯定答 Yes, I do. 否定答 No, I don't.",
+        "don't 是 do not 的缩写"
+      ],
+      "confusions": [
+        "肯定答语写成 Yes, I like.",
+        "把 pear 与 bear（熊）混淆",
+        "Do you like 后面接名词复数或不可数名词"
+      ],
+      "typical_types": [
+        "水果单词辨析",
+        "补全喜好问答",
+        "判断简答是否规范"
+      ],
+      "mastery_signs": [
+        "能拼写 7 个水果单词",
+        "能对 Do you like apples? 答 Yes, I do. / No, I don't."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_5_2",
+      "name": "I don't like ... 与表达喜好",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 5,
+      "chapter": "第五单元 Do you like pears?",
+      "section": "Unit 5 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·表达不爱",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "表达不喜欢用 I don't like ...，如 I don't like grapes.",
+        "表达喜欢用 I like ... very much.",
+        "Sorry, I don't like ... 是委婉拒绝别人递来食物的说法",
+        "like 后接可数名词要用复数，如 I like apples."
+      ],
+      "confusions": [
+        "把 don't like 写成 not like",
+        "I like 后接可数名词漏掉复数 s",
+        "拒绝食物时不说 Sorry，显得不礼貌"
+      ],
+      "typical_types": [
+        "补全表达喜好的句子",
+        "情景选择礼貌拒绝",
+        "判断 like 后名词形式"
+      ],
+      "mastery_signs": [
+        "能说 I don't like grapes.",
+        "能礼貌拒绝 Have some pears."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_6_1",
+      "name": "数字 11-20 与 How many 问答",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 6,
+      "chapter": "第六单元 How many?",
+      "section": "Unit 6 Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·11-20 数字",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "11-15：eleven, twelve, thirteen, fourteen, fifteen",
+        "16-20：sixteen, seventeen, eighteen, nineteen, twenty",
+        "13-19 的词尾都是 -teen，注意 thirteen 与 fifteen 的特殊拼写",
+        "twenty 是 20，复数为 twenties"
+      ],
+      "confusions": [
+        "把 thirteen 拼成 threeteen",
+        "把 fifteen 拼成 fiveteen",
+        "把 twelve 写成 twelf 或 twelv"
+      ],
+      "typical_types": [
+        "数字与英文互译",
+        "补全数量问答",
+        "判断数字拼写"
+      ],
+      "mastery_signs": [
+        "能顺序数出 1-20 的英文",
+        "能正确拼写 thirteen、fifteen、twenty"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3b_6_2",
+      "name": "How many ... do you see? 与复数名词",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级下册",
+      "book_id": "3b",
+      "chapter_no": 6,
+      "chapter": "第六单元 How many?",
+      "section": "Unit 6 Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·数量提问",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "How many ... do you see? 意为「你看见多少个……？」，是完整问句",
+        "答语 I see + 数字 + 名词复数，如 I see twelve kites.",
+        "How many 后的可数名词必须用复数",
+        "kite 风筝、balloon 气球、plane 飞机都是可数名词"
+      ],
+      "confusions": [
+        "答语中名词忘了用复数，说成 I see twelve kite",
+        "问句漏掉 do you see，语义不完整",
+        "把 How many 用于不可数名词，如 How many water"
+      ],
+      "typical_types": [
+        "补全数量问答",
+        "判断名词复数形式",
+        "选择完整问句"
+      ],
+      "mastery_signs": [
+        "能对 How many kites do you see? 答 I see twelve.",
+        "能写出 kite、balloon 的复数"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_3b_1_01",
+      "kp_id": "cnm_p_yingyu_3b_1_1",
+      "type": "single",
+      "stem": "「中国」的英语说法是下面哪一个（ ）",
+      "options": [
+        "China",
+        "Canada",
+        "Australia",
+        "the UK"
+      ],
+      "answer": [
+        "China"
+      ],
+      "explanation": [
+        "China 意为「中国」，首字母 C 必须大写。",
+        "Canada 是加拿大，Australia 是澳大利亚，the UK 是英国。",
+        "回答 I'm from China 意为「我来自中国」，from 不能省略。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "国家名",
+        "China",
+        "专有名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_1_02",
+      "kp_id": "cnm_p_yingyu_3b_1_1",
+      "type": "fill",
+      "stem": "补全对话：— Where are you ____? — I'm from Canada.",
+      "options": [],
+      "answer": [
+        "from",
+        "from?"
+      ],
+      "explanation": [
+        "Where are you from? 意为「你来自哪里？」，问国籍或籍贯。",
+        "答语 I'm from Canada 中的 from 与问句对应。",
+        "Where 提问地点，答语用 I'm from + 国家名。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "Where are you from",
+        "介词 from",
+        "国籍问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_1_03",
+      "kp_id": "cnm_p_yingyu_3b_1_1",
+      "type": "single",
+      "stem": "同学问你 Where are you from?，你家在北京，正确的答语是（ ）",
+      "options": [
+        "I'm from China.",
+        "I'm China.",
+        "I from China.",
+        "Yes, I am."
+      ],
+      "answer": [
+        "I'm from China."
+      ],
+      "explanation": [
+        "答语必须是 I'm from + 国家名，from 是介词不能省。",
+        "I'm China 和 I from China 都缺了 from，语法错误。",
+        "Yes, I am. 答的是 Are you ...? 问句，答非所问。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "I'm from",
+        "答语规范",
+        "介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_1_04",
+      "kp_id": "cnm_p_yingyu_3b_1_2",
+      "type": "single",
+      "stem": "你要向妈妈介绍自己的新同学 Amy，下面哪句最恰当（ ）",
+      "options": [
+        "Mum, this is my friend Amy.",
+        "Mum, this is a desk.",
+        "Mum, I'm Amy.",
+        "Mum, are you Amy?"
+      ],
+      "answer": [
+        "Mum, this is my friend Amy."
+      ],
+      "explanation": [
+        "介绍别人用 This is + 人名，是英语的固定说法。",
+        "This is a desk 介绍的是课桌，不是人。",
+        "I'm Amy 是自己介绍自己，Are you Amy 是提问，都不合语境。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "This is",
+        "介绍他人",
+        "friend"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_1_05",
+      "kp_id": "cnm_p_yingyu_3b_1_2",
+      "type": "fill",
+      "stem": "补全对话：— Nice to meet you. — Nice to meet you, ____.",
+      "options": [],
+      "answer": [
+        "too",
+        "too."
+      ],
+      "explanation": [
+        "Nice to meet you. 是初次见面的问候语，意为「很高兴认识你」。",
+        "答语 Nice to meet you, too. 中的 too 意为「也」。",
+        "too 表示「也」时放在句末，前面常有逗号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Nice to meet you",
+        "too",
+        "见面问候"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_1_06",
+      "kp_id": "cnm_p_yingyu_3b_1_2",
+      "type": "judge",
+      "stem": "判断：开学第一天老师对同学们说 Welcome back to school!，意思是「欢迎回到学校！」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "welcome 意为「欢迎」，back 意为「回来、返回」。",
+        "Welcome back to school 就是「欢迎回到学校」。",
+        "back 不能用 to 替换，to school 表示方向。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Welcome back",
+        "句意翻译",
+        "开学用语"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_2_01",
+      "kp_id": "cnm_p_yingyu_3b_2_1",
+      "type": "single",
+      "stem": "「妈妈」的英语单词是下面哪一个（ ）",
+      "options": [
+        "mother",
+        "father",
+        "brother",
+        "sister"
+      ],
+      "answer": [
+        "mother"
+      ],
+      "explanation": [
+        "mother 意为「妈妈」，口语中常说 mum 或 mom。",
+        "father 是爸爸，brother 是兄弟，sister 是姐妹。",
+        "This is my mother 意为「这是我的妈妈」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "家庭成员",
+        "mother",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_2_02",
+      "kp_id": "cnm_p_yingyu_3b_2_1",
+      "type": "fill",
+      "stem": "补全句子：This is my ____.（这是我的爸爸）",
+      "options": [],
+      "answer": [
+        "father",
+        "dad",
+        "Father",
+        "Dad"
+      ],
+      "explanation": [
+        "爸爸写作 father，口语中说 dad。",
+        "This is my father 是介绍家人的常用句型。",
+        "my 表示「我的」，后面直接接名词，不加 the。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "father",
+        "dad",
+        "介绍家人"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_2_03",
+      "kp_id": "cnm_p_yingyu_3b_2_1",
+      "type": "single",
+      "stem": "下面哪个单词既可以指「哥哥」，也可以指「弟弟」（ ）",
+      "options": [
+        "brother",
+        "sister",
+        "father",
+        "uncle"
+      ],
+      "answer": [
+        "brother"
+      ],
+      "explanation": [
+        "brother 意为「兄弟」，英语中不区分哥哥和弟弟。",
+        "sister 是姐妹，同样不区分姐姐和妹妹。",
+        "father 是爸爸，uncle 是叔叔、舅舅。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "brother",
+        "亲属称谓",
+        "文化常识"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_2_04",
+      "kp_id": "cnm_p_yingyu_3b_2_2",
+      "type": "single",
+      "stem": "妈妈指着照片上的一位女士问你 Who's that woman?，你应回答（ ）",
+      "options": [
+        "She's my mother.",
+        "He's my father.",
+        "It's a woman.",
+        "She's my mother?"
+      ],
+      "answer": [
+        "She's my mother."
+      ],
+      "explanation": [
+        "woman 指女性，答语主语要用 she，即 She's my mother.",
+        "He's my father 用于回答 Who's that man?，性别弄反了。",
+        "答句是陈述句，句末用句号，不能用问号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Who's that woman",
+        "She's",
+        "人称代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_2_05",
+      "kp_id": "cnm_p_yingyu_3b_2_2",
+      "type": "fill",
+      "stem": "补全问答：— ____ that man? — He's my father.",
+      "options": [],
+      "answer": [
+        "Who's",
+        "Who is",
+        "who's"
+      ],
+      "explanation": [
+        "Who's that man? 意为「那个男人是谁？」，问人的身份。",
+        "Who's 是 Who is 的缩写，不要写成 Whose。",
+        "Whose 意为「谁的」，问的是所属关系，如 Whose book?"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Who's that man",
+        "Who's/Whose",
+        "缩写"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_2_06",
+      "kp_id": "cnm_p_yingyu_3b_2_2",
+      "type": "judge",
+      "stem": "判断：man 的复数是 men，woman 的复数是 women。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "man 的复数是不规则变化 men，不是 mans。",
+        "woman 的复数同样不规则，写作 women，不是 womans。",
+        "如 three men and two women 意为「三个男人和两个女人」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "man",
+        "woman",
+        "不规则复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_3_01",
+      "kp_id": "cnm_p_yingyu_3b_3_1",
+      "type": "single",
+      "stem": "长颈鹿的脖子很长，形容「高的」应当用哪个单词（ ）",
+      "options": [
+        "tall",
+        "short",
+        "fat",
+        "thin"
+      ],
+      "answer": [
+        "tall"
+      ],
+      "explanation": [
+        "tall 意为「高的」，用来描述长颈鹿的身高很合适。",
+        "short 是矮的、短的，fat 是胖的，thin 是瘦的。",
+        "描述动物可用 It's so tall. 意为「它好高」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "形容词",
+        "tall",
+        "动物描述"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_3_02",
+      "kp_id": "cnm_p_yingyu_3b_3_1",
+      "type": "fill",
+      "stem": "补全句子：The giraffe is very ____.（这只长颈鹿很高）",
+      "options": [],
+      "answer": [
+        "tall"
+      ],
+      "explanation": [
+        "由中文「很高」可知应填 tall，意为「高的」。",
+        "The giraffe is very tall 中 is 是系动词，后接形容词。",
+        "very 意为「非常」，用来加强语气。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "tall",
+        "very",
+        "形容词作表语"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_3_03",
+      "kp_id": "cnm_p_yingyu_3b_3_1",
+      "type": "single",
+      "stem": "与 fat（胖的）意思相反的单词是（ ）",
+      "options": [
+        "thin",
+        "tall",
+        "long",
+        "big"
+      ],
+      "answer": [
+        "thin"
+      ],
+      "explanation": [
+        "fat 意为「胖的」，反义词是 thin「瘦的」。",
+        "tall 对应 short，long 对应 short，big 对应 small。",
+        "The monkey is thin. 意为「这只猴子很瘦」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反义词",
+        "fat/thin",
+        "形容词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_3_04",
+      "kp_id": "cnm_p_yingyu_3b_3_2",
+      "type": "single",
+      "stem": "描述大象「它有长鼻子」，下面哪句正确（ ）",
+      "options": [
+        "It has a long nose.",
+        "It have a long nose.",
+        "It has long nose.",
+        "It is a long nose."
+      ],
+      "answer": [
+        "It has a long nose."
+      ],
+      "explanation": [
+        "主语 it 是第三人称单数，动词用 has，不能用 have。",
+        "nose 是可数名词单数，前面要加冠词 a。",
+        "It is a long nose 意为「它是一个长鼻子」，逻辑不通。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "It has",
+        "主谓一致",
+        "冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_3_05",
+      "kp_id": "cnm_p_yingyu_3b_3_2",
+      "type": "fill",
+      "stem": "补全句子：It ____ small eyes and big ears.（它有小眼睛和大耳朵）",
+      "options": [],
+      "answer": [
+        "has"
+      ],
+      "explanation": [
+        "主语 it 是第三人称单数，have 要变成 has。",
+        "small eyes 和 big ears 用 and 连接，都是复数。",
+        "完整句子为 It has small eyes and big ears。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "has",
+        "and 并列",
+        "外形描述"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_3_06",
+      "kp_id": "cnm_p_yingyu_3b_3_2",
+      "type": "judge",
+      "stem": "判断：句子 I have a long ruler. 与 It has a long tail. 中的 have 和 has 都用得正确。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "主语 I 是第一人称，用 have，如 I have a long ruler.",
+        "主语 It 是第三人称单数，用 has，如 It has a long tail.",
+        "主语是 he、she、it 时用 has，其余人称用 have。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "have/has",
+        "主谓一致",
+        "判断"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_4_01",
+      "kp_id": "cnm_p_yingyu_3b_4_1",
+      "type": "single",
+      "stem": "「在椅子下面」的英语是（ ）",
+      "options": [
+        "under the chair",
+        "on the chair",
+        "in the chair",
+        "at the chair"
+      ],
+      "answer": [
+        "under the chair"
+      ],
+      "explanation": [
+        "under 意为「在……下面」，under the chair 即「在椅子下面」。",
+        "on the chair 是在椅子上，in the chair 是在椅子里。",
+        "at 常表示在某个地点，如 at school。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "方位介词",
+        "under",
+        "位置表达"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_4_02",
+      "kp_id": "cnm_p_yingyu_3b_4_1",
+      "type": "fill",
+      "stem": "补全答语：— Where is my car? — It's ____ the box.（在盒子里）",
+      "options": [],
+      "answer": [
+        "in",
+        "in."
+      ],
+      "explanation": [
+        "in 意为「在……里面」，in the box 即「在盒子里」。",
+        "Where is my car? 问位置，答语 It's + 介词短语。",
+        "介词后接名词短语，the box 中的 the 不能省略。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "in",
+        "Where is",
+        "位置问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_4_03",
+      "kp_id": "cnm_p_yingyu_3b_4_1",
+      "type": "single",
+      "stem": "书在书桌上，用英语表示应当是（ ）",
+      "options": [
+        "on the desk",
+        "in the desk",
+        "under the desk",
+        "of the desk"
+      ],
+      "answer": [
+        "on the desk"
+      ],
+      "explanation": [
+        "on 意为「在……上面」，on the desk 即「在书桌上」。",
+        "in the desk 指在书桌里，under the desk 指在书桌下。",
+        "of 表示所属关系，不能表示位置。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "on",
+        "方位介词",
+        "位置表达"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_4_04",
+      "kp_id": "cnm_p_yingyu_3b_4_2",
+      "type": "single",
+      "stem": "别人问你 Is it in your bag?，东西确实在包里，你应回答（ ）",
+      "options": [
+        "Yes, it is.",
+        "No, it isn't.",
+        "Yes, I am.",
+        "Yes, it's."
+      ],
+      "answer": [
+        "Yes, it is."
+      ],
+      "explanation": [
+        "Is it ...? 的肯定简答是 Yes, it is.，不能用缩写 it's。",
+        "No, it isn't. 用于东西不在包里的情况。",
+        "Yes, I am. 答的是 Are you ...? 问句，主语不符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Is it",
+        "简答",
+        "Yes, it is"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_4_05",
+      "kp_id": "cnm_p_yingyu_3b_4_2",
+      "type": "fill",
+      "stem": "补全否定简答：— Is it under the chair? — No, it ____.",
+      "options": [],
+      "answer": [
+        "isn't",
+        "is not",
+        "isn't."
+      ],
+      "explanation": [
+        "Is it ...? 的否定简答是 No, it isn't.，意为「不，它不在」。",
+        "isn't 是 is not 的缩写形式。",
+        "简答中主语 it 不能换成 this 或 that。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "否定简答",
+        "isn't",
+        "缩写"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_4_06",
+      "kp_id": "cnm_p_yingyu_3b_4_2",
+      "type": "judge",
+      "stem": "判断：一般疑问句 Is it in your bag? 的句末应当用问号。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Is it in your bag? 是一般疑问句，句末必须用问号。",
+        "疑问句把 is 提到句首，语调用升调。",
+        "答语 Yes, it is. 是陈述句，句末才用句号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般疑问句",
+        "标点",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_5_01",
+      "kp_id": "cnm_p_yingyu_3b_5_1",
+      "type": "single",
+      "stem": "「苹果」的英语单词是下面哪一个（ ）",
+      "options": [
+        "apple",
+        "pear",
+        "orange",
+        "banana"
+      ],
+      "answer": [
+        "apple"
+      ],
+      "explanation": [
+        "apple 意为「苹果」，复数是 apples。",
+        "pear 是梨，orange 是橙子，banana 是香蕉。",
+        "apple 以元音音素开头，「一个苹果」说 an apple。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "水果词汇",
+        "apple",
+        "冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_5_02",
+      "kp_id": "cnm_p_yingyu_3b_5_1",
+      "type": "fill",
+      "stem": "补全对话：— Do you like pears? — Yes, I ____.",
+      "options": [],
+      "answer": [
+        "do",
+        "do."
+      ],
+      "explanation": [
+        "Do you like ...? 的肯定简答是 Yes, I do.",
+        "do 在这里是助动词，与问句中的 Do 对应。",
+        "否定简答是 No, I don't.，不能说 Yes, I like."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Do you like",
+        "简答",
+        "助动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_5_03",
+      "kp_id": "cnm_p_yingyu_3b_5_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「西瓜」（ ）",
+      "options": [
+        "watermelon",
+        "strawberry",
+        "grape",
+        "pear"
+      ],
+      "answer": [
+        "watermelon"
+      ],
+      "explanation": [
+        "watermelon 意为「西瓜」，由 water 和 melon 合成。",
+        "strawberry 是草莓，grape 是葡萄，pear 是梨。",
+        "「一块西瓜」说 a piece of watermelon。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "watermelon",
+        "水果词汇",
+        "合成词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_5_04",
+      "kp_id": "cnm_p_yingyu_3b_5_2",
+      "type": "single",
+      "stem": "你不喜欢吃葡萄，下面哪句表达正确（ ）",
+      "options": [
+        "I don't like grapes.",
+        "I not like grapes.",
+        "I don't like grape.",
+        "I no like grapes."
+      ],
+      "answer": [
+        "I don't like grapes."
+      ],
+      "explanation": [
+        "表达不喜欢用 don't like，don't 是 do not 的缩写。",
+        "grapes 是可数名词，指一类水果时用复数。",
+        "I not like 和 I no like 都缺了助动词 do，语法错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "don't like",
+        "否定句",
+        "复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_5_05",
+      "kp_id": "cnm_p_yingyu_3b_5_2",
+      "type": "fill",
+      "stem": "补全句子：I like ____ very much.（我非常喜欢苹果）",
+      "options": [],
+      "answer": [
+        "apples",
+        "apple"
+      ],
+      "explanation": [
+        "like 后表示喜欢某类事物，可数名词一般用复数 apples。",
+        "very much 意为「非常」，放在句末加强语气。",
+        "完整的句子是 I like apples very much。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "I like",
+        "very much",
+        "名词复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_5_06",
+      "kp_id": "cnm_p_yingyu_3b_5_2",
+      "type": "judge",
+      "stem": "判断：别人递给你梨说 Have some pears.，你不喜欢时可以说 Sorry, I don't like pears.。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "拒绝别人的好意先说 Sorry，是礼貌的表达。",
+        "I don't like pears. 意为「我不喜欢梨」，pears 用复数。",
+        "直接说 No 显得生硬，不符合英语交际习惯。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "委婉拒绝",
+        "Sorry",
+        "餐桌交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_6_01",
+      "kp_id": "cnm_p_yingyu_3b_6_1",
+      "type": "single",
+      "stem": "数字「十三」对应的英语单词是（ ）",
+      "options": [
+        "thirteen",
+        "thirty",
+        "fifteen",
+        "fourteen"
+      ],
+      "answer": [
+        "thirteen"
+      ],
+      "explanation": [
+        "thirteen 意为「十三」，词尾是 -teen。",
+        "thirty 是三十，词尾是 -ty，两者容易混淆。",
+        "fifteen 是十五，fourteen 是十四。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "数字",
+        "thirteen",
+        "11-20"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_6_02",
+      "kp_id": "cnm_p_yingyu_3b_6_1",
+      "type": "fill",
+      "stem": "补全句子：Eleven, twelve, ____, fourteen, fifteen.（填 13）",
+      "options": [],
+      "answer": [
+        "thirteen"
+      ],
+      "explanation": [
+        "11 到 15 的顺序是 eleven, twelve, thirteen, fourteen, fifteen。",
+        "thirteen 意为「十三」，注意拼写是 th- 开头，不是 threeteen。",
+        "13 到 19 的词尾都是 -teen，如 sixteen、seventeen。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "thirteen",
+        "数字顺序",
+        "拼写"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_6_03",
+      "kp_id": "cnm_p_yingyu_3b_6_1",
+      "type": "single",
+      "stem": "20 的英语单词是下面哪一个（ ）",
+      "options": [
+        "twenty",
+        "twelve",
+        "twelfth",
+        "twenties"
+      ],
+      "answer": [
+        "twenty"
+      ],
+      "explanation": [
+        "twenty 意为「二十」，是 1-20 的最后一个数字。",
+        "twelve 是十二，词尾是 -ve，与 twenty 完全不同。",
+        "twenties 是 twenty 的复数形式，twelfth 是序数词第十二。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "twenty",
+        "数字",
+        "拼写辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_6_04",
+      "kp_id": "cnm_p_yingyu_3b_6_2",
+      "type": "fill",
+      "stem": "补全问答：— How many kites do you see? — I see ____.（12 只）",
+      "options": [],
+      "answer": [
+        "twelve",
+        "12",
+        "Twelve"
+      ],
+      "explanation": [
+        "How many ... do you see? 意为「你看见多少个……？」。",
+        "12 的英语是 twelve，注意拼写不是 twelf。",
+        "完整答句可说 I see twelve kites，名词要用复数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "How many",
+        "twelve",
+        "数量问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_6_05",
+      "kp_id": "cnm_p_yingyu_3b_6_2",
+      "type": "single",
+      "stem": "句子 I see fifteen balloons. 中 balloons 用了复数，原因是（ ）",
+      "options": [
+        "数量超过一个，可数名词要用复数",
+        "balloon 是不可数名词",
+        "fifteen 后面必须加 s",
+        "复数表示更喜欢气球"
+      ],
+      "answer": [
+        "数量超过一个，可数名词要用复数"
+      ],
+      "explanation": [
+        "balloon 是可数名词，数量是 15 个，必须用复数 balloons。",
+        "不可数名词没有复数形式，如 water、rice。",
+        "fifteen 是数字，与词尾 s 无关，词尾 s 加在名词上。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "名词复数",
+        "balloons",
+        "可数名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3b_6_06",
+      "kp_id": "cnm_p_yingyu_3b_6_2",
+      "type": "judge",
+      "stem": "判断：提问数量时可以说 How many water do you see?。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "How many 后面只能接可数名词复数，water 是不可数名词。",
+        "水要用 How much water 提问，如 How much water?",
+        "正确说法如 How many kites do you see? 风筝是可数的。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "How many",
+        "可数不可数",
+        "water"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1483 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "9a",
+    "stage": "初中",
+    "grade": "九年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_math_9a_1_1",
+      "name": "一元二次方程及其解法",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一章 一元二次方程",
+      "section": "21.1 一元二次方程 21.2 解一元二次方程",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_4_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·一元二次方程解法",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "只含一个未知数、未知数的最高次数是 2 的整式方程叫一元二次方程，一般形式 ax²+bx+c = 0（a≠0）",
+        "解法有直接开平方法、配方法、公式法、因式分解法",
+        "求根公式：x = [−b±√(b²−4ac)]÷(2a)（b²−4ac≥0）",
+        "判别式 Δ = b²−4ac：Δ>0 有两个不等实根，Δ = 0 有两个相等实根，Δ<0 无实根"
+      ],
+      "confusions": [
+        "忽略 a≠0 这一前提，把 ax²+bx+c = 0 都当一元二次方程",
+        "用公式法时把 −b 的符号写错，或分母漏乘 2a",
+        "因式分解后直接除以含未知数的因式，导致漏根"
+      ],
+      "typical_types": [
+        "选择合适的方法解方程",
+        "由判别式判断根的情况",
+        "由根求字母系数的取值范围"
+      ],
+      "mastery_signs": [
+        "能解 x²−5x+6 = 0 得 x=2 或 x=3",
+        "能由 Δ = 9−8 = 1>0 判断有两个不等实根"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_1_2",
+      "name": "一元二次方程的应用",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一章 一元二次方程",
+      "section": "21.3 实际问题与一元二次方程",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·方程应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "列一元二次方程解应用题的一般步骤：审题、设未知数、列方程、解方程、检验、作答",
+        "常见模型：增长率问题 a(1+x)ⁿ = b、面积问题、销售利润问题",
+        "必须检验方程的根是否符合实际意义，负根或超范围的根要舍去",
+        "平均增长率问题中要注意是连续 n 次增长，指数为 n"
+      ],
+      "confusions": [
+        "增长率问题中把 a(1+x)² 写成 a(1+2x)",
+        "解出两根后不检验实际意义，把负数或不合理的根也留下",
+        "面积问题中把边长关系与面积公式混淆"
+      ],
+      "typical_types": [
+        "增长率问题",
+        "面积与几何图形问题",
+        "销售利润问题"
+      ],
+      "mastery_signs": [
+        "能由 2 年增长列出 100(1+x)² = 121",
+        "能舍去不符合实际的负根"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_2_1",
+      "name": "二次函数的图象与性质",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二章 二次函数",
+      "section": "22.1 二次函数的图象和性质",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·二次函数",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "y = ax²+bx+c（a≠0）叫二次函数，图象是抛物线",
+        "a>0 开口向上、a<0 开口向下；|a| 越大开口越小",
+        "对称轴是直线 x = −b/(2a)，顶点坐标是 (−b/(2a), (4ac−b²)/(4a))",
+        "a>0 时抛物线有最低点，函数有最小值；a<0 时有最大值"
+      ],
+      "confusions": [
+        "把对称轴写成 x = b/(2a)，漏掉负号",
+        "认为 |a| 越大开口越大，实际是越小",
+        "配方时在括号外忘记乘 a，导致顶点坐标算错"
+      ],
+      "typical_types": [
+        "求顶点与对称轴",
+        "判断开口方向与增减性",
+        "配方化一般式为顶点式"
+      ],
+      "mastery_signs": [
+        "能说出 y = −2x² 开口向下",
+        "能由 y = x²−4x+3 求出对称轴 x = 2"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_2_2",
+      "name": "二次函数与一元二次方程",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二章 二次函数",
+      "section": "22.2 二次函数与一元二次方程",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9a_2_1",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_j_math_9a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·函数与方程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "抛物线 y = ax²+bx+c 与 x 轴交点的横坐标就是方程 ax²+bx+c = 0 的根",
+        "Δ>0 时抛物线与 x 轴有 2 个交点，Δ = 0 有 1 个，Δ<0 没有交点",
+        "二次函数的最值可用于求实际问题中的最大利润、最大面积",
+        "用图象法解不等式 ax²+bx+c>0，看抛物线在 x 轴上方的部分"
+      ],
+      "confusions": [
+        "把交点个数与 Δ 的关系记反",
+        "求最大利润时忽略自变量的实际取值范围，直接取顶点",
+        "把方程的两个根当作交点坐标的纵坐标"
+      ],
+      "typical_types": [
+        "由图象求方程的解",
+        "判断抛物线与 x 轴的交点个数",
+        "二次函数最值的实际应用"
+      ],
+      "mastery_signs": [
+        "能由两个交点 (−1,0)、(3,0) 写出方程的两根",
+        "能求出最大利润 450 元"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_3_1",
+      "name": "图形的旋转",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 3,
+      "chapter": "第三章 旋转",
+      "section": "23.1 图形的旋转",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7b_1_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·旋转",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "把一个图形绕某一点按某个方向转动一个角度，叫图形的旋转",
+        "旋转的三要素：旋转中心、旋转方向、旋转角度",
+        "旋转不改变图形的形状和大小，对应点到旋转中心的距离相等",
+        "对应点与旋转中心连线的夹角等于旋转角，旋转是中心对称的推广"
+      ],
+      "confusions": [
+        "旋转角找错，取成对应边与原边的夹角",
+        "认为旋转会改变图形的面积",
+        "旋转作图时把对应点的位置画到旋转中心的另一侧"
+      ],
+      "typical_types": [
+        "旋转的性质判断",
+        "旋转作图与坐标变化",
+        "旋转与全等综合"
+      ],
+      "mastery_signs": [
+        "能说出旋转后对应线段相等",
+        "能说出绕原点旋转 180° 后 (a,b) 变为 (−a,−b)"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_3_2",
+      "name": "中心对称与中心对称图形",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 3,
+      "chapter": "第三章 旋转",
+      "section": "23.2 中心对称",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·中心对称",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "把一个图形绕某一点旋转 180° 后能与另一个图形重合，这两个图形成中心对称",
+        "中心对称的两个图形，对应点的连线都经过对称中心且被对称中心平分",
+        "中心对称图形是自身绕对称中心旋转 180° 后能与自身重合的图形",
+        "关于原点对称的点的坐标：横纵坐标都互为相反数"
+      ],
+      "confusions": [
+        "把中心对称图形与两个图形成中心对称混淆",
+        "关于原点对称时只把一个坐标变号",
+        "认为平行四边形是轴对称图形（它只是中心对称图形）"
+      ],
+      "typical_types": [
+        "识别中心对称图形",
+        "求关于对称中心的坐标",
+        "中心对称与坐标"
+      ],
+      "mastery_signs": [
+        "能说出平行四边形是中心对称图形",
+        "能求 (2,−3) 关于原点的对称点 (−2,3)"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_4_1",
+      "name": "圆的有关性质",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 4,
+      "chapter": "第四章 圆",
+      "section": "24.1 圆的有关性质",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·圆的性质",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "圆上各点到圆心的距离都等于半径，圆是轴对称图形也是中心对称图形",
+        "垂径定理：垂直于弦的直径平分弦，并且平分弦所对的两条弧",
+        "在同圆或等圆中，同弧或等弧所对的圆周角相等，都等于该弧所对圆心角的一半",
+        "直径所对的圆周角是直角，90° 的圆周角所对的弦是直径"
+      ],
+      "confusions": [
+        "把圆周角与圆心角的倍数关系弄反，如以为圆心角是圆周角的 1/2",
+        "使用垂径定理时不作半径构造直角三角形，导致无法求弦长",
+        "认为相等的弦所对的圆周角一定相等，忽略两弧互补的情形"
+      ],
+      "typical_types": [
+        "垂径定理求弦长与半径",
+        "圆周角定理求角",
+        "直径所对圆周角是直角"
+      ],
+      "mastery_signs": [
+        "能由半径 5、弦长 8 求出弦心距 3",
+        "能由圆心角 80° 求出圆周角 40°"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_4_2",
+      "name": "点、直线与圆的位置关系",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 4,
+      "chapter": "第四章 圆",
+      "section": "24.2 点和圆、直线和圆的位置关系",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·切线判定",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "点与圆的位置由点到圆心的距离 d 与半径 r 比较：d>r 在圆外，d = r 在圆上，d<r 在圆内",
+        "直线与圆的位置由圆心到直线的距离 d 与 r 比较：d>r 相离、d = r 相切、d<r 相交",
+        "圆的切线垂直于过切点的半径",
+        "经过半径外端且垂直于这条半径的直线是圆的切线"
+      ],
+      "confusions": [
+        "判定切线时只写「直线与圆有一个公共点」，不写垂直条件",
+        "已知切线时忘记连接圆心与切点得到垂直关系",
+        "把「d = r」与「d<r」的对应关系记反"
+      ],
+      "typical_types": [
+        "判断位置关系",
+        "切线的判定与性质",
+        "切线长定理"
+      ],
+      "mastery_signs": [
+        "能由 d = 3、r = 5 判断相交",
+        "能由切线垂直于半径求出∠OTA=90°"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_4_3",
+      "name": "弧长、扇形面积与圆锥侧面展开",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 4,
+      "chapter": "第四章 圆",
+      "section": "24.4 弧长和扇形面积",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·弧长扇形面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "弧长公式 l = nπr÷180，其中 n 是圆心角的度数",
+        "扇形面积公式 S = nπr²÷360，也可写成 S = (1/2)lr",
+        "圆锥侧面展开图是扇形，扇形的弧长等于圆锥底面圆的周长，扇形半径是圆锥母线长",
+        "圆锥的侧面积 = πrl，其中 r 是底面半径、l 是母线长"
+      ],
+      "confusions": [
+        "弧长公式中用直径代替半径",
+        "圆锥问题中把底面半径与母线长混用",
+        "扇形面积公式中把 r 漏平方"
+      ],
+      "typical_types": [
+        "弧长与扇形面积计算",
+        "圆锥侧面积与全面积",
+        "阴影部分面积"
+      ],
+      "mastery_signs": [
+        "能算圆心角 90°、半径 4 的弧长 2π",
+        "能由底面半径 3、母线 5 求出侧面积 15π"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_5_1",
+      "name": "随机事件与概率",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 5,
+      "chapter": "第五章 概率初步",
+      "section": "25.1 随机事件与概率 25.2 用列举法求概率",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_5_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·概率计算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "在一定条件下必然发生的事件叫必然事件，必然不发生叫不可能事件，可能发生也可能不发生叫随机事件",
+        "概率是刻画随机事件发生可能性大小的数值，0≤P(A)≤1",
+        "P(必然事件) = 1，P(不可能事件) = 0",
+        "古典概型 P(A) = 事件 A 包含的结果数 ÷ 所有等可能结果总数"
+      ],
+      "confusions": [
+        "认为概率大就一定会发生，把频率与概率等同",
+        "列举结果时遗漏或重复，导致总数不对",
+        "用列表法或树状图时把有序与无序情形混在一起"
+      ],
+      "typical_types": [
+        "判断事件类型",
+        "用列举法求概率",
+        "用频率估计概率"
+      ],
+      "mastery_signs": [
+        "能判断「掷一枚硬币正面朝上」是随机事件",
+        "能算出掷两枚硬币都正面的概率 1/4"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9a_5_2",
+      "name": "用频率估计概率",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 5,
+      "chapter": "第五章 概率初步",
+      "section": "25.3 用频率估计概率",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·频率估计概率",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "当试验次数很大时，事件发生的频率会稳定在某个常数附近，这个常数就是概率的估计值",
+        "频率是试验值，随试验变化；概率是确定的数，不随试验改变",
+        "用频率估计概率适用于结果不是等可能的情形，如抛图钉、种子发芽",
+        "试验次数越多，频率越接近概率，估计越可靠"
+      ],
+      "confusions": [
+        "把某次试验的频率直接当作概率的精确值",
+        "认为试验次数少时频率也能准确反映概率",
+        "把概率写成百分数以外的形式，如把 0.62 写成 62"
+      ],
+      "typical_types": [
+        "由频率估计概率",
+        "判断频率与概率的关系",
+        "用频率解决实际问题"
+      ],
+      "mastery_signs": [
+        "能由 620÷1000 = 0.62 估计概率",
+        "能说明试验次数越多估计越可靠"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_9a_1_1_01",
+      "kp_id": "cnm_j_math_9a_1_1",
+      "type": "single",
+      "stem": "方程 x²−5x+6 = 0 的两个根是（ ）",
+      "options": [
+        "x=2 或 x=3",
+        "x=−2 或 x=−3",
+        "x=2 或 x=−3",
+        "x=−2 或 x=3"
+      ],
+      "answer": [
+        "x=2 或 x=3"
+      ],
+      "explanation": [
+        "用因式分解法：找两个数，积为 6、和为 −5。",
+        "这两个数是 −2 和 −3，故 x²−5x+6 = (x−2)(x−3) = 0。",
+        "所以 x = 2 或 x = 3；检验：2²−5×2+6 = 4−10+6 = 0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "因式分解法",
+        "十字相乘"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_1_02",
+      "kp_id": "cnm_j_math_9a_1_1",
+      "type": "fill",
+      "stem": "方程 x² = 9 的解是____。",
+      "options": [],
+      "answer": [
+        "x=±3",
+        "x=3或x=-3",
+        "3或-3",
+        "±3",
+        "x₁=3,x₂=-3"
+      ],
+      "explanation": [
+        "用直接开平方法，两边开平方。",
+        "注意开平方要取正负两个值：x = ±3。",
+        "检验：3² = 9，(−3)² = 9，两个都成立，不能只写 x = 3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "直接开平方法",
+        "漏解"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_1_03",
+      "kp_id": "cnm_j_math_9a_1_1",
+      "type": "single",
+      "stem": "关于 x 的方程 x²−2x+m = 0 有两个相等的实数根，则 m 的值是（ ）",
+      "options": [
+        "1",
+        "0",
+        "−1",
+        "2"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "方程有两个相等实根，说明判别式 Δ = 0。",
+        "Δ = (−2)²−4×1×m = 4−4m，令 4−4m = 0。",
+        "解得 m = 1；检验：x²−2x+1 = (x−1)² = 0，根为 x₁ = x₂ = 1。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "判别式",
+        "两个相等实根"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_1_04",
+      "kp_id": "cnm_j_math_9a_1_1",
+      "type": "single",
+      "stem": "若关于 x 的方程 (m−1)x²+2x+1 = 0 是一元二次方程，则 m 的取值范围是（ ）",
+      "options": [
+        "m≠1",
+        "m=1",
+        "m>1",
+        "m≥1"
+      ],
+      "answer": [
+        "m≠1"
+      ],
+      "explanation": [
+        "一元二次方程要求二次项系数不为 0。",
+        "这里二次项系数是 m−1，所以 m−1≠0。",
+        "解得 m≠1；若 m = 1，方程变成 2x+1 = 0，是一次方程。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一元二次方程定义",
+        "二次项系数不为0"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_2_01",
+      "kp_id": "cnm_j_math_9a_1_2",
+      "type": "single",
+      "stem": "某商品原价 100 元，连续两次涨价，每次涨价的百分率相同，涨价后售价为 121 元。设每次涨价的百分率为 x，则所列方程是（ ）",
+      "options": [
+        "100(1+x)²=121",
+        "100(1+2x)=121",
+        "100(1+x²)=121",
+        "100(1+x)=121"
+      ],
+      "answer": [
+        "100(1+x)²=121"
+      ],
+      "explanation": [
+        "第 1 次涨价后价格为 100(1+x) 元。",
+        "第 2 次涨价在第 1 次基础上再乘 (1+x)：100(1+x)(1+x) = 100(1+x)²。",
+        "由售价 121 元得 100(1+x)² = 121；解得 (1+x)² = 1.21，x = 0.1，即 10%。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "增长率问题",
+        "连续两次增长"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_2_02",
+      "kp_id": "cnm_j_math_9a_1_2",
+      "type": "fill",
+      "stem": "某商品原价 200 元，连续两次降价，每次降价的百分率都是 10%，则两次降价后的价格是____元。",
+      "options": [],
+      "answer": [
+        "162",
+        "162元"
+      ],
+      "explanation": [
+        "第一次降价后价格 = 200×(1−10%) = 200×0.9 = 180 元。",
+        "第二次再降 10%：180×0.9 = 162 元。",
+        "也可直接用公式 200(1−0.1)² = 200×0.81 = 162 元。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "降低率问题",
+        "连续两次降价",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_2_03",
+      "kp_id": "cnm_j_math_9a_1_2",
+      "type": "single",
+      "stem": "用一根长 20 cm 的铁丝围成一个面积为 24 cm² 的矩形，则这个矩形的长是（ ）",
+      "options": [
+        "6 cm",
+        "4 cm",
+        "8 cm",
+        "12 cm"
+      ],
+      "answer": [
+        "6 cm"
+      ],
+      "explanation": [
+        "设长为 x cm，则宽为 20÷2−x = (10−x) cm。",
+        "由面积得 x(10−x) = 24，整理为 x²−10x+24 = 0。",
+        "分解得 (x−4)(x−6) = 0，所以 x = 4 或 x = 6，长取较大值 6。",
+        "检验：6×4 = 24 cm²，且 2×(6+4) = 20 cm，符合题意。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "面积问题",
+        "一元二次方程应用",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9a_1_2_04",
+      "kp_id": "cnm_j_math_9a_1_2",
+      "type": "single",
+      "stem": "某商品每件成本 40 元，售价为 60 元时每月可卖出 200 件。若售价每降低 1 元，月销量增加 20 件。要使月利润为 4500 元，售价应定为（ ）",
+      "options": [
+        "55 元",
+        "50 元",
+        "45 元",
+        "58 元"
+      ],
+      "answer": [
+        "55 元"
+      ],
+      "explanation": [
+        "设售价降低 x 元，则每件利润 (60−40−x) = (20−x) 元，月销量 (200+20x) 件。",
+        "由月利润 4500 元得 (20−x)(200+20x) = 4500。",
+        "展开得 4000+200x−20x² = 4500，整理为 x²−10x+25 = 0。",
+        "即 (x−5)² = 0，x = 5，故售价为 60−5 = 55 元；检验：(15)(300) = 4500。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "销售利润问题",
+        "二次方程应用"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_1_01",
+      "kp_id": "cnm_j_math_9a_2_1",
+      "type": "single",
+      "stem": "抛物线 y = −2x²+4x−1 的开口方向和对称轴分别是（ ）",
+      "options": [
+        "开口向下，对称轴 x=1",
+        "开口向上，对称轴 x=1",
+        "开口向下，对称轴 x=−1",
+        "开口向下，对称轴 x=2"
+      ],
+      "answer": [
+        "开口向下，对称轴 x=1"
+      ],
+      "explanation": [
+        "二次项系数 a = −2<0，所以抛物线开口向下。",
+        "对称轴为 x = −b/(2a) = −4÷(2×(−2)) = −4÷(−4)。",
+        "计算得对称轴 x = 1；顶点纵坐标为 y = −2+4−1 = 1，顶点是 (1,1)。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "开口方向",
+        "对称轴公式"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_1_02",
+      "kp_id": "cnm_j_math_9a_2_1",
+      "type": "fill",
+      "stem": "二次函数 y = x²−4x+3 的顶点坐标是____。",
+      "options": [],
+      "answer": [
+        "(2,-1)",
+        "(2，-1)",
+        "(2,−1)"
+      ],
+      "explanation": [
+        "配方：y = x²−4x+4−4+3 = (x−2)²−1。",
+        "由此可知顶点横坐标为 2，纵坐标为 −1。",
+        "所以顶点坐标是 (2, −1)；也可用 x = −b/(2a) = 4÷2 = 2 验证。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "配方法",
+        "顶点坐标"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_1_03",
+      "kp_id": "cnm_j_math_9a_2_1",
+      "type": "single",
+      "stem": "二次函数 y = x²−2x−3 的图象与 x 轴交点的个数是（ ）",
+      "options": [
+        "2 个",
+        "1 个",
+        "0 个",
+        "3 个"
+      ],
+      "answer": [
+        "2 个"
+      ],
+      "explanation": [
+        "与 x 轴交点个数由判别式 Δ = b²−4ac 决定。",
+        "Δ = (−2)²−4×1×(−3) = 4+12 = 16。",
+        "因为 16>0，所以有 2 个交点，交点坐标为 (−1,0) 和 (3,0)。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "判别式",
+        "交点个数"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_1_04",
+      "kp_id": "cnm_j_math_9a_2_1",
+      "type": "single",
+      "stem": "已知二次函数 y = ax²+bx+c 的图象开口向上，且经过点 (0, 3)、(2, 3)，则它的对称轴是（ ）",
+      "options": [
+        "x=1",
+        "x=2",
+        "x=0",
+        "x=3"
+      ],
+      "answer": [
+        "x=1"
+      ],
+      "explanation": [
+        "点 (0,3) 与 (2,3) 的纵坐标相同，说明两点关于对称轴对称。",
+        "对称轴是这两点连线的垂直平分线，横坐标为 (0+2)÷2 = 1。",
+        "所以对称轴是直线 x = 1；开口向上不影响对称轴位置。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "对称性",
+        "对称轴求法"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_2_01",
+      "kp_id": "cnm_j_math_9a_2_2",
+      "type": "single",
+      "stem": "抛物线 y = x²−4x+3 与 x 轴的两个交点坐标是（ ）",
+      "options": [
+        "(−1,0) 和 (3,0)",
+        "(1,0) 和 (3,0)",
+        "(1,0) 和 (−3,0)",
+        "(0,0) 和 (3,0)"
+      ],
+      "answer": [
+        "(−1,0) 和 (3,0)"
+      ],
+      "explanation": [
+        "与 x 轴交点处 y = 0，即解方程 x²−4x+3 = 0。",
+        "因式分解得 (x−1)(x−3) = 0，所以 x = 1 或 x = 3。",
+        "交点坐标是 (1,0) 和 (3,0)，注意写成坐标时要补上纵坐标 0。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "函数与方程",
+        "交点坐标"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_2_02",
+      "kp_id": "cnm_j_math_9a_2_2",
+      "type": "fill",
+      "stem": "若二次函数 y = x²+2x+m 的图象与 x 轴只有一个交点，则 m = ____。",
+      "options": [],
+      "answer": [
+        "1"
+      ],
+      "explanation": [
+        "与 x 轴只有一个交点，说明判别式 Δ = 0。",
+        "Δ = 2²−4×1×m = 4−4m，令 4−4m = 0。",
+        "解得 m = 1；检验：y = x²+2x+1 = (x+1)²，与 x 轴切于 (−1,0)。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "判别式",
+        "只有一个交点"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_2_03",
+      "kp_id": "cnm_j_math_9a_2_2",
+      "type": "single",
+      "stem": "某农场用 40 米长的篱笆围成一个矩形菜园，则菜园的最大面积是（ ）",
+      "options": [
+        "100 平方米",
+        "200 平方米",
+        "400 平方米",
+        "160 平方米"
+      ],
+      "answer": [
+        "100 平方米"
+      ],
+      "explanation": [
+        "设矩形一边长为 x 米，则邻边长为 (40÷2−x) = (20−x) 米。",
+        "面积 S = x(20−x) = −x²+20x = −(x−10)²+100。",
+        "当 x = 10 时 S 取最大值 100 平方米，此时是边长 10 米的正方形。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "二次函数最值",
+        "面积问题",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9a_2_2_04",
+      "kp_id": "cnm_j_math_9a_2_2",
+      "type": "single",
+      "stem": "二次函数 y = −(x−2)²+5 的最大值是（ ）",
+      "options": [
+        "5",
+        "−5",
+        "2",
+        "−2"
+      ],
+      "answer": [
+        "5"
+      ],
+      "explanation": [
+        "抛物线 y = −(x−2)²+5 的 a = −1<0，开口向下。",
+        "开口向下时顶点处取最大值，顶点纵坐标为 5。",
+        "所以当 x = 2 时，y 的最大值是 5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "顶点式",
+        "最大值"
+      ]
+    },
+    {
+      "id": "q_math_9a_3_1_01",
+      "kp_id": "cnm_j_math_9a_3_1",
+      "type": "single",
+      "stem": "把点 (2, 3) 绕原点旋转 180° 后得到的点的坐标是（ ）",
+      "options": [
+        "(−2, −3)",
+        "(−2, 3)",
+        "(2, −3)",
+        "(3, 2)"
+      ],
+      "answer": [
+        "(−2, −3)"
+      ],
+      "explanation": [
+        "绕原点旋转 180° 相当于关于原点成中心对称。",
+        "对应点的横、纵坐标都变为原来的相反数。",
+        "所以 (2,3) 变为 (−2,−3)；这也符合中心对称的坐标规律。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转180°",
+        "关于原点对称"
+      ]
+    },
+    {
+      "id": "q_math_9a_3_1_02",
+      "kp_id": "cnm_j_math_9a_3_1",
+      "type": "fill",
+      "stem": "把一个图形绕某点旋转 90° 后，所得图形与原来图形的面积之比是____。",
+      "options": [],
+      "answer": [
+        "1:1",
+        "1：1",
+        "1"
+      ],
+      "explanation": [
+        "旋转不改变图形的形状和大小，属于合同变换。",
+        "旋转前后两个图形全等，面积必然相等。",
+        "所以面积之比为 1:1，即旋转前后面积不变。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转的性质",
+        "面积不变"
+      ]
+    },
+    {
+      "id": "q_math_9a_3_1_03",
+      "kp_id": "cnm_j_math_9a_3_1",
+      "type": "single",
+      "stem": "把 △ABC 绕点 O 顺时针旋转 60° 得到 △A′B′C′，则下列结论一定成立的是（ ）",
+      "options": [
+        "OA = OA′",
+        "∠AOB = 60°",
+        "OB = AB",
+        "∠AOA′ = 90°"
+      ],
+      "answer": [
+        "OA = OA′"
+      ],
+      "explanation": [
+        "旋转后对应点到旋转中心的距离相等，故 OA = OA′。",
+        "旋转角是 60°，指 ∠AOA′ = 60°，而非 ∠AOB = 60°。",
+        "旋转后图形全等，得到 AB = A′B′，与 OB = AB 无关。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转的性质",
+        "旋转角",
+        "对应线段相等"
+      ]
+    },
+    {
+      "id": "q_math_9a_3_2_01",
+      "kp_id": "cnm_j_math_9a_3_2",
+      "type": "single",
+      "stem": "点 P(−3, 2) 关于原点的对称点的坐标是（ ）",
+      "options": [
+        "(3, −2)",
+        "(−3, −2)",
+        "(3, 2)",
+        "(2, −3)"
+      ],
+      "answer": [
+        "(3, −2)"
+      ],
+      "explanation": [
+        "关于原点对称，横坐标变相反数、纵坐标也变相反数。",
+        "横坐标 −3 变为 3，纵坐标 2 变为 −2。",
+        "所以对称点坐标是 (3, −2)；只变 1 个坐标就成了关于坐标轴对称。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "关于原点对称",
+        "坐标变号"
+      ]
+    },
+    {
+      "id": "q_math_9a_3_2_02",
+      "kp_id": "cnm_j_math_9a_3_2",
+      "type": "fill",
+      "stem": "平行四边形、等腰三角形、圆、正六边形这 4 个图形中，是中心对称图形的有____个。",
+      "options": [],
+      "answer": [
+        "3",
+        "３"
+      ],
+      "explanation": [
+        "中心对称图形绕对称中心旋转 180° 后能与自身重合。",
+        "平行四边形、圆、正六边形都是中心对称图形，共 3 个。",
+        "等腰三角形不是中心对称图形，旋转 180° 后方向相反，不能重合。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "中心对称图形",
+        "平行四边形",
+        "圆的对称性"
+      ]
+    },
+    {
+      "id": "q_math_9a_3_2_03",
+      "kp_id": "cnm_j_math_9a_3_2",
+      "type": "single",
+      "stem": "若点 A(a, 3) 与点 B(−2, b) 关于原点对称，则 a+b 的值是（ ）",
+      "options": [
+        "−1",
+        "1",
+        "5",
+        "−5"
+      ],
+      "answer": [
+        "−1"
+      ],
+      "explanation": [
+        "关于原点对称，两点的横坐标互为相反数、纵坐标也互为相反数。",
+        "由横坐标得 a = −(−2) = 2；由纵坐标得 b = −3。",
+        "所以 a+b = 2+(−3) = −1；检验：A(2,3) 与 B(−2,−3) 关于原点对称。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "关于原点对称",
+        "求参数字母"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_1_01",
+      "kp_id": "cnm_j_math_9a_4_1",
+      "type": "single",
+      "stem": "⊙O 的半径是 5，圆心 O 到弦 AB 的距离是 3，则弦 AB 的长是（ ）",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "过 O 作 OC⊥AB 于 C，由垂径定理得 C 是 AB 的中点。",
+        "连接 OA，在 Rt△OAC 中 OA = 5、OC = 3。",
+        "由勾股定理 AC = √(5²−3²) = √16 = 4，所以 AB = 2×4 = 8。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "垂径定理",
+        "勾股定理",
+        "弦长"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_1_02",
+      "kp_id": "cnm_j_math_9a_4_1",
+      "type": "fill",
+      "stem": "⊙O 中，弧 AB 所对的圆心角是 80°，则弧 AB 所对的圆周角是____°。",
+      "options": [],
+      "answer": [
+        "40",
+        "40°"
+      ],
+      "explanation": [
+        "同弧所对的圆周角等于圆心角的一半。",
+        "圆周角 = 80°÷2 = 40°。",
+        "检验：反过来圆心角是圆周角的 2 倍，2×40° = 80°，与已知相符。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "圆周角定理",
+        "圆周角与圆心角"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_1_03",
+      "kp_id": "cnm_j_math_9a_4_1",
+      "type": "single",
+      "stem": "AB 是 ⊙O 的直径，点 C 在 ⊙O 上，若 ∠ABC = 35°，则 ∠BAC 的度数是（ ）",
+      "options": [
+        "55°",
+        "35°",
+        "70°",
+        "145°"
+      ],
+      "answer": [
+        "55°"
+      ],
+      "explanation": [
+        "AB 是直径，所以直径所对的圆周角 ∠ACB = 90°。",
+        "在 △ABC 中，∠BAC = 180°−90°−35°。",
+        "计算得 ∠BAC = 55°；这里用到三角形内角和为 180°。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "直径所对圆周角是直角",
+        "内角和"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_1_04",
+      "kp_id": "cnm_j_math_9a_4_1",
+      "type": "single",
+      "stem": "⊙O 的半径是 10，圆心 O 到直线 l 的距离是 8，则直线 l 与 ⊙O 的位置关系是（ ）",
+      "options": [
+        "相交",
+        "相切",
+        "相离",
+        "无法确定"
+      ],
+      "answer": [
+        "相交"
+      ],
+      "explanation": [
+        "判断直线与圆的位置，要比较圆心到直线的距离 d 与半径 r。",
+        "这里 d = 8、r = 10，8<10 即 d<r。",
+        "所以直线 l 与 ⊙O 相交，共有 2 个公共点。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "直线与圆位置关系",
+        "d 与 r 比较"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_2_01",
+      "kp_id": "cnm_j_math_9a_4_2",
+      "type": "single",
+      "stem": "PA 切 ⊙O 于点 A，OP = 5，OA = 3，则 PA 的长是（ ）",
+      "options": [
+        "4",
+        "8",
+        "2",
+        "√34"
+      ],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "切线垂直于过切点的半径，所以 OA⊥PA，∠OAP = 90°。",
+        "在 Rt△OAP 中，由勾股定理 PA² = OP²−OA²。",
+        "PA² = 25−9 = 16，所以 PA = 4。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "切线性质",
+        "勾股定理"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_2_02",
+      "kp_id": "cnm_j_math_9a_4_2",
+      "type": "fill",
+      "stem": "⊙O 的半径是 6，点 P 到圆心 O 的距离是 6，则点 P 与 ⊙O 的位置关系是点在____上。",
+      "options": [],
+      "answer": [
+        "圆",
+        "⊙O",
+        "圆周"
+      ],
+      "explanation": [
+        "判断点与圆的位置，要比较点 P 到圆心 O 的距离 d 与半径 r 的大小。",
+        "已知 d = 6、r = 6，即 d = r 成立。",
+        "所以点 P 在 ⊙O 上（即圆周上），不在圆内也不在圆外。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "点与圆位置关系",
+        "d=r"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_2_03",
+      "kp_id": "cnm_j_math_9a_4_2",
+      "type": "single",
+      "stem": "PA、PB 分别切 ⊙O 于 A、B 两点，若 ∠APB = 60°，则 ∠AOB 的度数是（ ）",
+      "options": [
+        "120°",
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "answer": [
+        "120°"
+      ],
+      "explanation": [
+        "切线垂直于过切点的半径，故 ∠OAP = ∠OBP = 90°。",
+        "在四边形 AOBP 中，内角和为 360°。",
+        "∠AOB = 360°−90°−90°−60° = 120°；这体现了切线长定理的图形。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "切线长定理",
+        "四边形内角和"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_3_01",
+      "kp_id": "cnm_j_math_9a_4_3",
+      "type": "single",
+      "stem": "半径为 4 cm、圆心角为 90° 的弧长是（ ）",
+      "options": [
+        "2π cm",
+        "4π cm",
+        "π cm",
+        "8π cm"
+      ],
+      "answer": [
+        "2π cm"
+      ],
+      "explanation": [
+        "弧长公式 l = nπr÷180，其中 n = 90、r = 4。",
+        "代入得 l = 90×π×4÷180 = π×4÷2。",
+        "所以 l = 2π cm；检验：圆心角 90° 占整圆 1/4，圆周长 8π 的 1/4 = 2π。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "弧长公式",
+        "用半径不用直径"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_3_02",
+      "kp_id": "cnm_j_math_9a_4_3",
+      "type": "fill",
+      "stem": "一个扇形的半径是 3，圆心角是 120°，则它的面积是____π。",
+      "options": [],
+      "answer": [
+        "3",
+        "3π"
+      ],
+      "explanation": [
+        "扇形面积公式 S = nπr²÷360，其中 n = 120、r = 3。",
+        "代入得 S = 120×π×9÷360 = π×9÷3。",
+        "所以 S = 3π；即半径为 3 的圆面积 9π 的 1/3 是 3π。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "扇形面积公式",
+        "r 要平方"
+      ]
+    },
+    {
+      "id": "q_math_9a_4_3_03",
+      "kp_id": "cnm_j_math_9a_4_3",
+      "type": "single",
+      "stem": "一个圆锥的底面半径是 3 cm，母线长是 5 cm，则它的侧面积是（ ）",
+      "options": [
+        "15π cm²",
+        "24π cm²",
+        "9π cm²",
+        "30π cm²"
+      ],
+      "answer": [
+        "15π cm²"
+      ],
+      "explanation": [
+        "圆锥侧面展开图是扇形，扇形半径等于母线长 5 cm。",
+        "扇形的弧长等于底面圆周长 2π×3 = 6π。",
+        "侧面积 = (1/2)×弧长×半径 = (1/2)×6π×5 = 15π cm²。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "圆锥侧面积",
+        "展开图",
+        "弧长等于底面周长"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_1_01",
+      "kp_id": "cnm_j_math_9a_5_1",
+      "type": "single",
+      "stem": "掷一枚质地均匀的硬币，正面朝上这一事件是（ ）",
+      "options": [
+        "随机事件",
+        "必然事件",
+        "不可能事件",
+        "确定事件"
+      ],
+      "answer": [
+        "随机事件"
+      ],
+      "explanation": [
+        "掷硬币前无法确定会出现哪一面，可能正面也可能反面。",
+        "可能发生也可能不发生的事件叫随机事件，共 2 种等可能结果。",
+        "所以正面朝上是随机事件，其概率为 1/2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "事件分类",
+        "随机事件"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_1_02",
+      "kp_id": "cnm_j_math_9a_5_1",
+      "type": "fill",
+      "stem": "掷一枚质地均匀的骰子，出现点数 3 的概率是____。",
+      "options": [],
+      "answer": [
+        "1/6",
+        "1/6",
+        "六分之一"
+      ],
+      "explanation": [
+        "骰子有 6 个面，点数 1 到 6 共 6 种等可能结果。",
+        "点数 3 只包含 1 种结果。",
+        "所以概率 = 1÷6 = 1/6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "古典概型",
+        "骰子"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_1_03",
+      "kp_id": "cnm_j_math_9a_5_1",
+      "type": "single",
+      "stem": "同时掷两枚质地均匀的硬币，两枚都正面朝上的概率是（ ）",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "3/4"
+      ],
+      "answer": [
+        "1/4"
+      ],
+      "explanation": [
+        "列举所有等可能结果：(正,正)、(正,反)、(反,正)、(反,反)，共 4 种。",
+        "两枚都正面朝上只对应 (正,正) 这 1 种结果。",
+        "所以概率 = 1÷4 = 1/4；误算成 1/2 是把 4 种结果当成了 2 种。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "列举法求概率",
+        "两枚硬币"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_1_04",
+      "kp_id": "cnm_j_math_9a_5_1",
+      "type": "single",
+      "stem": "一个不透明的袋子里装有 3 个红球和 2 个白球，这些球除颜色外都相同。从中任意摸出 1 个球是红球的概率是（ ）",
+      "options": [
+        "3/5",
+        "2/5",
+        "1/3",
+        "1/2"
+      ],
+      "answer": [
+        "3/5"
+      ],
+      "explanation": [
+        "袋子中共有 3+2 = 5 个球，每个球被摸到的可能性相同。",
+        "红球有 3 个，即包含 3 种结果。",
+        "所以摸到红球的概率 = 3÷5 = 3/5；白球概率才是 2/5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "古典概型",
+        "摸球",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_2_01",
+      "kp_id": "cnm_j_math_9a_5_2",
+      "type": "single",
+      "stem": "某小组用频率估计概率：抛一枚图钉 1000 次，钉尖朝上有 620 次，则估计钉尖朝上的概率约为（ ）",
+      "options": [
+        "0.62",
+        "0.38",
+        "0.5",
+        "62"
+      ],
+      "answer": [
+        "0.62"
+      ],
+      "explanation": [
+        "用频率估计概率：频率 = 频数 ÷ 试验次数。",
+        "抛 1000 次、钉尖朝上 620 次，频率 = 620÷1000 = 0.62。",
+        "所以估计概率约为 0.62；概率必须在 0 与 1 之间，不能写成 62。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "用频率估计概率",
+        "概率的取值范围"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_2_02",
+      "kp_id": "cnm_j_math_9a_5_2",
+      "type": "fill",
+      "stem": "某种子发芽试验中，播下 500 粒种子，有 450 粒发芽，则估计这种种子的发芽率是____。",
+      "options": [],
+      "answer": [
+        "0.9",
+        "90%"
+      ],
+      "explanation": [
+        "用频率估计概率：频率 = 发芽粒数 ÷ 播种总数。",
+        "450÷500 = 0.9。",
+        "所以估计发芽率是 0.9，即 90%；检验：500×0.9 = 450 粒。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "用频率估计概率",
+        "发芽率"
+      ]
+    },
+    {
+      "id": "q_math_9a_5_2_03",
+      "kp_id": "cnm_j_math_9a_5_2",
+      "type": "single",
+      "stem": "某射手在同一条件下射击，结果如下：射击 100 次中靶 90 次，射击 500 次中靶 445 次，射击 1000 次中靶 895 次。则估计他中靶的概率约为（ ）",
+      "options": [
+        "0.9",
+        "0.89",
+        "0.95",
+        "0.5"
+      ],
+      "answer": [
+        "0.9"
+      ],
+      "explanation": [
+        "计算各次频率：90÷100 = 0.90，445÷500 = 0.89，895÷1000 = 0.895。",
+        "频率稳定在 0.9 附近，试验次数越多越接近该值。",
+        "所以估计中靶概率约为 0.9；不能用某一次的 0.89 作为精确概率。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频率与概率",
+        "试验次数",
+        "稳定值"
+      ]
+    }
+  ]
+}

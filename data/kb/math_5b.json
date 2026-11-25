@@ -1,0 +1,1514 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "5b",
+    "stage": "小学",
+    "grade": "五年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_math_5b_1_1",
+      "name": "因数与倍数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 1,
+      "chapter": "第一章 因数与倍数",
+      "section": "1.1 因数和倍数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5a_6_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·因数倍数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "若 a×b=c（a、b、c 都是不为 0 的自然数），则 a 和 b 是 c 的因数，c 是 a 和 b 的倍数",
+        "一个数的因数个数是有限的，最小因数是 1，最大因数是它本身",
+        "一个数的倍数个数是无限的，最小倍数是它本身，没有最大倍数",
+        "一个数既是它本身的因数，也是它本身的倍数"
+      ],
+      "confusions": [
+        "认为一个数的倍数是有限的",
+        "把因数和倍数说反，如说 3 是 12 的倍数（在 12÷3=4 中 3 是因数）",
+        "求因数时漏掉 1 和它本身"
+      ],
+      "typical_types": [
+        "找一个数的全部因数",
+        "找一个数的倍数",
+        "因数与倍数关系的判断"
+      ],
+      "mastery_signs": [
+        "能写出 18 的全部因数：1、2、3、6、9、18",
+        "能说出 7 的最小倍数是 7"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_1_2",
+      "name": "2、5、3 的倍数特征",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 1,
+      "chapter": "第一章 因数与倍数",
+      "section": "1.2 2、5、3 的倍数的特征",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·倍数特征",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "个位是 0、2、4、6、8 的数是 2 的倍数；是 2 的倍数的数叫偶数（0 也是偶数），不是 2 的倍数的数叫奇数",
+        "个位是 0 或 5 的数是 5 的倍数",
+        "各位数字之和是 3 的倍数的数是 3 的倍数",
+        "个位是 0 的数同时是 2 和 5 的倍数"
+      ],
+      "confusions": [
+        "判断 3 的倍数时只看个位数字",
+        "认为 0 不是偶数",
+        "把奇偶性与是否是 3 的倍数混淆"
+      ],
+      "typical_types": [
+        "判断一个数是不是 2、5、3 的倍数",
+        "奇数偶数的判断",
+        "同时满足多个倍数特征的数"
+      ],
+      "mastery_signs": [
+        "能判断 435 是 3 和 5 的倍数（4+3+5=12）",
+        "能说出 60 既是 2、5 的倍数也是 3 的倍数"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_1_3",
+      "name": "质数与合数",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 1,
+      "chapter": "第一章 因数与倍数",
+      "section": "1.3 质数和合数",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·质数合数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一个数只有 1 和它本身两个因数，这样的数叫质数（素数）",
+        "一个数除了 1 和它本身还有别的因数，这样的数叫合数",
+        "1 既不是质数也不是合数；最小的质数是 2，最小的合数是 4",
+        "2 是唯一的偶质数，其余质数都是奇数"
+      ],
+      "confusions": [
+        "认为 1 是质数",
+        "认为所有质数都是奇数，忽略 2",
+        "把合数当成奇数的另一种说法"
+      ],
+      "typical_types": [
+        "判断质数与合数",
+        "100 以内质数的识别",
+        "质数合数与奇偶数的交叉判断"
+      ],
+      "mastery_signs": [
+        "能判断 17 是质数、21 是合数",
+        "能说出最小的质数是 2，最小的奇质数是 3"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_2_1",
+      "name": "长方体和正方体的认识与展开图",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 2,
+      "chapter": "第二章 长方体和正方体",
+      "section": "2.1 长方体和正方体的认识 2.2 展开图",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·长正方体特征",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "长方体有 6 个面、12 条棱、8 个顶点，相对的面完全相同，相对的棱长度相等",
+        "正方体有 6 个完全相同的正方形面，12 条棱长度都相等，正方体是特殊的长方体",
+        "长方体相交于同一顶点的三条棱分别叫长、宽、高",
+        "正方体展开图由 6 个正方形组成，相对的面在展开图中一定隔开"
+      ],
+      "confusions": [
+        "数棱时漏掉看不见的棱",
+        "认为长方体 6 个面一定都是长方形（可能有两个相对的面是正方形）",
+        "判断展开图时把相邻的面当成相对的面"
+      ],
+      "typical_types": [
+        "长正方体面棱顶点的特征",
+        "正方体展开图的识别",
+        "相对面的判断"
+      ],
+      "mastery_signs": [
+        "能说出长方体有 8 个顶点、12 条棱",
+        "能判断「1-4-1」型展开图可以折成正方体"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_2_2",
+      "name": "长方体和正方体的表面积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 2,
+      "chapter": "第二章 长方体和正方体",
+      "section": "2.3 长方体和正方体的表面积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·表面积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "长方体表面积=(长×宽+长×高+宽×高)×2，用字母表示 S=2(ab+ah+bh)",
+        "正方体表面积=棱长×棱长×6，用字母表示 S=6a²",
+        "实际问题中有时不算全部面，如通风管只算 4 个侧面、游泳池只算 5 个面",
+        "求表面积前先想清楚要求哪几个面"
+      ],
+      "confusions": [
+        "把公式记成 (长×宽+长×高+宽×高) 而忘记乘 2",
+        "实际问题中该减的面没有减，如给通风管刷漆算了两个端面",
+        "单位混用，长用米面积却答平方厘米"
+      ],
+      "typical_types": [
+        "长方体表面积计算",
+        "正方体表面积计算",
+        "只算部分面的实际问题"
+      ],
+      "mastery_signs": [
+        "能算出长 5cm 宽 4cm 高 3cm 的长方体表面积 94 平方厘米",
+        "能算出棱长 6dm 的正方体表面积 216 平方分米"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_2_3",
+      "name": "长方体和正方体的体积",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 2,
+      "chapter": "第二章 长方体和正方体",
+      "section": "2.4 体积和容积",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小升初高频·体积容积",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "长方体体积=长×宽×高，用字母表示 V=abh；正方体体积=棱长×棱长×棱长，V=a·a·a=a³",
+        "长（正）方体体积也可以用底面积×高计算：V=Sh",
+        "相邻体积单位间的进率是 1000：1 立方米=1000 立方分米，1 立方分米=1000 立方厘米；1 升=1000 毫升，1 升=1 立方分米",
+        "体积是物体所占空间的大小，容积是容器能容纳物体的体积，测量容积从里面量"
+      ],
+      "confusions": [
+        "把体积单位进率当成 100",
+        "容积和体积混淆，忘记容器有厚度",
+        "求正方体体积时把 a³ 算成 3a"
+      ],
+      "typical_types": [
+        "长正方体体积计算",
+        "体积单位换算",
+        "容积的实际计算"
+      ],
+      "mastery_signs": [
+        "能算出长 8cm 宽 5cm 高 4cm 的长方体体积 160 立方厘米",
+        "能完成 3.5 立方分米=3500 立方厘米的换算"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_3_1",
+      "name": "分数的意义与分数单位",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 3,
+      "chapter": "第三章 分数的意义和性质",
+      "section": "3.1 分数的意义",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·分数的意义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "把单位「1」平均分成若干份，表示这样的一份或几份的数叫分数",
+        "一个物体、一些物体等都可以看作一个整体，叫单位「1」",
+        "把单位「1」平均分成若干份，表示其中一份的数叫分数单位",
+        "分数与除法的关系：a÷b=a/b（b 不为 0），被除数是分子，除数是分母"
+      ],
+      "confusions": [
+        "忽略「平均分」这一前提",
+        "把 3/4 米和 3 个 1/4 米混为一谈而不结合整体理解",
+        "认为除数可以是 0，写出 a/0 这样的式子"
+      ],
+      "typical_types": [
+        "用分数表示部分与整体的关系",
+        "写出分数单位",
+        "分数与除法关系的应用"
+      ],
+      "mastery_signs": [
+        "能说出 5/8 的分数单位是 1/8，有 5 个这样的单位",
+        "能把 3÷5 写成分数 3/5"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_3_2",
+      "name": "真分数、假分数与分数的基本性质",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 3,
+      "chapter": "第三章 分数的意义和性质",
+      "section": "3.2 真分数和假分数 3.3 分数的基本性质",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·分数性质",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "真分数：分子小于分母，真分数小于 1；假分数：分子大于或等于分母，假分数大于或等于 1",
+        "分子是分母倍数的假分数可以化成整数，如 8/4=2",
+        "分数的基本性质：分子和分母同乘或同除以相同的数（0 除外），分数的大小不变",
+        "最大公因数与约分、最小公倍数与通分是分数化简的基础"
+      ],
+      "confusions": [
+        "认为假分数都大于 1（忽略了等于 1 的情况）",
+        "约分时分子分母同加减而不是同乘除",
+        "通分时用错公倍数，计算变繁"
+      ],
+      "typical_types": [
+        "真分数假分数的判断",
+        "利用分数基本性质变形",
+        "约分与通分"
+      ],
+      "mastery_signs": [
+        "能判断 7/7 是假分数且等于 1",
+        "能把 6/8 约分成 3/4，把 1/2 和 1/3 通分成 3/6 和 2/6"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_3_3",
+      "name": "分数与小数的互化",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 3,
+      "chapter": "第三章 分数的意义和性质",
+      "section": "3.4 分数和小数的互化",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·分数小数互化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分数化小数：用分子除以分母，除不尽时按要求取近似值",
+        "小数化分数：先写成分母是 10、100、1000 的分数，再约分成最简分数",
+        "一个最简分数，如果分母中除了 2 和 5 以外不含其他质因数，就能化成有限小数",
+        "比较分数和小数的大小时，通常统一化成小数再比"
+      ],
+      "confusions": [
+        "分数化小数时分子分母颠倒相除",
+        "小数化分数后忘记约分成最简分数",
+        "比较大小前没有统一成同类数"
+      ],
+      "typical_types": [
+        "分数化小数",
+        "小数化分数并约分",
+        "分数与小数混合比较大小"
+      ],
+      "mastery_signs": [
+        "能把 3/4 化成 0.75，把 0.25 化成 1/4",
+        "能比较 0.6 和 7/10 的大小得 7/10 大"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_4_1",
+      "name": "图形的旋转",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 4,
+      "chapter": "第四章 图形的运动（三）",
+      "section": "4.1 图形的运动（三）：旋转",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·旋转三要素",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "旋转的三要素：旋转中心、旋转方向、旋转角度",
+        "图形旋转后形状、大小不变，只是位置和方向改变",
+        "钟摆、风车、方向盘的运动都是旋转现象",
+        "画旋转后的图形要先确定关键点旋转后的位置，再连线"
+      ],
+      "confusions": [
+        "只注意角度忽略方向，顺时针逆时针弄反",
+        "认为旋转会改变图形的大小",
+        "旋转中心找错导致图形画偏"
+      ],
+      "typical_types": [
+        "判断旋转三要素",
+        "画简单图形旋转 90° 后的图形",
+        "生活中的旋转现象辨析"
+      ],
+      "mastery_signs": [
+        "能说出钟表指针绕中心顺时针旋转 90° 即从 12 转到 3",
+        "能判断三角形绕点 O 逆时针旋转 90° 后形状大小不变"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_5_1",
+      "name": "同分母与异分母分数加减法",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 5,
+      "chapter": "第五章 分数的加法和减法",
+      "section": "5.1 同分母分数加减法 5.2 异分母分数加减法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·分数加减",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "同分母分数相加减，分母不变，只把分子相加减，如 3/8+1/8=4/8",
+        "异分母分数相加减，先通分化成同分母分数再加减",
+        "计算结果能约分的要约分成最简分数",
+        "1 可以写成分子分母相同的分数参与计算，如 1/2+1/3 中把 1 用不上时通分 3/6+2/6"
+      ],
+      "confusions": [
+        "异分母相加时分母相加、分子相加，如把 1/2+1/3 算成 2/5",
+        "通分后忘记把分子也跟着扩大",
+        "结果忘记约分"
+      ],
+      "typical_types": [
+        "同分母分数加减",
+        "异分母分数通分后加减",
+        "结果化简"
+      ],
+      "mastery_signs": [
+        "能算 3/8+1/8=1/2（约分后）",
+        "能算 1/2+1/3=5/6"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_5_2",
+      "name": "分数加减混合运算与简算",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 5,
+      "chapter": "第五章 分数的加法和减法",
+      "section": "5.3 分数加减混合运算",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "单元高频·分数混合运算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "分数加减混合运算与整数加减混合运算顺序相同：有括号先算括号里的，没有括号按从左到右算",
+        "整数加法交换律、结合律对分数加法同样适用",
+        "一个数连续减去两个数等于这个数减去两个数的和",
+        "算式中有括号去括号时，括号前是减号，去括号后括号内要变号"
+      ],
+      "confusions": [
+        "运算顺序出错，先算加减后算括号",
+        "简算时随意交换减数的位置",
+        "去括号忘记变号"
+      ],
+      "typical_types": [
+        "分数加减混合运算",
+        "用运算律简算",
+        "去括号与添括号"
+      ],
+      "mastery_signs": [
+        "能算 1/2+1/3-1/6=2/3",
+        "能用结合律算 3/7+2/5+4/7=1+2/5=7/5"
+      ]
+    },
+    {
+      "id": "cnm_p_math_5b_6_1",
+      "name": "折线统计图",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 6,
+      "chapter": "第六章 折线统计图",
+      "section": "6.1 折线统计图",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_5b_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中频·折线统计图",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "折线统计图用点的位置表示数量的多少，用折线的起伏表示数量的增减变化",
+        "折线统计图最能清楚地看出数量随时间变化的趋势",
+        "折线上升表示数量增加，下降表示减少，坡度越陡变化越快",
+        "绘制折线统计图要先描点再顺次连线，并标注数据"
+      ],
+      "confusions": [
+        "把折线统计图与条形统计图的特点混淆",
+        "看趋势时只比较两端数据忽略中间起伏",
+        "描点位置不准导致折线失真"
+      ],
+      "typical_types": [
+        "根据折线统计图回答增减变化问题",
+        "选择合适的统计图",
+        "折线统计图的绘制"
+      ],
+      "mastery_signs": [
+        "能从气温折线图中找出最高气温和最低气温出现的时间",
+        "能说明记录身高变化适合用折线统计图"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_5b_1_1_01",
+      "kp_id": "cnm_p_math_5b_1_1",
+      "type": "fill",
+      "stem": "写出 18 的全部因数：____。",
+      "options": [],
+      "answer": [
+        "1、2、3、6、9、18",
+        "1,2,3,6,9,18",
+        "1、2、3、6、9、18。"
+      ],
+      "explanation": [
+        "18=1×18=2×9=3×6。",
+        "成对找：1 和 18、2 和 9、3 和 6。",
+        "共 6 个：1、2、3、6、9、18。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "找因数",
+        "成对找因数"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_1_02",
+      "kp_id": "cnm_p_math_5b_1_1",
+      "type": "single",
+      "stem": "下列关于 6 的倍数的说法，正确的是（ ）",
+      "options": [
+        "6 的倍数有无数个，其中最小的是 6",
+        "6 的倍数只有 6、12、18 这三个",
+        "6 的倍数中最小的是 1",
+        "6 的倍数共有 10 个"
+      ],
+      "answer": [
+        "6 的倍数有无数个，其中最小的是 6"
+      ],
+      "explanation": [
+        "一个数的倍数个数是无限的。",
+        "最小倍数是它本身，即 6。",
+        "6、12、18 只是前几个，不是全部。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "倍数",
+        "倍数特征"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_1_03",
+      "kp_id": "cnm_p_math_5b_1_1",
+      "type": "judge",
+      "stem": "因为 12÷3=4，所以 3 是 12 的因数，12 是 3 的倍数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "在 12÷3=4 中，3 和 4 都是 12 的因数。",
+        "12 能被 3 整除，12 是 3 的倍数。",
+        "因数与倍数相互依存，说法正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "因数倍数关系",
+        "整除"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_2_01",
+      "kp_id": "cnm_p_math_5b_1_2",
+      "type": "single",
+      "stem": "在 435、246、508、120 这四个数中，同时是 2、5、3 的倍数的数是（ ）",
+      "options": [
+        "120",
+        "435",
+        "246",
+        "508"
+      ],
+      "answer": [
+        "120"
+      ],
+      "explanation": [
+        "2 和 5 的倍数个位必须是 0，候选只剩 120。",
+        "验证 3：1+2+0=3，3 是 3 的倍数。",
+        "所以 120 同时是 2、5、3 的倍数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "2、5、3 的倍数",
+        "个位与数字和"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_2_02",
+      "kp_id": "cnm_p_math_5b_1_2",
+      "type": "fill",
+      "stem": "判断 435 是不是 3 的倍数：因为 4+3+5=____，所以 435____（填「是」或「不是」）3 的倍数。",
+      "options": [],
+      "answer": [
+        "12，是",
+        "12，是。"
+      ],
+      "explanation": [
+        "3 的倍数看各位数字之和。",
+        "4+3+5=12。",
+        "12 是 3 的倍数，所以 435 是 3 的倍数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "3 的倍数",
+        "数字和"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_2_03",
+      "kp_id": "cnm_p_math_5b_1_2",
+      "type": "judge",
+      "stem": "在 0、7、12、23 这四个数中，偶数有哪几个？请说明理由并填空。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "是 2 的倍数的数叫偶数，即个位是 0、2、4、6、8 的数。",
+        "0=2×0 是 2 的倍数，12 的个位是 2，所以 0 和 12 是偶数。",
+        "7 和 23 个位是 7、3，不是 2 的倍数，是奇数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "偶数",
+        "0 的归属"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_3_01",
+      "kp_id": "cnm_p_math_5b_1_3",
+      "type": "single",
+      "stem": "在 1、2、17、21、51 这五个数中，质数一共有几个？",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "质数只有 1 和本身两个因数。",
+        "2 和 17 是质数；21=3×7、51=3×17 是合数。",
+        "1 只有一个因数，既不是质数也不是合数，所以共 2 个。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "质数",
+        "1 的特殊性"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_3_02",
+      "kp_id": "cnm_p_math_5b_1_3",
+      "type": "fill",
+      "stem": "最小的质数是____，最小的合数是____。",
+      "options": [],
+      "answer": [
+        "2，4",
+        "2、4"
+      ],
+      "explanation": [
+        "质数从小到大：2、3、5、7……最小是 2。",
+        "合数从小到大：4、6、8、9……最小是 4。",
+        "注意 1 既不是质数也不是合数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "最小质数",
+        "最小合数"
+      ]
+    },
+    {
+      "id": "q_math_5b_1_3_03",
+      "kp_id": "cnm_p_math_5b_1_3",
+      "type": "judge",
+      "stem": "所有的质数都是奇数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "2 是质数，但 2 是偶数。",
+        "2 是唯一的偶质数。",
+        "所以「所有质数都是奇数」错误。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "偶质数 2",
+        "奇偶与质合"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_1_01",
+      "kp_id": "cnm_p_math_5b_2_1",
+      "type": "single",
+      "stem": "长方体有多少条棱、多少个顶点？",
+      "options": [
+        "12 条棱，8 个顶点",
+        "8 条棱，12 个顶点",
+        "12 条棱，6 个顶点",
+        "6 条棱，8 个顶点"
+      ],
+      "answer": [
+        "12 条棱，8 个顶点"
+      ],
+      "explanation": [
+        "长方体有长、宽、高各 4 条，共 12 条棱。",
+        "每个面 4 个顶点，共 8 个顶点。",
+        "还要记住它有 6 个面，相对的面完全相同。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "长方体特征",
+        "棱与顶点"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_1_02",
+      "kp_id": "cnm_p_math_5b_2_1",
+      "type": "judge",
+      "stem": "正方体是特殊的长方体。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "正方体 12 条棱都相等、6 个面都是正方形。",
+        "它具备长方体的全部特征。",
+        "所以正方体是长、宽、高都相等的长方体。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正方体",
+        "长方体关系"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_1_03",
+      "kp_id": "cnm_p_math_5b_2_1",
+      "type": "single",
+      "stem": "正方体展开图中，折叠成正方体后与标有「1」的面相对的面是哪一个，需要根据展开图判断。若展开图是中间一排 4 个正方形横排（从左到右标 2、1、3、4），上下各有一个正方形贴在「1」的上方和下方，那么与「1」相对的面是（ ）",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "上或下的那个面"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": [
+        "中间一排 4 个面隔一个相对。",
+        "2 和 4 相对，1 和 3 相对。",
+        "上下两个面相互相对。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "展开图",
+        "相对面"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_2_01",
+      "kp_id": "cnm_p_math_5b_2_2",
+      "type": "fill",
+      "stem": "一个长方体长 5cm、宽 4cm、高 3cm，它的表面积是____平方厘米。",
+      "options": [],
+      "answer": [
+        "94"
+      ],
+      "explanation": [
+        "S=(ab+ah+bh)×2。",
+        "(5×4+5×3+4×3)×2=(20+15+12)×2。",
+        "=47×2=94 平方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "长方体表面积",
+        "公式"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_2_02",
+      "kp_id": "cnm_p_math_5b_2_2",
+      "type": "single",
+      "stem": "一个正方体礼品盒棱长 6dm，在它的表面贴满包装纸，至少需要包装纸多少平方分米？",
+      "options": [
+        "216",
+        "36",
+        "144",
+        "1296"
+      ],
+      "answer": [
+        "216"
+      ],
+      "explanation": [
+        "正方体表面积=6a²。",
+        "6×6×6=216。",
+        "所以至少需要 216 平方分米。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "正方体表面积",
+        "6a²"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_2_03",
+      "kp_id": "cnm_p_math_5b_2_2",
+      "type": "single",
+      "stem": "一根通风管长 2 米，横截面是边长 20cm 的正方形。给这根通风管的表面刷漆，需要刷漆的面积是多少？（提示：通风管两端相通，不用刷端面）",
+      "options": [
+        "16000 平方厘米",
+        "1600 平方厘米",
+        "32000 平方厘米",
+        "24000 平方厘米"
+      ],
+      "answer": [
+        "16000 平方厘米"
+      ],
+      "explanation": [
+        "通风管只有 4 个侧面。",
+        "侧面总面积=2 米×20cm×4=200cm×20cm×4。",
+        "=4000×4=16000 平方厘米。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "通风管",
+        "只算侧面积"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_3_01",
+      "kp_id": "cnm_p_math_5b_2_3",
+      "type": "fill",
+      "stem": "一个长方体水箱长 8dm、宽 5dm、高 4dm，它的体积是____立方分米。",
+      "options": [],
+      "answer": [
+        "160"
+      ],
+      "explanation": [
+        "V=abh。",
+        "V=8×5×4=160。",
+        "体积是 160 立方分米，即 160 升。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "长方体体积",
+        "V=abh"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_3_02",
+      "kp_id": "cnm_p_math_5b_2_3",
+      "type": "fill",
+      "stem": "3.5 立方分米=____立方厘米。",
+      "options": [],
+      "answer": [
+        "3500"
+      ],
+      "explanation": [
+        "相邻体积单位进率是 1000。",
+        "1 立方分米=1000 立方厘米。",
+        "3.5×1000=3500 立方厘米。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "体积单位",
+        "进率 1000"
+      ]
+    },
+    {
+      "id": "q_math_5b_2_3_03",
+      "kp_id": "cnm_p_math_5b_2_3",
+      "type": "judge",
+      "stem": "求一个长方体油桶能装多少升油，就是求它的容积，应该从容器里面测量长、宽、高。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "容积是容器能容纳物体的体积，比如油桶装油多少升。",
+        "容器壁有厚度，从外面量会把桶壁厚度也算进去。",
+        "所以测量长、宽、高时要从容器里面量，答案为正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "容积",
+        "从里面量"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_1_01",
+      "kp_id": "cnm_p_math_5b_3_1",
+      "type": "single",
+      "stem": "把 5 米长的绳子平均分成 8 段，每段占全长的几分之几？",
+      "options": [
+        "1/8",
+        "5/8",
+        "1/5",
+        "8/5"
+      ],
+      "answer": [
+        "1/8"
+      ],
+      "explanation": [
+        "平均分成 8 段，每段是全长的 1/8。",
+        "分母 8 表示平均分的份数。",
+        "分子 1 表示这样的 1 份。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "分数意义",
+        "部分与整体"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_1_02",
+      "kp_id": "cnm_p_math_5b_3_1",
+      "type": "fill",
+      "stem": "5/8 的分数单位是____，它有____个这样的分数单位。",
+      "options": [],
+      "answer": [
+        "1/8，5",
+        "1/8、5"
+      ],
+      "explanation": [
+        "分母是 8，分数单位是 1/8。",
+        "分子是 5。",
+        "所以有 5 个 1/8。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "分数单位",
+        "分子分母含义"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_1_03",
+      "kp_id": "cnm_p_math_5b_3_1",
+      "type": "fill",
+      "stem": "根据分数与除法的关系，3÷5=____（用分数表示）。",
+      "options": [],
+      "answer": [
+        "3/5",
+        "五分之三"
+      ],
+      "explanation": [
+        "被除数是分子。",
+        "除数是分母，即 a÷b=a/b。",
+        "所以 3÷5=3/5。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分数与除法",
+        "a÷b=a/b"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_2_01",
+      "kp_id": "cnm_p_math_5b_3_2",
+      "type": "single",
+      "stem": "下列分数中，是假分数的是（ ）",
+      "options": [
+        "7/7",
+        "5/9",
+        "3/4",
+        "2/5"
+      ],
+      "answer": [
+        "7/7"
+      ],
+      "explanation": [
+        "假分数的分子大于或等于分母。",
+        "7/7 中分子等于分母，是假分数且等于 1。",
+        "其余三个分子都小于分母，是真分数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "假分数",
+        "分子与分母"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_2_02",
+      "kp_id": "cnm_p_math_5b_3_2",
+      "type": "fill",
+      "stem": "把 6/8 约分成最简分数是____。",
+      "options": [],
+      "answer": [
+        "3/4",
+        "四分之三"
+      ],
+      "explanation": [
+        "6 和 8 的最大公因数是 2。",
+        "分子分母同除以 2。",
+        "得 3/4。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "约分",
+        "最大公因数"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_2_03",
+      "kp_id": "cnm_p_math_5b_3_2",
+      "type": "single",
+      "stem": "把 1/2 和 1/3 通分后，用分母 6 作公分母，两个分数分别变为（ ）",
+      "options": [
+        "3/6 和 2/6",
+        "2/6 和 3/6",
+        "1/6 和 1/6",
+        "3/6 和 3/6"
+      ],
+      "answer": [
+        "3/6 和 2/6"
+      ],
+      "explanation": [
+        "1/2=3/6（分子分母同乘 3）。",
+        "1/3=2/6（分子分母同乘 2）。",
+        "通分依据是分数的基本性质，大小不变。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "通分",
+        "公分母 6"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_3_01",
+      "kp_id": "cnm_p_math_5b_3_3",
+      "type": "fill",
+      "stem": "把 3/4 化成小数是____。",
+      "options": [],
+      "answer": [
+        "0.75"
+      ],
+      "explanation": [
+        "3/4=3÷4。",
+        "3÷4=0.75。",
+        "也可以先化成 75/100 再化小数。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "分数化小数",
+        "3÷4"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_3_02",
+      "kp_id": "cnm_p_math_5b_3_3",
+      "type": "fill",
+      "stem": "把 0.25 化成最简分数是____。",
+      "options": [],
+      "answer": [
+        "1/4",
+        "四分之一"
+      ],
+      "explanation": [
+        "0.25=25/100。",
+        "25 和 100 的最大公因数是 25。",
+        "约分得 1/4。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "小数化分数",
+        "约分"
+      ]
+    },
+    {
+      "id": "q_math_5b_3_3_03",
+      "kp_id": "cnm_p_math_5b_3_3",
+      "type": "single",
+      "stem": "比较 0.6 和 7/10 的大小，结果是（ ）",
+      "options": [
+        "7/10 > 0.6",
+        "7/10 < 0.6",
+        "7/10 = 0.6",
+        "无法比较"
+      ],
+      "answer": [
+        "7/10 > 0.6"
+      ],
+      "explanation": [
+        "把 7/10 化成小数：7÷10=0.7。",
+        "0.7>0.6。",
+        "所以 7/10 大于 0.6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "分数小数比较",
+        "统一化小数"
+      ]
+    },
+    {
+      "id": "q_math_5b_4_1_01",
+      "kp_id": "cnm_p_math_5b_4_1",
+      "type": "single",
+      "stem": "钟表的指针绕中心从指向「12」旋转到指向「3」，这个旋转是（ ）",
+      "options": [
+        "顺时针旋转 90°",
+        "逆时针旋转 90°",
+        "顺时针旋转 180°",
+        "逆时针旋转 360°"
+      ],
+      "answer": [
+        "顺时针旋转 90°"
+      ],
+      "explanation": [
+        "指针按钟表转动方向走是顺时针。",
+        "12 到 3 走了 3 大格，每格 30°。",
+        "3×30°=90°，所以是顺时针旋转 90°。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转方向",
+        "旋转角度"
+      ]
+    },
+    {
+      "id": "q_math_5b_4_1_02",
+      "kp_id": "cnm_p_math_5b_4_1",
+      "type": "judge",
+      "stem": "三角形绕点 O 旋转 90° 后，它的形状和大小都发生了变化。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "旋转只改变图形的位置和方向。",
+        "三角形旋转 90° 后三条边长度不变，三个角大小不变。",
+        "形状和大小都不变，所以题中说法错误。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转性质",
+        "形状大小不变"
+      ]
+    },
+    {
+      "id": "q_math_5b_4_1_03",
+      "kp_id": "cnm_p_math_5b_4_1",
+      "type": "single",
+      "stem": "下列现象中，属于旋转的是（ ）",
+      "options": [
+        "方向盘的转动",
+        "电梯的上下移动",
+        "拉抽屉",
+        "传送带上的箱子平移"
+      ],
+      "answer": [
+        "方向盘的转动"
+      ],
+      "explanation": [
+        "方向盘绕轴心转动，符合旋转三要素。",
+        "电梯上下移动、拉抽屉、传送带运箱子都是平移。",
+        "旋转需要绕一个中心转动。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转现象",
+        "旋转与平移"
+      ]
+    },
+    {
+      "id": "q_math_5b_5_1_01",
+      "kp_id": "cnm_p_math_5b_5_1",
+      "type": "single",
+      "stem": "计算 1/2+1/3，结果是（ ）",
+      "options": [
+        "5/6",
+        "2/5",
+        "1/5",
+        "1/6"
+      ],
+      "answer": [
+        "5/6"
+      ],
+      "explanation": [
+        "异分母要先通分，公分母 6。",
+        "1/2=3/6，1/3=2/6。",
+        "3/6+2/6=5/6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "异分母加法",
+        "通分"
+      ]
+    },
+    {
+      "id": "q_math_5b_5_1_02",
+      "kp_id": "cnm_p_math_5b_5_1",
+      "type": "fill",
+      "stem": "计算 3/8+1/8=____（结果化成最简分数）。",
+      "options": [],
+      "answer": [
+        "1/2",
+        "四分之二（未化简）也算对？不给",
+        "0.5"
+      ],
+      "explanation": [
+        "同分母只把分子相加：3+1=4。",
+        "得 4/8。",
+        "约分成最简分数 1/2。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "同分母加法",
+        "约分"
+      ]
+    },
+    {
+      "id": "q_math_5b_5_1_03",
+      "kp_id": "cnm_p_math_5b_5_1",
+      "type": "fill",
+      "stem": "计算 5/6-1/2=____（化成最简分数）。",
+      "options": [],
+      "answer": [
+        "1/3",
+        "2/6（未化简）"
+      ],
+      "explanation": [
+        "通分：1/2=3/6。",
+        "5/6-3/6=2/6。",
+        "约分得 1/3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "异分母减法",
+        "通分约分"
+      ]
+    },
+    {
+      "id": "q_math_5b_5_2_01",
+      "kp_id": "cnm_p_math_5b_5_2",
+      "type": "single",
+      "stem": "计算 1/2+1/3-1/6，结果是（ ）",
+      "options": [
+        "2/3",
+        "1/3",
+        "3/6",
+        "1"
+      ],
+      "answer": [
+        "2/3"
+      ],
+      "explanation": [
+        "通分成 3/6+2/6-1/6。",
+        "从左到右算：3/6+2/6=5/6。",
+        "5/6-1/6=4/6=2/3。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "混合运算",
+        "通分 6"
+      ]
+    },
+    {
+      "id": "q_math_5b_5_2_02",
+      "kp_id": "cnm_p_math_5b_5_2",
+      "type": "fill",
+      "stem": "用简便方法计算 3/7+2/5+4/7=____。",
+      "options": [],
+      "answer": [
+        "7/5",
+        "1又2/5"
+      ],
+      "explanation": [
+        "交换律把 3/7 和 4/7 先加。",
+        "3/7+4/7=7/7=1。",
+        "1+2/5=7/5。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "加法交换律",
+        "凑整"
+      ]
+    },
+    {
+      "id": "q_math_5b_5_2_03",
+      "kp_id": "cnm_p_math_5b_5_2",
+      "type": "single",
+      "stem": "计算 5/8-(1/8+1/4)，结果是（ ）",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/8",
+        "5/8"
+      ],
+      "answer": [
+        "1/4"
+      ],
+      "explanation": [
+        "先算括号内：1/8+2/8=3/8。",
+        "5/8-3/8=2/8。",
+        "约分得 1/4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "括号优先",
+        "分数减法"
+      ]
+    },
+    {
+      "id": "q_math_5b_6_1_01",
+      "kp_id": "cnm_p_math_5b_6_1",
+      "type": "single",
+      "stem": "要清楚地反映某病人一天 24 小时中体温随时间的增减变化情况，应选用（ ）",
+      "options": [
+        "折线统计图",
+        "条形统计图",
+        "统计表",
+        "扇形统计图"
+      ],
+      "answer": [
+        "折线统计图"
+      ],
+      "explanation": [
+        "折线统计图能看出数量的增减变化。",
+        "体温随时间变化，重点看趋势。",
+        "条形统计图只突出数量多少，看不出变化趋势。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "折线统计图",
+        "统计图选择"
+      ]
+    },
+    {
+      "id": "q_math_5b_6_1_02",
+      "kp_id": "cnm_p_math_5b_6_1",
+      "type": "judge",
+      "stem": "折线统计图中，折线越陡，表示数量的变化越快。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "折线的坡度反映变化的幅度大小。",
+        "如气温从 20℃ 升到 30℃ 比升到 22℃ 的折线更陡。",
+        "越陡说明相同时间内变化越大，答案为正确。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "折线陡缓",
+        "变化快慢"
+      ]
+    },
+    {
+      "id": "q_math_5b_6_1_03",
+      "kp_id": "cnm_p_math_5b_6_1",
+      "type": "single",
+      "stem": "记录一名同学从一年级到五年级每年的身高数据，下列说法正确的是（ ）",
+      "options": [
+        "用折线统计图，因为能看出身高逐年增长的变化趋势",
+        "用条形统计图，因为能看出每年身高的具体数值",
+        "只能用统计表，不能画统计图",
+        "折线统计图和条形统计图都不能用"
+      ],
+      "answer": [
+        "用折线统计图，因为能看出身高逐年增长的变化趋势"
+      ],
+      "explanation": [
+        "身高是随时间连续变化的数据。",
+        "折线统计图最擅长表现变化趋势。",
+        "虽然条形图也能显示数值，但本题强调「逐年变化」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "折线统计图",
+        "身高变化"
+      ]
+    }
+  ]
+}

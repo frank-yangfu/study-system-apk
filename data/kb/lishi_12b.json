@@ -1,0 +1,569 @@
+{
+  "meta": {
+    "subject": "历史",
+    "book_id": "12b",
+    "stage": "高中",
+    "grade": "高三下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_lishi_12b_1_1",
+      "name": "西方政治制度的确立与发展",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一单元 西方政治制度的确立与发展",
+      "section": "1.1 英国君主立宪制与法国共和制",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·西方政体",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1689年英国《权利法案》颁布，君主立宪制逐步确立",
+        "1875年法兰西第三共和国宪法确立共和政体",
+        "1789年法国《人权宣言》宣告人权、法治、自由、分权、平等",
+        "英国君主统而不治，议会掌握立法与政府监督权"
+      ],
+      "confusions": [
+        "认为英国国王没有任何权力",
+        "把1875年宪法与1791年宪法混淆",
+        "认为法国共和制由拿破仑建立"
+      ],
+      "typical_types": [
+        "政体特点比较",
+        "文献内容分析",
+        "制度演变梳理"
+      ],
+      "mastery_signs": [
+        "能说明英国君主立宪制与法国共和制的不同特点",
+        "能列举《人权宣言》的基本原则"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12b_1_2",
+      "name": "近代世界的经济发展与思想解放",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第二单元 近代世界的经济发展与思想解放",
+      "section": "1.2 工业革命与思想解放",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·工业革命与思想",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "第一次工业革命以蒸汽机为标志，第二次以电力为标志",
+        "工业革命推动生产力飞跃，也引发社会结构变动",
+        "启蒙运动以理性主义为核心，提倡天赋人权",
+        "马克思主义的诞生使国际工人运动有了科学理论指导"
+      ],
+      "confusions": [
+        "把两次工业革命标志弄反",
+        "把启蒙运动与文艺复兴混为一谈",
+        "认为马克思主义诞生早于《共产党宣言》"
+      ],
+      "typical_types": [
+        "工业革命影响分析",
+        "思想解放运动比较",
+        "理论诞生的时代背景"
+      ],
+      "mastery_signs": [
+        "能说明工业革命对交通与城市化的推动",
+        "能指出马克思主义诞生的历史条件"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12b_2_1",
+      "name": "20世纪的战争与革命",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第三单元 20世纪的战争与革命",
+      "section": "2.1 战争与革命",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·战争与革命",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "第一次世界大战的根源是帝国主义政治经济发展不平衡",
+        "俄国十月革命建立了世界上第一个社会主义国家",
+        "凡尔赛—华盛顿体系暂时调整了帝国主义国家间矛盾",
+        "1929年罗斯福新政开创国家干预经济新模式"
+      ],
+      "confusions": [
+        "认为一战只是单一因素导致",
+        "把巴黎和会与华盛顿会议混为一谈",
+        "认为罗斯福新政动摇了资本主义制度"
+      ],
+      "typical_types": [
+        "战争根源分析",
+        "革命意义评价",
+        "新政措施与影响"
+      ],
+      "mastery_signs": [
+        "能分析一战爆发的多重原因",
+        "能说明十月革命的历史意义"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12b_2_2",
+      "name": "二战后世界格局的变化",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第三单元 20世纪的战争与革命",
+      "section": "2.2 二战与战后世界",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·二战与冷战",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1939年德国突袭波兰标志二战全面爆发",
+        "1942年《联合国家宣言》标志反法西斯同盟正式形成",
+        "1947年杜鲁门主义标志冷战开始",
+        "1991年苏联解体标志两极格局结束，世界多极化趋势加强"
+      ],
+      "confusions": [
+        "认为二战始于慕尼黑会议",
+        "认为雅尔塔体系与凡尔赛体系相同",
+        "把柏林墙倒塌当作冷战结束标志"
+      ],
+      "typical_types": [
+        "二战进程与转折点梳理",
+        "冷战形成与瓦解分析",
+        "世界格局演变"
+      ],
+      "mastery_signs": [
+        "能说明《联合国家宣言》的意义",
+        "能分析两极格局瓦解的原因"
+      ]
+    },
+    {
+      "id": "cnm_s_lishi_12b_3_1",
+      "name": "中国特色社会主义建设的道路",
+      "subject": "历史",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 3,
+      "chapter": "第四单元 中国特色社会主义建设道路",
+      "section": "3.1 新中国成立到新时代",
+      "prerequisites": [
+        {
+          "id": "cnm_s_lishi_12b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·中国特色社会主义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1949年新中国成立标志新民主主义革命基本胜利",
+        "1956年三大改造完成，社会主义制度确立",
+        "1978年十一届三中全会开启改革开放新时期",
+        "1992年中共十四大明确建立社会主义市场经济体制",
+        "新时代中国特色社会主义进入新发展阶段"
+      ],
+      "confusions": [
+        "把社会主义制度确立与新中国成立混为一谈",
+        "认为改革开放始于经济特区设立",
+        "把新旧时代转换点记错"
+      ],
+      "typical_types": [
+        "重大历史事件意义分析",
+        "经济体制演进梳理",
+        "新时代特征归纳"
+      ],
+      "mastery_signs": [
+        "能说明十一届三中全会为何是伟大转折",
+        "能梳理社会主义市场经济体制的建立过程"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_lishi_12b_1_1_01",
+      "kp_id": "cnm_s_lishi_12b_1_1",
+      "type": "single",
+      "stem": "法国共和政体确立的重要标志是（ ）",
+      "options": [
+        "1875年法兰西第三共和国宪法",
+        "1789年《人权宣言》",
+        "1791年法国宪法",
+        "1848年法兰西第二共和国成立"
+      ],
+      "answer": [
+        "1875年法兰西第三共和国宪法"
+      ],
+      "explanation": [
+        "1875年宪法以法律形式确立共和政体",
+        "这是法国共和制最终确立的标志",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "法国|共和制"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_1_1_02",
+      "kp_id": "cnm_s_lishi_12b_1_1",
+      "type": "fill",
+      "stem": "英国君主立宪制确立的重要标志是 1689 年颁布的 ____ 法案。",
+      "options": [],
+      "answer": [
+        "权利"
+      ],
+      "explanation": [
+        "1689年英国议会颁布《权利法案》",
+        "限制王权、确立议会主权，君主立宪制逐步确立",
+        "所以填「权利」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "权利法案|君主立宪制"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_1_1_03",
+      "kp_id": "cnm_s_lishi_12b_1_1",
+      "type": "judge",
+      "stem": "英国君主立宪制下，国王完全不再拥有任何政治权力。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "君主立宪制下国王统而不治，但仍是国家元首",
+        "保留着任命首相、批准法案等重要权力",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "君主立宪制|国王权力"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_1_2_01",
+      "kp_id": "cnm_s_lishi_12b_1_2",
+      "type": "single",
+      "stem": "第一次工业革命的主要标志是（ ）",
+      "options": [
+        "蒸汽机的广泛使用",
+        "电力的广泛应用",
+        "内燃机的发明",
+        "珍妮机的发明"
+      ],
+      "answer": [
+        "蒸汽机的广泛使用"
+      ],
+      "explanation": [
+        "瓦特改良蒸汽机并广泛应用，使人类进入蒸汽时代",
+        "电力的广泛应用是第二次工业革命标志",
+        "珍妮纺纱机是棉纺织业的技术革新，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "工业革命|标志"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_1_2_02",
+      "kp_id": "cnm_s_lishi_12b_1_2",
+      "type": "fill",
+      "stem": "1848年 ____ 的发表，标志着马克思主义的诞生。",
+      "options": [],
+      "answer": [
+        "共产党宣言"
+      ],
+      "explanation": [
+        "1848年2月《共产党宣言》发表",
+        "第一次完整系统地阐述了科学社会主义基本原理",
+        "所以填「共产党宣言」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "马克思主义|诞生标志"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_1_2_03",
+      "kp_id": "cnm_s_lishi_12b_1_2",
+      "type": "judge",
+      "stem": "启蒙运动与文艺复兴在思想内容上完全相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "文艺复兴以人文主义为核心，复兴古希腊罗马文化",
+        "启蒙运动以理性主义为核心，批判封建神权与专制",
+        "二者有继承与发展但内容不同，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "启蒙运动|文艺复兴"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_2_1_01",
+      "kp_id": "cnm_s_lishi_12b_2_1",
+      "type": "single",
+      "stem": "第一次世界大战爆发的导火线是（ ）",
+      "options": [
+        "萨拉热窝事件",
+        "凡尔赛和约签订",
+        "华盛顿会议召开",
+        "慕尼黑会议召开"
+      ],
+      "answer": [
+        "萨拉热窝事件"
+      ],
+      "explanation": [
+        "1914年6月塞尔维亚青年普林西普枪杀奥匈皇储夫妇",
+        "这是一战爆发的导火线",
+        "根源是帝国主义政治经济发展不平衡，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "第一次世界大战|导火线"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_2_1_02",
+      "kp_id": "cnm_s_lishi_12b_2_1",
+      "type": "fill",
+      "stem": "俄国十月革命建立了世界上第一个 ____ 专政国家。",
+      "options": [],
+      "answer": [
+        "社会主义"
+      ],
+      "explanation": [
+        "1917年十月革命胜利",
+        "建立了世界上第一个社会主义国家",
+        "所以填「社会主义」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "十月革命|意义"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_2_1_03",
+      "kp_id": "cnm_s_lishi_12b_2_1",
+      "type": "judge",
+      "stem": "罗斯福新政的实质是动摇资本主义制度基础。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "罗斯福新政是在维护资本主义制度前提下加强国家干预",
+        "并未改变生产资料私有制",
+        "它缓解了危机但不能根除资本主义基本矛盾，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "罗斯福新政|实质"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_2_2_01",
+      "kp_id": "cnm_s_lishi_12b_2_2",
+      "type": "single",
+      "stem": "标志着反法西斯同盟正式形成的历史事件是（ ）",
+      "options": [
+        "1942年《联合国家宣言》签署",
+        "1945年雅尔塔会议召开",
+        "1943年开罗会议召开",
+        "1944年布雷顿森林会议召开"
+      ],
+      "answer": [
+        "1942年《联合国家宣言》签署"
+      ],
+      "explanation": [
+        "1942年1月26国在华盛顿签署《联合国家宣言》",
+        "标志反法西斯同盟正式形成",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "第二次世界大战|同盟形成"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_2_2_02",
+      "kp_id": "cnm_s_lishi_12b_2_2",
+      "type": "fill",
+      "stem": "1991年苏联解体，标志着 ____ 格局的结束。",
+      "options": [],
+      "answer": [
+        "两极"
+      ],
+      "explanation": [
+        "1991年苏联解体，两极格局结束",
+        "世界多极化趋势加强，和平与发展成为时代主题",
+        "所以填「两极」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "世界格局|两极格局"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_2_2_03",
+      "kp_id": "cnm_s_lishi_12b_2_2",
+      "type": "judge",
+      "stem": "冷战结束的标志是1991年苏联解体。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "1991年苏联解体标志两极格局结束，冷战随之结束",
+        "柏林墙倒塌是东欧剧变的标志性事件之一",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "冷战|结束标志"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_3_1_01",
+      "kp_id": "cnm_s_lishi_12b_3_1",
+      "type": "single",
+      "stem": "中国社会主义制度确立的标志是（ ）",
+      "options": [
+        "1956年三大改造基本完成",
+        "1949年新中国成立",
+        "1978年十一届三中全会",
+        "1992年中共十四大"
+      ],
+      "answer": [
+        "1956年三大改造基本完成"
+      ],
+      "explanation": [
+        "1956年底农业、手工业和资本主义工商业的社会主义改造基本完成",
+        "社会主义基本制度在中国确立",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "三大改造|意义"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_3_1_02",
+      "kp_id": "cnm_s_lishi_12b_3_1",
+      "type": "fill",
+      "stem": "1992年中共十四大明确提出建立 ____ 经济体制的改革目标。",
+      "options": [],
+      "answer": [
+        "社会主义市场"
+      ],
+      "explanation": [
+        "1992年中共十四大明确提出建立社会主义市场经济体制",
+        "1993年中共十四届三中全会作出基本框架",
+        "所以填「社会主义市场」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "中共十四大|市场经济"
+      ]
+    },
+    {
+      "id": "q_lishi_12b_3_1_03",
+      "kp_id": "cnm_s_lishi_12b_3_1",
+      "type": "judge",
+      "stem": "改革开放的重大决策是在设立经济特区时才作出的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "1978年中共十一届三中全会就作出了改革开放的伟大决策",
+        "1980年设立经济特区是对这一决策的具体实践",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "改革开放|决策时间"
+      ]
+    }
+  ]
+}

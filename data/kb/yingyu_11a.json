@@ -1,0 +1,2021 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "11a",
+    "stage": "高中",
+    "grade": "高中必修第一册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yingyu_11a_1_1",
+      "name": "名词的分类：可数名词、不可数名词与名词复数",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一单元 名词与冠词",
+      "section": "语法·名词的分类与复数",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_10b_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·名词复数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "可数名词有单数和复数，如 book/books、apple/apples。",
+        "不可数名词没有复数形式，如 water、information、advice、news。",
+        "名词复数的构成：一般加 -s；以 s/x/ch/sh 结尾加 -es。",
+        "辅音字母加 y 结尾变 y 为 i 加 -es；不规则复数有 man→men、child→children。"
+      ],
+      "confusions": [
+        "把 information、advice、news 当作可数名词加 -s。",
+        "把 box 的复数写成 boxs。",
+        "把 baby 的复数写成 babys。"
+      ],
+      "typical_types": [
+        "名词复数填空",
+        "单复数辨析",
+        "词形选择"
+      ],
+      "mastery_signs": [
+        "能区分可数名词与不可数名词",
+        "能说出常见名词的不规则复数形式"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_1_2",
+      "name": "冠词 a、an、the 与零冠词",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一单元 名词与冠词",
+      "section": "语法·冠词的用法",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·冠词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "a 用于辅音音素开头的单数可数名词，an 用于元音音素开头。",
+        "the 用于特指，指双方都知道的人或物，或前面提过的人或物。",
+        "第一次提到用 a 或 an，再次提到要改用 the。",
+        "泛指复数名词、不可数名词、三餐、球类运动前用零冠词。"
+      ],
+      "confusions": [
+        "the sun 第一次提到时也用 the 而不用 a。",
+        "in hospital 表示「住院」，误加 the。",
+        "泛指复数名词前加 the。"
+      ],
+      "typical_types": [
+        "冠词填空",
+        "冠词辨析",
+        "语境判断"
+      ],
+      "mastery_signs": [
+        "能根据读音判断用 a 还是 an",
+        "能判断特指与泛指，正确使用 the 与零冠词"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_2_1",
+      "name": "人称代词、物主代词、反身代词与指示代词",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二单元 代词与介词",
+      "section": "语法·代词",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "人称代词主格作主语，如 I、you、he；宾格作宾语，如 me、him。",
+        "形容词性物主代词后必须接名词，如 my book。",
+        "名词性物主代词单独使用，相当于「形容词性物主代词 + 名词」。",
+        "反身代词表示反射，动作的施动者与受动者是同一人。"
+      ],
+      "confusions": [
+        "在句中用形容词性物主代词 my 代替名词性物主代词 mine。",
+        "把反射动词后的反身代词省略或换成宾格。",
+        "把 my、your 单独作主语。"
+      ],
+      "typical_types": [
+        "代词填空",
+        "代词辨析",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能正确区分主格与宾格",
+        "能正确使用反身代词和名词性物主代词"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_2_2",
+      "name": "介词 in、on、at 与常用介词搭配",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二单元 代词与介词",
+      "section": "语法·介词",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·介词搭配",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "时间介词：年月用 in，具体某天用 on，钟点用 at。",
+        "地点介词：大门前、楼上用 on，里面用 in，某一点用 at。",
+        "常见搭配：be good at、be interested in、be afraid of、depend on。",
+        "介词后接名词或动名词，不能直接接动词原形。"
+      ],
+      "confusions": [
+        "把具体某天的日期前用 in，如 in Monday。",
+        "在 at noon 前用 in。",
+        "用 be good at 后接动词原形。"
+      ],
+      "typical_types": [
+        "介词填空",
+        "搭配选择",
+        "时间地点表达"
+      ],
+      "mastery_signs": [
+        "能区分 in、on、at 用于时间",
+        "能正确使用常见动词与介词的固定搭配"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_3_1",
+      "name": "形容词与副词的比较级和最高级",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 3,
+      "chapter": "第三单元 形容词与副词的比较等级",
+      "section": "语法·比较等级",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·比较等级",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两者相比用比较级 + than，三者及以上相比用 the + 最高级。",
+        "比较级前可加 much、far、a lot、even、a little 修饰。",
+        "不规则变化：good/well→better→best，bad→worse→worst。",
+        "副词一般由形容词加 -ly 构成，其比较级构成与形容词相同。"
+      ],
+      "confusions": [
+        "两者相比却用最高级。",
+        "把副词比较级写成 more fast。",
+        "as...as 结构中误用比较级。"
+      ],
+      "typical_types": [
+        "比较等级填空",
+        "句子改错",
+        "比较结构选择"
+      ],
+      "mastery_signs": [
+        "能根据比较对象数量选择比较级或最高级",
+        "能写出副词 well、fast 的比较级"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_4_1",
+      "name": "一般现在时与现在进行时",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 4,
+      "chapter": "第四单元 动词的时态",
+      "section": "语法·一般现在时与现在进行时",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·时态辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般现在时表示习惯、爱好或客观真理，常与 always、usually 连用。",
+        "现在进行时表示此刻正在进行的动作，结构是 am/is/are + doing。",
+        "现在进行时可表示近期的计划，常与 this evening、tomorrow 连用。",
+        "主语是第三人称单数时，一般现在时动词要加 -s 或 -es。"
+      ],
+      "confusions": [
+        "用一般现在时描述此刻正在发生的动作。",
+        "把客观真理写成现在进行时，如 The earth is moving.",
+        "一般现在时中第三人称单数主语后漏加 -s。"
+      ],
+      "typical_types": [
+        "时态选择",
+        "动词形式填空",
+        "情景交际"
+      ],
+      "mastery_signs": [
+        "能根据时间状语和语境判断时态",
+        "能区分一般现在时与现在进行时的表意"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_4_2",
+      "name": "一般过去时与现在完成时",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 4,
+      "chapter": "第四单元 动词的时态",
+      "section": "语法·过去时与完成时",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·完成时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时表示过去某时发生的动作，常与 yesterday、last year 连用。",
+        "现在完成时表示过去发生的动作对现在造成的影响或持续到现在。",
+        "现在完成时结构是 have/has + 过去分词，常与 since、for、already、yet 连用。",
+        "现在完成时不能与具体过去时间状语连用，如不能与 yesterday 同时出现。"
+      ],
+      "confusions": [
+        "把 have been to 与 have gone to 混淆。",
+        "现在完成时中与 yesterday 连用。",
+        "过去时的否定句忘了用助动词 did。"
+      ],
+      "typical_types": [
+        "时态选择",
+        "完成时填空",
+        "句型转换"
+      ],
+      "mastery_signs": [
+        "能说出一般过去时与现在完成时的区别",
+        "能正确使用 have/has + 过去分词"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_4_3",
+      "name": "一般将来时的表达方式",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 4,
+      "chapter": "第四单元 动词的时态",
+      "section": "语法·一般将来时",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·将来时表达",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "be going to 表示事先计划好的打算或有迹象的推测。",
+        "will 表示说话时的临时决定、承诺或单纯的预测。",
+        "be about to do 表示「即将做某事」，强调最近的将来。",
+        "一般将来时的时间状语包括 tomorrow、next week、in two days。"
+      ],
+      "confusions": [
+        "把已定的计划用 will 表示。",
+        "be about to 后面接过去式。",
+        "will 后面接动词过去式。"
+      ],
+      "typical_types": [
+        "将来时表达选择",
+        "情景交际",
+        "单句填空"
+      ],
+      "mastery_signs": [
+        "能区分 be going to、will 与 be about to",
+        "能根据语境选择恰当的将来表达"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_5_1",
+      "name": "情态动词表请求、能力和推测",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 5,
+      "chapter": "第五单元 情态动词",
+      "section": "语法·情态动词（一）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_4_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·情态动词推测",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "can/could 表示能力或请求许可，could 更委婉。",
+        "may/might 表示许可或可能性，might 语气更不确定。",
+        "must 表示肯定推测「一定」，mustn't 表示禁止。",
+        "can't 表示否定的推测「不可能」，may/might/must 表示可能。"
+      ],
+      "confusions": [
+        "把 mustn't 理解为「不一定」。",
+        "用 can 表示过去某时的能力。",
+        "推测过去的事情只用情态动词 + done。"
+      ],
+      "typical_types": [
+        "情态动词选择",
+        "推测判断",
+        "情景交际"
+      ],
+      "mastery_signs": [
+        "能区分 must 表肯定推测与 mustn't 表禁止",
+        "能根据语境选择恰当的情态动词"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_5_2",
+      "name": "should、ought to 与 have to、must 的区别",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 5,
+      "chapter": "第五单元 情态动词",
+      "section": "语法·情态动词（二）",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·情态动词辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "should 和 ought to 表示「应该」，用来提建议。",
+        "have to 表示客观上不得不做，must 表示说话人主观上必须做。",
+        "否定形式含义相反：don't have to 是「不必」，mustn't 是「禁止」。",
+        "should have done 表示「本应该做而没做」，含责备意味。"
+      ],
+      "confusions": [
+        "把 don't have to 理解为「禁止」。",
+        "用 must have done 表示「一定做过」而误解为「本应做却没做」。",
+        "把 ought to 后面写成过去式。"
+      ],
+      "typical_types": [
+        "情态动词辨析",
+        "情景交际",
+        "句子改写"
+      ],
+      "mastery_signs": [
+        "能区分 must 与 have to 的语气差别",
+        "能正确使用 should have done 结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_6_1",
+      "name": "动词不定式作宾语与宾语补足语",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 6,
+      "chapter": "第六单元 非谓语动词",
+      "section": "语法·不定式",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·不定式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "不定式的基本形式是 to + 动词原形。",
+        "want、decide、hope、plan、agree、offer 后接不定式作宾语。",
+        "ask、tell、want、advise、allow 后接宾语 + 不定式作宾补。",
+        "make、let、have 和 see、hear 等感官动词后的宾补省略 to。"
+      ],
+      "confusions": [
+        "把 decide to do 写成 decide doing。",
+        "把 let him go 写成 let him to go。",
+        "把 tell me to help 漏掉 to。"
+      ],
+      "typical_types": [
+        "不定式填空",
+        "动词搭配辨析",
+        "句型改写"
+      ],
+      "mastery_signs": [
+        "能判断动词后接不定式还是动名词",
+        "能正确使用省略 to 的宾补结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_6_2",
+      "name": "动名词作主语、宾语及动名词与不定式的辨析",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 6,
+      "chapter": "第六单元 非谓语动词",
+      "section": "语法·动名词",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·动名词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "动名词是动词的 -ing 形式，同时具有名词和动词的特点。",
+        "动名词作主语时谓语动词用单数，如 Reading books is useful.",
+        "enjoy、finish、mind、practice、suggest、consider 后接动名词。",
+        "stop to do 停下来去做某事，stop doing 停止正在做的某事。"
+      ],
+      "confusions": [
+        "动名词作主语时谓语用复数。",
+        "把 enjoy reading 写成 enjoy to read。",
+        "混淆 stop to do 与 stop doing 的意思。"
+      ],
+      "typical_types": [
+        "动名词填空",
+        "动名词与不定式辨析",
+        "单句填空"
+      ],
+      "mastery_signs": [
+        "能正确使用动名词作主语和宾语",
+        "能说出常接动名词的常用动词"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_7_1",
+      "name": "句子成分：主语、谓语、宾语、定语、状语和表语",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 7,
+      "chapter": "第七单元 句子成分",
+      "section": "语法·句子成分",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_6_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·句子成分",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主语是句子要说明的对象，谓语说明主语的动作或状态。",
+        "宾语是动作的承受者，表语位于系动词之后说明主语。",
+        "定语修饰名词或代词，状语修饰动词、形容词或整个句子。",
+        "五种基本句型：主谓、主谓宾、主系表、主谓双宾、主谓宾宾补。"
+      ],
+      "confusions": [
+        "把状语当成宾语，如把 He ran quickly 中的 quickly 当宾语。",
+        "把系动词后的表语当成宾语。",
+        "认为一个句子只能有一个成分。"
+      ],
+      "typical_types": [
+        "划分句子成分",
+        "基本句型判断",
+        "句子分析"
+      ],
+      "mastery_signs": [
+        "能找出简单句的主要成分",
+        "能判断句子属于哪种基本句型"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_11a_8_1",
+      "name": "倒装句：部分倒装与完全倒装",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第一册",
+      "book_id": "11a",
+      "chapter_no": 8,
+      "chapter": "第八单元 倒装句",
+      "section": "语法·倒装句",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11a_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·倒装句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "否定副词 never、seldom、hardly、not only 等置于句首时，主句部分倒装。",
+        "only + 状语置于句首时也要倒装，如 Only in this way can we solve it.",
+        "so/neither/nor + 助动词 + 主语，表示「也不（如此）」。",
+        "完全倒装把谓语整体放在主语之前，如 Here comes the bus.",
+        "There be 句型也属于完全倒装，如 There stands a pine tree on the hill."
+      ],
+      "confusions": [
+        "否定词提前后主句语序不变。",
+        "倒装时助动词的人称或时态与原句不一致。",
+        "把完全倒装的主语和谓语顺序写反。"
+      ],
+      "typical_types": [
+        "倒装句填空",
+        "语序判断",
+        "句型改写"
+      ],
+      "mastery_signs": [
+        "能识别需要倒装的否定词和 only 结构",
+        "能区分完全倒装和部分倒装并正确书写"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_11a_1_01",
+      "kp_id": "cnm_s_yingyu_11a_1_1",
+      "type": "single",
+      "stem": "The teacher gave us some useful ___ about how to prepare for the exam.",
+      "options": [
+        "advices",
+        "advice",
+        "an advice",
+        "advise"
+      ],
+      "answer": [
+        "advice"
+      ],
+      "explanation": [
+        "advice 是不可数名词，没有复数形式，不能加 s。",
+        "some useful advice 意为一些有用的建议。",
+        "表示一条建议时用 a piece of advice。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词",
+        "不可数名词",
+        "advice"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_02",
+      "kp_id": "cnm_s_yingyu_11a_1_1",
+      "type": "fill",
+      "stem": "用所给词的复数形式填空：There are three ___ (child) playing in the park.",
+      "options": [],
+      "answer": [
+        "children"
+      ],
+      "explanation": [
+        "child 的复数是不规则形式 children。",
+        "three children 意为三个孩子。",
+        "同类词还有 man→men、woman→women、foot→feet。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词",
+        "不规则复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_03",
+      "kp_id": "cnm_s_yingyu_11a_1_1",
+      "type": "judge",
+      "stem": "名词 box 的复数形式是 boxes。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "box 以 x 结尾，复数直接加 -es 变 boxes。",
+        "同类词还有 bus→buses、watch→watches、dish→dishes。",
+        "不能写成 boxs。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词",
+        "复数拼写"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_04",
+      "kp_id": "cnm_s_yingyu_11a_1_1",
+      "type": "single",
+      "stem": "Would you like some ___? I can give you a cup of tea instead.",
+      "options": [
+        "waters",
+        "water",
+        "waters'",
+        "a water"
+      ],
+      "answer": [
+        "water"
+      ],
+      "explanation": [
+        "water 是不可数名词，作宾语时用原形。",
+        "some water 意为一些水。",
+        "想说一杯水应说 a glass of water。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "名词",
+        "不可数名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_05",
+      "kp_id": "cnm_s_yingyu_11a_1_2",
+      "type": "single",
+      "stem": "___ Palace Museum is one of the most famous museums in China, and millions of tourists visit it every year.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "/"
+      ],
+      "answer": [
+        "the"
+      ],
+      "explanation": [
+        "the Palace Museum 特指世界上唯一的这座博物馆，用定冠词 the。",
+        "同类用法还有 the United Nations、the Great Wall。",
+        "泛指博物馆这类事物时不用 the，如 visit museums。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "冠词",
+        "the",
+        "特指"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_06",
+      "kp_id": "cnm_s_yingyu_11a_1_2",
+      "type": "fill",
+      "stem": "用适当的冠词填空：He is ___ excellent student, and he is ___ tallest boy in our class.",
+      "options": [],
+      "answer": [
+        "an; the"
+      ],
+      "explanation": [
+        "excellent 以元音音素开头，单数可数名词前用 an。",
+        "最高级 tallest 前面要加定冠词 the，表示「最高的那个」。",
+        "同类结构如 the best student in our class。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "冠词",
+        "an",
+        "最高级"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_07",
+      "kp_id": "cnm_s_yingyu_11a_1_2",
+      "type": "judge",
+      "stem": "在 by bus、by bike、in hospital 这类短语中要使用零冠词。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "by bus 意为乘公共汽车，是泛指，用零冠词。",
+        "in hospital 表示住院，out of hospital 表示出院。",
+        "但 go to the hospital 意为去医院看病，要用 the。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "冠词",
+        "零冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_1_08",
+      "kp_id": "cnm_s_yingyu_11a_1_2",
+      "type": "single",
+      "stem": "He went to ___ hospital last night because he had a bad cold and needed some rest.",
+      "options": [
+        "the",
+        "a",
+        "/",
+        "an"
+      ],
+      "answer": [
+        "/"
+      ],
+      "explanation": [
+        "in hospital 表示「住院」，用零冠词，不加 the。",
+        "同样的搭配还有 out of hospital、in bed、in prison。",
+        "若说 go to the hospital，意为「去医院看病」，则要加 the。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "冠词",
+        "比较连词",
+        "than"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_01",
+      "kp_id": "cnm_s_yingyu_11a_2_1",
+      "type": "single",
+      "stem": "This book is not mine. Could you lend me ___? I need it for my report.",
+      "options": [
+        "your",
+        "yours",
+        "you",
+        "yourself"
+      ],
+      "answer": [
+        "yours"
+      ],
+      "explanation": [
+        "空白处后面没有名词，要用名词性物主代词 yours。",
+        "yours 相当于 your book，意为「你的（书）」。",
+        "your 是形容词性物主代词，后面必须接名词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "代词",
+        "名词性物主代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_02",
+      "kp_id": "cnm_s_yingyu_11a_2_1",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：The little girl looked at ___ in the mirror and smiled happily.",
+      "options": [],
+      "answer": [
+        "herself"
+      ],
+      "explanation": [
+        "looked at 后面的宾语与动作主语是同一人，用反身代词 herself。",
+        "反身代词要与主语在数和人称上一致，主语是 The little girl。",
+        "不能写成 her 或 she，那样就变成她看着别人了。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "代词",
+        "反身代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_03",
+      "kp_id": "cnm_s_yingyu_11a_2_1",
+      "type": "judge",
+      "stem": "在句子「He taught himself English by watching videos.」中，himself 是反身代词。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "taught himself 表示动作的施动者和受动者是同一人。",
+        "himself 是反身代词，不能换成 him。",
+        "换成 him 就变成他教了另外一个人英语。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "代词",
+        "反身代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_04",
+      "kp_id": "cnm_s_yingyu_11a_2_1",
+      "type": "single",
+      "stem": "— Whose bag is this? — It is ___ . She left it on the desk.",
+      "options": [
+        "her",
+        "she",
+        "hers",
+        "herself"
+      ],
+      "answer": [
+        "hers"
+      ],
+      "explanation": [
+        "回答中单独使用，需要名词性物主代词 hers。",
+        "hers 相当于 her bag，意为「她的（包）」。",
+        "her 后面必须接名词，如 her bag。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "代词",
+        "名词性物主代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_05",
+      "kp_id": "cnm_s_yingyu_11a_2_2",
+      "type": "single",
+      "stem": "The students will have a sports meeting ___ 15th October.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answer": [
+        "on"
+      ],
+      "explanation": [
+        "具体到某一天（15th October）用介词 on。",
+        "in 用于较长的时间段，如 in October。",
+        "at 用于具体时刻，如 at 8 o'clock。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "介词",
+        "on",
+        "时间介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_06",
+      "kp_id": "cnm_s_yingyu_11a_2_2",
+      "type": "fill",
+      "stem": "用适当的介词填空：My brother is quite good ___ playing basketball, and he is also interested ___ science.",
+      "options": [],
+      "answer": [
+        "at; in"
+      ],
+      "explanation": [
+        "be good at 意为擅长，at 后接名词或动名词。",
+        "be interested in 意为对……感兴趣，是固定搭配。",
+        "at 后面的 playing 是动名词形式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "介词",
+        "固定搭配",
+        "动名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_07",
+      "kp_id": "cnm_s_yingyu_11a_2_2",
+      "type": "judge",
+      "stem": "be afraid of 后面可以接动词原形，如 She is afraid of go there.",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "be afraid of 是固定搭配，后面接名词或动名词。",
+        "正确写法是 She is afraid of going there.。",
+        "同类搭配还有 be good at、be busy doing。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "介词",
+        "动名词",
+        "afraid of"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_2_08",
+      "kp_id": "cnm_s_yingyu_11a_2_2",
+      "type": "single",
+      "stem": "We arrived ___ the small village ___ the early morning, and the air there was very fresh.",
+      "options": [
+        "at; in",
+        "in; at",
+        "on; in",
+        "to; at"
+      ],
+      "answer": [
+        "at; in"
+      ],
+      "explanation": [
+        "arrive at 表示「到达小地方」，arrive in 表示「到达大地方」。",
+        "the early morning 是较长的时段，前面用 in。",
+        "所以是 arrive at the village in the early morning。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "介词",
+        "arrive in/at",
+        "时间介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_3_01",
+      "kp_id": "cnm_s_yingyu_11a_3_1",
+      "type": "single",
+      "stem": "Of the two answers, Tom's is much ___ , so the teacher praised him.",
+      "options": [
+        "useful",
+        "more useful",
+        "usefuller",
+        "the most useful"
+      ],
+      "answer": [
+        "more useful"
+      ],
+      "explanation": [
+        "Of the two answers 说明只有两个，需要比较级而不是最高级。",
+        "useful 要用 more 加原级构成比较级，即 more useful。",
+        "usefuller 不是正确形式，the most useful 是最高级。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比较级",
+        "多音节形容词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_3_02",
+      "kp_id": "cnm_s_yingyu_11a_3_1",
+      "type": "fill",
+      "stem": "用所给词的适当形式填空：This is ___ (good) film I have ever seen.",
+      "options": [],
+      "answer": [
+        "the best"
+      ],
+      "explanation": [
+        "I have ever seen 说明是三者以上的比较，用最高级。",
+        "good 的最高级是 best，前面要加定冠词 the。",
+        "完整结构是 the best film I have ever seen。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "最高级",
+        "不规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_3_03",
+      "kp_id": "cnm_s_yingyu_11a_3_1",
+      "type": "single",
+      "stem": "He runs ___ as his brother, but he jumps much ___ .",
+      "options": [
+        "fast; farther",
+        "faster; farther",
+        "as fast; as far",
+        "fast; more far"
+      ],
+      "answer": [
+        "fast; farther"
+      ],
+      "explanation": [
+        "as...as 结构中两边都用原级 fast。",
+        "but 表示转折，后半句是比较级，far 的比较级是 farther。",
+        "完整意思是「他跑得和哥哥一样快，但跳得远得多」。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "副词比较级",
+        "as...as"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_3_04",
+      "kp_id": "cnm_s_yingyu_11a_3_1",
+      "type": "fill",
+      "stem": "用所给词的适当形式填空：Of course, speaking English ___ (well) helps you travel around the world.",
+      "options": [],
+      "answer": [
+        "more well",
+        "better"
+      ],
+      "explanation": [
+        "句中把 speaking English 与其他方式作比较，需要比较级。",
+        "well 是副词，其比较级是 better。",
+        "不能说 more well 或 more good。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "副词比较级",
+        "well",
+        "better"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_01",
+      "kp_id": "cnm_s_yingyu_11a_4_1",
+      "type": "single",
+      "stem": "— Be quiet! The baby ___ in the next room.",
+      "options": [
+        "sleeps",
+        "is sleeping",
+        "slept",
+        "will sleep"
+      ],
+      "answer": [
+        "is sleeping"
+      ],
+      "explanation": [
+        "Be quiet! 提示动作正在进行，用现在进行时。",
+        "主语 The baby 是第三人称单数，be 动词用 is。",
+        "sleeps 是一般现在时，slept 是过去式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在进行时",
+        "时态选择"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_02",
+      "kp_id": "cnm_s_yingyu_11a_4_1",
+      "type": "fill",
+      "stem": "用括号内所给动词的适当形式填空：My father usually ___ (read) the newspaper after supper.",
+      "options": [],
+      "answer": [
+        "reads"
+      ],
+      "explanation": [
+        "usually 表示习惯性动作，用一般现在时。",
+        "主语 My father 是第三人称单数，动词加 -s。",
+        "read 加 -s 变 reads。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般现在时",
+        "第三人称单数"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_03",
+      "kp_id": "cnm_s_yingyu_11a_4_1",
+      "type": "judge",
+      "stem": "句子「Water boils at 100 degrees Celsius.」用现在进行时是正确的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "这是客观科学真理，要用一般现在时。",
+        "正确写法是 Water boils at 100 degrees Celsius.。",
+        "现在进行时只用于暂时或正在发生的动作。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般现在时",
+        "客观真理"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_04",
+      "kp_id": "cnm_s_yingyu_11a_4_1",
+      "type": "single",
+      "stem": "My sister ___ her homework every evening and never watches TV.",
+      "options": [
+        "do",
+        "does",
+        "is doing",
+        "did"
+      ],
+      "answer": [
+        "does"
+      ],
+      "explanation": [
+        "every evening 表示习惯性动作，用一般现在时。",
+        "主语 My sister 是第三人称单数，动词用 does。",
+        "do her homework 中的 do 是实义动词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般现在时",
+        "第三人称单数"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_05",
+      "kp_id": "cnm_s_yingyu_11a_4_2",
+      "type": "single",
+      "stem": "— Where is Tom? — He ___ to the library. He'll be back soon.",
+      "options": [
+        "has been",
+        "has gone",
+        "went",
+        "goes"
+      ],
+      "answer": [
+        "has gone"
+      ],
+      "explanation": [
+        "说「去了还没回来」用 has gone to。",
+        "has been to 表示去过已经回来，与 He'll be back soon 矛盾。",
+        "went 是一般过去时，不与 He'll be back soon 呼应。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "have gone to",
+        "have been to"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_06",
+      "kp_id": "cnm_s_yingyu_11a_4_2",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：I ___ (not / finish) my homework yet, so I can't go out.",
+      "options": [],
+      "answer": [
+        "haven't finished",
+        "have not finished"
+      ],
+      "explanation": [
+        "yet 常与现在完成时连用，说明动作尚未完成。",
+        "主语 I 的助动词用 have，not 直接放在 have 之后。",
+        "finish 用过去分词 finished。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "yet",
+        "过去分词"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_07",
+      "kp_id": "cnm_s_yingyu_11a_4_2",
+      "type": "judge",
+      "stem": "现在完成时可以和明确表示过去的时间状语 yesterday 连用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "现在完成时强调对现在的影响，不与具体过去时间连用。",
+        "要表示昨天发生的事，应该用一般过去时。",
+        "如 I finished it yesterday.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在完成时",
+        "时间状语"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_08",
+      "kp_id": "cnm_s_yingyu_11a_4_2",
+      "type": "single",
+      "stem": "We ___ each other since we were children.",
+      "options": [
+        "know",
+        "knew",
+        "have known",
+        "will know"
+      ],
+      "answer": [
+        "have known"
+      ],
+      "explanation": [
+        "since 引导的时间起点表示持续到现在，用现在完成时。",
+        "主语 We 用 have，know 的过去分词是 known。",
+        "knew 是一般过去时，不能与 since 连用。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "现在完成时",
+        "since"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_09",
+      "kp_id": "cnm_s_yingyu_11a_4_3",
+      "type": "single",
+      "stem": "Look at the black clouds! It ___ rain in a few minutes.",
+      "options": [
+        "is going to",
+        "will",
+        "was",
+        "has"
+      ],
+      "answer": [
+        "is going to"
+      ],
+      "explanation": [
+        "眼前的乌云是明显迹象，用 be going to 表示推测。",
+        "be going to 后接动词原形 rain。",
+        "Look at 提示眼前的情况，不是单纯用 will 预测。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "一般将来时",
+        "be going to",
+        "推测"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_10",
+      "kp_id": "cnm_s_yingyu_11a_4_3",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：The teacher ___ (come) to our school tomorrow and give a talk on AI.",
+      "options": [],
+      "answer": [
+        "is coming",
+        "will come",
+        "is going to come"
+      ],
+      "explanation": [
+        "明天老师来学校讲座，是已定下的安排。",
+        "is coming 用现在进行时表示已安排好的将来。",
+        "will come 和 is going to come 也可表示打算或计划。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "一般将来时",
+        "现在进行时表将来"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_11",
+      "kp_id": "cnm_s_yingyu_11a_4_3",
+      "type": "judge",
+      "stem": "be about to do sth. 表示「即将做某事」，后面接动词原形。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "be about to 结构是 be + about + to do。",
+        "如 The train is about to leave. 意为火车马上就要开。",
+        "后面不能接过去式或分词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般将来时",
+        "be about to"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_4_12",
+      "kp_id": "cnm_s_yingyu_11a_4_3",
+      "type": "single",
+      "stem": "— The phone is ringing. — I ___ answer it. I think it is my mother.",
+      "options": [
+        "am going to",
+        "will",
+        "am about to",
+        "was"
+      ],
+      "answer": [
+        "will"
+      ],
+      "explanation": [
+        "电话铃响是眼前的突发情况，说话人当场决定去接。",
+        "临时决定用 will 表示将要做的动作。",
+        "be going to 用于事先就有计划的打算。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般将来时",
+        "will",
+        "情景交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_01",
+      "kp_id": "cnm_s_yingyu_11a_5_1",
+      "type": "single",
+      "stem": "— The light in the lab is still on. — It ___ be Mr. Zhang; he often works late.",
+      "options": [
+        "must",
+        "can't",
+        "needn't",
+        "should"
+      ],
+      "answer": [
+        "must"
+      ],
+      "explanation": [
+        "根据灯还亮着且张老师常工作到很晚推测「一定是」。",
+        "must 在肯定句中表示有把握的推测。",
+        "can't 表示不可能，与常理不符。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "must",
+        "推测"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_02",
+      "kp_id": "cnm_s_yingyu_11a_5_1",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：You ___ (must / not) park your car here; it's a fire exit.",
+      "options": [],
+      "answer": [
+        "mustn't",
+        "must not"
+      ],
+      "explanation": [
+        "mustn't 表示禁止「不准」，后接动词原形 park。",
+        "这里是消防通道，禁止停车。",
+        "can't 表示「不可能」，语气不合语境；needn't 是「不必」。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "情态动词",
+        "mustn't",
+        "禁止"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_03",
+      "kp_id": "cnm_s_yingyu_11a_5_1",
+      "type": "judge",
+      "stem": "在否定推测中，can't 表示「不可能」，而 may 或 might 表示「可能」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 He can't be at home; he is at school. 表示不可能。",
+        "He may be at home. 表示有可能。",
+        "must 在肯定句中才表示「一定」。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "推测",
+        "can't"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_04",
+      "kp_id": "cnm_s_yingyu_11a_5_1",
+      "type": "single",
+      "stem": "— ___ I open the window? It's a bit hot in here.",
+      "options": [
+        "Must",
+        "Could",
+        "Would",
+        "Should"
+      ],
+      "answer": [
+        "Could"
+      ],
+      "explanation": [
+        "Could I ...? 是请求许可的委婉说法。",
+        "Must I ...? 语气生硬，多用于询问规定。",
+        "答语常用 Yes, you can. 或 Sure, go ahead.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "情态动词",
+        "could",
+        "请求许可"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_05",
+      "kp_id": "cnm_s_yingyu_11a_5_2",
+      "type": "single",
+      "stem": "You look tired. You ___ go to bed earlier; you have to get up at six.",
+      "options": [
+        "should",
+        "shouldn't",
+        "must",
+        "can't"
+      ],
+      "answer": [
+        "should"
+      ],
+      "explanation": [
+        "前半句是提建议，用 should。",
+        "you have to get up at six 说明早睡是必要的建议。",
+        "must 语气过强，不能用于这种委婉建议。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "should",
+        "建议"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_06",
+      "kp_id": "cnm_s_yingyu_11a_5_2",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：You ___ (not / worry) about the exam; you've prepared well.",
+      "options": [],
+      "answer": [
+        "don't have to",
+        "do not have to",
+        "needn't"
+      ],
+      "explanation": [
+        "意思是不必担心，用否定形式。",
+        "don't have to / needn't 表示「不必」，不是禁止。",
+        "mustn't 表示禁止，语气过重，不合语境。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "have to",
+        "不必"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_07",
+      "kp_id": "cnm_s_yingyu_11a_5_2",
+      "type": "judge",
+      "stem": "should have done sth. 表示「本应该做某事却没有做」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 He should have arrived earlier. 意为他本该早点到。",
+        "该结构含责备或惋惜的语气。",
+        "must have done 则是「一定做过」的肯定推测。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "情态动词",
+        "should have done"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_5_08",
+      "kp_id": "cnm_s_yingyu_11a_5_2",
+      "type": "single",
+      "stem": "Students ___ wear the school uniform when they enter the classroom in our school.",
+      "options": [
+        "must",
+        "mustn't",
+        "needn't",
+        "should"
+      ],
+      "answer": [
+        "must"
+      ],
+      "explanation": [
+        "校服是学校的规定，强调客观上必须穿。",
+        "用 must 表示规定，用 mustn't 就变成禁止穿。",
+        "needn't 和 shouldn't 都不符合规定要求的语气。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "情态动词",
+        "must",
+        "规定"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_01",
+      "kp_id": "cnm_s_yingyu_11a_6_1",
+      "type": "single",
+      "stem": "The headmaster decided ___ a new library for our school.",
+      "options": [
+        "build",
+        "to build",
+        "building",
+        "built"
+      ],
+      "answer": [
+        "to build"
+      ],
+      "explanation": [
+        "decide 后接不定式作宾语，即 decide to do sth.。",
+        "build a new library 意为建一座新图书馆。",
+        "不能写成 decide building 或 decided building。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定式",
+        "宾语",
+        "decide"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_02",
+      "kp_id": "cnm_s_yingyu_11a_6_1",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：His parents asked him ___ (not / play) video games in his study.",
+      "options": [],
+      "answer": [
+        "not to play"
+      ],
+      "explanation": [
+        "ask sb. (not) to do sth. 是固定结构。",
+        "否定式要把 not 放在 to 前面。",
+        "完整形式是 asked him not to play video games。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "不定式",
+        "宾补",
+        "否定式"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_03",
+      "kp_id": "cnm_s_yingyu_11a_6_1",
+      "type": "judge",
+      "stem": "在句子「The music made me cry.」中，cry 是宾语补足语。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "make 后的宾补省略 to，me 是宾语，cry 是宾补。",
+        "cry 说明宾语 me 的状态，是动词原形。",
+        "同类结构还有 call、name、keep、find。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "不定式",
+        "宾补",
+        "省略 to"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_04",
+      "kp_id": "cnm_s_yingyu_11a_6_1",
+      "type": "single",
+      "stem": "The film was so moving that it ___ us back home.",
+      "options": [
+        "made",
+        "made to",
+        "made us",
+        "was made"
+      ],
+      "answer": [
+        "made"
+      ],
+      "explanation": [
+        "make sb. do sth. 中宾补省略 to。",
+        "make us cry 意为使我们哭了。",
+        "不定式作宾补时不能省略 to，如 want us to go。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "不定式",
+        "宾补",
+        "make"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_05",
+      "kp_id": "cnm_s_yingyu_11a_6_2",
+      "type": "single",
+      "stem": "___ a foreign language well takes years of hard work, so don't give up.",
+      "options": [
+        "Learning",
+        "To learning",
+        "Learn",
+        "Learned"
+      ],
+      "answer": [
+        "Learning"
+      ],
+      "explanation": [
+        "动名词 Learning 作主语，谓语 takes 用单数，句子结构完整。",
+        "Learning a foreign language well 意为「学好一门外语」。",
+        "To learning 是错误搭配，to 后面只能接动词原形。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动名词",
+        "主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_06",
+      "kp_id": "cnm_s_yingyu_11a_6_2",
+      "type": "fill",
+      "stem": "用括号内所给词的适当形式填空：We all enjoy ___ (learn) new skills, and Tom practises ___ (swim) every day.",
+      "options": [],
+      "answer": [
+        "learning; swimming"
+      ],
+      "explanation": [
+        "enjoy 后接动名词作宾语，所以用 learning。",
+        "practise 后同样接动名词，用 swimming。",
+        "两处都不能用动词原形或不定式。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "动名词",
+        "宾语",
+        "enjoy"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_07",
+      "kp_id": "cnm_s_yingyu_11a_6_2",
+      "type": "judge",
+      "stem": "stop to do sth. 表示停止当前的动作去做另一件事。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "stop to do 是停下来去做某事，如 He stopped to smoke.",
+        "stop doing 是停止正在做的事，如 He stopped smoking.",
+        "两者意义完全不同，要看清 to 的位置。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动名词",
+        "stop to do",
+        "stop doing"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_6_08",
+      "kp_id": "cnm_s_yingyu_11a_6_2",
+      "type": "single",
+      "stem": "My father stopped ___ a rest because he felt too tired.",
+      "options": [
+        "taking",
+        "to take",
+        "take",
+        "took"
+      ],
+      "answer": [
+        "taking"
+      ],
+      "explanation": [
+        "stop doing 表示停止正在做的事。",
+        "句意是「因为太累，他停下来休息」。",
+        "stop to take a rest 是「停下来去做休息这件事」，不合语境。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "动名词",
+        "stop doing"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_7_01",
+      "kp_id": "cnm_s_yingyu_11a_7_1",
+      "type": "single",
+      "stem": "句子「The little girl in red is singing a beautiful song.」中，in red 是（ ）",
+      "options": [
+        "主语",
+        "谓语",
+        "定语",
+        "状语"
+      ],
+      "answer": [
+        "定语"
+      ],
+      "explanation": [
+        "in red 修饰主语 The little girl，是定语。",
+        "主语是 The little girl in red，谓语是 is singing。",
+        "a beautiful song 是宾语，修饰它的是定语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "句子成分",
+        "定语"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_7_02",
+      "kp_id": "cnm_s_yingyu_11a_7_1",
+      "type": "single",
+      "stem": "句子「Her voice sounds beautiful.」属于哪种基本句型？",
+      "options": [
+        "主谓",
+        "主谓宾",
+        "主系表",
+        "主谓双宾"
+      ],
+      "answer": [
+        "主系表"
+      ],
+      "explanation": [
+        "sounds 是系动词，后接形容词 beautiful 作表语。",
+        "主语是 Her voice，谓语是 sounds，表语是 beautiful。",
+        "系动词后不能跟副词，如 beautifully。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "基本句型",
+        "主系表"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_7_03",
+      "kp_id": "cnm_s_yingyu_11a_7_1",
+      "type": "fill",
+      "stem": "指出句子「The students in our class study English very hard.」的主语：主语是 ___ .",
+      "options": [],
+      "answer": [
+        "The students in our class"
+      ],
+      "explanation": [
+        "主语是被陈述的对象，即 The students in our class。",
+        "in our class 修饰 students，是定语。",
+        "study 是谓语，English 是宾语，very hard 是状语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "句子成分",
+        "主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_7_04",
+      "kp_id": "cnm_s_yingyu_11a_7_1",
+      "type": "single",
+      "stem": "句子「My parents bought me a new bike.」属于哪种基本句型？",
+      "options": [
+        "主系表",
+        "主谓",
+        "主谓双宾",
+        "主谓宾宾补"
+      ],
+      "answer": [
+        "主谓双宾"
+      ],
+      "explanation": [
+        "bought 后接两个宾语，构成双宾语结构。",
+        "me 是间接宾语（指人），a new bike 是直接宾语（指物）。",
+        "可改写为 My parents bought a new bike for me.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "基本句型",
+        "双宾语"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_8_01",
+      "kp_id": "cnm_s_yingyu_11a_8_1",
+      "type": "single",
+      "stem": "Never ___ such a beautiful sunset before.",
+      "options": [
+        "I have seen",
+        "have I seen",
+        "I have see",
+        "seen have I"
+      ],
+      "answer": [
+        "have I seen"
+      ],
+      "explanation": [
+        "Never 位于句首，句子要用部分倒装。",
+        "助动词 have 提到主语 I 前面，构成疑问语序。",
+        "before 提示现在完成时，倒装后仍是 have seen。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "倒装句",
+        "never",
+        "部分倒装"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_8_02",
+      "kp_id": "cnm_s_yingyu_11a_8_1",
+      "type": "fill",
+      "stem": "用括号内所给词填空，完成倒装句：Only in this way ___ (we) can solve the problem.",
+      "options": [],
+      "answer": [
+        "can we"
+      ],
+      "explanation": [
+        "Only + 状语置于句首时，句子要部分倒装。",
+        "把助动词 can 提到主语 we 前面。",
+        "完整句子是 Only in this way can we solve the problem.。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "倒装句",
+        "only",
+        "部分倒装"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_8_03",
+      "kp_id": "cnm_s_yingyu_11a_8_1",
+      "type": "single",
+      "stem": "___ the school bus stopped at the gate, and all the students got on.",
+      "options": [
+        "Here came",
+        "Here comes",
+        "Here come",
+        "Comes here"
+      ],
+      "answer": [
+        "Here comes"
+      ],
+      "explanation": [
+        "Here 置于句首时用完全倒装，谓语提到主语前。",
+        "主语 the school bus 是单数，谓语用 comes。",
+        "英语中 Here comes the bus 已是固定表达。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完全倒装",
+        "here comes"
+      ]
+    },
+    {
+      "id": "q_yingyu_11a_8_04",
+      "kp_id": "cnm_s_yingyu_11a_8_1",
+      "type": "fill",
+      "stem": "用括号内所给词填空，完成倒装句：In fact, ___ (he) hardly knew how to start the machine.",
+      "options": [],
+      "answer": [
+        "did he",
+        "he did"
+      ],
+      "explanation": [
+        "In fact 位于句首，主句要部分倒装。",
+        "句意是「事实上，他几乎不知道怎么启动这台机器」。",
+        "hardly 是否定副词，倒装用助动词 did + 主语 + 动词原形。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "部分倒装",
+        "in fact",
+        "hardly"
+      ]
+    }
+  ]
+}

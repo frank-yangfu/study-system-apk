@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "2b",
+    "stage": "小学",
+    "grade": "二年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yuwen_2b_1_1",
+      "name": "比喻句与拟人句",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 1,
+      "chapter": "第一单元 课文（一）",
+      "section": "课文 找春天·开满鲜花的小路",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·比喻拟人",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "比喻句用「像」「好像」「仿佛」把甲事物比作乙事物",
+        "拟人句把物当作人来写，让它会说话、有感情，如「小草探出头来」",
+        "比喻要有相似点，拟人要有人的动作或情感",
+        "《找春天》中「小草从地下探出头来」是拟人，「春天像个害羞的小姑娘」是比喻"
+      ],
+      "confusions": [
+        "把「春天像个害羞的小姑娘」当作拟人句，其实是比喻",
+        "认为拟人句里不能出现「像」",
+        "把同类事物的比较当成比喻"
+      ],
+      "typical_types": [
+        "判断比喻句与拟人句",
+        "仿写拟人句",
+        "找出文中的修辞手法"
+      ],
+      "mastery_signs": [
+        "能说出「小草探出头来」是拟人",
+        "能自己写一个拟人句"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_1_2",
+      "name": "词语积累：AABB·ABAB 与近义词辨析",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 1,
+      "chapter": "第一单元 课文（一）",
+      "section": "语文园地一 字词句运用",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·词语积累",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "AABB 式：高高兴兴、快快乐乐、认认真真",
+        "ABAB 式：讨论讨论、打扫打扫、雪白雪白",
+        "近义词意思相近但用法有差别，如「发现」与「发明」",
+        "「发现」指原来就有的事物被找到，「发明」指创造出新事物"
+      ],
+      "confusions": [
+        "把「发现」和「发明」混用，如把「爱迪生发明电灯」写成「发现电灯」",
+        "把 ABAB 式写成 AABB 式，如「打扫打扫」写成「打扫打扫打」",
+        "认为 AABB 与 ABAB 是同一类"
+      ],
+      "typical_types": [
+        "照样子写词语",
+        "辨析近义词并选词填空",
+        "按构词方式归类"
+      ],
+      "mastery_signs": [
+        "能写出三个 ABAB 式词语",
+        "能正确区分「发现」和「发明」"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_2_1",
+      "name": "古诗诵读：村居·咏柳",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 2,
+      "chapter": "第二单元 课文（二）",
+      "section": "课文 古诗二首",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·古诗默写",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟。儿童散学归来早，忙趁东风放纸鸢",
+        "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦。不知细叶谁裁出，二月春风似剪刀",
+        "「纸鸢」就是风筝，「散学」是放学",
+        "《咏柳》把柳条比作绿丝绦，把春风比作剪刀"
+      ],
+      "confusions": [
+        "把「拂堤杨柳醉春烟」的「醉」理解为喝醉，其实指陶醉",
+        "把「绿丝绦」的「绦」读成 tiáo，其实读 tāo",
+        "把「忙趁东风放纸鸢」写成「忙趁东风放纸鸳」"
+      ],
+      "typical_types": [
+        "补写诗句",
+        "解释诗句中词语的意思",
+        "判断诗句运用了什么修辞"
+      ],
+      "mastery_signs": [
+        "能默写两首诗",
+        "能说出「二月春风似剪刀」把春风比作剪刀"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_2_2",
+      "name": "课文理解：雷锋叔叔，你在哪里·千人糕",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 2,
+      "chapter": "第二单元 课文（二）",
+      "section": "课文 雷锋叔叔，你在哪里·千人糕",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课文理解",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "《雷锋叔叔，你在哪里》写雷锋抱着迷路的孩子、背着年迈的大娘，体现乐于助人",
+        "「哪里需要献出爱心，雷锋叔叔就出现在哪里」点明雷锋精神处处都在",
+        "《千人糕》中一块糕要经过种稻、收稻、磨粉、加糖、包装、运输等许多工序",
+        "《千人糕》告诉我们：任何东西都来之不易，要珍惜劳动成果"
+      ],
+      "confusions": [
+        "认为「千人糕」是一千人一起做的糕，其实指经过很多人劳动",
+        "把雷锋精神理解成只是做好事，忽略其「爱心」内涵",
+        "把《千人糕》的道理说成「糕很好吃」"
+      ],
+      "typical_types": [
+        "概括课文内容",
+        "理解课题含义",
+        "联系生活说道理"
+      ],
+      "mastery_signs": [
+        "能说出「千人糕」这个名字的含义",
+        "能说出雷锋做过的两件事"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_3_1",
+      "name": "识字：中国美食与形声字",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 3,
+      "chapter": "第三单元 识字",
+      "section": "识字 中国美食·传统节日",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·识字",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "带「火」字旁的字多与用火烹调有关，如「炒、烤、烧、炸」",
+        "带「灬」的字也与火有关，如「蒸、煮、煎、熬」",
+        "「贝」字旁的字多与钱财有关，如「财、赚、购、贫」",
+        "传统节日：春节、元宵节、清明节、端午节、中秋节、重阳节"
+      ],
+      "confusions": [
+        "认为「蒸」下面是「水」，其实「灬」是火的变形",
+        "把「炒」写成「抄」，两个字偏旁不同",
+        "把端午节与中秋节的时间记混，端午是农历五月初五"
+      ],
+      "typical_types": [
+        "按偏旁归类识字",
+        "判断字的偏旁与意义的关系",
+        "按时间排列传统节日"
+      ],
+      "mastery_signs": [
+        "能说出「炒、烤、烧」都与火有关",
+        "能按时间顺序说出三个传统节日"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_3_2",
+      "name": "句子：反问句与陈述句转换",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 3,
+      "chapter": "第三单元 识字",
+      "section": "字词句运用",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2b_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·句式转换",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "反问句用疑问的形式表达肯定的意思，答案就在句中",
+        "「难道这不是你的书吗？」意思是「这就是你的书」",
+        "反问句改陈述句：去掉「难道」「吗」，否定变肯定",
+        "反问句语气更强，陈述句语气平缓"
+      ],
+      "confusions": [
+        "改反问句时忘记把否定改成肯定，意思相反",
+        "认为反问句需要别人回答，其实不需要",
+        "把反问句与疑问句混为一谈"
+      ],
+      "typical_types": [
+        "把反问句改成陈述句",
+        "判断句子是不是反问句",
+        "体会反问句的语气"
+      ],
+      "mastery_signs": [
+        "能把「难道我们不应该爱护环境吗」改成陈述句",
+        "能说出反问句不需要回答"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_4_1",
+      "name": "寓言故事的道理：亡羊补牢·揠苗助长",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文（三）",
+      "section": "课文 寓言二则",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_2a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·寓言道理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《亡羊补牢》：羊丢了才修羊圈，还不算晚，比喻出了问题及时补救",
+        "《揠苗助长》：把禾苗往上拔帮助它长高，结果禾苗都枯死了",
+        "揠苗助长告诉我们：做事要遵循规律，不能急于求成",
+        "「亡羊补牢」的「亡」是丢失，「牢」是羊圈"
+      ],
+      "confusions": [
+        "把「亡羊补牢」的「亡」理解成死亡",
+        "认为揠苗助长中的禾苗最后长高了",
+        "把两个寓言的道理说反"
+      ],
+      "typical_types": [
+        "概括寓言道理",
+        "解释成语中关键字的意思",
+        "联系生活举例子"
+      ],
+      "mastery_signs": [
+        "能说出「亡羊补牢」的意思",
+        "能用一句话概括《揠苗助长》的道理"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_2b_4_2",
+      "name": "写话：观察与想象，把话写通顺",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文（三）",
+      "section": "写话 我的好朋友",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1b_6_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·写话",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "写人要先写外貌：脸型、眼睛、头发、个子",
+        "再写特点：爱做什么、性格怎样，用具体事例说明",
+        "写话要用上表示顺序的词，如「先」「接着」「最后」",
+        "写完后读一遍，检查句子是否通顺、标点是否正确"
+      ],
+      "confusions": [
+        "写外貌时堆砌词语，抓不住最突出的特点",
+        "只写「他很好」这样的空话，没有具体事例",
+        "写完后不检查，句子有语病"
+      ],
+      "typical_types": [
+        "按提示写一段话",
+        "修改不通顺的句子",
+        "按顺序词组织句子"
+      ],
+      "mastery_signs": [
+        "能用三句话写出好朋友的外貌和特点",
+        "能用「先……接着……最后」说清一件事"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_p_2b_1_1_1",
+      "kp_id": "cnm_p_yuwen_2b_1_1",
+      "type": "single",
+      "stem": "《找春天》中「春天像个害羞的小姑娘，遮遮掩掩，躲躲藏藏」。这句话运用的修辞手法是（ ）",
+      "options": [
+        "比喻",
+        "拟人",
+        "夸张",
+        "排比"
+      ],
+      "answer": [
+        "比喻"
+      ],
+      "explanation": [
+        "句中用「像」把「春天」比作「小姑娘」，是比喻。",
+        "本体是春天，喻体是小姑娘，相似点是害羞、躲藏。",
+        "「遮遮掩掩，躲躲藏藏」写春天刚来时不易被发现的样子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比喻句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_1_1_2",
+      "kp_id": "cnm_p_yuwen_2b_1_1",
+      "type": "single",
+      "stem": "「小草从地下探出头来」把小草写成人探头张望，这句是拟人句。下面哪一句也是拟人句（ ）",
+      "options": [
+        "柳树的枝条在春风中跳起了舞。",
+        "弯弯的月亮像一只小船。",
+        "天上的星星很多很多。",
+        "春雨沙沙地下着。"
+      ],
+      "answer": [
+        "柳树的枝条在春风中跳起了舞。"
+      ],
+      "explanation": [
+        "「跳起了舞」是人的动作，用在枝条上，所以是拟人句。",
+        "「弯弯的月亮像一只小船」有「像」，是把月亮比作小船，是比喻。",
+        "「春雨沙沙地下着」只是在写声音，没有把物当人写。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "拟人句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_1_1_3",
+      "kp_id": "cnm_p_yuwen_2b_1_1",
+      "type": "judge",
+      "stem": "拟人句里不能出现「像」字，一旦出现「像」就是比喻句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "判断依据不是有没有「像」，而是有没有把物当作人来写。",
+        "如「小溪像调皮的孩子，一路唱着歌跑下山」，既有「像」又有拟人。",
+        "比喻是甲事物比作乙事物，拟人是让物有人的动作情感。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "比喻拟人辨析"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_1_2_1",
+      "kp_id": "cnm_p_yuwen_2b_1_2",
+      "type": "single",
+      "stem": "照样子写词语：「讨论讨论」属于 ABAB 式。下面与它构词方式相同的是（ ）",
+      "options": [
+        "打扫打扫",
+        "高高兴兴",
+        "认认真真",
+        "雪白雪白"
+      ],
+      "answer": [
+        "打扫打扫"
+      ],
+      "explanation": [
+        "「打扫打扫」由「打扫」重叠而成，是 ABAB 式，与「讨论讨论」相同。",
+        "「高高兴兴」「认认真真」是 AABB 式，前后两字各自重叠。",
+        "「雪白雪白」是 ABAB 式，但由两个形容词重叠，用法略有不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "词语积累"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_1_2_2",
+      "kp_id": "cnm_p_yuwen_2b_1_2",
+      "type": "single",
+      "stem": "「发现」和「发明」意思相近但用法不同。下面句子用词正确的是（ ）",
+      "options": [
+        "爱迪生发明了电灯，给人类带来光明。",
+        "哥伦布发现了新大陆，这是他的发明。",
+        "科学家发现了一种新的机器。",
+        "我发明了同桌掉了的橡皮。"
+      ],
+      "answer": [
+        "爱迪生发明了电灯，给人类带来光明。"
+      ],
+      "explanation": [
+        "「发明」指创造出原来没有的东西，电灯是爱迪生创造出来的。",
+        "「发现」指找到原来就存在的事物，如哥伦布发现新大陆。",
+        "「我发现了同桌掉的橡皮」才对，「发明橡皮」说不通。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "近义词辨析"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_1_2_3",
+      "kp_id": "cnm_p_yuwen_2b_1_2",
+      "type": "fill",
+      "stem": "照样子写词语：高高兴兴、快快乐乐，这样的词语叫 AABB 式。请再写一个 AABB 式词语，如「认认____」。",
+      "options": [],
+      "answer": [
+        "真真",
+        "认认真真"
+      ],
+      "explanation": [
+        "「高高兴兴」「快快乐乐」都是 AABB 式，前后两字各自重叠。",
+        "「认认真真」「干干净净」「明明白白」也是常见的 AABB 式。",
+        "ABAB 式如「讨论讨论」「打扫打扫」，与 AABB 不同。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "词语积累"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_2_1_1",
+      "kp_id": "cnm_p_yuwen_2b_2_1",
+      "type": "single",
+      "stem": "《村居》中「草长莺飞二月天」的下一句是（ ）",
+      "options": [
+        "拂堤杨柳醉春烟",
+        "儿童散学归来早",
+        "忙趁东风放纸鸢",
+        "二月春风似剪刀"
+      ],
+      "answer": [
+        "拂堤杨柳醉春烟"
+      ],
+      "explanation": [
+        "《村居》前两句是「草长莺飞二月天，拂堤杨柳醉春烟」。",
+        "「醉春烟」是杨柳在春天的雾气中像喝醉了酒一样轻柔。",
+        "后两句写孩子们放学早，趁着东风放风筝。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "村居"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_2_1_2",
+      "kp_id": "cnm_p_yuwen_2b_2_1",
+      "type": "fill",
+      "stem": "补写《咏柳》中的诗句：「不知细叶谁裁出，____。」",
+      "options": [],
+      "answer": [
+        "二月春风似剪刀"
+      ],
+      "explanation": [
+        "《咏柳》后两句是「不知细叶谁裁出，二月春风似剪刀」。",
+        "把春风比作剪刀，说柳叶是春风裁出来的，想象很巧妙。",
+        "前两句是「碧玉妆成一树高，万条垂下绿丝绦」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "咏柳",
+        "默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_2_1_3",
+      "kp_id": "cnm_p_yuwen_2b_2_1",
+      "type": "single",
+      "stem": "《村居》中「儿童散学归来早，忙趁东风放纸鸢」的「纸鸢」指的是（ ）",
+      "options": [
+        "风筝",
+        "纸船",
+        "纸飞机",
+        "灯笼"
+      ],
+      "answer": [
+        "风筝"
+      ],
+      "explanation": [
+        "「纸鸢」是古代对风筝的称呼，用纸糊成，能乘风飞起。",
+        "「散学」是放学，「归来早」是说孩子们回来得早。",
+        "「忙趁东风」写孩子们急着借东风把风筝放上天。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "村居",
+        "词义"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_2_2_1",
+      "kp_id": "cnm_p_yuwen_2b_2_2",
+      "type": "single",
+      "stem": "《雷锋叔叔，你在哪里》中写到雷锋做过哪两件事（ ）",
+      "options": [
+        "抱着迷路的孩子、背着年迈的大娘",
+        "修桥、铺路",
+        "种树、浇水",
+        "读书、写字"
+      ],
+      "answer": [
+        "抱着迷路的孩子、背着年迈的大娘"
+      ],
+      "explanation": [
+        "课文中写「抱着迷路的孩子」和「背着年迈的大娘」。",
+        "这两件事都体现雷锋乐于助人、关心他人。",
+        "诗中反复问「雷锋叔叔，你在哪里」，答案在每个需要爱心的地方。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "雷锋叔叔你在哪里"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_2_2_2",
+      "kp_id": "cnm_p_yuwen_2b_2_2",
+      "type": "single",
+      "stem": "《千人糕》中「千人糕」这个名字说明（ ）",
+      "options": [
+        "一块糕要经过很多人的劳动才能做成",
+        "这块糕有一千层",
+        "这块糕够一千个人吃",
+        "做糕的人有一千个"
+      ],
+      "answer": [
+        "一块糕要经过很多人的劳动才能做成"
+      ],
+      "explanation": [
+        "课文写糕要经过种稻、收稻、磨粉、加糖、包装、运输等许多工序。",
+        "每一道工序都有劳动者付出，所以叫「千人糕」。",
+        "课文告诉我们：任何东西都来之不易，要珍惜劳动成果。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "千人糕"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_2_2_3",
+      "kp_id": "cnm_p_yuwen_2b_2_2",
+      "type": "judge",
+      "stem": "《千人糕》告诉我们，一块普通的糕也凝聚了许多人的劳动，我们要珍惜食物。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "课文中爸爸说，这块糕「经过很多很多人的劳动」。",
+        "从种稻到做成糕，要经过几十道工序、许多人的手。",
+        "所以我们要爱惜粮食，尊重别人的劳动。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "千人糕",
+        "道理"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_3_1_1",
+      "kp_id": "cnm_p_yuwen_2b_3_1",
+      "type": "single",
+      "stem": "《中国美食》中「炒、烤、烧、炸」都带「火」字旁。下面哪个字与它们一样表示用火烹调（ ）",
+      "options": [
+        "炖",
+        "海",
+        "明",
+        "秋"
+      ],
+      "answer": [
+        "炖"
+      ],
+      "explanation": [
+        "「炖」是火字旁，表示用小火慢慢煮，与烹调有关。",
+        "「海」是三点水，「秋」是禾木旁，「明」是日字旁，都与火无关。",
+        "「蒸、煮、煎」下面是「灬」，也是火的变形。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "形声字",
+        "偏旁"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_3_1_2",
+      "kp_id": "cnm_p_yuwen_2b_3_1",
+      "type": "single",
+      "stem": "按时间先后顺序排列传统节日，正确的是（ ）",
+      "options": [
+        "春节—清明节—端午节—中秋节",
+        "端午节—春节—中秋节—清明节",
+        "中秋节—春节—端午节—清明节",
+        "清明节—春节—中秋节—端午节"
+      ],
+      "answer": [
+        "春节—清明节—端午节—中秋节"
+      ],
+      "explanation": [
+        "春节在农历正月初一，是一年中最先过的传统节日。",
+        "清明节在公历四月五日前后，端午节在农历五月初五。",
+        "中秋节在农历八月十五，所以排在最后。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "传统节日"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_3_1_3",
+      "kp_id": "cnm_p_yuwen_2b_3_1",
+      "type": "judge",
+      "stem": "「贝」字旁的字大多与钱财有关，如「财、赚、购、贫」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "古人用贝壳当钱币，所以带「贝」的字多与钱财有关。",
+        "「财、赚、购、贫、贷」都是贝字旁，意思都与钱有关。",
+        "按偏旁推字义，是识字的好方法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "偏旁识字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_3_2_1",
+      "kp_id": "cnm_p_yuwen_2b_3_2",
+      "type": "single",
+      "stem": "「难道我们不应该爱护环境吗？」是反问句，它的意思是（ ）",
+      "options": [
+        "我们应该爱护环境",
+        "我们不应该爱护环境",
+        "我们不知道要不要爱护环境",
+        "请别人回答要不要爱护环境"
+      ],
+      "answer": [
+        "我们应该爱护环境"
+      ],
+      "explanation": [
+        "反问句用疑问的形式表达肯定意思，「不应该……吗」表示「应该」。",
+        "改陈述句时去掉「难道」「吗」，把否定「不应该」改成肯定「应该」。",
+        "反问句语气更强，不需要别人回答。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "反问句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_3_2_2",
+      "kp_id": "cnm_p_yuwen_2b_3_2",
+      "type": "fill",
+      "stem": "把反问句「这不就是你的书吗？」改成陈述句，句末用句号。请写出改后的句子。",
+      "options": [],
+      "answer": [
+        "这就是你的书。",
+        "这就是你的书",
+        "这正是你的书。"
+      ],
+      "explanation": [
+        "「这不就是……吗」表示肯定，改成陈述句是「这就是你的书」。",
+        "改的时候去掉「不就」「吗」，把否定改成肯定。",
+        "反问句改成陈述句后，句末用句号。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "句式转换"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_3_2_3",
+      "kp_id": "cnm_p_yuwen_2b_3_2",
+      "type": "judge",
+      "stem": "反问句虽然用问号结尾，但不需要别人回答，答案就藏在句子里。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如「难道这不是你的书吗？」答案就是「这是你的书」。",
+        "反问句的作用是加强语气，让人印象更深。",
+        "疑问句是真的要别人回答，如「这是谁的书？」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反问句"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_4_1_1",
+      "kp_id": "cnm_p_yuwen_2b_4_1",
+      "type": "single",
+      "stem": "《亡羊补牢》中「亡羊补牢」的意思是（ ）",
+      "options": [
+        "羊丢了才修补羊圈，还不算晚",
+        "羊死了才去修羊圈",
+        "把羊关进牢房里",
+        "丢了羊就再也补不回来"
+      ],
+      "answer": [
+        "羊丢了才修补羊圈，还不算晚"
+      ],
+      "explanation": [
+        "「亡」是丢失，「牢」是羊圈，「补牢」就是修补羊圈。",
+        "故事中养羊人第一次丢了羊不修圈，第二次又丢羊才修，从此不再丢。",
+        "这个成语比喻出了问题及时补救，还来得及。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "亡羊补牢"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_4_1_2",
+      "kp_id": "cnm_p_yuwen_2b_4_1",
+      "type": "single",
+      "stem": "《揠苗助长》中那个人把禾苗一棵一棵往上拔，结果禾苗（ ）",
+      "options": [
+        "都枯死了",
+        "长得更高了",
+        "结了很多稻子",
+        "被风吹倒了"
+      ],
+      "answer": [
+        "都枯死了"
+      ],
+      "explanation": [
+        "禾苗的根被拔松，吸收不到水分和养料，所以枯死了。",
+        "这个人想帮禾苗长高，却违背了庄稼生长的规律。",
+        "这个故事告诉我们：做事要遵循规律，不能急于求成。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "揠苗助长"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_4_1_3",
+      "kp_id": "cnm_p_yuwen_2b_4_1",
+      "type": "judge",
+      "stem": "《揠苗助长》告诉我们，只要肯下功夫，就能让禾苗长得更快。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "禾苗生长有自己的规律，拔高只会让它枯死。",
+        "故事讽刺的是违背规律、急于求成的做法。",
+        "正确的道理是：做事要遵循规律，不能急于求成。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "寓言道理"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_4_2_1",
+      "kp_id": "cnm_p_yuwen_2b_4_2",
+      "type": "single",
+      "stem": "写好朋友的外貌时，下面哪种写法最好（ ）",
+      "options": [
+        "他有一双又大又亮的眼睛，笑起来像弯弯的月牙。",
+        "他很好，特别好，非常非常好。",
+        "他有两只眼睛、一个鼻子、一张嘴。",
+        "他是我最好的朋友。"
+      ],
+      "answer": [
+        "他有一双又大又亮的眼睛，笑起来像弯弯的月牙。"
+      ],
+      "explanation": [
+        "写外貌要抓住最突出的特点，「又大又亮的眼睛」让人印象深刻。",
+        "「他很好」是空话，没有具体内容，读者看不到形象。",
+        "「两只眼睛一个鼻子」人人都有，写出来没有特点。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "写话",
+        "外貌描写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_4_2_2",
+      "kp_id": "cnm_p_yuwen_2b_4_2",
+      "type": "fill",
+      "stem": "把话写通顺要用上顺序词。请按「先……接着……最后」的顺序补全：早晨起床后，我先刷牙，接着____，最后背上书包去上学。",
+      "options": [],
+      "answer": [
+        "洗脸",
+        "吃饭",
+        "吃早饭"
+      ],
+      "explanation": [
+        "顺序词「先、接着、最后」把三件事按时间先后排好。",
+        "起床后一般先刷牙，再洗脸、吃早饭，最后出门上学。",
+        "用上顺序词，一段话就条理清楚了。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "写话",
+        "顺序"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_2b_4_2_3",
+      "kp_id": "cnm_p_yuwen_2b_4_2",
+      "type": "judge",
+      "stem": "写话写完以后要自己读一遍，检查句子通不通顺、标点对不对。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "读一遍能发现漏字、多字、句子不通的地方。",
+        "还要检查句末标点是否用对，如陈述句用「。」。",
+        "好文章是改出来的，修改是写话的重要一步。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "写话"
+      ]
+    }
+  ]
+}

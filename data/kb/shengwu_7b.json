@@ -1,0 +1,1420 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "7b",
+    "stage": "初中",
+    "grade": "七年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_shengwu_7b_1_1",
+      "name": "食物中的营养物质",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一章 人体的营养",
+      "section": "食物中的营养物质",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_3_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·营养物质",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "六大营养物质：糖类、脂肪、蛋白质、水、无机盐、维生素",
+        "糖类、脂肪、蛋白质能提供能量，糖类是主要供能物质，脂肪是备用能源",
+        "蛋白质是建造和修复身体的重要原料，生长发育期的青少年需要量较大",
+        "水约占体重的 60%—70%，是细胞的主要组成成分；缺乏维生素 A 会患夜盲症，缺乏维生素 C 会患坏血病"
+      ],
+      "confusions": [
+        "认为水也能提供能量，水不供能但不可缺少",
+        "把备用能源物质说成糖类，脂肪才是备用能源",
+        "混淆维生素 A、B1、C、D 缺乏症"
+      ],
+      "typical_types": [
+        "判断供能物质",
+        "缺乏症与维生素对应",
+        "蛋白质的作用"
+      ],
+      "mastery_signs": [
+        "能说出六大营养物质",
+        "能对应 3 种常见维生素缺乏症"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_1_2",
+      "name": "消化系统的组成与食物消化",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一章 人体的营养",
+      "section": "消化和吸收",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·消化吸收",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "消化系统由消化道和消化腺组成，消化道包括口腔、咽、食道、胃、小肠、大肠、肛门",
+        "淀粉在口腔开始消化，蛋白质在胃开始消化，脂肪只在小肠消化",
+        "小肠是消化和吸收的主要场所，长约 5—6 米，内表面积大",
+        "胆汁不含消化酶，由肝脏分泌，能乳化脂肪"
+      ],
+      "confusions": [
+        "认为脂肪在胃里开始消化，其实只在小肠",
+        "认为胆汁含消化酶，其实不含",
+        "把大肠当成消化吸收的主要场所"
+      ],
+      "typical_types": [
+        "三大营养物质消化的起始部位",
+        "小肠适于吸收的结构特点",
+        "消化腺的功能"
+      ],
+      "mastery_signs": [
+        "能说出淀粉、蛋白质、脂肪的起始消化部位",
+        "能列举小肠适于吸收的 3 个特点"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_2_1",
+      "name": "呼吸道对空气的处理与呼吸运动",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二章 人体的呼吸",
+      "section": "呼吸道与呼吸运动",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·呼吸运动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "呼吸道包括鼻、咽、喉、气管、支气管，能使到达肺部的气体温暖、湿润、清洁",
+        "肺是呼吸系统的主要器官，是气体交换的场所",
+        "吸气时膈肌收缩、膈顶部下降、胸廓扩大、肺扩张",
+        "呼气时膈肌舒张、膈顶部回升、胸廓缩小、肺回缩"
+      ],
+      "confusions": [
+        "认为呼吸道能完全清除空气中的有害物质",
+        "吸气与呼气时膈肌的状态弄反",
+        "忘记气体交换的场所是肺而不是呼吸道"
+      ],
+      "typical_types": [
+        "吸气和呼气时膈肌变化",
+        "呼吸道的作用",
+        "气体交换场所"
+      ],
+      "mastery_signs": [
+        "能说出吸气和呼气时膈肌的收缩与舒张",
+        "能列举呼吸道对空气的三方面处理"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_2_2",
+      "name": "肺泡内的气体交换",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二章 人体的呼吸",
+      "section": "肺与外界的气体交换",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·气体交换",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "肺泡外缠绕毛细血管，肺泡壁和毛细血管壁都只有一层上皮细胞",
+        "肺泡内氧浓度高于血液，氧气扩散进入血液；血液二氧化碳浓度高于肺泡，二氧化碳扩散进入肺泡",
+        "气体交换的原理是气体扩散，由浓度高的一侧向浓度低的一侧移动",
+        "血液流经肺泡后由静脉血变成动脉血"
+      ],
+      "confusions": [
+        "把扩散方向弄反",
+        "认为肺泡壁有多层细胞",
+        "忘记血液在肺泡处变成动脉血"
+      ],
+      "typical_types": [
+        "气体扩散方向判断",
+        "肺泡适于交换的结构",
+        "静脉血变动脉血的部位"
+      ],
+      "mastery_signs": [
+        "能说明氧气和二氧化碳的扩散方向",
+        "能列举肺泡适于气体交换的 2 个特点"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_3_1",
+      "name": "血液的组成与功能",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三章 人体内物质的运输",
+      "section": "血液",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·血液组成",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "血液由血浆和血细胞组成，血细胞包括红细胞、白细胞、血小板",
+        "红细胞含血红蛋白，运输氧气；白细胞吞噬病菌，起防御作用",
+        "血小板止血和加速凝血；血浆运载血细胞、运输养料和废物",
+        "成年男子红细胞正常值约 4.0—5.5×10¹² 个/升，贫血常因红细胞或血红蛋白过少"
+      ],
+      "confusions": [
+        "认为白细胞运输氧气，其实是红细胞",
+        "把止血功能安在红细胞头上",
+        "贫血时该输白细胞，其实贫血与红细胞或血红蛋白少有关"
+      ],
+      "typical_types": [
+        "三种血细胞功能对应",
+        "异常值判断疾病",
+        "血液各成分作用"
+      ],
+      "mastery_signs": [
+        "能对应三种血细胞的功能",
+        "能说明贫血的成因"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_3_2",
+      "name": "心脏结构与血液循环途径",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三章 人体内物质的运输",
+      "section": "心脏与血液循环",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·血液循环",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "心脏四腔：左心房、左心室、右心房、右心室，左心室壁最厚",
+        "体循环：左心室→主动脉→全身毛细血管→上下腔静脉→右心房",
+        "肺循环：右心室→肺动脉→肺部毛细血管→肺静脉→左心房",
+        "血液流经肺部毛细血管后由静脉血变成动脉血；流经全身组织细胞后由动脉血变成静脉血"
+      ],
+      "confusions": [
+        "把肺动脉里的血当成动脉血，肺动脉流的是静脉血",
+        "把体循环起点说成右心室",
+        "忘记左心室壁最厚、收缩力最强"
+      ],
+      "typical_types": [
+        "血液循环两条途径排序",
+        "心腔壁厚薄比较",
+        "血管内血液性质判断"
+      ],
+      "mastery_signs": [
+        "能画出体循环和肺循环路线",
+        "能判断肺动脉中血液的性质"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_3_3",
+      "name": "血管类型与输血",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三章 人体内物质的运输",
+      "section": "血管与输血",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·血管输血",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "动脉将血液从心脏输到全身，管壁厚、弹性大、血流速度快",
+        "静脉把血液从全身送回心脏，管壁薄、弹性小、血流速度慢，四肢静脉内有静脉瓣",
+        "毛细血管连通最小的动脉与静脉，管壁极薄，只允许红细胞单行通过",
+        "输血以输同型血为原则；ABO 血型包括 A 型、B 型、AB 型和 O 型"
+      ],
+      "confusions": [
+        "认为毛细血管血流速度快，其实最慢，利于物质交换",
+        "把「单行通过」说成「成行通过」",
+        "认为任何血型都可随意互输"
+      ],
+      "typical_types": [
+        "三种血管特点比较",
+        "毛细血管特点判断",
+        "输血原则"
+      ],
+      "mastery_signs": [
+        "能比较三种血管的结构和血流速度",
+        "能说出同型输血原则"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_4_1",
+      "name": "泌尿系统的组成与尿液形成",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 4,
+      "chapter": "第四章 人体内废物的排出",
+      "section": "泌尿系统与尿液形成",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·尿液形成",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "泌尿系统由肾脏、输尿管、膀胱、尿道组成，肾脏是形成尿液的器官",
+        "肾单位是肾脏结构和功能的基本单位，由肾小球、肾小囊、肾小管组成",
+        "尿的形成包括肾小球和肾小囊内壁的过滤作用、肾小管的重吸收作用",
+        "原尿与血液相比不含血细胞和大分子蛋白质；尿液与原尿相比不含葡萄糖"
+      ],
+      "confusions": [
+        "认为尿液形成只需要过滤作用",
+        "把肾单位当成肾小体",
+        "忘记肾小管能重吸收全部葡萄糖"
+      ],
+      "typical_types": [
+        "肾单位的组成",
+        "原尿与尿液的成分比较",
+        "尿液形成两过程"
+      ],
+      "mastery_signs": [
+        "能说出肾单位 3 个组成部分",
+        "能比较原尿、尿液成分的差异"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_5_1",
+      "name": "神经系统的组成与神经元",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五章 人体生命活动的调节",
+      "section": "神经调节的结构基础",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·神经系统",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "神经系统由中枢神经系统和周围神经系统组成，中枢包括脑和脊髓",
+        "脑包括大脑、小脑和脑干；小脑协调运动、维持平衡",
+        "神经元（神经细胞）是神经系统结构和功能的基本单位",
+        "神经元由胞体和突起组成，突起包括树突和轴突，功能是接受刺激、产生并传导兴奋"
+      ],
+      "confusions": [
+        "认为小管会控制呼吸和心跳，这是脑干的功能",
+        "把神经元的基本结构说成「胞体+神经纤维」",
+        "忘记神经系统结构和功能的基本单位是神经元"
+      ],
+      "typical_types": [
+        "脑的各部分功能",
+        "神经元的结构",
+        "神经系统的组成"
+      ],
+      "mastery_signs": [
+        "能说出小脑、脑干各自的功能",
+        "能画出神经元的结构组成"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_5_2",
+      "name": "反射与反射弧",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五章 人体生命活动的调节",
+      "section": "神经调节的基本方式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·反射弧",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "反射是神经调节的基本方式，如膝跳反射、缩手反射",
+        "反射弧包括感受器、传入神经、神经中枢、传出神经、效应器五部分",
+        "反射弧必须完整，反射才能完成；任何环节受损反射都无法进行",
+        "简单反射（如缩手）生来就有，复杂反射（如看到酸梅分泌唾液）通过学习获得"
+      ],
+      "confusions": [
+        "把传出神经当成传入神经，弄错顺序",
+        "认为反射弧不完整也能完成反射",
+        "把「谈虎色变」当成简单反射，它属于复杂反射"
+      ],
+      "typical_types": [
+        "反射弧五部分排序",
+        "简单反射与复杂反射区分",
+        "反射弧完整性判断"
+      ],
+      "mastery_signs": [
+        "能按顺序写出反射弧五部分",
+        "能判断常见反射的类型"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_5_3",
+      "name": "眼球与视觉的形成",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五章 人体生命活动的调节",
+      "section": "眼与视觉",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·视觉形成",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "角膜、房水、晶状体、玻璃体是折光结构，晶状体起主要折射作用",
+        "视网膜上有感光细胞，能接受光线刺激产生神经冲动，是视觉感受器",
+        "视觉形成：光线→角膜→瞳孔→晶状体→玻璃体→视网膜成像→视神经→大脑皮层视觉中枢",
+        "近处物体成像在视网膜前方是近视眼，需配戴凹透镜矫正"
+      ],
+      "confusions": [
+        "认为在视网膜上形成视觉，其实只成像",
+        "把近视眼矫正说成凸透镜",
+        "忘记视觉最终在大脑皮层形成"
+      ],
+      "typical_types": [
+        "视觉形成路径排序",
+        "近视成因与矫正",
+        "眼球结构功能"
+      ],
+      "mastery_signs": [
+        "能按顺序说出视觉形成路径",
+        "能说明近视的成因和矫正方法"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7b_5_4",
+      "name": "耳与听觉的形成",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五章 人体生命活动的调节",
+      "section": "耳与听觉",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7b_5_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·听觉形成",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "耳分为外耳、中耳、内耳，鼓膜和听小骨在中耳",
+        "耳蜗内有听觉感受器，能接受振动刺激产生神经冲动",
+        "听觉形成：声波→外耳道→鼓膜振动→听小骨→耳蜗→听神经→大脑皮层听觉中枢",
+        "晕车晕船与内耳前庭及半规管有关"
+      ],
+      "confusions": [
+        "把听觉感受器说成鼓膜，其实在耳蜗",
+        "认为听觉在耳蜗形成，其实在大脑皮层",
+        "忘记中耳的鼓膜起传递振动作用"
+      ],
+      "typical_types": [
+        "听觉形成路径排序",
+        "听觉感受器位置",
+        "耳的结构分类"
+      ],
+      "mastery_signs": [
+        "能按顺序说出听觉形成路径",
+        "能说出耳蜗的作用"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_7b_1_01",
+      "kp_id": "cnm_j_shengwu_7b_1_1",
+      "type": "single",
+      "stem": "下列物质中，能为人体提供能量的一组是（ ）",
+      "options": [
+        "水、无机盐、维生素",
+        "糖类、脂肪、蛋白质",
+        "糖类、水、维生素",
+        "脂肪、蛋白质、无机盐"
+      ],
+      "answer": [
+        "糖类、脂肪、蛋白质"
+      ],
+      "explanation": [
+        "糖类、脂肪、蛋白质是三大供能物质。",
+        "糖类是主要供能物质，脂肪是备用能源。",
+        "水、无机盐、维生素不提供能量。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "供能物质",
+        "六大营养"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_1_02",
+      "kp_id": "cnm_j_shengwu_7b_1_1",
+      "type": "single",
+      "stem": "长期不吃新鲜蔬菜和水果的人，容易因缺乏维生素 C 而患上的疾病是（ ）",
+      "options": [
+        "夜盲症",
+        "坏血病",
+        "佝偻病",
+        "脚气病"
+      ],
+      "answer": [
+        "坏血病"
+      ],
+      "explanation": [
+        "缺乏维生素 C 会患坏血病，牙龈出血。",
+        "维生素 A 缺乏引起「夜盲症」。",
+        "维生素 D 缺乏儿童患佝偻病。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "维生素",
+        "坏血病"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_1_03",
+      "kp_id": "cnm_j_shengwu_7b_1_1",
+      "type": "fill",
+      "stem": "建造和修复人体的重要原料、生长发育期需要量较大的营养物质是＿＿＿。",
+      "options": [],
+      "answer": [
+        "蛋白质"
+      ],
+      "explanation": [
+        "蛋白质是细胞的基本组成成分。",
+        "青少年每天约需 80—90 克蛋白质。",
+        "伤口愈合也需要蛋白质参与。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "蛋白质",
+        "生长发育"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_1_04",
+      "kp_id": "cnm_j_shengwu_7b_1_2",
+      "type": "single",
+      "stem": "淀粉、蛋白质、脂肪三类营养物质开始化学性消化的部位分别是（ ）",
+      "options": [
+        "口腔、胃、小肠",
+        "胃、小肠、口腔",
+        "口腔、小肠、胃",
+        "小肠、胃、口腔"
+      ],
+      "answer": [
+        "口腔、胃、小肠"
+      ],
+      "explanation": [
+        "淀粉在「口腔」被唾液淀粉酶分解。",
+        "蛋白质在「胃」开始被胃蛋白酶分解。",
+        "脂肪只在小肠被胆汁乳化和酶消化。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "消化部位",
+        "三大物质"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_1_05",
+      "kp_id": "cnm_j_shengwu_7b_1_2",
+      "type": "single",
+      "stem": "小肠长约 5—6 米，内表面有皱襞和绒毛，消化和吸收面积大。小肠是消化和吸收的主要场所，此外它适于吸收的原因还有（ ）",
+      "options": [
+        "绒毛壁和毛细血管壁都很薄，只由一层上皮细胞构成",
+        "小肠内没有消化酶",
+        "小肠内食物停留时间只有几秒钟",
+        "小肠壁非常厚，缓冲能力强"
+      ],
+      "answer": [
+        "绒毛壁和毛细血管壁都很薄，只由一层上皮细胞构成"
+      ],
+      "explanation": [
+        "壁薄有利于营养物质透过进入血液。",
+        "小肠内有肠液、胰液、胆汁等多种消化液。",
+        "食物在小肠停留 3—8 小时，时间较长。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "小肠",
+        "吸收"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_1_06",
+      "kp_id": "cnm_j_shengwu_7b_1_2",
+      "type": "judge",
+      "stem": "判断：胆汁是由肝脏分泌的，不含消化酶，但对脂肪有乳化作用。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "肝脏是最大的消化腺，分泌胆汁。",
+        "胆汁不含消化酶，但能乳化脂肪。",
+        "乳化使脂肪变成微粒，利于酶消化。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "胆汁",
+        "乳化"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_2_01",
+      "kp_id": "cnm_j_shengwu_7b_2_1",
+      "type": "single",
+      "stem": "人在吸气时，膈肌的状态和膈顶的位置变化分别是（ ）",
+      "options": [
+        "收缩，膈顶下降",
+        "舒张，膈顶上升",
+        "收缩，膈顶上升",
+        "舒张，膈顶下降"
+      ],
+      "answer": [
+        "收缩，膈顶下降"
+      ],
+      "explanation": [
+        "吸气时膈肌收缩，膈顶部下降。",
+        "胸廓上下径增大，肺随之扩张。",
+        "肺内气压低于外界，气体进入肺。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "吸气",
+        "膈肌"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_2_02",
+      "kp_id": "cnm_j_shengwu_7b_2_1",
+      "type": "single",
+      "stem": "呼吸系统的主要器官、气体交换的场所是（ ）",
+      "options": [
+        "鼻腔",
+        "气管",
+        "肺",
+        "喉"
+      ],
+      "answer": [
+        "肺"
+      ],
+      "explanation": [
+        "肺由大量肺泡组成，是气体交换的场所。",
+        "呼吸道对吸入气体有温暖、湿润、清洁作用。",
+        "鼻腔、喉、气管都属于呼吸道。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "肺",
+        "气体交换"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_2_03",
+      "kp_id": "cnm_j_shengwu_7b_2_1",
+      "type": "fill",
+      "stem": "呼吸道对吸入的空气有＿＿＿、湿润、清洁的作用，但处理能力是有限的。",
+      "options": [],
+      "answer": [
+        "温暖"
+      ],
+      "explanation": [
+        "鼻黏膜毛细血管能「温暖」冷空气。",
+        "鼻毛和黏液阻挡灰尘，起清洁作用。",
+        "呼吸道处理能力有限，不能完全防住病菌。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "呼吸道",
+        "处理空气"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_2_04",
+      "kp_id": "cnm_j_shengwu_7b_2_2",
+      "type": "single",
+      "stem": "肺泡内的气体交换是通过气体扩散实现的。氧气和二氧化碳的扩散方向分别是（ ）",
+      "options": [
+        "氧气由肺泡进入血液，二氧化碳由血液进入肺泡",
+        "氧气由血液进入肺泡，二氧化碳由肺泡进入血液",
+        "两者都由肺泡进入血液",
+        "两者都由血液进入肺泡"
+      ],
+      "answer": [
+        "氧气由肺泡进入血液，二氧化碳由血液进入肺泡"
+      ],
+      "explanation": [
+        "肺泡内氧气浓度高于血液，氧扩散入血。",
+        "血液中二氧化碳浓度高于肺泡，二氧化碳入肺泡。",
+        "气体总是由浓度高向浓度低处扩散。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "气体扩散",
+        "肺泡"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_2_05",
+      "kp_id": "cnm_j_shengwu_7b_2_2",
+      "type": "single",
+      "stem": "血液流经肺部毛细血管后，其成分发生的变化是（ ）",
+      "options": [
+        "静脉血变成动脉血",
+        "动脉血变成静脉血",
+        "血液成分不变",
+        "氧气消失殆尽"
+      ],
+      "answer": [
+        "静脉血变成动脉血"
+      ],
+      "explanation": [
+        "血液获得氧气后，由暗红色的静脉血变为鲜红的「动脉血」。",
+        "二氧化碳排入肺泡，随呼气排出。",
+        "这一变化发生在肺部毛细血管。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "动脉血",
+        "静脉血"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_2_06",
+      "kp_id": "cnm_j_shengwu_7b_2_2",
+      "type": "judge",
+      "stem": "判断：肺泡壁和毛细血管壁都很薄，只由一层上皮细胞构成，有利于气体交换。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "肺泡约有 3 亿个，总面积可达 100 平方米。",
+        "肺泡壁和毛细血管壁都只有一层「上皮细胞」。",
+        "薄壁利于气体快速透过交换。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "肺泡",
+        "结构适应"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_01",
+      "kp_id": "cnm_j_shengwu_7b_3_1",
+      "type": "single",
+      "stem": "能运输氧气、吞噬病菌、止血和加速凝血的血细胞分别是（ ）",
+      "options": [
+        "红细胞、白细胞、血小板",
+        "白细胞、红细胞、血小板",
+        "血小板、白细胞、红细胞",
+        "红细胞、血小板、白细胞"
+      ],
+      "answer": [
+        "红细胞、白细胞、血小板"
+      ],
+      "explanation": [
+        "红细胞含血红蛋白，运输氧气。",
+        "白细胞吞噬病菌，起防御保护作用。",
+        "血小板最小，止血和加速凝血。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "血细胞",
+        "功能"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_02",
+      "kp_id": "cnm_j_shengwu_7b_3_1",
+      "type": "single",
+      "stem": "某人血液检查结果显示红细胞数量和血红蛋白含量都低于正常值，他可能患有的疾病是（ ）",
+      "options": [
+        "炎症",
+        "贫血",
+        "白血病",
+        "血友病"
+      ],
+      "answer": [
+        "贫血"
+      ],
+      "explanation": [
+        "红细胞或血红蛋白低于正常值会患「贫血」。",
+        "贫血者应多吃含铁和蛋白质丰富的食物，如猪肝。",
+        "白细胞过多多提示有「炎症」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "贫血",
+        "血红蛋白"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_03",
+      "kp_id": "cnm_j_shengwu_7b_3_1",
+      "type": "fill",
+      "stem": "血液由血浆和血细胞组成，血浆的主要功能是运载血细胞、运输养料和＿＿＿。",
+      "options": [],
+      "answer": [
+        "废物"
+      ],
+      "explanation": [
+        "血浆约占血液的 55%。",
+        "血浆运走二氧化碳、尿素等废物。",
+        "血细胞悬浮在血浆中。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "血浆",
+        "功能"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_04",
+      "kp_id": "cnm_j_shengwu_7b_3_2",
+      "type": "single",
+      "stem": "心脏四个腔中，壁最厚、收缩力最强、能把血液输送到全身的是（ ）",
+      "options": [
+        "左心房",
+        "右心房",
+        "左心室",
+        "右心室"
+      ],
+      "answer": [
+        "左心室"
+      ],
+      "explanation": [
+        "左心室进行体循环，路程最长。",
+        "壁最厚收缩力最强，保证血液到达全身。",
+        "右心室只把血液输送到肺部。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "左心室",
+        "心脏结构"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_05",
+      "kp_id": "cnm_j_shengwu_7b_3_2",
+      "type": "single",
+      "stem": "体循环和肺循环的正确路径分别是（ ）",
+      "options": [
+        "体循环：左心室→主动脉→全身→右心房；肺循环：右心室→肺动脉→肺→左心房",
+        "体循环：右心室→主动脉→全身→左心房；肺循环：左心室→肺动脉→肺→右心房",
+        "体循环：左心房→主动脉→全身→右心室；肺循环：右心房→肺动脉→肺→左心室",
+        "体循环：左心室→肺动脉→全身→右心房；肺循环：右心室→主动脉→肺→左心房"
+      ],
+      "answer": [
+        "体循环：左心室→主动脉→全身→右心房；肺循环：右心室→肺动脉→肺→左心房"
+      ],
+      "explanation": [
+        "「体循环」从左心室出发回到右心房。",
+        "「肺循环」从右心室出发回到左心房。",
+        "两条循环路线在心脏处汇合成一条完整环路。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "体循环",
+        "肺循环"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_06",
+      "kp_id": "cnm_j_shengwu_7b_3_2",
+      "type": "judge",
+      "stem": "判断：肺动脉里流的是静脉血，肺静脉里流的是动脉血。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "肺动脉把「静脉血」从右心室送往肺部。",
+        "血液在肺泡处获得氧气变为「动脉血」。",
+        "血管名称按血流方向定，与血的性质无关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "肺动脉",
+        "血液性质"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_07",
+      "kp_id": "cnm_j_shengwu_7b_3_3",
+      "type": "single",
+      "stem": "毛细血管适于进行物质交换的结构特点不包括（ ）",
+      "options": [
+        "管壁极薄，只由一层上皮细胞构成",
+        "管内血流速度最慢",
+        "只允许红细胞单行通过",
+        "管壁厚、弹性大、血流速度快"
+      ],
+      "answer": [
+        "管壁厚、弹性大、血流速度快"
+      ],
+      "explanation": [
+        "管壁厚、弹性大是动脉的特点。",
+        "毛细血管壁薄、血流慢，利于交换。",
+        "红细胞单行通过也是其特点之一。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "毛细血管",
+        "特点"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_08",
+      "kp_id": "cnm_j_shengwu_7b_3_3",
+      "type": "single",
+      "stem": "某人为 A 型血的患者输血，原则上应优先输（ ）",
+      "options": [
+        "O 型血",
+        "B 型血",
+        "A 型血",
+        "AB 型血"
+      ],
+      "answer": [
+        "A 型血"
+      ],
+      "explanation": [
+        "输血以「同型输血」为原则。",
+        "异型输血可能引起红细胞「凝集」反应。",
+        "O 型血只在紧急情况下少量输入。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "输血",
+        "同型血"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_3_09",
+      "kp_id": "cnm_j_shengwu_7b_3_3",
+      "type": "fill",
+      "stem": "把血液从心脏输送到身体各部分去的血管是＿＿＿，其管壁厚、弹性大。",
+      "options": [],
+      "answer": [
+        "动脉"
+      ],
+      "explanation": [
+        "「动脉」是把血液从心脏输送到全身的血管。",
+        "动脉管壁厚、弹性大、血流速度最快。",
+        "静脉把血液送回心脏，毛细血管连通最小的动、静脉。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "动脉",
+        "血管"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_4_01",
+      "kp_id": "cnm_j_shengwu_7b_4_1",
+      "type": "single",
+      "stem": "泌尿系统中，形成尿液的器官是（ ）",
+      "options": [
+        "膀胱",
+        "输尿管",
+        "肾脏",
+        "尿道"
+      ],
+      "answer": [
+        "肾脏"
+      ],
+      "explanation": [
+        "肾脏由约 100 万个肾单位构成。",
+        "输尿管输送尿液，膀胱暂存尿液。",
+        "尿道排出尿液。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "肾脏",
+        "泌尿系统"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_4_02",
+      "kp_id": "cnm_j_shengwu_7b_4_1",
+      "type": "single",
+      "stem": "肾单位是肾脏结构和功能的基本单位，它由哪三部分组成（ ）",
+      "options": [
+        "肾小球、肾小囊、肾小管",
+        "肾小球、肾小体、膀胱",
+        "肾小囊、输尿管、肾小管",
+        "肾盂、肾小囊、肾小管"
+      ],
+      "answer": [
+        "肾小球、肾小囊、肾小管"
+      ],
+      "explanation": [
+        "肾单位由肾小球、肾小囊、肾小管组成。",
+        "每个肾脏约有 100 万个肾单位。",
+        "膀胱属于泌尿系统但不属于肾单位。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "肾单位",
+        "组成"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_4_03",
+      "kp_id": "cnm_j_shengwu_7b_4_1",
+      "type": "fill",
+      "stem": "尿的形成包括肾小球和肾小囊内壁的过滤作用和肾小管的＿＿＿作用两个过程。",
+      "options": [],
+      "answer": [
+        "重吸收"
+      ],
+      "explanation": [
+        "过滤作用形成原尿，每日约 150 升。",
+        "肾小管重吸收全部葡萄糖、大部分水和部分无机盐。",
+        "最终每日排尿约 1.5 升。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "尿液形成",
+        "重吸收"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_01",
+      "kp_id": "cnm_j_shengwu_7b_5_1",
+      "type": "single",
+      "stem": "神经系统的结构和功能的基本单位是（ ）",
+      "options": [
+        "神经元",
+        "神经中枢",
+        "脊髓",
+        "大脑"
+      ],
+      "answer": [
+        "神经元"
+      ],
+      "explanation": [
+        "神经元又叫神经细胞。",
+        "其功能是接受刺激、产生并传导兴奋。",
+        "大脑、脊髓是中枢神经系统的组成部分。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "神经元",
+        "基本单位"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_02",
+      "kp_id": "cnm_j_shengwu_7b_5_1",
+      "type": "single",
+      "stem": "某人走路时身体失去平衡、动作不协调，受损的部位最有可能是（ ）",
+      "options": [
+        "大脑",
+        "小脑",
+        "脑干",
+        "脊髓"
+      ],
+      "answer": [
+        "小脑"
+      ],
+      "explanation": [
+        "小脑的主要功能是协调运动、维持平衡。",
+        "脑干有调节心跳、呼吸等基本生命活动的中枢。",
+        "大脑是调节人体生理活动的最高级中枢。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "小脑",
+        "平衡"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_03",
+      "kp_id": "cnm_j_shengwu_7b_5_1",
+      "type": "fill",
+      "stem": "调节人体心跳、呼吸、血压等基本生命活动的中枢位于＿＿＿。",
+      "options": [],
+      "answer": [
+        "脑干"
+      ],
+      "explanation": [
+        "「脑干」中有专门调节心跳、呼吸的中枢。",
+        "脑干受损会危及生命，被称为「生命中枢」。",
+        "小脑负责协调运动和维持平衡。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "脑干",
+        "生命中枢"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_04",
+      "kp_id": "cnm_j_shengwu_7b_5_2",
+      "type": "single",
+      "stem": "完成反射的神经结构叫反射弧，它的五个组成部分按神经冲动传导的顺序是（ ）",
+      "options": [
+        "感受器→传入神经→神经中枢→传出神经→效应器",
+        "感受器→传出神经→神经中枢→传入神经→效应器",
+        "效应器→传入神经→神经中枢→传出神经→感受器",
+        "感受器→神经中枢→传入神经→传出神经→效应器"
+      ],
+      "answer": [
+        "感受器→传入神经→神经中枢→传出神经→效应器"
+      ],
+      "explanation": [
+        "冲动从感受器出发，经传入神经到中枢。",
+        "再由传出神经到达效应器。",
+        "反射弧不完整，反射就无法完成。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "反射弧",
+        "顺序"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_05",
+      "kp_id": "cnm_j_shengwu_7b_5_2",
+      "type": "single",
+      "stem": "下列反射中，属于简单反射（生来就有的）的是（ ）",
+      "options": [
+        "听到铃声走进教室",
+        "手被针刺后迅速缩回",
+        "看到酸梅分泌唾液",
+        "谈虎色变"
+      ],
+      "answer": [
+        "手被针刺后迅速缩回"
+      ],
+      "explanation": [
+        "缩手反射是生来就有的简单反射。",
+        "听到铃声、望梅止渴、谈虎色变都是后天学习的复杂反射。",
+        "简单反射的中枢在脊髓或脑干。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "简单反射",
+        "复杂反射"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_06",
+      "kp_id": "cnm_j_shengwu_7b_5_2",
+      "type": "judge",
+      "stem": "判断：反射必须通过反射弧来完成，反射弧的任何环节受损，反射都无法完成。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "反射弧是反射的结构基础。",
+        "如传出神经受损，有效刺激也不会出现反应。",
+        "反射弧五部分缺一不可。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "反射弧",
+        "完整性"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_07",
+      "kp_id": "cnm_j_shengwu_7b_5_3",
+      "type": "single",
+      "stem": "外界物体反射来的光线，经过眼球折射后在＿＿上成像，最终在＿＿形成视觉。两处分别是（ ）",
+      "options": [
+        "视网膜；大脑皮层的视觉中枢",
+        "晶状体；视网膜",
+        "视网膜；晶状体",
+        "玻璃体；视网膜"
+      ],
+      "answer": [
+        "视网膜；大脑皮层的视觉中枢"
+      ],
+      "explanation": [
+        "视网膜上有感光细胞，接受刺激成像。",
+        "视觉最终在大脑皮层的视觉中枢形成。",
+        "视网膜上只能成像，不能形成视觉。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "视觉形成",
+        "视网膜"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_08",
+      "kp_id": "cnm_j_shengwu_7b_5_3",
+      "type": "single",
+      "stem": "长时间近距离看手机，晶状体曲度变大且不能恢复，物体成像落在视网膜前方。这种情况是（ ）",
+      "options": [
+        "远视眼，配戴凸透镜矫正",
+        "近视眼，配戴凹透镜矫正",
+        "散光，配戴柱镜矫正",
+        "青光眼，需手术治疗"
+      ],
+      "answer": [
+        "近视眼，配戴凹透镜矫正"
+      ],
+      "explanation": [
+        "成像在视网膜前方是近视眼。",
+        "凹透镜能使像后移到视网膜上。",
+        "远视眼成像在视网膜后方，用凸透镜。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "近视",
+        "凹透镜"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_09",
+      "kp_id": "cnm_j_shengwu_7b_5_3",
+      "type": "fill",
+      "stem": "眼球中起主要折射作用、能调节曲度使远近物体成像清晰的结构是＿＿＿。",
+      "options": [],
+      "answer": [
+        "晶状体"
+      ],
+      "explanation": [
+        "晶状体似凸透镜，能折射光线。",
+        "睫状体调节其曲度。",
+        "角膜、房水、玻璃体也有折光作用。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "晶状体",
+        "折射"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_10",
+      "kp_id": "cnm_j_shengwu_7b_5_4",
+      "type": "single",
+      "stem": "听觉的形成过程中，接受声波振动刺激、产生神经冲动的结构是（ ）",
+      "options": [
+        "鼓膜",
+        "听小骨",
+        "耳蜗",
+        "半规管"
+      ],
+      "answer": [
+        "耳蜗"
+      ],
+      "explanation": [
+        "「耳蜗」内有听觉感受器。",
+        "鼓膜只接受声波振动并传递振动。",
+        "半规管与前庭与身体「平衡」有关。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "耳蜗",
+        "听觉"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_11",
+      "kp_id": "cnm_j_shengwu_7b_5_4",
+      "type": "single",
+      "stem": "声波传导的正确路径是（ ）",
+      "options": [
+        "外耳道→鼓膜→听小骨→耳蜗→听神经→大脑皮层听觉中枢",
+        "外耳道→耳蜗→鼓膜→听小骨→听神经→大脑皮层",
+        "鼓膜→外耳道→听小骨→耳蜗→大脑皮层→听神经",
+        "外耳道→听小骨→鼓膜→耳蜗→听神经→大脑皮层"
+      ],
+      "answer": [
+        "外耳道→鼓膜→听小骨→耳蜗→听神经→大脑皮层听觉中枢"
+      ],
+      "explanation": [
+        "声波经「外耳道」传至鼓膜振动。",
+        "听小骨把振动放大后传到「耳蜗」。",
+        "听觉最终在「大脑皮层」的听觉中枢形成。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "听觉形成",
+        "路径"
+      ]
+    },
+    {
+      "id": "q_shengwu_7b_5_12",
+      "kp_id": "cnm_j_shengwu_7b_5_4",
+      "type": "judge",
+      "stem": "判断：晕车、晕船与内耳的前庭和半规管对运动刺激过于敏感有关。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「前庭」和「半规管」能感受头部位置变动。",
+        "过度敏感时会引起「晕车晕船」。",
+        "它们还与维持身体平衡有关。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "晕车",
+        "前庭"
+      ]
+    }
+  ]
+}

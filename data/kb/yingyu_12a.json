@@ -1,0 +1,1882 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高中必修第二册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yingyu_12a_1_1",
+      "name": "阅读理解·细节理解题",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一单元 阅读理解",
+      "section": "阅读·细节理解",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_11b_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·阅读细节题",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "细节理解题考查对原文信息的准确定位与准确理解。",
+        "答案必须来自原文，不能凭主观臆断或生活常识推断。",
+        "注意同义替换：原文用 buy，题干用 purchase。",
+        "时间、地点、数字、人物是定位原文的关键词。"
+      ],
+      "confusions": [
+        "用生活常识代替原文信息作答。",
+        "把原文的并列信息张冠李戴。",
+        "看到选项与原文用词相似就直接选择。"
+      ],
+      "typical_types": [
+        "细节理解单选",
+        "细节填空",
+        "判断正误"
+      ],
+      "mastery_signs": [
+        "能圈出原文定位句并作出选择",
+        "能识别题干与选项之间的同义替换"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_1_2",
+      "name": "阅读理解·主旨大意题",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一单元 阅读理解",
+      "section": "阅读·主旨大意",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·主旨大意题",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主旨大意题要求概括全文中心，而不是某个局部细节。",
+        "首段首句、末段末句常是主旨句。",
+        "干扰项多为原文出现过的细节，但只覆盖部分内容。",
+        "标题题要求用一个名词短语概括全文。"
+      ],
+      "confusions": [
+        "把文中某个细节当成全文主旨。",
+        "把作者引用的他人观点当成作者观点。",
+        "选项范围与原文一致但与主旨无关。"
+      ],
+      "typical_types": [
+        "主旨大意单选",
+        "标题归纳",
+        "概括填空"
+      ],
+      "mastery_signs": [
+        "能找出主旨句并概括全文",
+        "能识别以细节充当主旨的干扰项"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_1_3",
+      "name": "阅读理解·推理判断题与词义猜测题",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一单元 阅读理解",
+      "section": "阅读·推理判断与词义猜测",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·推理与猜词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "推理判断题的答案必须由原文推出，不能凭常识臆断。",
+        "推断要适度，只在原文基础上推进一步。",
+        "词义猜测题靠上下文线索：解释、转折、举例和结果。",
+        "答案范围要恰当，不能超出原文能推出的程度。"
+      ],
+      "confusions": [
+        "用生活常识代替原文依据。",
+        "推断出的结论过于绝对，如 always、never、only。",
+        "猜词时只按字面翻译而不看上下文。"
+      ],
+      "typical_types": [
+        "推理判断单选",
+        "词义猜测单选",
+        "判断正误"
+      ],
+      "mastery_signs": [
+        "能在原文句中找出推理依据",
+        "能利用上下文线索猜测生词含义"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_2_1",
+      "name": "完形填空·语境逻辑与固定搭配",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二单元 完形填空",
+      "section": "完形·语境与搭配",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·完形语境",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "完形填空既要理解全篇逻辑，也要掌握固定搭配。",
+        "空前后的转折、因果和并列关系是选词依据。",
+        "常见搭配有 burst into laughter、take part in、look forward to。",
+        "先通读全文把握基调，再逐空判断。"
+      ],
+      "confusions": [
+        "脱离语境只按词义相近选项随意选。",
+        "把固定搭配中的介词用错，如 look forward to doing 写成 to do。",
+        "一个空连续修改两三次，没有整体把握。"
+      ],
+      "typical_types": [
+        "完形单选",
+        "搭配填空",
+        "搭配正误判断"
+      ],
+      "mastery_signs": [
+        "能利用上下文逻辑选出最佳选项",
+        "能正确写出常见固定搭配"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_2_2",
+      "name": "完形填空·动词辨析",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二单元 完形填空",
+      "section": "完形·动词辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·完形动词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "常考同义动词辨析，如 raise/rise、borrow/lend。",
+        "不及物动词后面不能直接接宾语，如 rise、arise。",
+        "动词的时态要跟全篇叙述的时间保持一致。",
+        "并列的过去动作要用并列连词连接。"
+      ],
+      "confusions": [
+        "把不及物动词 rise 后面直接加宾语。",
+        "在同一篇文章里混用时态。",
+        "把 lend 和 borrow 的方向弄反。"
+      ],
+      "typical_types": [
+        "完形单选",
+        "动词填空",
+        "词义辨析"
+      ],
+      "mastery_signs": [
+        "能辨析常见同源动词的用法差别",
+        "能根据上下文确定动词的时态和语态"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_2_3",
+      "name": "完形填空·形容词、副词与逻辑关系",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二单元 完形填空",
+      "section": "完形·词类与逻辑",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·完形词类与逻辑",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "形容词作表语说明感受，作定语修饰名词。",
+        "副词修饰动词、形容词或整句，常修饰比较级。",
+        "than 前用比较级，one of the + 最高级 + 复数名词。",
+        "although 与 but 不能同时使用，because 与 so 也不能并用。"
+      ],
+      "confusions": [
+        "用 alone 表达内心感受而不用 lonely。",
+        "把 the most + 复数名词写成 the most + 单数名词。",
+        "although 和 but 同时出现在一个句子里。"
+      ],
+      "typical_types": [
+        "完形单选",
+        "比较级填空",
+        "连词正误判断"
+      ],
+      "mastery_signs": [
+        "能根据句子成分选择形容词或副词",
+        "能利用逻辑连词判断文章走向"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_3_1",
+      "name": "语法填空·有提示词的词形变化",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三单元 语法填空",
+      "section": "语法填空·词形变化",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·语法填空词形",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "给出提示词时，要判断该填名词、动词、形容词还是副词。",
+        "动词看主语人称和句中的时间状语来定形态。",
+        "形容词和副词要按比较级、最高级变化。",
+        "one of the + 最高级 + 复数名词，表示最……之一。"
+      ],
+      "confusions": [
+        "该填形容词的地方填成名词，如 (care) 填成 care。",
+        "第三人称单数后动词漏加 -s。",
+        "该填副词的地方填成形容词，如 (quick) 填成 quick。"
+      ],
+      "typical_types": [
+        "语法填空词形变化",
+        "时态语态填空",
+        "词形正误判断"
+      ],
+      "mastery_signs": [
+        "能根据空格位置判断所需词性",
+        "能准确完成动词的时态和比较级变化"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_3_2",
+      "name": "语法填空·无提示词填空的三大类",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三单元 语法填空",
+      "section": "语法填空·无提示词空",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·无提示词填空",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "无提示词时，优先考虑冠词、介词和连词。",
+        "介词考查固定搭配，如 in the library、on the playground。",
+        "连词考查逻辑关系，如 and、but、so、because。",
+        "关系代词看先行词指人还是指物。"
+      ],
+      "confusions": [
+        "the library 误填成 a library。",
+        "on the playground 的 on 写成 in。",
+        "先行词指人却用 which 引导。"
+      ],
+      "typical_types": [
+        "语法填空虚词填空",
+        "介词搭配",
+        "关系词选择"
+      ],
+      "mastery_signs": [
+        "能识别无提示词空常考的三大类词",
+        "能正确判断介词与关系词的用法"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_3_3",
+      "name": "语法填空·时态、语态与主谓一致",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三单元 语法填空",
+      "section": "语法填空·时态语态",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·时态与语态填空",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "时态填空看主句时态、时间状语和主将从现原则。",
+        "被动语态结构是 be + 过去分词，by 引出施动者。",
+        "主语是第三人称单数且用一般现在时，动词加 -s。",
+        "there be 句型按就近原则确定 be 动词。"
+      ],
+      "confusions": [
+        "在时间状语从句中用 will 表示将来。",
+        "被动语态漏掉 be 动词，只写过去分词。",
+        "第三人称单数主语后的动词漏加 -s。"
+      ],
+      "typical_types": [
+        "语法填空时态",
+        "被动语态填空",
+        "主谓一致判断"
+      ],
+      "mastery_signs": [
+        "能正确处理时态与主将从现",
+        "能识别并填写被动语态结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_4_1",
+      "name": "应用文写作·格式与结构",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 4,
+      "chapter": "第四单元 应用文写作",
+      "section": "应用文·格式结构",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·应用文格式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "应用文要有称呼、正文和落款三部分。",
+        "首段交代身份和写作目的，主体分段展开要点。",
+        "词数要按题目要求控制，不能少写。",
+        "时态一般以一般现在时为主，回忆经历用过去时。"
+      ],
+      "confusions": [
+        "漏写称呼和落款，丢掉格式分。",
+        "把应用文写成没有要点的记叙文。",
+        "词数明显不足或严重超标。"
+      ],
+      "typical_types": [
+        "应用文开头选择",
+        "格式常识判断",
+        "写作填空"
+      ],
+      "mastery_signs": [
+        "能写出符合要求的称呼和落款",
+        "能按要点组织段落结构"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_4_2",
+      "name": "应用文写作·语言准确性与要点覆盖",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 4,
+      "chapter": "第四单元 应用文写作",
+      "section": "应用文·语言与要点",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·应用文语言",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "词数必须达到要求，所有要点都要覆盖。",
+        "句子要合乎语法，避免一个句子多次出错。",
+        "用 Firstly、Secondly、Finally 等连接词让条理清楚。",
+        "尽量用自己熟悉的句型词汇，不写生僻表达。"
+      ],
+      "confusions": [
+        "漏写题目要求的某个要点。",
+        "一句话里连续出现时态、主谓一致等错误。",
+        "通篇堆砌华丽词藻却读不懂。"
+      ],
+      "typical_types": [
+        "写作要求判断",
+        "句子改错选择",
+        "连接词填空"
+      ],
+      "mastery_signs": [
+        "能逐条核对要点并全部覆盖",
+        "能写出语法正确、结构清楚的短文"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_5_1",
+      "name": "读后续写·情节设计与逻辑衔接",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 5,
+      "chapter": "第五单元 读后续写",
+      "section": "读后续写·情节衔接",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·读后续写情节",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "续写要延续原文的时态、人物性格和主题。",
+        "两个情节要合理发展，不能与原文冲突。",
+        "用连接词和指代把两个情节衔接起来。",
+        "细节描写比直接说出情绪更生动。"
+      ],
+      "confusions": [
+        "续写情节与原文人物性格相反。",
+        "两个情节之间没有任何过渡。",
+        "续写部分时态与原文不一致。"
+      ],
+      "typical_types": [
+        "续写情节单选",
+        "时态衔接填空",
+        "写作常识判断"
+      ],
+      "mastery_signs": [
+        "能设计出与原文基调一致的情节",
+        "能保持续写与原文时态和人物一致"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12a_5_2",
+      "name": "读后续写·语言表达与评分标准",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高中必修第二册",
+      "book_id": "12a",
+      "chapter_no": 5,
+      "chapter": "第五单元 读后续写",
+      "section": "读后续写·语言与评分",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·读后续写评分",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "评分从情节连贯、语言表达和语法三方面考查。",
+        "情节要求两个情节合理发展并与原文衔接。",
+        "用细节描写推动情节，画面感更强。",
+        "只写一个情节、字数不足都会失分。"
+      ],
+      "confusions": [
+        "只写一个情节就收尾。",
+        "全文只有情节没有细节描写。",
+        "把分数寄望于生僻词和大词。"
+      ],
+      "typical_types": [
+        "评分标准单选",
+        "细节描写填空",
+        "语言表达辨析"
+      ],
+      "mastery_signs": [
+        "能说出读后续写的评分维度",
+        "能写出有画面感的细节描写句"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_12a_1_01",
+      "kp_id": "cnm_s_yingyu_12a_1_1",
+      "type": "single",
+      "stem": "阅读下面短文，回答问题。 Mr. Green moved to Beijing in 2019 and now teaches physics at a middle school there. Every Saturday morning he takes his students to the science museum. Last month, one of his students won a national prize with a model plane. What does Mr. Green do on Saturday mornings?",
+      "options": [
+        "He takes his students to the science museum.",
+        "He teaches physics in a university lab.",
+        "He helps his students make model planes at home.",
+        "He prepares a science exhibition for the school."
+      ],
+      "answer": [
+        "He takes his students to the science museum."
+      ],
+      "explanation": [
+        "原文写 he takes his students to the science museum.",
+        "该行为出现在 every Saturday morning 之后。",
+        "其余三项在原文中都没有提到。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "阅读理解",
+        "细节理解",
+        "定位"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_02",
+      "kp_id": "cnm_s_yingyu_12a_1_1",
+      "type": "fill",
+      "stem": "阅读下面短文，根据短文内容填空。 Mr. Green moved to Beijing in 2019 and now teaches physics at a middle school there. Every Saturday morning he takes his students to the science museum. 根据短文填空：Mr. Green teaches ___ at a middle school in Beijing.",
+      "options": [],
+      "answer": [
+        "physics"
+      ],
+      "explanation": [
+        "原文第一句写 he teaches physics at a middle school.",
+        "physics 意为「物理」，在句中作 teaches 的宾语。",
+        "题干要求填学科名称，故填 physics。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "阅读理解",
+        "细节填空",
+        "physics"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_03",
+      "kp_id": "cnm_s_yingyu_12a_1_1",
+      "type": "judge",
+      "stem": "阅读下面短文并判断正误。 Mr. Green moved to Beijing in 2019 and now teaches physics at a middle school. Last month, one of his students won a national prize with a model plane. 判断：Mr. Green 的学生是用机器人模型赢得奖项的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "原文说是 model plane，即飞机模型。",
+        "偷换名词是细节题最常见的干扰手段。",
+        "正确表述应是 won a prize with a model plane。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "阅读理解",
+        "判断正误",
+        "细节偷换"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_04",
+      "kp_id": "cnm_s_yingyu_12a_1_1",
+      "type": "single",
+      "stem": "阅读下面短文，回答问题。 The Green family moved to Beijing in 2019. Last month, Mr. Green's student won a national prize with a model plane. In which year did the Green family move to Beijing?",
+      "options": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "answer": [
+        "2019"
+      ],
+      "explanation": [
+        "原文写 moved to Beijing in 2019。",
+        "题干问的是搬到北京的年份，要定位时间状语。",
+        "另外三个年份在原文中都没有出现。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "阅读理解",
+        "数字定位",
+        "年份"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_05",
+      "kp_id": "cnm_s_yingyu_12a_1_2",
+      "type": "single",
+      "stem": "阅读下面短文，回答问题。 A new reading programme has started in the Hope School. Every Friday afternoon, students from Grade 7 to Grade 9 sit in the library and read the books they choose. Some students read aloud and share the stories with others. The teacher says the programme helps the students find the joy of reading. What is the best title for the passage?",
+      "options": [
+        "A Reading Programme in the Hope School",
+        "The Teacher's Favourite Books",
+        "A Trip to the Library",
+        "How to Choose a Good Book"
+      ],
+      "answer": [
+        "A Reading Programme in the Hope School"
+      ],
+      "explanation": [
+        "全文围绕 a reading programme 展开。",
+        "首句 A new reading programme has started 点明主旨。",
+        "其余三项只涉及文中某个细节。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "阅读理解",
+        "主旨大意",
+        "标题题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_06",
+      "kp_id": "cnm_s_yingyu_12a_1_2",
+      "type": "fill",
+      "stem": "阅读下面短文，用一个短语概括全文主题。 A new reading programme has started in the Hope School. Every Friday afternoon, students read the books they choose, and some of them read aloud to share the stories. 概括全文主题：The passage is mainly about ___ .",
+      "options": [],
+      "answer": [
+        "the reading programme in the Hope School",
+        "a reading programme in the Hope School"
+      ],
+      "explanation": [
+        "首句点明主题是 a new reading programme。",
+        "后文都是说明这个项目的做法和好处。",
+        "概括主旨要覆盖全文，不能只写细节。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "阅读理解",
+        "主旨概括",
+        "短语填空"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_07",
+      "kp_id": "cnm_s_yingyu_12a_1_2",
+      "type": "judge",
+      "stem": "阅读下面短文并判断正误。 A new reading programme has started in the Hope School. Every Friday afternoon students read in the library, and some students read aloud to share the stories. 判断：短文的中心意思是「教师最喜欢的书」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "全文讲的是阅读项目，不是书单。",
+        "read aloud 只是项目里的一个环节。",
+        "主旨题要覆盖全文，不能被细节带偏。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "阅读理解",
+        "主旨大意",
+        "以偏概全"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_08",
+      "kp_id": "cnm_s_yingyu_12a_1_2",
+      "type": "single",
+      "stem": "阅读下面短文，回答问题。 A new reading programme has started in the Hope School. Every Friday afternoon, students from Grade 7 to Grade 9 read in the library. The teacher says the programme helps the students find the joy of reading. According to the passage, who can join in the reading programme?",
+      "options": [
+        "Students from Grade 7 to Grade 9",
+        "All the students in the city",
+        "Only the teachers of the Hope School",
+        "The parents of the students"
+      ],
+      "answer": [
+        "Students from Grade 7 to Grade 9"
+      ],
+      "explanation": [
+        "原文写 students from Grade 7 to Grade 9 参加。",
+        "其余选项如 All the students in the city 扩大了范围，与原文不符。",
+        "细节题要严格按原文的范围作答；不能自行扩大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "阅读理解",
+        "细节理解",
+        "范围"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_09",
+      "kp_id": "cnm_s_yingyu_12a_1_3",
+      "type": "single",
+      "stem": "阅读下面短文，回答问题。 When the old bridge was closed for repairs last spring, the villagers had to walk two kilometres to cross the river. Now the new bridge is open, and the children can go to school by bike again. What can we infer from the passage?",
+      "options": [
+        "The old bridge was not safe enough for the children to cross.",
+        "The villagers did not like the new bridge.",
+        "There is no other way to cross the river.",
+        "The new bridge is free for everyone to use."
+      ],
+      "answer": [
+        "The old bridge was not safe enough for the children to cross."
+      ],
+      "explanation": [
+        "桥维修时孩子们要走两公里，说明旧桥不宜通行。",
+        "这是由 walk two kilometres 合理推出的结论。",
+        "其余三项原文没有依据，属于过度推断。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "阅读理解",
+        "推理判断",
+        "适度推断"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_10",
+      "kp_id": "cnm_s_yingyu_12a_1_3",
+      "type": "single",
+      "stem": "阅读下面短文，根据上下文猜测词义。 The little boy was so shy that he hid behind his mother whenever a stranger spoke to him. At the party last week, however, he walked up to the host and introduced himself. His parents were proud because the child had finally found the courage to speak to others. 画线词 shy 的意思最接近：",
+      "options": [
+        "害羞的",
+        "高兴的",
+        "生气的",
+        "疲倦的"
+      ],
+      "answer": [
+        "害羞的"
+      ],
+      "explanation": [
+        "画线词 shy 描述孩子见到陌生人就躲开。",
+        "hide behind his mother 是最直接的上下文线索。",
+        "后文的 courage 与 shy 形成对比印证。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "阅读理解",
+        "词义猜测",
+        "shy"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_11",
+      "kp_id": "cnm_s_yingyu_12a_1_3",
+      "type": "judge",
+      "stem": "阅读下面短文并判断正误。 The little boy was so shy that he hid behind his mother whenever a stranger spoke to him. At the party last week, he walked up to the host and introduced himself. 判断：这个孩子其实一直很勇敢，从来不害羞。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "原文说他 hid behind his mother，显然是 shy。",
+        "只有 last week 他才主动上前自我介绍。",
+        "推理结论不能与原文事实相反。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "阅读理解",
+        "推理判断",
+        "判断正误"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_1_12",
+      "kp_id": "cnm_s_yingyu_12a_1_3",
+      "type": "single",
+      "stem": "阅读下面短文，回答问题。 The job was advertised as 'hard work, long hours'. Tom took it anyway. After three months, he said the work was rewarding, though it was never easy. What does the underlined word 'rewarding' probably mean?",
+      "options": [
+        "Giving a feeling of achievement",
+        "Causing great tiredness",
+        "Paying a large amount of money",
+        "Being extremely boring"
+      ],
+      "answer": [
+        "Giving a feeling of achievement"
+      ],
+      "explanation": [
+        "Tom 说工作 rewarding，但 never easy。",
+        "由此可知 rewarding 指有成就感，而非累或无聊。",
+        "猜词必须依靠上下文线索，不能只按字面猜。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "阅读理解",
+        "词义猜测",
+        "rewarding"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_01",
+      "kp_id": "cnm_s_yingyu_12a_2_1",
+      "type": "fill",
+      "stem": "完形填空（填入一个最恰当的动词）： Last summer I joined a volunteer project in a village near my home. I had never done such work before, so I felt a little nervous. When the children showed me how to make paper kites, I ___ into laughter and forgot my fear entirely.",
+      "options": [],
+      "answer": [
+        "burst"
+      ],
+      "explanation": [
+        "burst into laughter 意为突然大笑起来。",
+        "孩子教做纸风筝让紧张的我一下子放松。",
+        "forgot my fear 说明心情由紧转喜。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "固定搭配",
+        "burst into laughter"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_02",
+      "kp_id": "cnm_s_yingyu_12a_2_1",
+      "type": "single",
+      "stem": "完形填空（选择最佳答案）： When I first arrived at the summer camp, I was too nervous to speak to anyone. My roommate Tom smiled at me and said, 'Hi, I'm Tom. Don't worry, everyone here is friendly.' A few minutes later I was ___ with him.",
+      "options": [
+        "pleased",
+        "angry",
+        "bored",
+        "afraid"
+      ],
+      "answer": [
+        "pleased"
+      ],
+      "explanation": [
+        "Tom 主动打招呼，让紧张的「我」放松了下来。",
+        "a few minutes later 说明心情已经变好。",
+        "angry、bored、afraid 都与语境相反。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完形填空",
+        "语境逻辑",
+        "情绪词"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_03",
+      "kp_id": "cnm_s_yingyu_12a_2_1",
+      "type": "judge",
+      "stem": "完形填空知识判断：固定搭配 be used to doing sth. 表示「习惯于做某事」，如 He is used to getting up early.",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "be used to doing 中 to 是介词，后接动名词。",
+        "be used to do sth. 则表示被用来做某事。",
+        "两者意思完全不同，要看清 to 后面的形式。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "固定搭配",
+        "be used to"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_04",
+      "kp_id": "cnm_s_yingyu_12a_2_1",
+      "type": "single",
+      "stem": "完形填空（选择最佳答案）： The old man lived alone in a small house at the foot of the hill. Every morning he walked up the path, ___ the sunrise and greeting his old dog.",
+      "options": [
+        "enjoying",
+        "escaping",
+        "hiding",
+        "running"
+      ],
+      "answer": [
+        "enjoying"
+      ],
+      "explanation": [
+        "结合 sunrise 和 greeting 可知老人在欣赏日出。",
+        "enjoy doing sth. 意为享受做某事。",
+        "escaping 和 hiding 与画面不符。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完形填空",
+        "语境逻辑",
+        "enjoy doing"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_05",
+      "kp_id": "cnm_s_yingyu_12a_2_2",
+      "type": "single",
+      "stem": "完形填空（选择最佳答案）： The government has decided to ___ the money for education in the coming three years.",
+      "options": [
+        "raise",
+        "rise",
+        "arise",
+        "arouse"
+      ],
+      "answer": [
+        "raise"
+      ],
+      "explanation": [
+        "raise 是及物动词，后面直接接宾语 the money。",
+        "rise 是不及物动词，不能带宾语。",
+        "句意是政府决定筹集教育资金。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完形填空",
+        "动词辨析",
+        "raise"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_06",
+      "kp_id": "cnm_s_yingyu_12a_2_2",
+      "type": "single",
+      "stem": "完形填空（选择最佳答案）： Please ___ the lights when you leave the classroom, or the room will be too dark for the next class.",
+      "options": [
+        "turn off",
+        "turn on",
+        "turn up",
+        "turn to"
+      ],
+      "answer": [
+        "turn off"
+      ],
+      "explanation": [
+        "or the room will be too dark 说明要关灯。",
+        "turn off 意为关掉，正合语境。",
+        "turn on 是打开，turn up 是调高音量。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "动词辨析",
+        "turn off"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_07",
+      "kp_id": "cnm_s_yingyu_12a_2_2",
+      "type": "fill",
+      "stem": "完形填空（用所给词的适当形式填空）： Last month our class ___ (hold) a book-sharing party in the reading room. Before that, we had ___ (discuss) how to organize it for two weeks.",
+      "options": [],
+      "answer": [
+        "held; discussed",
+        "held;discussed"
+      ],
+      "explanation": [
+        "Last month 是过去时间，hold 用过去式 held。",
+        "before that 表示过去的过去，discuss 用过去分词。",
+        "过去完成时的结构是 had + 过去分词。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "动词时态",
+        "过去完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_08",
+      "kp_id": "cnm_s_yingyu_12a_2_2",
+      "type": "judge",
+      "stem": "完形填空知识判断：动词 borrow 和 lend 的方向相反，borrow 是借入，lend 是借出。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "borrow sth. from sb. 表示从某人处借入。",
+        "lend sth. to sb. 表示把某物借给某人。",
+        "这一对动词常在同一篇完形中成对考查。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "动词辨析",
+        "borrow"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_09",
+      "kp_id": "cnm_s_yingyu_12a_2_3",
+      "type": "single",
+      "stem": "完形填空（选择最佳答案）： The little girl was ___ in the crowd, so nobody noticed her and she felt very ___ .",
+      "options": [
+        "lost; lonely",
+        "lost; alone",
+        "losing; lonely",
+        "lonely; lost"
+      ],
+      "answer": [
+        "lost; lonely"
+      ],
+      "explanation": [
+        "在人群中辨不出方向，用 lost 表示迷失的。",
+        "felt very ___ 说内心感受，用 lonely。",
+        "alone 只强调独自一人，不表内心感受。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "完形填空",
+        "形容词辨析",
+        "lonely"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_10",
+      "kp_id": "cnm_s_yingyu_12a_2_3",
+      "type": "single",
+      "stem": "完形填空（选择最佳答案）： ___ he was tired, he kept on running, and finally he won the race.",
+      "options": [
+        "Although",
+        "Because",
+        "So",
+        "But"
+      ],
+      "answer": [
+        "Although"
+      ],
+      "explanation": [
+        "前后是让步转折关系：虽然累但继续跑。",
+        "Although 引导让步状语从句。",
+        "Because 表原因，So 表结果，都不合逻辑。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "完形填空",
+        "逻辑关系",
+        "although"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_11",
+      "kp_id": "cnm_s_yingyu_12a_2_3",
+      "type": "fill",
+      "stem": "完形填空（用所给词的适当形式填空）： The old street is much ___ (wide) than the one behind the school, and it is also much more ___ (crowd).",
+      "options": [],
+      "answer": [
+        "wider; crowded",
+        "wider;crowded"
+      ],
+      "explanation": [
+        "句中有 than，要用比较级，wide 变 wider。",
+        "crowd 作形容词意为拥挤的，修饰 the street。",
+        "注意 crowded 是形容词，不是名词 crowd。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "比较级",
+        "词形变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_2_12",
+      "kp_id": "cnm_s_yingyu_12a_2_3",
+      "type": "judge",
+      "stem": "完形填空知识判断：逻辑连接词中，because 表示原因，so 表示结果。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "because 引出原因，so 引出结果。",
+        "汉语式的 because 和 so 不能同时使用。",
+        "完形填空中常靠逻辑关系判断答案。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空",
+        "逻辑关系",
+        "because"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_01",
+      "kp_id": "cnm_s_yingyu_12a_3_1",
+      "type": "fill",
+      "stem": "语法填空：用括号内所给词的适当形式填空。 Last summer, our class ___ (volunteer) at the city library every Saturday to help young children read.",
+      "options": [],
+      "answer": [
+        "volunteered"
+      ],
+      "explanation": [
+        "Last summer 是过去时间状语，动词用过去式。",
+        "volunteer 是规则动词，加 -ed 变 volunteered。",
+        "every Saturday 是习惯，但时态由 Last summer 决定。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语法填空",
+        "动词过去式",
+        "volunteer"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_02",
+      "kp_id": "cnm_s_yingyu_12a_3_1",
+      "type": "fill",
+      "stem": "语法填空：用括号内所给词的适当形式填空。 Beijing is one of the ___ (big) cities in the world, and it is also one of the ___ (beautiful).",
+      "options": [],
+      "answer": [
+        "biggest; most beautiful",
+        "biggest;most beautiful"
+      ],
+      "explanation": [
+        "one of the 后接最高级，表示最……之一。",
+        "big 的最高级是 biggest，beautiful 用 most beautiful。",
+        "后面的 cities 要用复数，与 one of the 一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "最高级",
+        "one of"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_03",
+      "kp_id": "cnm_s_yingyu_12a_3_1",
+      "type": "fill",
+      "stem": "语法填空：用括号内所给词的适当形式填空。 After the accident, the driver was ___ (care) and he stopped the car at once.",
+      "options": [],
+      "answer": [
+        "careful"
+      ],
+      "explanation": [
+        "空前是 be 动词 was，需要填形容词作表语。",
+        "careful 意为小心的，与 stopped the car 逻辑相符。",
+        "care 是名词或动词，不能作 was 的表语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语法填空",
+        "词性判断",
+        "careful"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_04",
+      "kp_id": "cnm_s_yingyu_12a_3_1",
+      "type": "judge",
+      "stem": "语法填空知识判断：在语法填空中，若所给词是动词，要根据句子主语和时间状语决定动词形式，如 He ___ (visit) his grandparents last Sunday 中应填 visited。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 (visit) 后填 visits 还是 visited 由主语和时态决定。",
+        "若所给词是形容词，则要看是否需要比较级或最高级。",
+        "词形填错是语法填空最常见的失分点。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "词形变化",
+        "判断题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_05",
+      "kp_id": "cnm_s_yingyu_12a_3_2",
+      "type": "fill",
+      "stem": "语法填空：用适当的冠词填空（不需要则填 /）。 The reading room in ___ library is open every day from 8:00 a.m. to 10:00 p.m.",
+      "options": [],
+      "answer": [
+        "the"
+      ],
+      "explanation": [
+        "in the library 中 the 表示特指那一个图书馆。",
+        "the 加地点名词表示特定场所的建筑物。",
+        "同类搭配还有 in the hospital、at the cinema。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语法填空",
+        "冠词",
+        "the"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_06",
+      "kp_id": "cnm_s_yingyu_12a_3_2",
+      "type": "fill",
+      "stem": "语法填空：用适当的关系代词填空。 He is the boy ___ won the first prize in the English speech contest last Friday.",
+      "options": [],
+      "answer": [
+        "who",
+        "that"
+      ],
+      "explanation": [
+        "先行词 the boy 指人，且在从句中作 won 的主语。",
+        "作主语的关系代词指人用 who 或 that。",
+        "which 只能指物，此处不适用。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "关系代词",
+        "who"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_07",
+      "kp_id": "cnm_s_yingyu_12a_3_2",
+      "type": "fill",
+      "stem": "语法填空：用适当的介词填空。 Our school will hold a sports meeting ___ the playground next Friday afternoon.",
+      "options": [],
+      "answer": [
+        "on"
+      ],
+      "explanation": [
+        "on the playground 表示在操场上，是固定搭配。",
+        "in 多用于空间内部，at 多指某一个点。",
+        "next Friday afternoon 说明动作发生在将来。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "介词",
+        "on the playground"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_08",
+      "kp_id": "cnm_s_yingyu_12a_3_2",
+      "type": "judge",
+      "stem": "语法填空知识判断：语法填空中没有提示词的空格，通常考查冠词、介词、连词、关系词和名词等，如填 the、on、and 这类虚词。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "常见考点有 a、an、the，in、on、at，and、but、so。",
+        "有时也考查名词复数，如 two days、three books。",
+        "这类空要靠上下文和固定搭配来判断。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "无提示词",
+        "判断题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_09",
+      "kp_id": "cnm_s_yingyu_12a_3_3",
+      "type": "fill",
+      "stem": "语法填空：用括号内所给动词的适当形式填空。 The new library ___ (build) by the students of our school last summer.",
+      "options": [],
+      "answer": [
+        "was built"
+      ],
+      "explanation": [
+        "by the students 提示要用被动语态。",
+        "last summer 是一般过去时，被动用 was built。",
+        "build 的过去分词是 built，与动词原形同形。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语法填空",
+        "被动语态",
+        "was built"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_10",
+      "kp_id": "cnm_s_yingyu_12a_3_3",
+      "type": "fill",
+      "stem": "语法填空：用括号内所给动词的适当形式填空。 When I ___ (finish) my homework, I will call my teacher to ask for advice.",
+      "options": [],
+      "answer": [
+        "finish"
+      ],
+      "explanation": [
+        "when 引导时间状语从句，用一般现在时表将来。",
+        "主句 I will call 是将来时，从句保持现在时。",
+        "主将从现是语法填空的常考点。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "语法填空",
+        "主将从现",
+        "when"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_11",
+      "kp_id": "cnm_s_yingyu_12a_3_3",
+      "type": "fill",
+      "stem": "语法填空：用括号内所给动词的适当形式填空。 If it ___ (rain) tomorrow, the sports meeting will be put off.",
+      "options": [],
+      "answer": [
+        "rains"
+      ],
+      "explanation": [
+        "if 引导条件状语从句，用一般现在时表将来。",
+        "主语 it 是第三人称单数，动词加 -s 变 rains。",
+        "put off 意为推迟，是固定短语。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "条件从句",
+        "rains"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_3_12",
+      "kp_id": "cnm_s_yingyu_12a_3_3",
+      "type": "judge",
+      "stem": "语法填空知识判断：在语法填空中，句子主语是第三人称单数且用一般现在时，谓语动词要加 -s 或 -es，如 He ___ (study) hard 应填 studies。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 He ___ (study) hard. 应填 studies。",
+        "但助动词和情态动词之后仍用动词原形。",
+        "还要注意 there be 句型的就近原则。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空",
+        "主谓一致",
+        "判断题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_01",
+      "kp_id": "cnm_s_yingyu_12a_4_1",
+      "type": "single",
+      "stem": "假设你是李华，学校英语报正在举办主题为 My Dream Job 的征文活动。请你用英语写一篇短文，内容包括你梦想的职业、选择它的原因，以及给读者的建议，词数不少于 80。 下面哪一段开头最符合该应用文的要求？",
+      "options": [
+        "Dear readers, I'm Li Hua from Class 3, Senior 1. I'd like to share my dream job with you.",
+        "Hello everyone, my name is Li Hua. Do you know what job I want to do? Let's see!",
+        "Dear Sir or Madam, I am writing to ask for a job in your company.",
+        "Nowadays, more and more students dream of becoming a teacher. As a student, I am no exception."
+      ],
+      "answer": [
+        "Dear readers, I'm Li Hua from Class 3, Senior 1. I'd like to share my dream job with you."
+      ],
+      "explanation": [
+        "应用文要有称呼 Dear readers 和落款。",
+        "第二、三段都不是给校报读者的自我介绍。",
+        "第四段是泛泛议论，没有交代个人身份。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "应用文写作",
+        "格式",
+        "开头段"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_02",
+      "kp_id": "cnm_s_yingyu_12a_4_1",
+      "type": "single",
+      "stem": "应用文写作常识：李华要给校英语报写一篇题为 My Dream Job 的短文，词数不少于 80 词。按评分要求，他应该（ ）",
+      "options": [
+        "应用文必须写称呼和落款，词数要按题目要求控制。",
+        "应用文可以像记叙文一样随意分段，不必写落款。",
+        "应用文的词数要求可以适当少写，不会影响得分。",
+        "应用文中可以加入与主题无关的内容凑字数。"
+      ],
+      "answer": [
+        "应用文必须写称呼和落款，词数要按题目要求控制。"
+      ],
+      "explanation": [
+        "应用文属于交际类写作，格式规范是基本要求。",
+        "称呼、落款和词数都要严格按题目要求来。",
+        "内容必须紧扣要点，无关内容会被扣分。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "应用文写作",
+        "格式",
+        "常识"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_03",
+      "kp_id": "cnm_s_yingyu_12a_4_1",
+      "type": "fill",
+      "stem": "应用文写作填空：假设你是李华（Li Hua），给校英语报写一篇题为 My Dream Job 的短文，落款处的英文姓名是 Li ___ 。",
+      "options": [],
+      "answer": [
+        "Hua"
+      ],
+      "explanation": [
+        "题目说「假设你是李华」，英文姓名是 Li Hua。",
+        "落款处要写全名，不能只写 Li。",
+        "很多同学漏写落款，结果丢掉格式分。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "应用文写作",
+        "落款",
+        "Li Hua"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_04",
+      "kp_id": "cnm_s_yingyu_12a_4_1",
+      "type": "judge",
+      "stem": "应用文写作常识判断：应用文写作的时态一般以一般现在时为主，如 I love my school life；叙述个人过去的经历时可以用一般过去时，如 I visited the museum last summer。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "介绍个人情况和感受多用一般现在时，如 I love my school life.",
+        "叙述过去发生的事情要用一般过去时，如 I visited the museum last summer.",
+        "时态统一、切换自然是评分标准之一。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "应用文写作",
+        "时态",
+        "判断题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_05",
+      "kp_id": "cnm_s_yingyu_12a_4_2",
+      "type": "single",
+      "stem": "应用文写作常识：题目要求「词数不少于 80 词」，下列哪种做法最合适？",
+      "options": [
+        "按要求写到 80 词以上，并确保所有要点都已覆盖。",
+        "尽量写到 100 词以上，文章越长越好。",
+        "写 60 词左右，只要语言通顺就可以。",
+        "把开头结尾写好，中间的要点可以省略不写。"
+      ],
+      "answer": [
+        "按要求写到 80 词以上，并确保所有要点都已覆盖。"
+      ],
+      "explanation": [
+        "词数不足会直接扣分，必须达到题目要求。",
+        "篇幅过长也可能影响质量，并非越长越好。",
+        "所有要点都要写到，省略要点会失分更多。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "应用文写作",
+        "词数",
+        "要点"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_06",
+      "kp_id": "cnm_s_yingyu_12a_4_2",
+      "type": "single",
+      "stem": "应用文写作：下面这句英文有一处错误，哪一句改法正确？ My dream job is to be a doctor, because I want to help sick people.",
+      "options": [
+        "My dream job is to be a doctor, because I want to help sick people.",
+        "My dream job is being a doctor, because I want to help sick people.",
+        "My dream job is be a doctor, because I want to help sick people.",
+        "My dream job is to be a doctor, because I want to helping sick people."
+      ],
+      "answer": [
+        "My dream job is to be a doctor, because I want to help sick people."
+      ],
+      "explanation": [
+        "want to do sth. 后面接动词原形，help 写法正确。",
+        "表示职业时用不定式 to be a doctor，正确。",
+        "being 和 helping 都不符合 want to do 的结构。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "应用文写作",
+        "句子改错",
+        "不定式"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_07",
+      "kp_id": "cnm_s_yingyu_12a_4_2",
+      "type": "fill",
+      "stem": "应用文写作填空：并列三个要点时常用的顺序连接词是 Firstly, ___ and Finally。",
+      "options": [],
+      "answer": [
+        "Secondly",
+        "Second",
+        "Then"
+      ],
+      "explanation": [
+        "三者并列常用 Firstly, Secondly and Finally。",
+        "First, Then and Finally 也是常见的写法。",
+        "连接词能让文章条理清楚，是评分要点之一。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "应用文写作",
+        "连接词",
+        "Secondly"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_4_08",
+      "kp_id": "cnm_s_yingyu_12a_4_2",
+      "type": "judge",
+      "stem": "应用文写作常识判断：应用文写作应尽量使用自己熟悉的句型和词汇，避免生僻表达和过于复杂的长句，如 I'm looking forward to see you 这样写就不规范。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "语言准确性比华丽辞藻更重要；评分更看 accuracy 与 fluency。",
+        "复杂长句容易出错，反而拉低分数。",
+        "但也要避免通篇重复同一种句式。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "应用文写作",
+        "语言准确性",
+        "判断题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_01",
+      "kp_id": "cnm_s_yingyu_12a_5_1",
+      "type": "single",
+      "stem": "读后续写：原文写 Xiao Ming forgot his umbrella on a rainy day, and his classmate Xiao Lin handed it to him. 下列哪一项续写情节最合理？",
+      "options": [
+        "两人共撑一把伞并肩走回学校，途中聊到彼此的爱好。",
+        "小林生气地跑开，小明在雨中淋了很久才回家。",
+        "小明觉得丢脸，躲起来从此不再见小林。",
+        "两人在路边争论谁的伞更好，最后各自回家。"
+      ],
+      "answer": [
+        "两人共撑一把伞并肩走回学校，途中聊到彼此的爱好。"
+      ],
+      "explanation": [
+        "续写要符合原文人物性格和情节走向；人物不能突然变卦。",
+        "共伞同行既呼应原文，又体现同学情谊。",
+        "其余情节如 run away、hide、quarrel 都与温情基调冲突。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "读后续写",
+        "情节设计",
+        "逻辑一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_02",
+      "kp_id": "cnm_s_yingyu_12a_5_1",
+      "type": "fill",
+      "stem": "读后续写知识填空：读后续写通常以叙述故事为主，描写过去发生的动作一般用一般 ___ 时，如 She opened the letter 中的 opened。",
+      "options": [],
+      "answer": [
+        "过去"
+      ],
+      "explanation": [
+        "续写要延续原文的叙述时态；一般过去时最常见。",
+        "原文用一般过去时，续写也要用一般过去时。",
+        "直接引语按说话时的实际情况处理，如 He said, I am ready."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "读后续写",
+        "时态一致",
+        "一般过去时"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_03",
+      "kp_id": "cnm_s_yingyu_12a_5_1",
+      "type": "single",
+      "stem": "读后续写：下列哪个连接词最适合用于「两个情节发生转折」的地方？",
+      "options": [
+        "However",
+        "Besides",
+        "Therefore",
+        "Similarly"
+      ],
+      "answer": [
+        "However"
+      ],
+      "explanation": [
+        "However 表示转折，适合情节由顺转逆。",
+        "Besides 表递进，Therefore 表结果。",
+        "Similarly 表相似，都不能表示转折。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "读后续写",
+        "衔接手段",
+        "However"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_04",
+      "kp_id": "cnm_s_yingyu_12a_5_1",
+      "type": "judge",
+      "stem": "读后续写知识判断：读后续写要求续写内容与原文的时态、人物性格和主题保持一致，如原文用 He opened the door，续写也要用一般过去时。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "与原文主题相悖的续写即使语言正确也会扣分；如性格突变。",
+        "人物性格要前后一致，不能突然转变。",
+        "两条情节线要围绕同一主题展开，如团结互助。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "读后续写",
+        "一致性",
+        "判断题"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_05",
+      "kp_id": "cnm_s_yingyu_12a_5_2",
+      "type": "single",
+      "stem": "读后续写评分：读后续写评分标准中的「情节」主要考查什么？",
+      "options": [
+        "所写内容与原文衔接是否自然，两个情节是否合理发展。",
+        "单词拼写是否完全正确，字体是否工整。",
+        "文章的字数是否正好达到 150 词。",
+        "是否使用了足够多的高级词汇和复杂句型。"
+      ],
+      "answer": [
+        "所写内容与原文衔接是否自然，两个情节是否合理发展。"
+      ],
+      "explanation": [
+        "评分从情节连贯、语言表达和语法三方面考查。",
+        "情节要求两个情节合理、衔接自然。",
+        "字数不足会扣分，但不属于「情节」这一项。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "读后续写",
+        "评分标准",
+        "情节"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_06",
+      "kp_id": "cnm_s_yingyu_12a_5_2",
+      "type": "fill",
+      "stem": "读后续写填空：用细节描写推动情节，如 Her hands ___ when she opened the letter. 空格处填表示「颤抖」的动词。",
+      "options": [],
+      "answer": [
+        "shook",
+        "trembled",
+        "shivered"
+      ],
+      "explanation": [
+        "shook 是 shake 的过去式，意为颤抖。",
+        "tremble 和 shiver 都有发抖、颤动的意思。",
+        "用细节代替直接写她很害怕，更有画面感。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "读后续写",
+        "细节描写",
+        "shook"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_07",
+      "kp_id": "cnm_s_yingyu_12a_5_2",
+      "type": "single",
+      "stem": "读后续写：读下列四个关于「她收到好消息后」的句子，哪一句的英语表达最自然、地道？",
+      "options": [
+        "Hearing the good news, her face lit up with a warm smile.",
+        "Hearing the good news, her face light up with a warm smile.",
+        "Hearing the good news, her faces lit up of a warm smile.",
+        "Hearing the good news, her face lit up of a warm smile."
+      ],
+      "answer": [
+        "Hearing the good news, her face lit up with a warm smile."
+      ],
+      "explanation": [
+        "现在分词短语作状语，主语与 light 的逻辑主语一致。",
+        "主谓时态要一致，应写成 lit up。",
+        "light up with 表示因某事而容光焕发。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "读后续写",
+        "语言表达",
+        "非谓语"
+      ]
+    },
+    {
+      "id": "q_yingyu_12a_5_08",
+      "kp_id": "cnm_s_yingyu_12a_5_2",
+      "type": "judge",
+      "stem": "读后续写知识判断：读后续写中如果只写了一个情节而没有写满两段，例如 Part 2 开头就写 The end，情节分会受到影响。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "题目要求续写两段，形成两个并列或递进的情节。",
+        "只写一个情节属于情节不完整，会被扣分。",
+        "两段之间还要有合理的衔接。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "读后续写",
+        "情节完整",
+        "判断题"
+      ]
+    }
+  ]
+}

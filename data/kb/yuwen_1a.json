@@ -1,0 +1,1045 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "1a",
+    "stage": "小学",
+    "grade": "一年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yuwen_1a_2_1",
+      "name": "声母的认读与书写",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 2,
+      "chapter": "第二单元 汉语拼音",
+      "section": "汉语拼音·声母 b p m f",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·拼音声母",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "声母是音节开头的辅音，一年级上册共学 23 个声母",
+        "声母要读得又轻又短，不能拖长成元音",
+        "zh、ch、sh、r 是翘舌音，z、c、s 是平舌音",
+        "b 与 d、p 与 q 字形左右相反，容易写混"
+      ],
+      "confusions": [
+        "把平舌音 z、c、s 读成翘舌音 zh、ch、sh",
+        "把声母 b 读成「波」的长音",
+        "b 和 d、p 和 q 字形左右颠倒"
+      ],
+      "typical_types": [
+        "挑选翘舌音或平舌音声母",
+        "按字形分辨 b 与 d",
+        "按读音写声母"
+      ],
+      "mastery_signs": [
+        "能按顺序背出 23 个声母",
+        "能准确分辨 b 与 d、p 与 q、z 与 zh"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_2_2",
+      "name": "韵母与整体认读音节",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 2,
+      "chapter": "第二单元 汉语拼音",
+      "section": "汉语拼音·韵母 a o e i u ü",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·韵母认读",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "单韵母有 6 个：a、o、e、i、u、ü",
+        "复韵母由两个元音合成，如 ai、ei、ui、ao、ou、iu",
+        "鼻韵母带 n 或 ng，如 an、en、in、ang、eng、ing",
+        "整体认读音节共 16 个，不拼读，直接认读"
+      ],
+      "confusions": [
+        "把复韵母 ai 当作单韵母 a",
+        "把整体认读音节 yu 拆成 y 和 u 去拼读",
+        "漏掉 ü 这个单韵母"
+      ],
+      "typical_types": [
+        "区分单韵母与复韵母",
+        "认读整体认读音节",
+        "按类别给韵母归类"
+      ],
+      "mastery_signs": [
+        "能说出 6 个单韵母",
+        "能举出 3 个整体认读音节并正确读出"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_3_1",
+      "name": "声调与标调规则",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 3,
+      "chapter": "第三单元 汉语拼音（二）",
+      "section": "汉语拼音·声调",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·声调标调",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "普通话有四个声调，调号依次是 ˉ ˊ ˇ ˋ",
+        "标调口诀：有 a 不放过，无 a 找 o、e，i、u 并列标在后",
+        "i 上标调时要去掉上面的点，如「nǐ」",
+        "轻声不标调，如「妈妈」的第二个「妈」"
+      ],
+      "confusions": [
+        "把「liu」的调号标在 i 上，应按规则标在 u 上",
+        "i 上标调时忘记去掉 i 的点",
+        "把轻声也标上第四声"
+      ],
+      "typical_types": [
+        "给音节标调",
+        "判断调号位置",
+        "读准四声"
+      ],
+      "mastery_signs": [
+        "能把「xiao」标成「xiǎo」",
+        "能说出 i、u 并列时调号标在后面"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_3_2",
+      "name": "拼读方法与 ü 上两点省略",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 3,
+      "chapter": "第三单元 汉语拼音（二）",
+      "section": "汉语拼音·拼读",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·拼读规则",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两拼法：前音轻短后音重，两音相连猛一碰",
+        "三拼法：声母、介母、韵母快速连读，如 h-u-a→hua",
+        "j、q、x 与 ü 相拼时，ü 上两点要省略",
+        "n、l 与 ü 相拼时，ü 上两点要保留"
+      ],
+      "confusions": [
+        "把「ju」读成「j-u」，不知道 u 其实是 ü",
+        "认为所有音节里 ü 都要去掉两点",
+        "三拼时把介母漏掉，拼成「ha」"
+      ],
+      "typical_types": [
+        "三拼音节拼读",
+        "ü 上两点的去留判断",
+        "拼音节写汉字"
+      ],
+      "mastery_signs": [
+        "能把「q」和「ü」拼成「qu」",
+        "能说明「nǚ」的两点为什么不能省"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_1_1",
+      "name": "象形字识字与基本笔画笔顺",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 1,
+      "chapter": "第一单元 识字（一）",
+      "section": "识字 天地人·日月水火·口耳目",
+      "prerequisites": [],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·识字写字",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "象形字是照着实物形状造出来的字，如日、月、水、火",
+        "基本笔画有横、竖、撇、捺、点、提等",
+        "笔顺规则：先横后竖、先撇后捺、从上到下、从左到右",
+        "半包围结构的字先外后内，全包围的字先里头后封口"
+      ],
+      "confusions": [
+        "把「日」和「目」混用，不知「目」中间有两横",
+        "写「十」时先写竖后写横，违反先横后竖",
+        "把象形字与形声字混为一谈"
+      ],
+      "typical_types": [
+        "辨认象形字",
+        "按笔顺规则写字",
+        "数笔画"
+      ],
+      "mastery_signs": [
+        "能说出「日」「月」都是象形字",
+        "能按先横后竖的规则写出「十」"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_4_1",
+      "name": "古诗诵读：咏鹅·画·悯农",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文",
+      "section": "语文园地 日积月累",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·古诗积累",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波",
+        "《画》：远看山有色，近听水无声。春去花还在，人来鸟不惊",
+        "《悯农》李绅：锄禾日当午，汗滴禾下土。谁知盘中餐，粒粒皆辛苦",
+        "《古朗月行》李白：小时不识月，呼作白玉盘"
+      ],
+      "confusions": [
+        "把《咏鹅》的「红掌拨清波」写成「红掌拨清水」",
+        "把《悯农》的「锄禾」写成「锄河」",
+        "记错《画》的「近听水无声」，写成「近听水有声」"
+      ],
+      "typical_types": [
+        "补写诗句",
+        "诗句与诗人对应",
+        "理解诗句意思"
+      ],
+      "mastery_signs": [
+        "能完整背诵《咏鹅》《画》《悯农》",
+        "能填出「汗滴禾下土」的上一句"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_4_2",
+      "name": "课文理解：小小的船·江南·四季",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 4,
+      "chapter": "第四单元 课文",
+      "section": "课文 小小的船·江南·四季",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_4_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课文理解",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "《小小的船》把弯弯的月儿比作小小的船，船里看到闪闪的星星蓝蓝的天",
+        "《江南》写「江南可采莲，莲叶何田田。鱼戏莲叶间」",
+        "《四季》用草芽、荷叶、谷穗、雪人分别代表春、夏、秋、冬",
+        "「鱼戏莲叶东、西、南、北」用四个方位写鱼游得欢"
+      ],
+      "confusions": [
+        "把《江南》的「田田」理解为田地，其实指莲叶茂盛",
+        "认为《四季》中代表秋天的是荷叶",
+        "把《小小的船》的「我」当成真的坐在船上"
+      ],
+      "typical_types": [
+        "指出比喻的事物",
+        "概括段落内容",
+        "理解关键词意思"
+      ],
+      "mastery_signs": [
+        "能说出月儿被比作小船",
+        "能写出《四季》中四季对应的事物"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_5_1",
+      "name": "量词与反义词",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 5,
+      "chapter": "第五单元 识字（二）",
+      "section": "识字 大小多少·日月明",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·量词搭配",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "量词表示事物的单位，如「一头黄牛」「一只猫」「一群鸭子」",
+        "搭配要合乎习惯：书用「本」，鸟用「只」，牛用「头」",
+        "意思相反的一对词叫反义词，如大—小、多—少、上—下",
+        "「日月明」是两个字合成一个新字，明由日和月组成"
+      ],
+      "confusions": [
+        "把「一头牛」说成「一只牛」",
+        "认为「群」和「只」意思完全一样",
+        "把反义词与近义词混淆"
+      ],
+      "typical_types": [
+        "填写量词",
+        "找出反义词",
+        "合字成词"
+      ],
+      "mastery_signs": [
+        "能正确搭配「一本书」「一只鸟」「一头牛」",
+        "能举出三组反义词"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_1a_6_1",
+      "name": "句末标点：句号·问号·感叹号",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "一年级上册",
+      "book_id": "1a",
+      "chapter_no": 6,
+      "chapter": "第六单元 课文（二）",
+      "section": "标点符号初步",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_1a_4_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·标点符号",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "陈述一件事，句末用句号「。」",
+        "向别人提问，句末用问号「？」",
+        "表示强烈感情，句末用感叹号「！」",
+        "句子中间的停顿用逗号「，」"
+      ],
+      "confusions": [
+        "把疑问句的句末写成句号",
+        "把感叹句的句末写成句号，表达不出语气",
+        "句子中间该停顿却写成句号"
+      ],
+      "typical_types": [
+        "给句子加句末标点",
+        "判断标点使用正误",
+        "按语气选标点"
+      ],
+      "mastery_signs": [
+        "能说出三种句末标点各用在什么句子后",
+        "能给「你去上学吗」加上问号"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_p_1a_2_1_1",
+      "kp_id": "cnm_p_yuwen_1a_2_1",
+      "type": "single",
+      "stem": "「zh、ch、sh、r」这一组声母发音时舌尖上翘，它们都属于（ ）",
+      "options": [
+        "平舌音",
+        "翘舌音",
+        "鼻音",
+        "边音"
+      ],
+      "answer": [
+        "翘舌音"
+      ],
+      "explanation": [
+        "「zh、ch、sh、r」是翘舌音，一年级上册共学 4 个。",
+        "「z、c、s」是平舌音，舌尖平放，与翘舌音要分清。",
+        "「n」是鼻音，「l」是边音，都不属于翘舌音。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "声母",
+        "翘舌音"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_2_1_2",
+      "kp_id": "cnm_p_yuwen_1a_2_1",
+      "type": "single",
+      "stem": "「p」的竖要伸到四线三格的下面一格。在四线三格中，与「p」一样占中下格的声母是（ ）",
+      "options": [
+        "b",
+        "d",
+        "q",
+        "k"
+      ],
+      "answer": [
+        "q"
+      ],
+      "explanation": [
+        "「p」和「q」的竖都伸到第三格，占中下格。",
+        "「b」「d」「k」只占上中两格，不伸到下格。",
+        "四线三格由 4 条线分成 3 个格，写字前先看清位置。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "声母",
+        "书写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_2_1_3",
+      "kp_id": "cnm_p_yuwen_1a_2_1",
+      "type": "judge",
+      "stem": "声母「b」和「d」只是左右方向不同，读音完全不一样，写字时不能混用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「b」读「玻」的轻短音，「d」读「得」的轻短音，是两个不同声母。",
+        "写「b」时先写竖再在右下写圆，写「d」时圆写在左下。",
+        "「b」和「d」方向相反，抄写时要看清圆在竖的哪一边。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "形近字母"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_2_2_1",
+      "kp_id": "cnm_p_yuwen_1a_2_2",
+      "type": "single",
+      "stem": "下面哪一组字母全部都是单韵母（ ）",
+      "options": [
+        "a、o、e、i、u、ü",
+        "ai、ei、ui、ao",
+        "an、en、in、un",
+        "ang、eng、ing、ong"
+      ],
+      "answer": [
+        "a、o、e、i、u、ü"
+      ],
+      "explanation": [
+        "单韵母只有 6 个：a、o、e、i、u、ü。",
+        "「ai、ei、ui、ao」都是复韵母，由两个元音合成。",
+        "「an、en、in」和「ang、eng、ing」都带鼻音，是鼻韵母。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "韵母",
+        "单韵母"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_2_2_2",
+      "kp_id": "cnm_p_yuwen_1a_2_2",
+      "type": "fill",
+      "stem": "整体认读音节不必拼读，看到就能直接读出来。请写出由「y」和「ing」组成、表示「老鹰」的「鹰」的音节。",
+      "options": [],
+      "answer": [
+        "ying",
+        "yīng"
+      ],
+      "explanation": [
+        "「ying」是整体认读音节，由 y 和 ing 组成，直接读作「鹰」。",
+        "整体认读音节共 16 个，如 zhi、chi、shi、ri、zi、ci、si、yi。",
+        "「yin」「yun」「yuan」也都是整体认读音节，不要漏掉。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "整体认读音节"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_2_2_3",
+      "kp_id": "cnm_p_yuwen_1a_2_2",
+      "type": "judge",
+      "stem": "「j、q、x」和「ü」相拼时，ü 上两点要省略，写成 ju、qu、xu。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「j、q、x」与 ü 相拼，ü 上两点省略，如「ju」「qu」「xu」。",
+        "j、q、x 本来就不跟 u 相拼，所以省去两点也不会混淆。",
+        "但「n、l」与 ü 相拼时两点必须保留，如「nǚ」「lǜ」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "拼读规则"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_3_1_1",
+      "kp_id": "cnm_p_yuwen_1a_3_1",
+      "type": "single",
+      "stem": "「妈、麻、马、骂」四个字的声调依次是（ ）",
+      "options": [
+        "mā má mǎ mà",
+        "má mā mà mǎ",
+        "mǎ mā má mà",
+        "mà mǎ má mā"
+      ],
+      "answer": [
+        "mā má mǎ mà"
+      ],
+      "explanation": [
+        "「妈」读第一声 mā，「麻」读第二声 má。",
+        "「马」读第三声 mǎ，「骂」读第四声 mà。",
+        "四个声调的调号依次写成 ˉ ˊ ˇ ˋ。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "声调"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_3_1_2",
+      "kp_id": "cnm_p_yuwen_1a_3_1",
+      "type": "single",
+      "stem": "标调口诀是「有 a 不放过，无 a 找 o、e，i、u 并列标在后」。按这条规则，「liu」的调号应标在哪个字母上（ ）",
+      "options": [
+        "l",
+        "i",
+        "u",
+        "i 和 u 都标"
+      ],
+      "answer": [
+        "u"
+      ],
+      "explanation": [
+        "「liu」中 i 和 u 并列，按「标在后」的规则应标在 u 上。",
+        "「liu」的第四声写作「liù」，调号在 u 上。",
+        "「有 a 不放过」是说有 a 时调号一定标在 a 上，如「xiǎo」。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "标调规则"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_3_1_3",
+      "kp_id": "cnm_p_yuwen_1a_3_1",
+      "type": "fill",
+      "stem": "按标调规则，「xiao」的调号标在 a 上写作「xiǎo」。请写出「shui」的第三声写法。",
+      "options": [],
+      "answer": [
+        "shuǐ",
+        "shui3"
+      ],
+      "explanation": [
+        "「shui」中 i、u 并列，调号标在后面的 u 上，写作「shuǐ」。",
+        "若把调号标在 i 上写成「shǐu」，就是错误的。",
+        "i 上标调要去掉 i 上面的点，如「nǐ」「xǐ」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "标调",
+        "书写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_3_2_1",
+      "kp_id": "cnm_p_yuwen_1a_3_2",
+      "type": "single",
+      "stem": "三拼法是「声母 + 介母 + 韵母」连读。已知 j、i、a 三拼得「jia」，那么 h、u、a 三拼得到的音节是（ ）",
+      "options": [
+        "hua",
+        "ha",
+        "hau",
+        "ahu"
+      ],
+      "answer": [
+        "hua"
+      ],
+      "explanation": [
+        "h 拼介母 u 再拼 a，连读得「hua」，如「花」读 huā。",
+        "「jia」的介母是 i，所以由 j、i、a 三部分组成。",
+        "三拼时介母要读得又轻又短，三个音快速连成一个音节。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "三拼",
+        "拼读"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_3_2_2",
+      "kp_id": "cnm_p_yuwen_1a_3_2",
+      "type": "fill",
+      "stem": "声母「q」和韵母「ü」相拼时，ü 上两点要省略。请写出「q」与「ü」相拼成的音节（第一声，如「区」）。",
+      "options": [],
+      "answer": [
+        "qū",
+        "qu"
+      ],
+      "explanation": [
+        "「q」与「ü」相拼写作「qu」，两点省略，如「qū」（区）。",
+        "「j、q、x」与 ü 相拼都要去掉两点，这是固定规则。",
+        "「n、l」与 ü 相拼时两点保留，如「nǚ」「lǜ」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "拼读规则"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_3_2_3",
+      "kp_id": "cnm_p_yuwen_1a_3_2",
+      "type": "judge",
+      "stem": "拼读两拼音节时，声母要读得轻短，韵母要读得响亮，两音快速连成一个音节。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "两拼法口诀是「前音轻短后音重，两音相连猛一碰」。",
+        "如「b—a→ba」，b 读得轻短，a 读得响亮，连成「ba」。",
+        "若把声母拖长，就会拼成两个音，读不出音节。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "拼读方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_1_1_1",
+      "kp_id": "cnm_p_yuwen_1a_1_1",
+      "type": "single",
+      "stem": "「日」字的古文字像太阳的形状，「月」字像月牙的形状，这类照着实物形状造出来的字叫（ ）",
+      "options": [
+        "象形字",
+        "形声字",
+        "会意字",
+        "指事字"
+      ],
+      "answer": [
+        "象形字"
+      ],
+      "explanation": [
+        "象形字是照着实物形状画出来的字，如「日」「月」「水」「火」。",
+        "「日」的甲骨文像太阳，中间一点表示太阳是实的。",
+        "「口」「耳」「目」也都是象形字，字形像人的器官。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "象形字"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_1_1_2",
+      "kp_id": "cnm_p_yuwen_1a_1_1",
+      "type": "single",
+      "stem": "「十」这个字的笔顺是「先横后竖」。下面哪个字的笔顺规则与「十」相同（ ）",
+      "options": [
+        "下",
+        "人",
+        "小",
+        "八"
+      ],
+      "answer": [
+        "下"
+      ],
+      "explanation": [
+        "「十」先写横再写竖，「下」也是先横后竖，都符合这条规则。",
+        "「人」「八」是先撇后捺，与「十」的规则不同。",
+        "「小」是先中间后两边，先写中间带钩的竖。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "笔顺"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_1_1_3",
+      "kp_id": "cnm_p_yuwen_1a_1_1",
+      "type": "judge",
+      "stem": "「月」字的笔顺是撇、横折钩、横、横，符合「先外后内」的笔顺规则。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "「月」先写外框的撇和横折钩，再写里面两横，符合先外后内。",
+        "「同」「用」「风」这些半包围结构的字也遵循先外后内。",
+        "「日」「田」「国」是全包围结构，遵循先里头后封口。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "笔顺规则"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_4_1_1",
+      "kp_id": "cnm_p_yuwen_1a_4_1",
+      "type": "single",
+      "stem": "《咏鹅》中「白毛浮绿水」的下一句是（ ）",
+      "options": [
+        "红掌拨清波",
+        "曲项向天歌",
+        "鹅，鹅，鹅",
+        "粒粒皆辛苦"
+      ],
+      "answer": [
+        "红掌拨清波"
+      ],
+      "explanation": [
+        "《咏鹅》后两句是「白毛浮绿水，红掌拨清波」。",
+        "「红掌拨清波」写鹅的红色脚掌在水中划动，画面很生动。",
+        "全诗开头三字「鹅，鹅，鹅」是模仿鹅的叫声。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "咏鹅"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_4_1_2",
+      "kp_id": "cnm_p_yuwen_1a_4_1",
+      "type": "fill",
+      "stem": "补写《悯农》中的诗句：「锄禾日当午，____。」",
+      "options": [],
+      "answer": [
+        "汗滴禾下土"
+      ],
+      "explanation": [
+        "《悯农》原句是「锄禾日当午，汗滴禾下土」。",
+        "「汗滴禾下土」写农民在烈日下劳动，汗水滴进泥土。",
+        "后两句「谁知盘中餐，粒粒皆辛苦」提醒我们爱惜粮食。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "悯农",
+        "默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_4_1_3",
+      "kp_id": "cnm_p_yuwen_1a_4_1",
+      "type": "single",
+      "stem": "《画》中「远看山有色」的下一句是（ ）",
+      "options": [
+        "近听水无声",
+        "春去花还在",
+        "人来鸟不惊",
+        "红掌拨清波"
+      ],
+      "answer": [
+        "近听水无声"
+      ],
+      "explanation": [
+        "《画》全诗前两句是「远看山有色，近听水无声」。",
+        "后两句是「春去花还在，人来鸟不惊」，写的都是画中的景物。",
+        "「远看」对「近听」，「有色」对「无声」，两两相对。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "画"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_4_2_1",
+      "kp_id": "cnm_p_yuwen_1a_4_2",
+      "type": "single",
+      "stem": "《小小的船》中，弯弯的月儿被比作（ ）",
+      "options": [
+        "小小的船",
+        "闪闪的星星",
+        "蓝蓝的天",
+        "圆圆的荷叶"
+      ],
+      "answer": [
+        "小小的船"
+      ],
+      "explanation": [
+        "课文开头写「弯弯的月儿小小的船」，把月儿比作小船。",
+        "月儿「两头尖」，正像小船的两头，所以这样比喻。",
+        "「闪闪的星星蓝蓝的天」是「我」坐在船里看到的景色。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "小小的船",
+        "比喻"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_4_2_2",
+      "kp_id": "cnm_p_yuwen_1a_4_2",
+      "type": "fill",
+      "stem": "《江南》中「鱼戏莲叶间」的「戏」是什么意思？请写出一个意思相同的词。",
+      "options": [],
+      "answer": [
+        "玩耍",
+        "嬉戏",
+        "游戏"
+      ],
+      "explanation": [
+        "「鱼戏莲叶间」的「戏」是嬉戏、玩耍的意思。",
+        "诗中连用「东、西、南、北」四个方位，写鱼儿四处游动。",
+        "「莲叶何田田」的「田田」是莲叶茂盛的样子，不是田地。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "江南",
+        "字义"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_4_2_3",
+      "kp_id": "cnm_p_yuwen_1a_4_2",
+      "type": "judge",
+      "stem": "《四季》中「谷穗弯弯，他鞠着躬说：我是秋天」，用「鞠躬」写出了谷穗成熟下垂的样子。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "谷穗成熟后颗粒饱满会向下垂，所以说它像在「鞠躬」。",
+        "课文用「草芽尖尖」说春天，用「荷叶圆圆」说夏天。",
+        "「雪人大肚子一挺」写冬天，用了把物当人写的拟人手法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "四季",
+        "拟人"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_5_1_1",
+      "kp_id": "cnm_p_yuwen_1a_5_1",
+      "type": "single",
+      "stem": "《大小多少》中「一头黄牛一只猫」。下面哪个量词搭配是正确的（ ）",
+      "options": [
+        "一只黄牛",
+        "一头猫",
+        "一只鸟",
+        "一头鸭子"
+      ],
+      "answer": [
+        "一只鸟"
+      ],
+      "explanation": [
+        "「一头黄牛」「一只猫」是课文中的正确搭配，体大的牲畜用「头」。",
+        "「一群鸭子」「一只鸟」也是课文里的搭配，鸟用「只」。",
+        "「一个苹果」「一颗枣」说明圆形小东西可以用「颗」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "量词"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_5_1_2",
+      "kp_id": "cnm_p_yuwen_1a_5_1",
+      "type": "fill",
+      "stem": "《大小多少》中「一堆杏子一个桃」用了量词「堆」和「个」。请给「一____书」填上合适的量词。",
+      "options": [],
+      "answer": [
+        "本",
+        "册"
+      ],
+      "explanation": [
+        "「一本书」是正确搭配，书用「本」作量词。",
+        "课文中「一堆杏子」用「堆」，「一个桃」用「个」。",
+        "量词要与事物搭配，如「一只鸟」「一头牛」「一条鱼」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "量词",
+        "词语搭配"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_5_1_3",
+      "kp_id": "cnm_p_yuwen_1a_5_1",
+      "type": "single",
+      "stem": "意思相反的一对词叫反义词。「上」的反义词是「下」。下面与「多」意思相反的字是（ ）",
+      "options": [
+        "少",
+        "大",
+        "高",
+        "小"
+      ],
+      "answer": [
+        "少"
+      ],
+      "explanation": [
+        "「多」的反义词是「少」，《大小多少》就是成对出现的。",
+        "「大—小」「上—下」「来—去」也都是常见的反义词。",
+        "「高」的反义词是「矮」，不是「多」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反义词"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_6_1_1",
+      "kp_id": "cnm_p_yuwen_1a_6_1",
+      "type": "single",
+      "stem": "「你去上学吗」这句话是在向别人提问，句末应该用什么标点（ ）",
+      "options": [
+        "句号「。」",
+        "问号「？」",
+        "感叹号「！」",
+        "逗号「，」"
+      ],
+      "answer": [
+        "问号「？」"
+      ],
+      "explanation": [
+        "「你去上学吗」是疑问句，句末要用问号「？」。",
+        "陈述一件事句末用句号「。」，如「我去上学」。",
+        "表示强烈感情用感叹号「！」，如「花儿真美啊！」"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "标点符号"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_6_1_2",
+      "kp_id": "cnm_p_yuwen_1a_6_1",
+      "type": "single",
+      "stem": "「多么美丽的花儿啊」这句话是在赞叹，句末应使用的标点是（ ）",
+      "options": [
+        "句号「。」",
+        "问号「？」",
+        "感叹号「！」",
+        "冒号「：」"
+      ],
+      "answer": [
+        "感叹号「！」"
+      ],
+      "explanation": [
+        "「多么美丽的花儿啊」表示赞叹，句末用感叹号「！」。",
+        "句中有「多么……啊」时，通常就是感叹句。",
+        "问号「？」只用在疑问句后，如「这是什么花？」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "标点符号",
+        "语气"
+      ]
+    },
+    {
+      "id": "q_yuwen_p_1a_6_1_3",
+      "kp_id": "cnm_p_yuwen_1a_6_1",
+      "type": "judge",
+      "stem": "「小明在教室里读书。」这句话末尾的「。」应该改成「？」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "「小明在教室里读书」是陈述句，句末用句号「。」是正确的。",
+        "只有疑问句才用问号，如「小明在读书吗？」",
+        "陈述句、疑问句、感叹句的句末标点分别是。、？、！"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "标点符号"
+      ]
+    }
+  ]
+}

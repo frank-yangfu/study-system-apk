@@ -1,0 +1,1189 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "2b",
+    "book": "2b",
+    "stage": "小学",
+    "grade": "二年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_math_2b_1_1",
+      "name": "数据收集整理",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 1,
+      "chapter": "第一单元 数据收集整理",
+      "section": "1.1 统计表与简单统计",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2a_8_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "收集数据可以用举手、投票、画正字等方法",
+        "画「正」字记录，一个正字是 5 笔即 5 个",
+        "统计表能清楚看出各类数据的多少"
+      ],
+      "confusions": [
+        "画正字时把 1 个正字当成 1 个",
+        "统计数据时不重不漏地数",
+        "把最多和最少看反"
+      ],
+      "typical_types": [
+        "根据统计表回答问题",
+        "用画正字的方法记录数据",
+        "根据数据做出判断"
+      ],
+      "mastery_signs": [
+        "能从统计表中准确读出各类数量",
+        "能比较出最多、最少及相差多少"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_2_1",
+      "name": "表内除法（一）——平均分与除法",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 2,
+      "chapter": "第二单元 表内除法（一）",
+      "section": "2.1 平均分与除法的意义",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "把一些物体平均分成几份，每份同样多，就是平均分",
+        "12÷3=4 表示把 12 平均分成 3 份，每份 4 个",
+        "除法算式读作「12 除以 3 等于 4」"
+      ],
+      "confusions": [
+        "分成的几份不一样多也叫平均分",
+        "把 12÷3 读成「3 除以 12」",
+        "除法算式中的被除数与除数位置颠倒"
+      ],
+      "typical_types": [
+        "看图写出除法算式",
+        "判断是不是平均分",
+        "说出除法算式的意义"
+      ],
+      "mastery_signs": [
+        "能区分「平均分成几份」和「每份几个」",
+        "能正确读写除法算式"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_2_2",
+      "name": "用 2~6 的乘法口诀求商",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 2,
+      "chapter": "第二单元 表内除法（一）",
+      "section": "2.2 用乘法口诀求商",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "求商要想乘法口诀：12÷3 想「三四十二」，商是 4",
+        "一句口诀可以算一道乘法、两道除法",
+        "被除数相同、除数不同，商也不同"
+      ],
+      "confusions": [
+        "求商时想错口诀",
+        "把 12÷3 的商算成 3",
+        "口诀与除法算式对不上"
+      ],
+      "typical_types": [
+        "口算表内除法",
+        "根据口诀写除法算式",
+        "解决平均分问题"
+      ],
+      "mastery_signs": [
+        "能用口诀快速求商",
+        "能由一句口诀写出 2 道除法算式"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_3_1",
+      "name": "轴对称与平移、旋转",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 3,
+      "chapter": "第三单元 图形的运动（一）",
+      "section": "3.1 对称、平移与旋转",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "沿一条直线对折，两边完全重合的图形叫轴对称图形",
+        "平移时物体沿直线移动，方向、大小不变",
+        "旋转时物体绕一个点转，形状大小不变，方向改变"
+      ],
+      "confusions": [
+        "把平移当成旋转",
+        "认为所有图形都是轴对称图形",
+        "数对称轴时漏数"
+      ],
+      "typical_types": [
+        "判断是不是轴对称图形",
+        "区分平移和旋转",
+        "画出对称轴"
+      ],
+      "mastery_signs": [
+        "能判断常见图形是否为轴对称图形",
+        "能区分生活中的平移和旋转现象"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_4_1",
+      "name": "用 7~9 的乘法口诀求商",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 4,
+      "chapter": "第四单元 表内除法（二）",
+      "section": "4.1 用 7~9 的乘法口诀求商",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2b_2_2",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_p_math_2a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "56÷7 想「七八五十六」，商是 8",
+        "被除数、除数、商的关系：商×除数=被除数",
+        "有余数除法中余数要比除数小"
+      ],
+      "confusions": [
+        "求商口诀想错",
+        "验算时用商加除数",
+        "余数大于除数仍认为正确"
+      ],
+      "typical_types": [
+        "口算表内除法",
+        "解决平均分问题",
+        "验算除法结果"
+      ],
+      "mastery_signs": [
+        "能用 7~9 的口诀熟练求商",
+        "会用乘除法互相验算"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_5_1",
+      "name": "混合运算（同级与两级）",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 5,
+      "chapter": "第五单元 混合运算",
+      "section": "5.1 混合运算的顺序",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2a_2_3",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_p_math_2b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "只有加减或只有乘除，按从左到右计算",
+        "既有加减又有乘除，先算乘除后算加减",
+        "有小括号的先算小括号里面的"
+      ],
+      "confusions": [
+        "先算加减后算乘除",
+        "从左到右一律顺序算，忽略乘除优先",
+        "有小括号却不先算"
+      ],
+      "typical_types": [
+        "计算混合运算式题",
+        "在算式中填运算符号",
+        "解决两步实际问题"
+      ],
+      "mastery_signs": [
+        "能按正确顺序计算含两级的算式",
+        "能说清每一步先算哪个"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_6_1",
+      "name": "有余数的除法",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 6,
+      "chapter": "第六单元 有余数的除法",
+      "section": "6.1 有余数的除法",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "平均分后剩下的不够再分一份的数叫余数",
+        "余数必须比除数小",
+        "被除数 = 商×除数 + 余数"
+      ],
+      "confusions": [
+        "余数比除数大还认为正确",
+        "把余数和除数写反",
+        "忘记写余数"
+      ],
+      "typical_types": [
+        "列有余数除法竖式",
+        "求余数或除数",
+        "用有余数除法解决实际问题"
+      ],
+      "mastery_signs": [
+        "能判断余数是否合法",
+        "能用「商×除数+余数」验算"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_7_1",
+      "name": "万以内数的认识",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 7,
+      "chapter": "第七单元 万以内数的认识",
+      "section": "7.1 1000 以内数的认识",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_1b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "10 个一百是一千，10 个一千是一万",
+        "数位顺序：个位、十位、百位、千位、万位",
+        "读数时中间有 0 要读「零」，末尾的 0 不读"
+      ],
+      "confusions": [
+        "读数时漏读中间的零",
+        "把 3005 读成三千零五 vs 三千五",
+        "数的组成中数位混淆"
+      ],
+      "typical_types": [
+        "读写出万以内的数",
+        "填数的组成",
+        "比较数的大小"
+      ],
+      "mastery_signs": [
+        "能正确读写中间或末尾有 0 的数",
+        "能说出各数位上的数字表示多少"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_8_1",
+      "name": "克和千克",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 8,
+      "chapter": "第八单元 克和千克",
+      "section": "8.1 认识克和千克",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频考点，务必练熟",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "称较轻的物品用克作单位，称较重的物品用千克作单位",
+        "1 千克 = 1000 克",
+        "1 枚 2 分硬币约重 1 克，2 袋盐约重 1 千克"
+      ],
+      "confusions": [
+        "以为 1 千克 = 100 克",
+        "称苹果用克还是千克分不清",
+        "克与千克换算时小数点位置错"
+      ],
+      "typical_types": [
+        "填合适的质量单位",
+        "克与千克换算",
+        "解决购物称重问题"
+      ],
+      "mastery_signs": [
+        "能正确选择克或千克作单位",
+        "能进行克与千克的换算"
+      ]
+    },
+    {
+      "id": "cnm_p_math_2b_9_1",
+      "name": "数学广角——推理",
+      "subject": "数学",
+      "stage": "小学",
+      "grade": "二年级下册",
+      "book_id": "2b",
+      "chapter_no": 9,
+      "chapter": "第九单元 数学广角——推理",
+      "section": "9.1 简单的逻辑推理",
+      "prerequisites": [
+        {
+          "id": "cnm_p_math_2b_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考内容，需要掌握",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "推理要先找最确定的一条信息作为突破口",
+        "用排除法把不可能的情况划掉",
+        "结论要能说清理由"
+      ],
+      "confusions": [
+        "凭感觉猜而不排除",
+        "同时假设多个条件导致混乱",
+        "推理出的结论与已知条件矛盾没发现"
+      ],
+      "typical_types": [
+        "猜一猜谁拿的是什么",
+        "根据三句话判断身份",
+        "填推理表格"
+      ],
+      "mastery_signs": [
+        "能用排除法推出唯一结论",
+        "能说清每一步的依据"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_2b_1_1_01",
+      "kp_id": "cnm_p_math_2b_1_1",
+      "type": "single",
+      "stem": "二（1）班调查最喜欢的运动，用画「正」字记录。跳绳画了 3 个完整的「正」字，喜欢跳绳的有多少人？",
+      "options": [
+        "3 人",
+        "5 人",
+        "15 人",
+        "53 人"
+      ],
+      "answer": [
+        "15 人"
+      ],
+      "explanation": [
+        "画正字时，1 个完整的「正」字有 5 笔。",
+        "1 个「正」字表示 5 人，3 个就是 3 个 5。",
+        "3×5 = 15，所以喜欢跳绳的有 15 人。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "画正字",
+        "数据收集"
+      ]
+    },
+    {
+      "id": "q_math_2b_1_1_02",
+      "kp_id": "cnm_p_math_2b_1_1",
+      "type": "single",
+      "stem": "统计表显示：喜欢苹果 12 人、香蕉 8 人、橘子 15 人。喜欢人数最多的水果是（ ）",
+      "options": [
+        "苹果",
+        "香蕉",
+        "橘子",
+        "一样多"
+      ],
+      "answer": [
+        "橘子"
+      ],
+      "explanation": [
+        "把 3 个数据比一比：12、8、15。",
+        "15 最大，对应的水果是橘子。",
+        "所以喜欢橘子的人数最多，比香蕉多 15-8 = 7 人。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "统计表",
+        "比较数据"
+      ]
+    },
+    {
+      "id": "q_math_2b_1_1_03",
+      "kp_id": "cnm_p_math_2b_1_1",
+      "type": "single",
+      "stem": "统计喜欢苹果的有 12 人，喜欢香蕉的有 8 人。小马虎算 12+8=20 人当作相差人数，正确结果应比它少 16。喜欢苹果的比喜欢香蕉的多几人？",
+      "options": [
+        "2 人",
+        "4 人",
+        "6 人",
+        "20 人"
+      ],
+      "answer": [
+        "4 人"
+      ],
+      "explanation": [
+        "求多多少人要用减法，不能用加法。",
+        "12-8 = 4，所以多 4 人。",
+        "验证：8+4 = 12，与喜欢苹果的人数一致。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "求相差",
+        "统计表"
+      ]
+    },
+    {
+      "id": "q_math_2b_2_1_01",
+      "kp_id": "cnm_p_math_2b_2_1",
+      "type": "single",
+      "stem": "把 12 个苹果平均放进 3 个盘子，每盘放几个？列式是（ ）",
+      "options": [
+        "12÷3=4（个）",
+        "12-3=9（个）",
+        "12+3=15（个）",
+        "3÷12=4（个）"
+      ],
+      "answer": [
+        "12÷3=4（个）"
+      ],
+      "explanation": [
+        "平均放进 3 个盘子，就是把 12 平均分成 3 份。",
+        "平均分用除法：12÷3。",
+        "12÷3 = 4，所以每盘放 4 个。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平均分",
+        "除法意义",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_2b_2_1_02",
+      "kp_id": "cnm_p_math_2b_2_1",
+      "type": "fill",
+      "stem": "把 18 个桃子平均分给 6 个小朋友，每人分到____个。",
+      "options": [],
+      "answer": [
+        "3",
+        "3个",
+        "3 个"
+      ],
+      "explanation": [
+        "平均分给 6 人，就是把 18 平均分成 6 份。",
+        "18÷6 = 3，因为 3×6 = 18。",
+        "所以每人分到 3 个桃子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平均分",
+        "表内除法"
+      ]
+    },
+    {
+      "id": "q_math_2b_2_1_03",
+      "kp_id": "cnm_p_math_2b_2_1",
+      "type": "single",
+      "stem": "小明把 10 块糖分给 3 个小朋友，甲 4 块、乙 3 块、丙 3 块。这种分法能叫平均分吗？",
+      "options": [
+        "能，因为分完了",
+        "不能，因为 3 人分得不一样多",
+        "能，因为每人都有",
+        "不能，因为人数太多"
+      ],
+      "answer": [
+        "不能，因为 3 人分得不一样多"
+      ],
+      "explanation": [
+        "平均分要求每份同样多。",
+        "10 块分成 4、3、3，其中 4 ≠ 3。",
+        "3 份不一样多，所以不是平均分。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平均分",
+        "判断"
+      ]
+    },
+    {
+      "id": "q_math_2b_2_2_01",
+      "kp_id": "cnm_p_math_2b_2_2",
+      "type": "single",
+      "stem": "计算 24÷6 时，要用哪句乘法口诀？",
+      "options": [
+        "四六二十四",
+        "四六二十",
+        "六六三十六",
+        "三八二十四"
+      ],
+      "answer": [
+        "四六二十四"
+      ],
+      "explanation": [
+        "24÷6 要想「6 乘几等于 24」。",
+        "因为 4×6 = 24，所以用「四六二十四」。",
+        "因此 24÷6 = 4。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "用口诀求商",
+        "4的乘法口诀"
+      ]
+    },
+    {
+      "id": "q_math_2b_2_2_02",
+      "kp_id": "cnm_p_math_2b_2_2",
+      "type": "fill",
+      "stem": "计算：30÷5=____。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "想「5 乘几等于 30」。",
+        "五六三十，所以 5×6 = 30。",
+        "因此 30÷5 = 6。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "表内除法",
+        "口算"
+      ]
+    },
+    {
+      "id": "q_math_2b_2_2_03",
+      "kp_id": "cnm_p_math_2b_2_2",
+      "type": "single",
+      "stem": "小马虎算 18÷3 时，想成「三六十八」却写商为 3。正确的商是（ ）",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "18"
+      ],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "18÷3 要想「3 乘几等于 18」。",
+        "三六十八，所以 3×6 = 18。",
+        "因此 18÷3 = 6，他想对了口诀但写错了商。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "用口诀求商",
+        "错因分析"
+      ]
+    },
+    {
+      "id": "q_math_2b_3_1_01",
+      "kp_id": "cnm_p_math_2b_3_1",
+      "type": "single",
+      "stem": "推拉抽屉时，抽屉在做（ ）",
+      "options": [
+        "平移",
+        "旋转",
+        "轴对称",
+        "翻转"
+      ],
+      "answer": [
+        "平移"
+      ],
+      "explanation": [
+        "推拉抽屉时，抽屉沿直线前后移动。",
+        "移动过程中方向、大小都没有改变。",
+        "沿直线移动就是平移，所以选平移。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平移",
+        "生活现象",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_2b_3_1_02",
+      "kp_id": "cnm_p_math_2b_3_1",
+      "type": "single",
+      "stem": "下面哪种现象是旋转？",
+      "options": [
+        "电梯上下移动",
+        "风车叶片转动",
+        "抽屉推拉",
+        "推箱子前进"
+      ],
+      "answer": [
+        "风车叶片转动"
+      ],
+      "explanation": [
+        "电梯、抽屉、推箱子都是沿直线移动，属于平移。",
+        "风车叶片绕中心点转动，方向不断改变。",
+        "绕点转动就是旋转，所以选风车叶片转动。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "旋转",
+        "平移与旋转"
+      ]
+    },
+    {
+      "id": "q_math_2b_3_1_03",
+      "kp_id": "cnm_p_math_2b_3_1",
+      "type": "judge",
+      "stem": "判断：一个长方形只有 1 条对称轴。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "长方形沿长边中点连线对折，两边重合。",
+        "沿宽边中点连线对折，两边也重合。",
+        "所以长方形有 2 条对称轴，不是 1 条。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "对称轴",
+        "长方形"
+      ]
+    },
+    {
+      "id": "q_math_2b_4_1_01",
+      "kp_id": "cnm_p_math_2b_4_1",
+      "type": "fill",
+      "stem": "计算：63÷9=____。",
+      "options": [],
+      "answer": [
+        "7"
+      ],
+      "explanation": [
+        "想「9 乘几等于 63」。",
+        "七九六十三，所以 9×7 = 63。",
+        "因此 63÷9 = 7。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "9的乘法口诀",
+        "表内除法"
+      ]
+    },
+    {
+      "id": "q_math_2b_4_1_02",
+      "kp_id": "cnm_p_math_2b_4_1",
+      "type": "single",
+      "stem": "有 48 本练习本，平均分给 8 个小组，每个小组分到多少本？",
+      "options": [
+        "6 本",
+        "7 本",
+        "8 本",
+        "40 本"
+      ],
+      "answer": [
+        "6 本"
+      ],
+      "explanation": [
+        "平均分给 8 个小组，用除法：48÷8。",
+        "想「8 乘几等于 48」，六八四十八。",
+        "48÷8 = 6，所以每组 6 本。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "表内除法",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_2b_4_1_03",
+      "kp_id": "cnm_p_math_2b_4_1",
+      "type": "single",
+      "stem": "小明算 42÷7 得到 8，他用 8×7 = 56 验算，发现对不上。正确的商是（ ）",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "想「7 乘几等于 42」：六七四十二。",
+        "7×6 = 42，与被除数 42 相同。",
+        "所以 42÷7 = 6，他算的 8 不对。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "用口诀求商",
+        "验算"
+      ]
+    },
+    {
+      "id": "q_math_2b_5_1_01",
+      "kp_id": "cnm_p_math_2b_5_1",
+      "type": "single",
+      "stem": "计算 20-3×4 的结果是（ ）",
+      "options": [
+        "68",
+        "8",
+        "11",
+        "17"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "算式中有乘法也有减法，先算乘法。",
+        "3×4 = 12。",
+        "再算 20-12 = 8，所以结果是 8。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "混合运算",
+        "先乘除后加减"
+      ]
+    },
+    {
+      "id": "q_math_2b_5_1_02",
+      "kp_id": "cnm_p_math_2b_5_1",
+      "type": "fill",
+      "stem": "计算：(15+9)÷4=____。",
+      "options": [],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "有小括号，先算小括号里面的。",
+        "15+9 = 24。",
+        "再算 24÷4 = 6，所以结果是 6。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "小括号",
+        "混合运算"
+      ]
+    },
+    {
+      "id": "q_math_2b_5_1_03",
+      "kp_id": "cnm_p_math_2b_5_1",
+      "type": "single",
+      "stem": "小马虎算 36-12÷3 时，先算了 36-12=24，再算 24÷3=8。正确的结果是（ ）",
+      "options": [
+        "8",
+        "32",
+        "12",
+        "27"
+      ],
+      "answer": [
+        "32"
+      ],
+      "explanation": [
+        "有减法也有除法，要先算除法。",
+        "12÷3 = 4。",
+        "再算 36-4 = 32，所以他算错了。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "运算顺序",
+        "错因分析"
+      ]
+    },
+    {
+      "id": "q_math_2b_6_1_01",
+      "kp_id": "cnm_p_math_2b_6_1",
+      "type": "single",
+      "stem": "把 20 个橘子每 6 个装一袋，最多能装满几袋，还剩几个？",
+      "options": [
+        "3 袋剩 2 个",
+        "2 袋剩 8 个",
+        "4 袋剩 4 个",
+        "3 袋剩 3 个"
+      ],
+      "answer": [
+        "3 袋剩 2 个"
+      ],
+      "explanation": [
+        "20÷6 = 3 余 2，因为 3×6 = 18。",
+        "20-18 = 2，剩下的 2 个不够装一袋。",
+        "所以装 3 袋，还剩 2 个。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "有余数除法",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_2b_6_1_02",
+      "kp_id": "cnm_p_math_2b_6_1",
+      "type": "fill",
+      "stem": "在算式 29÷5=5……□ 中，□里的余数是____。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "先算 5×5 = 25。",
+        "29-25 = 4，所以余数是 4。",
+        "验证：4 小于除数 5，余数合法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "求余数",
+        "有余数除法"
+      ]
+    },
+    {
+      "id": "q_math_2b_6_1_03",
+      "kp_id": "cnm_p_math_2b_6_1",
+      "type": "single",
+      "stem": "小明算 17÷3 得到 4 余 5，他认为结果是正确的。这个结果错在哪里？",
+      "options": [
+        "商算错了",
+        "余数 5 比除数 3 大，还能再分 1 份",
+        "被除数算错了",
+        "没有错误"
+      ],
+      "answer": [
+        "余数 5 比除数 3 大，还能再分 1 份"
+      ],
+      "explanation": [
+        "有余数除法规定余数必须比除数小。",
+        "这里余数 5 大于除数 3，说明还可以再分。",
+        "正确是 17÷3 = 5 余 2，因为 5×3 = 15。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "余数与除数关系",
+        "错因分析"
+      ]
+    },
+    {
+      "id": "q_math_2b_7_1_01",
+      "kp_id": "cnm_p_math_2b_7_1",
+      "type": "single",
+      "stem": "由 3 个千、5 个十组成的数是多少？",
+      "options": [
+        "35",
+        "305",
+        "3050",
+        "3500"
+      ],
+      "answer": [
+        "3050"
+      ],
+      "explanation": [
+        "3 个千是 3000，写千位 3。",
+        "5 个十是 50，十位写 5，百位没有用 0 占位。",
+        "合起来是 3050。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "数的组成",
+        "数位"
+      ]
+    },
+    {
+      "id": "q_math_2b_7_1_02",
+      "kp_id": "cnm_p_math_2b_7_1",
+      "type": "fill",
+      "stem": "一个数由 4 个千、6 个百和 2 个一组成，这个数写作____。",
+      "options": [],
+      "answer": [
+        "4602"
+      ],
+      "explanation": [
+        "千位写 4，百位写 6。",
+        "十位没有，写 0 占位；个位写 2。",
+        "所以这个数写作 4602。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "写数",
+        "数位顺序"
+      ]
+    },
+    {
+      "id": "q_math_2b_7_1_03",
+      "kp_id": "cnm_p_math_2b_7_1",
+      "type": "single",
+      "stem": "小马虎把「3 个千、5 个十」组成的数写成了 350。他漏掉了什么？",
+      "options": [
+        "漏掉了百位的 0 占位",
+        "千位写错了",
+        "十位写错了",
+        "没有漏掉"
+      ],
+      "answer": [
+        "漏掉了百位的 0 占位"
+      ],
+      "explanation": [
+        "3 个千、5 个十，百位上一个也没有。",
+        "百位必须写 0 占位，否则数位就错位了。",
+        "正确写法是 3050，不是 350。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "0占位",
+        "错因分析"
+      ]
+    },
+    {
+      "id": "q_math_2b_8_1_01",
+      "kp_id": "cnm_p_math_2b_8_1",
+      "type": "fill",
+      "stem": "1 千克 = ____克。",
+      "options": [],
+      "answer": [
+        "1000"
+      ],
+      "explanation": [
+        "质量单位中克与千克之间的进率是 1000。",
+        "1 千克等于 1000 个 1 克。",
+        "所以 1 千克 = 1000 克。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "克与千克",
+        "单位换算"
+      ]
+    },
+    {
+      "id": "q_math_2b_8_1_02",
+      "kp_id": "cnm_p_math_2b_8_1",
+      "type": "single",
+      "stem": "一个西瓜的质量大约是（ ）",
+      "options": [
+        "5 克",
+        "5 千克",
+        "50 克",
+        "5 米"
+      ],
+      "answer": [
+        "5 千克"
+      ],
+      "explanation": [
+        "克是较小的质量单位，1 枚硬币约 1 克。",
+        "西瓜比较重，约 5 千克左右。",
+        "米是长度单位，不能用来表示质量，所以选 5 千克。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "质量单位选择",
+        "生活情境应用"
+      ]
+    },
+    {
+      "id": "q_math_2b_8_1_03",
+      "kp_id": "cnm_p_math_2b_8_1",
+      "type": "single",
+      "stem": "妈妈买了 2 千克苹果，已经吃了 500 克，还剩多少克？",
+      "options": [
+        "1500 克",
+        "300 克",
+        "1000 克",
+        "2500 克"
+      ],
+      "answer": [
+        "1500 克"
+      ],
+      "explanation": [
+        "先把 2 千克换算成克：2×1000 = 2000 克。",
+        "再减去吃掉的 500 克：2000-500 = 1500。",
+        "所以还剩 1500 克。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "单位换算",
+        "质量计算"
+      ]
+    },
+    {
+      "id": "q_math_2b_9_1_01",
+      "kp_id": "cnm_p_math_2b_9_1",
+      "type": "single",
+      "stem": "小明、小红、小刚各拿一种水果：苹果、香蕉、橘子。已知小明不拿苹果也不拿香蕉，小明拿的是（ ）",
+      "options": [
+        "苹果",
+        "香蕉",
+        "橘子",
+        "无法确定"
+      ],
+      "answer": [
+        "橘子"
+      ],
+      "explanation": [
+        "一共只有 3 种水果：苹果、香蕉、橘子。",
+        "小明既不拿苹果也不拿香蕉，排除 2 种。",
+        "只剩下橘子，所以小明拿橘子。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "排除法",
+        "逻辑推理"
+      ]
+    },
+    {
+      "id": "q_math_2b_9_1_02",
+      "kp_id": "cnm_p_math_2b_9_1",
+      "type": "single",
+      "stem": "甲、乙、丙三人分别是医生、教师、警察。甲不是医生，乙是警察，那么丙是（ ）",
+      "options": [
+        "医生",
+        "教师",
+        "警察",
+        "无法确定"
+      ],
+      "answer": [
+        "医生"
+      ],
+      "explanation": [
+        "乙是警察，已确定 1 个职业。",
+        "剩下医生和教师，甲又不是医生，所以甲是教师。",
+        "最后剩下的丙就是医生。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "推理",
+        "排除法"
+      ]
+    },
+    {
+      "id": "q_math_2b_9_1_03",
+      "kp_id": "cnm_p_math_2b_9_1",
+      "type": "single",
+      "stem": "三个盒子分别装红球、白球、黄球。1 号盒不是红球，2 号盒是白球。3 号盒里装的是什么球？",
+      "options": [
+        "红球",
+        "白球",
+        "黄球",
+        "无法确定"
+      ],
+      "answer": [
+        "红球"
+      ],
+      "explanation": [
+        "2 号盒是白球，排除白球。",
+        "剩下红球和黄球，1 号盒不是红球，所以 1 号盒是黄球。",
+        "最后 3 号盒只能是红球。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "推理",
+        "排除法"
+      ]
+    }
+  ]
+}

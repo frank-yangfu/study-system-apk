@@ -1,0 +1,1549 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "9a",
+    "stage": "初中",
+    "grade": "九年级全一册（上）",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_yingyu_9a_1_1",
+      "name": "宾语从句（一）：由 that 与疑问词引导",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一单元 How can we become good learners",
+      "section": "Unit 1 语法·宾语从句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_8b_9_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·宾语从句引导词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宾语从句用陈述语序，即引导词后接「主语 + 谓语」",
+        "that 引导陈述句，口语中常省略",
+        "特殊疑问词 what、where、how 等保留原疑问词作引导词",
+        "主句是过去时，从句一般用相应过去时态"
+      ],
+      "confusions": [
+        "把宾语从句写成疑问语序，如 I don't know where is he",
+        "在宾语从句中保留助动词 do，如 I know what does he want",
+        "主句过去时而从句仍用现在时"
+      ],
+      "typical_types": [
+        "合并为宾语从句",
+        "判断语序正误",
+        "选择引导词"
+      ],
+      "mastery_signs": [
+        "能正确使用 that 与疑问词引导的宾语从句",
+        "能识别从句中的陈述语序"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_1_2",
+      "name": "宾语从句（二）：if 与 whether",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一单元 How can we become good learners",
+      "section": "Unit 1 语法·if/whether",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·if 与 whether",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "if 与 whether 引导一般疑问句变来的宾语从句，意为「是否」",
+        "whether 可与 or not 直接连用，if 一般不能",
+        "在介词后、不定式前只能用 whether",
+        "主句是过去时，从句时态要相应变化"
+      ],
+      "confusions": [
+        "把 if 与 whether 当作完全等同",
+        "在 whether 后加 that",
+        "宾从句语序误用疑问式"
+      ],
+      "typical_types": [
+        "选择 if 或 whether",
+        "合并句子",
+        "判断用法限制"
+      ],
+      "mastery_signs": [
+        "能说出 whether 的三条专用场合",
+        "能正确转换一般疑问句为宾语从句"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_2_1",
+      "name": "定语从句（一）：who、that、which 作关系代词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二单元 I think that mooncakes are delicious",
+      "section": "Unit 2 语法·定语从句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·定语从句关系代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "定语从句用来修饰名词或代词，被修饰的词叫先行词",
+        "先行词是人时用 who 或 that",
+        "先行词是物时用 which 或 that",
+        "关系代词在从句中作主语或宾语"
+      ],
+      "confusions": [
+        "把先行词是物时用 who",
+        "从句中重复使用先行词，如 the book that I bought it",
+        "把关系代词 that 与关系副词 where 混用"
+      ],
+      "typical_types": [
+        "选择关系代词",
+        "合并句子",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能根据先行词选择 who 或 which",
+        "能写出 3 个含定语从句的句子"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_2_2",
+      "name": "定语从句（二）：that 的特殊用法",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二单元 I think that mooncakes are delicious",
+      "section": "Unit 2 语法·定语从句 that",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·that 专用场合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "先行词被 all、any、no、every、only 修饰时多用 that",
+        "先行词是序数词或最高级时多用 that",
+        "先行词既有人又有物时用 that",
+        "关系代词在从句中作宾语时可以省略"
+      ],
+      "confusions": [
+        "在先行词是最高级时仍用 which 而判为唯一正确",
+        "把 that 用于非限制性定语从句",
+        "关系代词作主语时省略"
+      ],
+      "typical_types": [
+        "选择 that 或其他关系代词",
+        "判断省略是否可行",
+        "完成句子"
+      ],
+      "mastery_signs": [
+        "能说出 3 种必须用 that 的场合",
+        "能判断关系代词何时可省略"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_3_1",
+      "name": "被动语态（一）：一般现在时与一般过去时",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Could you tell me where the restrooms are",
+      "section": "Unit 3 语法·被动语态",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·被动语态基础",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "被动语态结构是 be + 过去分词",
+        "一般现在时被动是 am/is/are + 过去分词",
+        "一般过去时被动是 was/were + 过去分词",
+        "动作执行者用 by 引出，不明显时可省略"
+      ],
+      "confusions": [
+        "漏掉 be 动词，只写 The book written by him",
+        "把过去分词与过去式混用，如 is wrote",
+        "把不及物动词用于被动"
+      ],
+      "typical_types": [
+        "主动改被动",
+        "选择 be 的形式",
+        "判断能否用被动"
+      ],
+      "mastery_signs": [
+        "能完成两种时态的主动被动转换",
+        "能说出被动语态的构成公式"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_3_2",
+      "name": "被动语态（二）：含情态动词与一般将来时",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Could you tell me where the restrooms are",
+      "section": "Unit 3 语法·被动语态拓展",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·情态动词被动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "含情态动词的被动结构是 情态动词 + be + 过去分词",
+        "一般将来时被动是 will be + 过去分词",
+        "被动语态的一般疑问句把 be 或情态动词提前",
+        "短语动词变被动时介词不能丢掉"
+      ],
+      "confusions": [
+        "把 can be done 写成 can done",
+        "把 will be done 写成 will done",
+        "短语动词变被动时漏掉介词，如 was looked 少了 after"
+      ],
+      "typical_types": [
+        "选择被动结构",
+        "改被动句",
+        "判断介词是否保留"
+      ],
+      "mastery_signs": [
+        "能写出情态动词和将来时的被动句",
+        "能正确处理短语动词的被动"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_4_1",
+      "name": "非谓语动词：动名词作主语和宾语",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 4,
+      "chapter": "第四单元 I used to be afraid of the dark",
+      "section": "Unit 4 语法·动名词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·动名词用法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "动名词由动词加 -ing 构成，兼具动词和名词性质",
+        "动名词可作主语，谓语动词用单数",
+        "enjoy、finish、mind、practice 后接动名词",
+        "介词后接动名词，如 be good at swimming"
+      ],
+      "confusions": [
+        "把 enjoy to swim 当正确",
+        "动名词作主语时谓语用复数，如 Reading are good",
+        "介词后接动词原形"
+      ],
+      "typical_types": [
+        "选择 to do 或 doing",
+        "改错",
+        "补全句子"
+      ],
+      "mastery_signs": [
+        "能列举 4 个接动名词的动词",
+        "能说出动名词作主语时谓语用单数"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_4_2",
+      "name": "used to 的用法",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 4,
+      "chapter": "第四单元 I used to be afraid of the dark",
+      "section": "Unit 4 语法·used to",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·used to",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "used to do sth. 表示过去常常做某事，现在不做了",
+        "be used to doing sth. 表示习惯于做某事",
+        "be used to do sth. 表示被用来做某事，是被动结构",
+        "used to 的否定是 didn't use to 或 usedn't to"
+      ],
+      "confusions": [
+        "把 used to do 与 be used to doing 混用",
+        "把 be used to do（被用来）与 be used to doing 混淆",
+        "否定句写成 didn't used to"
+      ],
+      "typical_types": [
+        "选择三种结构",
+        "改否定句",
+        "同义句转换"
+      ],
+      "mastery_signs": [
+        "能准确区分 used to 的三种结构",
+        "能用 used to 描述过去的变化"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_5_1",
+      "name": "被动语态（三）：现在完成时与含情态动词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 5,
+      "chapter": "第五单元 What are the shirts made of",
+      "section": "Unit 5 语法·被动语态综合",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·完成时被动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "现在完成时被动是 have/has been + 过去分词",
+        "被动语态的时态由 be 动词体现，过去分词不变",
+        "含情态动词的被动是 情态动词 + be + 过去分词",
+        "by 短语说明执行者，可省略"
+      ],
+      "confusions": [
+        "把 has been done 写成 has done",
+        "把 have been finished 中的 been 漏掉",
+        "混淆主动完成时与被动完成时"
+      ],
+      "typical_types": [
+        "选择被动形式",
+        "主动改被动",
+        "判断时态"
+      ],
+      "mastery_signs": [
+        "能写出完成时被动句",
+        "能对比主动完成时与被动完成时"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_6_1",
+      "name": "定语从句（三）：关系代词作宾语与省略",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 6,
+      "chapter": "第六单元 When was it invented",
+      "section": "Unit 6 语法·定语从句省略",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·定语从句省略",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "关系代词在从句中作宾语时可以省略",
+        "关系代词作主语时不能省略",
+        "先行词是物时可用 that 或 which 作宾语",
+        "关系代词前有介词时不能省略，且只能用 which 或 whom"
+      ],
+      "confusions": [
+        "关系代词作主语时也省略",
+        "介词后用 that，如 the house in that he lives",
+        "从句缺宾语却仍省略关系代词"
+      ],
+      "typical_types": [
+        "判断能否省略",
+        "选择关系代词",
+        "改错"
+      ],
+      "mastery_signs": [
+        "能判断关系代词何时可省略",
+        "能识别从句成分是否完整"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_7_1",
+      "name": "宾语从句（三）：时态一致与语序",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 7,
+      "chapter": "第七单元 Teenagers should be allowed to choose their own clothes",
+      "section": "Unit 7 语法·宾语从句时态",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·宾语从句时态",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "主句是现在时，从句可用任何需要的时态",
+        "主句是过去时，从句要用相应的过去时态",
+        "从句表示客观真理时仍用一般现在时",
+        "宾语从句一律用陈述语序"
+      ],
+      "confusions": [
+        "主句过去时而从句用现在时表示将来的事",
+        "把客观真理也改成过去时",
+        "宾语从句用疑问语序"
+      ],
+      "typical_types": [
+        "改错",
+        "选择时态",
+        "合并句子"
+      ],
+      "mastery_signs": [
+        "能正确把握主从句时态一致",
+        "能识别客观真理例外"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_8_1",
+      "name": "被动语态（四）：含短语动词与双宾语",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 8,
+      "chapter": "第八单元 It must belong to Carla",
+      "section": "Unit 8 语法·被动语态特殊结构",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·短语动词被动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "短语动词变被动时介词或副词要保留",
+        "双宾语动词变被动时，可把间接宾语或直接宾语提前",
+        "感官动词和使役动词的被动要还原 to，如 be made to do",
+        "含情态动词的被动是 情态动词 + be + 过去分词"
+      ],
+      "confusions": [
+        "短语动词变被动时漏掉介词，如 was looked 少了 after",
+        "把 make sb. do 的被动写成 be made do",
+        "双宾语被动时人称代词格用错"
+      ],
+      "typical_types": [
+        "改被动句",
+        "判断介词是否保留",
+        "选择正确形式"
+      ],
+      "mastery_signs": [
+        "能正确改写短语动词的被动句",
+        "能说出 be made to do 的结构"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_9a_9_1",
+      "name": "宾语从句与定语从句综合辨析",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "九年级全一册（上）",
+      "book_id": "9a",
+      "chapter_no": 9,
+      "chapter": "第九单元 It must belong to Carla (Section B)",
+      "section": "Unit 9 语法·从句辨析",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_9a_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·从句辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "宾语从句在句中作宾语，修饰主句的动词",
+        "定语从句修饰前面的先行词，作定语",
+        "宾语从句用陈述语序，定语从句用关系代词连接",
+        "判断从句类型，先看它修饰谁、在句中作什么成分"
+      ],
+      "confusions": [
+        "把定语从句误判为宾语从句",
+        "在定语从句中缺关系代词却仍按宾语从句分析",
+        "混淆 that 在两类从句中的作用"
+      ],
+      "typical_types": [
+        "判断从句类型",
+        "选择合适连接词",
+        "合并句子"
+      ],
+      "mastery_signs": [
+        "能准确区分两类从句",
+        "能说出判断从句类型的两步方法"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_9a_1_1_1",
+      "kp_id": "cnm_j_yingyu_9a_1_1",
+      "type": "single",
+      "stem": "— Could you tell me ___? — Yes. He works in a bank.",
+      "options": [
+        "where he works",
+        "where does he work",
+        "where he work",
+        "where he working"
+      ],
+      "answer": [
+        "where he works"
+      ],
+      "explanation": [
+        "宾语从句要用陈述语序，即「主语 + 谓语」。",
+        "where he works 符合陈述语序，作 tell 的宾语。",
+        "where does he work 是疑问语序，不能作宾语从句。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "宾语从句",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_1_1_2",
+      "kp_id": "cnm_j_yingyu_9a_1_1",
+      "type": "single",
+      "stem": "合并句子：I think. He is a good student. → I think ___ he is a good student.",
+      "options": [
+        "that",
+        "if",
+        "what",
+        "whether"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "陈述句变宾语从句，用 that 引导，that 在口语中可省略。",
+        "也可直接说 I think he is a good student.。",
+        "if、what、whether 引导的是疑问句变来的宾语从句。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "宾语从句",
+        "that"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_1_1_3",
+      "kp_id": "cnm_j_yingyu_9a_1_1",
+      "type": "judge",
+      "stem": "宾语从句中，引导词后面必须使用陈述语序，即「主语 + 谓语」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 I don't know where he lives. 中 he lives 是陈述语序。",
+        "不能说 I don't know where does he live.。",
+        "这一规则对 that、if、疑问词引导的从句都适用。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "宾语从句",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_1_2_1",
+      "kp_id": "cnm_j_yingyu_9a_1_2",
+      "type": "single",
+      "stem": "I don't know ___ he will come to the meeting or not.",
+      "options": [
+        "whether",
+        "if",
+        "that",
+        "what"
+      ],
+      "answer": [
+        "whether"
+      ],
+      "explanation": [
+        "原句是「他来不来开会」，是一般疑问句变来的宾语从句。",
+        "whether 可以和 or not 连用，构成 whether... or not。",
+        "if 一般不与 or not 直接连用，that 引导陈述句。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "whether",
+        "or not"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_1_2_2",
+      "kp_id": "cnm_j_yingyu_9a_1_2",
+      "type": "single",
+      "stem": "She asked me ___ I had finished my homework.",
+      "options": [
+        "if",
+        "that",
+        "what",
+        "which"
+      ],
+      "answer": [
+        "if"
+      ],
+      "explanation": [
+        "原句是一般疑问句 Have you finished...? 变来的宾语从句。",
+        "用 if 或 whether 引导，意为「是否」，本句两者都可。",
+        "主句是过去时 asked，从句用过去完成时 had finished。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "if",
+        "宾语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_1_2_3",
+      "kp_id": "cnm_j_yingyu_9a_1_2",
+      "type": "judge",
+      "stem": "在「I'm not sure ___ to go or not.」中，只能用 whether，不能用 if。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "whether 可与不定式 to go 连用，构成 whether to go。",
+        "if 不能直接接不定式，所以此处只能用 whether。",
+        "介词后同样只能用 whether，如 about whether to go。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "whether",
+        "if"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_2_1_1",
+      "kp_id": "cnm_j_yingyu_9a_2_1",
+      "type": "single",
+      "stem": "The man ___ is talking with my father is our English teacher.",
+      "options": [
+        "who",
+        "which",
+        "what",
+        "whose"
+      ],
+      "answer": [
+        "who"
+      ],
+      "explanation": [
+        "先行词 the man 指人，关系代词用 who。",
+        "who 在从句中作主语，后面紧跟 is talking。",
+        "which 只能指物，不能指人。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "who"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_2_1_2",
+      "kp_id": "cnm_j_yingyu_9a_2_1",
+      "type": "single",
+      "stem": "This is the book ___ I bought yesterday in the bookstore.",
+      "options": [
+        "that",
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "先行词 the book 指物，关系代词可用 that 或 which。",
+        "that 在从句中作 bought 的宾语，可以省略。",
+        "who 只能指人，不能修饰物。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "that"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_2_1_3",
+      "kp_id": "cnm_j_yingyu_9a_2_1",
+      "type": "judge",
+      "stem": "在定语从句「the book that I bought it yesterday」中，it 是多余的，应当删去。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "关系代词 that 已经在从句中作 bought 的宾语。",
+        "再加 it 就造成宾语重复，属于典型错误。",
+        "正确说法是 the book that I bought yesterday。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "关系代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_2_2_1",
+      "kp_id": "cnm_j_yingyu_9a_2_2",
+      "type": "single",
+      "stem": "This is the best film ___ I have ever seen.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "先行词 the best film 含最高级 the best。",
+        "先行词被最高级修饰时，关系代词一般用 that。",
+        "先行词被序数词、all、only 修饰时也同样用 that。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "that"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_2_2_2",
+      "kp_id": "cnm_j_yingyu_9a_2_2",
+      "type": "single",
+      "stem": "The girl ___ we met at the station is my cousin, and she is a nurse.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "whose"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "先行词 the girl 指人，可用 who 或 that 作宾语。",
+        "关系代词在从句中作 met 的宾语，可以省略。",
+        "which 只能指物，不能修饰人。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "定语从句",
+        "关系代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_2_2_3",
+      "kp_id": "cnm_j_yingyu_9a_2_2",
+      "type": "judge",
+      "stem": "当先行词既有人又有物时，如「the people and things」，关系代词一般用 that。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 the people and things that he talked about。",
+        "who 只能指人，which 只能指物，都无法兼顾。",
+        "这是只能用 that 的典型场合之一。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "that"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_3_1_1",
+      "kp_id": "cnm_j_yingyu_9a_3_1",
+      "type": "single",
+      "stem": "These bicycles ___ in that factory, and they are sold all over the country.",
+      "options": [
+        "are made",
+        "is made",
+        "make",
+        "are making"
+      ],
+      "answer": [
+        "are made"
+      ],
+      "explanation": [
+        "bicycles 是被制造的对象，用被动语态。",
+        "句子是现在时，主语 These bicycles 复数，用 are。",
+        "make 的过去分词是 made，所以填 are made。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_3_1_2",
+      "kp_id": "cnm_j_yingyu_9a_3_1",
+      "type": "single",
+      "stem": "The phone ___ by a Chinese company last year, and now it sells well.",
+      "options": [
+        "was developed",
+        "is developed",
+        "developed",
+        "was developing"
+      ],
+      "answer": [
+        "was developed"
+      ],
+      "explanation": [
+        "last year 表示过去，用一般过去时被动。",
+        "主语 The phone 是单数，be 动词用 was。",
+        "develop 的过去分词是 developed，所以填 was developed。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "被动语态",
+        "一般过去时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_3_1_3",
+      "kp_id": "cnm_j_yingyu_9a_3_1",
+      "type": "fill",
+      "stem": "把「People use computers widely.」改为被动语态：Computers ___ ___ widely.",
+      "options": [],
+      "answer": [
+        "are used"
+      ],
+      "explanation": [
+        "原句宾语 computers 变被动句主语，放在句首。",
+        "主语是复数，一般现在时被动用 are。",
+        "use 的过去分词是 used，所以填 are used。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "被动语态",
+        "句型转换"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_3_2_1",
+      "kp_id": "cnm_j_yingyu_9a_3_2",
+      "type": "single",
+      "stem": "Waste paper must ___ into the right bin, or the environment will be polluted.",
+      "options": [
+        "be thrown",
+        "thrown",
+        "be throwing",
+        "is thrown"
+      ],
+      "answer": [
+        "be thrown"
+      ],
+      "explanation": [
+        "情态动词的被动结构是 must be + 过去分词。",
+        "throw 的过去分词是 thrown，所以是 must be thrown。",
+        "不能写成 must thrown，be 动词不能省略。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "情态动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_3_2_2",
+      "kp_id": "cnm_j_yingyu_9a_3_2",
+      "type": "single",
+      "stem": "The new library ___ next year, and students will have more places to read.",
+      "options": [
+        "will be built",
+        "will built",
+        "is built",
+        "will be building"
+      ],
+      "answer": [
+        "will be built"
+      ],
+      "explanation": [
+        "next year 表示将来，用一般将来时被动。",
+        "将来时被动结构是 will be + 过去分词。",
+        "build 的过去分词是 built，所以填 will be built。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "被动语态",
+        "一般将来时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_3_2_3",
+      "kp_id": "cnm_j_yingyu_9a_3_2",
+      "type": "judge",
+      "stem": "短语动词变被动语态时，后面的介词不能丢掉，如「The baby was looked after by her」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "look after 是短语动词，变被动时 after 要保留。",
+        "若写成 was looked，句子成分不完整，语意不清。",
+        "take care of 变被动同样保留 of，如 was taken care of。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "短语动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_4_1_1",
+      "kp_id": "cnm_j_yingyu_9a_4_1",
+      "type": "single",
+      "stem": "My little sister enjoys ___ to music, so I bought her a player.",
+      "options": [
+        "listening",
+        "to listen",
+        "listen",
+        "listened"
+      ],
+      "answer": [
+        "listening"
+      ],
+      "explanation": [
+        "enjoy 后接动名词，不接不定式。",
+        "所以填 listening，写成 enjoy listening to music。",
+        "类似的动词还有 finish、mind、practice。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动名词",
+        "enjoy"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_4_1_2",
+      "kp_id": "cnm_j_yingyu_9a_4_1",
+      "type": "single",
+      "stem": "___ English every morning is a good way to improve your listening.",
+      "options": [
+        "Reading",
+        "Read",
+        "To reading",
+        "Reads"
+      ],
+      "answer": [
+        "Reading"
+      ],
+      "explanation": [
+        "动名词可以作主语，位于句首。",
+        "动名词作主语时，谓语动词用单数，所以后面用 is。",
+        "不定式也可作主语，但此处 Reading 与结构更匹配。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动名词",
+        "主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_4_1_3",
+      "kp_id": "cnm_j_yingyu_9a_4_1",
+      "type": "judge",
+      "stem": "动名词作主语时，谓语动词要用单数形式，如「Reading books is good for us.」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Reading books 整体表示一件事，谓语用 is。",
+        "不能说 Reading books are good for us.。",
+        "同理 Playing football is fun. 中也用 is。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "动名词",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_4_2_1",
+      "kp_id": "cnm_j_yingyu_9a_4_2",
+      "type": "single",
+      "stem": "My father ___ smoke a lot, but now he has given it up.",
+      "options": [
+        "used to",
+        "is used to",
+        "was used to",
+        "use to"
+      ],
+      "answer": [
+        "used to"
+      ],
+      "explanation": [
+        "used to do sth. 表示过去常常做某事，现在不做了。",
+        "后半句 but now he has given it up 表明现在已戒掉。",
+        "be used to doing 表示习惯于，与句意不符。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "used to"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_4_2_2",
+      "kp_id": "cnm_j_yingyu_9a_4_2",
+      "type": "single",
+      "stem": "Wood can ___ desks and chairs, and it is very useful in our life.",
+      "options": [
+        "be used to make",
+        "be used to making",
+        "used to make",
+        "be used for make"
+      ],
+      "answer": [
+        "be used to make"
+      ],
+      "explanation": [
+        "be used to do sth. 表示「被用来做某事」，是被动结构。",
+        "wood 是被使用的对象，用被动 be used。",
+        "注意与 be used to doing（习惯于）区分。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "used to",
+        "被动语态"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_4_2_3",
+      "kp_id": "cnm_j_yingyu_9a_4_2",
+      "type": "fill",
+      "stem": "用适当的词填空：My grandpa is used to ___ (walk) after supper every day.",
+      "options": [],
+      "answer": [
+        "walking"
+      ],
+      "explanation": [
+        "be used to 中的 to 是介词，后面接动名词。",
+        "walk 加 -ing 变成 walking，所以填 walking。",
+        "注意与 used to do（过去常常）区分，后者接动词原形。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "used to",
+        "动名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_5_1_1",
+      "kp_id": "cnm_j_yingyu_9a_5_1",
+      "type": "single",
+      "stem": "The bridge ___ for nearly twenty years, and it is still in good condition.",
+      "options": [
+        "has been used",
+        "has used",
+        "used",
+        "is used"
+      ],
+      "answer": [
+        "has been used"
+      ],
+      "explanation": [
+        "for nearly twenty years 表示一段时间，与完成时连用。",
+        "bridge 是被使用的对象，用完成时被动。",
+        "结构是 have/has been + 过去分词，所以填 has been used。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_5_1_2",
+      "kp_id": "cnm_j_yingyu_9a_5_1",
+      "type": "single",
+      "stem": "All the homework ___ already ___, so we can go out to play now.",
+      "options": [
+        "has; been finished",
+        "have; been finished",
+        "has; finished",
+        "have; finished"
+      ],
+      "answer": [
+        "has; been finished"
+      ],
+      "explanation": [
+        "already 提示现在完成时，主语 homework 是单数用 has。",
+        "homework 是被完成的对象，用被动结构 been finished。",
+        "现在完成时被动结构是 has been + 过去分词。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "被动语态",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_5_1_3",
+      "kp_id": "cnm_j_yingyu_9a_5_1",
+      "type": "judge",
+      "stem": "现在完成时被动语态的结构是 have/has been + 过去分词，其中 been 不能省略。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 The work has been done. 中 been 表示被动。",
+        "若写成 has done，就变成主动语态，意思完全不同。",
+        "含情态动词时则是 情态动词 + be + 过去分词。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_6_1_1",
+      "kp_id": "cnm_j_yingyu_9a_6_1",
+      "type": "single",
+      "stem": "The story ___ you told me yesterday is really interesting.",
+      "options": [
+        "that",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": [
+        "that"
+      ],
+      "explanation": [
+        "先行词 the story 指物，关系代词用 that 或 which。",
+        "that 在从句中作 told 的宾语，可以省略。",
+        "who 只能指人，whose 表示所属关系。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "省略"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_6_1_2",
+      "kp_id": "cnm_j_yingyu_9a_6_1",
+      "type": "single",
+      "stem": "The girl ___ won the first prize is from our class.",
+      "options": [
+        "who",
+        "which",
+        "what",
+        "whose"
+      ],
+      "answer": [
+        "who"
+      ],
+      "explanation": [
+        "先行词 the girl 指人，关系代词用 who。",
+        "who 在从句中作主语，后面紧跟 won。",
+        "关系代词作主语时不能省略，所以此处必须填。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "主语"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_6_1_3",
+      "kp_id": "cnm_j_yingyu_9a_6_1",
+      "type": "judge",
+      "stem": "关系代词在定语从句中作宾语时可以省略，作主语时不能省略。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 the book (that) I bought 中 that 作宾语可省略。",
+        "但 the man who is standing there 中 who 作主语不可省略。",
+        "判断依据是看从句中是否缺主语。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "定语从句",
+        "关系代词省略"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_7_1_1",
+      "kp_id": "cnm_j_yingyu_9a_7_1",
+      "type": "single",
+      "stem": "Our teacher told us that the earth ___ around the sun.",
+      "options": [
+        "moves",
+        "moved",
+        "would move",
+        "has moved"
+      ],
+      "answer": [
+        "moves"
+      ],
+      "explanation": [
+        "主句是过去时 told，从句通常用过去时态。",
+        "但从句表示客观真理时，仍用一般现在时。",
+        "所以填 moves，这是宾语从句时态一致的例外。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "宾语从句",
+        "客观真理"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_7_1_2",
+      "kp_id": "cnm_j_yingyu_9a_7_1",
+      "type": "single",
+      "stem": "He said that he ___ to Beijing the next week.",
+      "options": [
+        "would go",
+        "will go",
+        "goes",
+        "has gone"
+      ],
+      "answer": [
+        "would go"
+      ],
+      "explanation": [
+        "主句 said 是过去时，从句要用相应的过去时态。",
+        "the next week 表示过去将来，用 would + 动词原形。",
+        "不能填 will go，否则时态不一致。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "宾语从句",
+        "时态一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_7_1_3",
+      "kp_id": "cnm_j_yingyu_9a_7_1",
+      "type": "fill",
+      "stem": "改错：He asked me where did I live. → He asked me where ___ ___.",
+      "options": [],
+      "answer": [
+        "I lived"
+      ],
+      "explanation": [
+        "宾语从句要用陈述语序，所以去掉助动词 did。",
+        "主句 asked 是过去时，从句时态也要用过去时 lived。",
+        "正确句子是 He asked me where I lived.。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "宾语从句",
+        "语序",
+        "时态"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_8_1_1",
+      "kp_id": "cnm_j_yingyu_9a_8_1",
+      "type": "single",
+      "stem": "The old man was often ___ by the volunteers, so he felt very warm.",
+      "options": [
+        "looked after",
+        "looked",
+        "looked for",
+        "taken after"
+      ],
+      "answer": [
+        "looked after"
+      ],
+      "explanation": [
+        "look after 是短语动词，变被动时 after 要保留。",
+        "句意为老人常被志愿者照顾，用被动语态。",
+        "若只写 looked，就丢掉了介词，语意不完整。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "短语动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_8_1_2",
+      "kp_id": "cnm_j_yingyu_9a_8_1",
+      "type": "single",
+      "stem": "In some countries, children are made ___ their beds every morning.",
+      "options": [
+        "to make",
+        "make",
+        "making",
+        "made"
+      ],
+      "answer": [
+        "to make"
+      ],
+      "explanation": [
+        "make sb. do sth. 变被动时要还原 to，写成 be made to do sth.。",
+        "所以填 to make，构成 are made to make their beds。",
+        "不能写成 are made make，to 不能省略。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "使役动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_8_1_3",
+      "kp_id": "cnm_j_yingyu_9a_8_1",
+      "type": "judge",
+      "stem": "使役动词 make 的主动结构是 make sb. do sth.，变被动时要写成 be made to do sth.。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "主动：The teacher made him clean the room.。",
+        "被动：He was made to clean the room.。",
+        "to 在被动结构中必须还原，这是常见考点。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "被动语态",
+        "使役动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_9_1_1",
+      "kp_id": "cnm_j_yingyu_9a_9_1",
+      "type": "single",
+      "stem": "「I don't know the man who is talking to Tom.」中 who 引导的是（ ）",
+      "options": [
+        "定语从句",
+        "宾语从句",
+        "状语从句",
+        "主语从句"
+      ],
+      "answer": [
+        "定语从句"
+      ],
+      "explanation": [
+        "who 修饰前面的先行词 the man，起定语作用。",
+        "who 在从句中作主语，指代 the man。",
+        "宾语从句修饰的是动词，而这里修饰的是名词。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "从句辨析",
+        "定语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_9_1_2",
+      "kp_id": "cnm_j_yingyu_9a_9_1",
+      "type": "single",
+      "stem": "「I don't know where he lives.」中 where he lives 在句中作（ ）",
+      "options": [
+        "宾语",
+        "定语",
+        "主语",
+        "表语"
+      ],
+      "answer": [
+        "宾语"
+      ],
+      "explanation": [
+        "where he lives 作 know 的宾语，是宾语从句。",
+        "它回答的是 know 的宾语内容「他住在哪里」。",
+        "定语从句修饰名词，状语从句表示时间、条件等。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "从句辨析",
+        "宾语从句"
+      ]
+    },
+    {
+      "id": "q_yingyu_9a_9_1_3",
+      "kp_id": "cnm_j_yingyu_9a_9_1",
+      "type": "judge",
+      "stem": "判断从句类型时，若从句修饰前面的名词，就是定语从句；若作动词的宾语，就是宾语从句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "定语从句前必有先行词，从句对它进行限定说明。",
+        "宾语从句跟在及物动词或介词后，充当宾语。",
+        "如 the book that I bought 中 that 从句修饰 book。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "从句辨析"
+      ]
+    }
+  ]
+}

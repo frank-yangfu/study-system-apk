@@ -1,0 +1,680 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "10b",
+    "stage": "高中",
+    "grade": "高一下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yuwen_10b_1_1",
+      "name": "古典诗歌与文章鉴赏",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一单元 古代诗歌散文",
+      "section": "1.1 古代诗歌鉴赏",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_10a_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·古代诗歌",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《氓》出自《诗经·卫风》，是弃妇自述的口吻",
+        "《离骚》开创了骚体诗的形式",
+        "《诗经》分风、雅、颂三部分",
+        "《孔雀东南飞》是汉乐府民歌，与《木兰诗》并称乐府双璧"
+      ],
+      "confusions": [
+        "把《氓》当作叙事诗而非弃妇自述",
+        "记错《离骚》的作者与体裁",
+        "把《诗经》三大类记错"
+      ],
+      "typical_types": [
+        "诗体形式辨析",
+        "情感主旨分析",
+        "名句鉴赏"
+      ],
+      "mastery_signs": [
+        "能说出《氓》中弃妇自述的语气特点",
+        "能说明《离骚》开创骚体的意义"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_10b_1_2",
+      "name": "古代散文与史论",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 1,
+      "chapter": "第一单元 古代诗歌散文",
+      "section": "1.2 古代散文鉴赏",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_10b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·古代散文",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《子路、曾皙、冉有、公西华侍坐》选自《论语·先进》",
+        "《齐桓晋文之事》出自《孟子·梁惠王上》",
+        "《烛之武退秦师》选自《左传》",
+        "古代散文常通过对话与人物言行表现主旨"
+      ],
+      "confusions": [
+        "把《侍坐》记成出自《论语·卫灵公》",
+        "记错《烛之武退秦师》的主人公",
+        "把《孟子》与《荀子》混淆"
+      ],
+      "typical_types": [
+        "文言语段理解",
+        "人物形象分析",
+        "论证思路梳理"
+      ],
+      "mastery_signs": [
+        "能梳理《烛之武退秦师》的矛盾线索",
+        "能说明《侍坐》中孔子由叹赞转为哂的原因"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_10b_2_1",
+      "name": "小说与戏剧鉴赏",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第二单元 小说戏剧",
+      "section": "2.1 小说戏剧鉴赏",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_10b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·小说戏剧",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《边城》以牧歌笔调写湘西人性美",
+        "《窦娥冤》关汉卿是元杂剧奠基人",
+        "《雷雨》周朴园与繁漪的冲突体现家庭与社会的压迫",
+        "戏剧冲突是推动情节发展的核心"
+      ],
+      "confusions": [
+        "记错《窦娥冤》作者",
+        "把《雷雨》的时代背景弄错",
+        "认为戏剧冲突只是人物性格差异"
+      ],
+      "typical_types": [
+        "戏剧冲突分析",
+        "人物形象分析",
+        "主题把握"
+      ],
+      "mastery_signs": [
+        "能分析《窦娥冤》中窦娥的反抗性格",
+        "能说明《雷雨》结局的悲剧意义"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_10b_2_2",
+      "name": "外国小说与诗歌",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 2,
+      "chapter": "第二单元 小说戏剧",
+      "section": "2.2 外国文学鉴赏",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_10b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·外国文学",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《老人与海》是海明威的代表作，表现人的精神力量",
+        "《契诃夫小说三选》呈现小人物的生存困境",
+        "《娜塔莎·舍尔斯基》体现十九世纪俄国贵族生活",
+        "《歌行行行送别》徐志摩以散体诗写离别"
+      ],
+      "confusions": [
+        "把《老人与海》作者记错",
+        "认为海明威是长篇小说大师",
+        "忽略现代派诗歌的意象化特征"
+      ],
+      "typical_types": [
+        "作品内容概括",
+        "人物形象分析",
+        "异域文化理解"
+      ],
+      "mastery_signs": [
+        "能概括《老人与海》的主题",
+        "能指出徐志摩诗的意象特点"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_10b_3_1",
+      "name": "语言文字运用与交流",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三单元 交际与探究",
+      "section": "3.1 语言文字运用",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_10b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·语言文字运用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "病句常见类型有语序不当、搭配不当、成分残缺或赘余、结构混乱、表意不明",
+        "衔接要关注话题一致与逻辑连贯",
+        "修辞包括比喻、拟人、排比、夸张、对偶、反问、设问",
+        "标点符号使用要符合语境"
+      ],
+      "confusions": [
+        "把成分赘余当成成分残缺",
+        "认为排比和反复是同一种修辞",
+        "忽略关联词与语气的照应"
+      ],
+      "typical_types": [
+        "病句辨析",
+        "修辞效果分析",
+        "衔接与表达得体"
+      ],
+      "mastery_signs": [
+        "能指出具体句子属于哪种病句类型",
+        "能分析某修辞的表达效果"
+      ]
+    },
+    {
+      "id": "cnm_s_yuwen_10b_3_2",
+      "name": "逻辑思维与探究学习",
+      "subject": "语文",
+      "stage": "高中",
+      "grade": "高一下册",
+      "book_id": "10b",
+      "chapter_no": 3,
+      "chapter": "第三单元 交际与探究",
+      "section": "3.2 逻辑与探究",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yuwen_10b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·逻辑思维",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "概念的关键特征是内涵与外延",
+        "判断与推理有演绎与归纳之分",
+        "质性定义与属种定义是常见下定义方式",
+        "逻辑思维要求概念明确、判断有据、推理有效"
+      ],
+      "confusions": [
+        "把归纳推理当作必然性推理",
+        "定义项与被定义项外延不一致",
+        "混淆充分条件与必要条件"
+      ],
+      "typical_types": [
+        "概念分析",
+        "推理类型判断",
+        "探究方案评价"
+      ],
+      "mastery_signs": [
+        "能区分演绎推理与归纳推理",
+        "能指出一个定义存在的外延问题"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_10b_1_1_01",
+      "kp_id": "cnm_s_yuwen_10b_1_1",
+      "type": "single",
+      "stem": "《氓》这首诗的抒情主体与表达方式，准确的说法是（ ）",
+      "options": [
+        "弃妇自述诗",
+        "叙事诗",
+        "田园诗",
+        "哲理诗"
+      ],
+      "answer": [
+        "弃妇自述诗"
+      ],
+      "explanation": [
+        "《氓》出自《诗经·卫风》",
+        "以女子自述婚变始末的口吻表达对诚挚感情的渴望与被弃的悲愤",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "氓|诗歌"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_1_1_02",
+      "kp_id": "cnm_s_yuwen_10b_1_1",
+      "type": "fill",
+      "stem": "《诗经》按内容分为风、雅、____ 三部分。",
+      "options": [],
+      "answer": [
+        "颂"
+      ],
+      "explanation": [
+        "《诗经》分为风、雅、颂三部分",
+        "风为各地民歌，雅为正乐，颂为宗庙祭祀乐歌",
+        "所以填「颂」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "诗经|分类"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_1_1_03",
+      "kp_id": "cnm_s_yuwen_10b_1_1",
+      "type": "judge",
+      "stem": "《孔雀东南飞》与《木兰诗》并称乐府双璧。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "二者都是汉乐府民歌的长篇叙事诗",
+        "《木兰诗》写代父从军，《孔雀东南飞》写爱情悲剧",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "乐府双璧|文学常识"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_1_2_01",
+      "kp_id": "cnm_s_yuwen_10b_1_2",
+      "type": "single",
+      "stem": "《烛之武退秦师》选自（ ）",
+      "options": [
+        "《左传》",
+        "《战国策》",
+        "《史记》",
+        "《资治通鉴》"
+      ],
+      "answer": [
+        "《左传》"
+      ],
+      "explanation": [
+        "《烛之武退秦师》选自《左传·僖公三十年》",
+        "记述秦晋郑国之战中烛之武说秦退师",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "烛之武退秦师|出处"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_1_2_02",
+      "kp_id": "cnm_s_yuwen_10b_1_2",
+      "type": "fill",
+      "stem": "《子路、曾皙、冉有、公西华侍坐》选自《论语》的《 ____ 》篇。",
+      "options": [],
+      "answer": [
+        "先进"
+      ],
+      "explanation": [
+        "该篇记录孔子与弟子关于政治理想的讨论",
+        "《论语·先进》记录孔子与弟子乘车、射箭、游行的谈话",
+        "所以填「先进」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "论语|篇目"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_1_2_03",
+      "kp_id": "cnm_s_yuwen_10b_1_2",
+      "type": "judge",
+      "stem": "《齐桓晋文之事》通过齐宣王与孟子的对话展开，记的是齐桓公称霸的事。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "文章记述孟子游说齐宣王行仁政的事由",
+        "与齐桓公称霸无关，是记人言行的散文",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "齐桓晋文之事|内容"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_2_1_01",
+      "kp_id": "cnm_s_yuwen_10b_2_1",
+      "type": "single",
+      "stem": "元杂剧奠基人关汉卿的代表作是（ ）",
+      "options": [
+        "《窦娥冤》",
+        "《西厢记》",
+        "《牡丹亭》",
+        "《雷雨》"
+      ],
+      "answer": [
+        "《窦娥冤》"
+      ],
+      "explanation": [
+        "关汉卿是元杂剧奠基人，《窦娥冤》是其代表作",
+        "《西厢记》作者王实甫，《牡丹亭》作者汤显祖",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "窦娥冤|文学常识"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_2_1_02",
+      "kp_id": "cnm_s_yuwen_10b_2_1",
+      "type": "fill",
+      "stem": "《雷雨》中周朴园与繁漪冲突的根源是 ____ 与封建家庭制度的压迫。",
+      "options": [],
+      "answer": [
+        "黑暗的社会"
+      ],
+      "explanation": [
+        "繁漪的悲剧由多重压迫造成",
+        "其中封建家庭制度与黑暗社会环境是深层根源",
+        "所以填「黑暗的社会」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "雷雨|主题"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_2_1_03",
+      "kp_id": "cnm_s_yuwen_10b_2_1",
+      "type": "judge",
+      "stem": "戏剧冲突只表现为人物性格差异，与社会环境无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "戏剧冲突是推动情节发展的核心",
+        "既有性格原因也有社会原因，如《雷雨》",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "戏剧|冲突"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_2_2_01",
+      "kp_id": "cnm_s_yuwen_10b_2_2",
+      "type": "single",
+      "stem": "《老人与海》的作者是（ ）",
+      "options": [
+        "海明威",
+        "加缪",
+        "莫泊桑",
+        "福楼拜"
+      ],
+      "answer": [
+        "海明威"
+      ],
+      "explanation": [
+        "《老人与海》是美国作家海明威的作品",
+        "表现老人桑提亚姆的坚韧与不屈",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "老人与海|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_2_2_02",
+      "kp_id": "cnm_s_yuwen_10b_2_2",
+      "type": "fill",
+      "stem": "《歌行行行送别》的作者是 ____，他的诗注重意象与音乐性。",
+      "options": [],
+      "answer": [
+        "徐志摩"
+      ],
+      "explanation": [
+        "《歌行行行送别》是徐志摩的名篇",
+        "他受欧美浪漫主义诗歌影响，讲究意象与音乐美",
+        "所以填「徐志摩」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "歌行行行送别|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_2_2_03",
+      "kp_id": "cnm_s_yuwen_10b_2_2",
+      "type": "judge",
+      "stem": "海明威的《老人与海》是典型的长篇小说。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《老人与海》是中篇小说",
+        "海明威以简练对话与冰山叙事著称",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "老人与海|体裁"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_3_1_01",
+      "kp_id": "cnm_s_yuwen_10b_3_1",
+      "type": "single",
+      "stem": "下列各句中，没有语病的一项是（ ）",
+      "options": [
+        "经过老师的指导，使我读懂了这篇文言文",
+        "我们要养成边读边思考的好方法",
+        "这件事能否办成，关键在于大家的努力",
+        "他那和蔼可亲的笑容和洪亮的声音时时浮现在我眼前"
+      ],
+      "answer": [
+        "这件事能否办成，关键在于大家的努力"
+      ],
+      "explanation": [
+        "A 项「通过……使……」造成句式杂糅",
+        "B 项「养成」与「方法」搭配不当",
+        "D 项「声音」不能「浮现」，搭配不当",
+        "所以正确选项是 C"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "病句|辨析"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_3_1_02",
+      "kp_id": "cnm_s_yuwen_10b_3_1",
+      "type": "fill",
+      "stem": "排比和反复虽然都能增强语势，但排比要求三个或以上结构相似的短语或句子，作用是 ____。",
+      "options": [],
+      "answer": [
+        "增强语势"
+      ],
+      "explanation": [
+        "排比通过三个或以上结构相似的成分排列",
+        "使语势连贯、感情充沛",
+        "所以填「增强语势」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "修辞|排比"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_3_1_03",
+      "kp_id": "cnm_s_yuwen_10b_3_1",
+      "type": "judge",
+      "stem": "病句中的成分赘余与成分残缺是一回事，都表现为成分数量不对。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "成分残缺是缺少必要成分，成分赘余是多了不需要的成分",
+        "二者方向相反，不能混同",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "病句|类型辨析"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_3_2_01",
+      "kp_id": "cnm_s_yuwen_10b_3_2",
+      "type": "single",
+      "stem": "从个别事实推出一般结论的推理方式是（ ）",
+      "options": [
+        "归纳推理",
+        "演绎推理",
+        "类比推理",
+        "溯源推理"
+      ],
+      "answer": [
+        "归纳推理"
+      ],
+      "explanation": [
+        "归纳推理是从个别到一般，结论具有或然性",
+        "演绎推理从一般到个别，结论具有必然性",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "逻辑|推理类型"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_3_2_02",
+      "kp_id": "cnm_s_yuwen_10b_3_2",
+      "type": "fill",
+      "stem": "给概念下定义时，必须遵循的规则是定义项与被定义项的 ____ 相同。",
+      "options": [],
+      "answer": [
+        "外延"
+      ],
+      "explanation": [
+        "下定义要求定义项与被定义项外延相等",
+        "否则会出现定义过宽或过窄",
+        "所以填「外延」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "逻辑|下定义"
+      ]
+    },
+    {
+      "id": "q_yuwen_10b_3_2_03",
+      "kp_id": "cnm_s_yuwen_10b_3_2",
+      "type": "judge",
+      "stem": "演绎推理的结论具有必然性，只要前提真实、推理正确就必然得出真实结论。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "演绎推理是必然性推理",
+        "只要大前提小前提正确、推理形式有效，结论就可靠",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "演绎推理|性质"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "meta": {
+    "subject": "道德与法治",
+    "book_id": "10a",
+    "stage": "高中",
+    "grade": "高一上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_daode_10a_1_1",
+      "name": "社会主义核心价值观与时代精神",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一单元 追求美好价值",
+      "section": "1.1 价值追求与核心价值观",
+      "prerequisites": [
+        {
+          "id": "cnm_j_daode_9b_3_4",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·核心价值观",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "社会主义核心价值观在国家、社会、个人三个层面提出",
+        "国家层面是富强、民主、文明、和谐",
+        "社会层面是自由、平等、公正、法治",
+        "个人层面是爱国、敬业、诚信、友善"
+      ],
+      "confusions": [
+        "把国家层面与社会层面内容混淆",
+        "认为核心价值观只适用于成年人",
+        "忽略三个层面之间的内在联系"
+      ],
+      "typical_types": [
+        "核心价值观内容辨析",
+        "价值判断与价值选择",
+        "时代精神理解"
+      ],
+      "mastery_signs": [
+        "能准确说出三个层面的十二个词",
+        "能说明核心价值观对个人成长的意义"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_10a_1_2",
+      "name": "价值判断与价值选择",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 1,
+      "chapter": "第一单元 追求美好价值",
+      "section": "1.2 价值判断与价值选择",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_10a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·价值判断",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "价值判断是价值选择的基础",
+        "价值判断与价值选择具有社会历史性和主体差异性",
+        "价值观对人们认识和改造世界具有重要导向作用",
+        "作出正确价值判断和价值选择必须遵循社会发展客观规律与人民根本利益"
+      ],
+      "confusions": [
+        "认为价值判断完全由个人喜好决定",
+        "忽略人民群众是历史创造者",
+        "把价值选择看成一次性的决定"
+      ],
+      "typical_types": [
+        "价值判断依据分析",
+        "价值观导向作用",
+        "正确价值选择的标准"
+      ],
+      "mastery_signs": [
+        "能说明价值判断具有社会历史性的含义",
+        "能举例说明价值观的导向作用"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_10a_2_1",
+      "name": "文化传承与文化创新",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二单元 文化传承与文化创新",
+      "section": "2.1 文化的内涵与功能",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_10a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·文化功能",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "文化是相对于经济政治而言的人类全部精神活动及其产品",
+        "文化具有引领风尚、教育人民、服务社会、推动发展的功能",
+        "优秀传统文化是一个国家、民族传承和发展的根本",
+        "对待传统文化要取其精华去其糟粕"
+      ],
+      "confusions": [
+        "把文化等同于物质产品",
+        "认为传统文化都是优秀的",
+        "混淆文化的一般功能与时代价值"
+      ],
+      "typical_types": [
+        "文化功能分析",
+        "传统文化当代价值",
+        "对待文化态度判断"
+      ],
+      "mastery_signs": [
+        "能说明文化对人的影响来自特定文化环境与活动",
+        "能举例说明中华优秀传统文化的当代价值"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_10a_2_2",
+      "name": "文化交流与文化创新",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高一上册",
+      "book_id": "10a",
+      "chapter_no": 2,
+      "chapter": "第二单元 文化传承与文化创新",
+      "section": "2.2 文化交流与文化创新",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_10a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高中常考·文化交流",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "文化多样性是人类社会基本特征，也是人类文明进步的重要动力",
+        "文化是民族的也是世界的",
+        "对待文化差异应态度谦逊、互相尊重、求同存异",
+        "文化创新要继承传统、推陈出新，也要面向世界、博采众长"
+      ],
+      "confusions": [
+        "认为文化多样性会造成世界文化混乱",
+        "把文化自信理解为盲目自大",
+        "认为文化创新要完全抛弃传统"
+      ],
+      "typical_types": [
+        "文化交流原则分析",
+        "文化自信与文化自大辨析",
+        "文化创新途径"
+      ],
+      "mastery_signs": [
+        "能说明既的文化多样性与文化自信的关系",
+        "能举例说明文化创新的两条路径"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_daode_10a_1_1_01",
+      "kp_id": "cnm_s_daode_10a_1_1",
+      "type": "single",
+      "stem": "社会主义核心价值观在社会层面的价值取向是（ ）",
+      "options": [
+        "自由、平等、公正、法治",
+        "富强、民主、文明、和谐",
+        "爱国、敬业、诚信、友善",
+        "自由、平等、公正、友善"
+      ],
+      "answer": [
+        "自由、平等、公正、法治"
+      ],
+      "explanation": [
+        "社会层面的价值取向是自由、平等、公正、法治",
+        "国家层面是富强民主文明和谐",
+        "个人层面是爱国敬业诚信友善，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核心价值观|社会层面"
+      ]
+    },
+    {
+      "id": "q_daode_10a_1_1_02",
+      "kp_id": "cnm_s_daode_10a_1_1",
+      "type": "fill",
+      "stem": "社会主义核心价值观在个人层面的价值准则是爱国、敬业、诚信和 ____。",
+      "options": [],
+      "answer": [
+        "友善"
+      ],
+      "explanation": [
+        "个人层面的价值准则是爱国、敬业、诚信、友善",
+        "这四个词对个人成长有重要指引作用",
+        "所以填「友善」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "核心价值观|个人层面"
+      ]
+    },
+    {
+      "id": "q_daode_10a_1_1_03",
+      "kp_id": "cnm_s_daode_10a_1_1",
+      "type": "judge",
+      "stem": "社会主义核心价值观的三个层面之间彼此孤立，毫无联系。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "国家层面是社会层面与个人层面的价值追求在国家层面的价值准则",
+        "三个层面紧密联系、相互贯通",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "核心价值观|层次关系"
+      ]
+    },
+    {
+      "id": "q_daode_10a_1_2_01",
+      "kp_id": "cnm_s_daode_10a_1_2",
+      "type": "single",
+      "stem": "作出正确的价值判断和价值选择必须遵循（ ）",
+      "options": [
+        "社会发展客观规律与人民根本利益",
+        "个人兴趣爱好与情绪感受",
+        "流行文化与时尚潮流",
+        "单纯的个人意愿"
+      ],
+      "answer": [
+        "社会发展客观规律与人民根本利益"
+      ],
+      "explanation": [
+        "价值判断有社会历史性，必须遵循客观规律",
+        "人民群众是社会历史的主体，要站在最广大人民立场上",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "价值判断|标准"
+      ]
+    },
+    {
+      "id": "q_daode_10a_1_2_02",
+      "kp_id": "cnm_s_daode_10a_1_2",
+      "type": "fill",
+      "stem": "价值判断是价值选择的 ____。",
+      "options": [],
+      "answer": [
+        "基础"
+      ],
+      "explanation": [
+        "价值判断是价值选择的基础",
+        "价值观对人们认识世界和改造世界的活动具有导向作用",
+        "所以填「基础」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "价值判断|关系"
+      ]
+    },
+    {
+      "id": "q_daode_10a_1_2_03",
+      "kp_id": "cnm_s_daode_10a_1_2",
+      "type": "judge",
+      "stem": "价值观对人们认识和改造世界具有重要导向作用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "价值观影响人们对事物的认识评价",
+        "也影响人们改造世界的活动",
+        "这种导向作用是客观存在的，命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "价值观|导向作用"
+      ]
+    },
+    {
+      "id": "q_daode_10a_2_1_01",
+      "kp_id": "cnm_s_daode_10a_2_1",
+      "type": "single",
+      "stem": "中华优秀传统文化在当代社会的地位是（ ）",
+      "options": [
+        "一个国家、民族传承和发展的根本",
+        "一种过去的文化形态",
+        "与时代无关的古老遗产",
+        "已经失去价值的历史资料"
+      ],
+      "answer": [
+        "一个国家、民族传承和发展的根本"
+      ],
+      "explanation": [
+        "中华优秀传统文化是中华民族的突出优势",
+        "也是一个国家、民族传承和发展的根本",
+        "在今天仍有重要价值，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "传统文化|当代价值"
+      ]
+    },
+    {
+      "id": "q_daode_10a_2_1_02",
+      "kp_id": "cnm_s_daode_10a_2_1",
+      "type": "fill",
+      "stem": "对待传统文化，应坚持取其精华、去其 ____。",
+      "options": [],
+      "answer": [
+        "糟粕"
+      ],
+      "explanation": [
+        "传统文化中有精华也有糟粕",
+        "正确态度是取其精华去其糟粕",
+        "既不全盘肯定也不全盘否定",
+        "所以填「糟粕」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "传统文化|态度"
+      ]
+    },
+    {
+      "id": "q_daode_10a_2_1_03",
+      "kp_id": "cnm_s_daode_10a_2_1",
+      "type": "judge",
+      "stem": "传统文化都是优秀文化，应当全盘继承。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "传统文化中既有精华也有糟粕",
+        "需要取其精华去其糟粕、批判继承",
+        "全盘继承是错误的，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "传统文化|态度"
+      ]
+    },
+    {
+      "id": "q_daode_10a_2_2_01",
+      "kp_id": "cnm_s_daode_10a_2_2",
+      "type": "single",
+      "stem": "面对不同国家的文化差异，正确的态度是（ ）",
+      "options": [
+        "态度谦逊、互相尊重、求同存异",
+        "认为本民族文化一定更优越",
+        "认为其他民族文化都不值得学习",
+        "拒绝一切文化交流"
+      ],
+      "answer": [
+        "态度谦逊、互相尊重、求同存异"
+      ],
+      "explanation": [
+        "面对文化差异应尊重差异、求同存异",
+        "不同民族文化都是世界文化中不可缺少的色彩",
+        "排斥与自大都不可取，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "文化交流|态度"
+      ]
+    },
+    {
+      "id": "q_daode_10a_2_2_02",
+      "kp_id": "cnm_s_daode_10a_2_2",
+      "type": "fill",
+      "stem": "文化是民族的，也是 ____ 的。",
+      "options": [],
+      "answer": [
+        "世界"
+      ],
+      "explanation": [
+        "文化具有民族性也具有世界性",
+        "各民族文化都是世界文化中不可缺少的色彩",
+        "所以填「世界」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "文化|民族性与世界性"
+      ]
+    },
+    {
+      "id": "q_daode_10a_2_2_03",
+      "kp_id": "cnm_s_daode_10a_2_2",
+      "type": "judge",
+      "stem": "文化自信就是认为自己民族文化优于其他民族文化。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "文化自信是一个国家、民族发展中更基本、更深沉、更持久的力量",
+        "它建立在对自身文化的肯定同时尊重其他文化的基础上",
+        "盲目自大不是文化自信，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "文化自信|辨析"
+      ]
+    }
+  ]
+}

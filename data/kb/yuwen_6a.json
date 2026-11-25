@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "6a",
+    "stage": "小学",
+    "grade": "六年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yuwen_6a_1_1",
+      "name": "第一单元 触摸自然",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 1,
+      "chapter": "第一单元 触摸自然",
+      "section": "1.1 写景与状物",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5b_6_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·写景状物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《草原》写景按地点顺序展开，情景交融",
+        "《丁香结》由物及理，寄寓人生感悟",
+        "《古诗词三首》含《宿建德江》《六月二十七日望湖楼醉书》《西江月·夜行黄沙道中》",
+        "《花之歌》以花自述表达生命态度"
+      ],
+      "confusions": [
+        "把《草原》的作者记成老舍",
+        "记错《古诗词三首》的作者",
+        "把《丁香结》当作单纯写景文"
+      ],
+      "typical_types": [
+        "课文内容概括",
+        "写景手法分析",
+        "主旨与情感把握"
+      ],
+      "mastery_signs": [
+        "能说出《草原》「蒙汉情深何忍别」的含义",
+        "能概括《丁香结》的哲理"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_6a_2_1",
+      "name": "第二单元 革命传统",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 2,
+      "chapter": "第二单元 革命传统",
+      "section": "2.1 革命传统类文本",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_6a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·革命传统",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《七律·长征》写红军长征的艰难与乐观",
+        "《狼牙山五壮士》表现五位战士的英勇",
+        "[开国大典]场面描写",
+        "《灯光》以灯光为线索，赞颂牺牲精神"
+      ],
+      "confusions": [
+        "记错《七律·长征》作者",
+        "把《狼牙山五壮士》与《为人民服务》混淆",
+        "忽略《灯光》的线索"
+      ],
+      "typical_types": [
+        "革命课文内容概括",
+        "场面描写作用",
+        "人物形象分析"
+      ],
+      "mastery_signs": [
+        "能默写「红军不怕远征难」",
+        "能说出《灯光》的线索物"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_6a_3_1",
+      "name": "第三单元 哲理与童话",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 3,
+      "chapter": "第三单元 哲理与童话",
+      "section": "3.1 寓言与童话",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_6a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·寓言童话",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《竹节人》写童年自制玩具的乐趣",
+        "《宇宙生命之谜》探索宇宙生命",
+        "[《 father]]",
+        "《穷人》通过心理描写表现桑娜的善良"
+      ],
+      "confusions": [
+        "记错《宇宙生命之谜》的作者",
+        "把《穷人》作者写成列夫·托尔斯《战争与和平》作者混淆",
+        "误认为《竹节人》主旨是批评玩具"
+      ],
+      "typical_types": [
+        "童话与寓言特点分析",
+        "科幻课文内容概括",
+        "人物心理分析"
+      ],
+      "mastery_signs": [
+        "能说出《竹节人》中老师的变化",
+        "能概括《穷人》中桑娜的内心活动"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_6a_4_1",
+      "name": "第四单元 革命文化与习作",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 4,
+      "chapter": "第四单元 革命文化",
+      "section": "4.1 革命文化类文本与习作",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_6a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·革命文化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《古诗三首》含《七律·长征》《马诗》《石灰吟》",
+        "《十六年前的回忆》按时间顺序写李大钊",
+        "[《为人民服务》]讲张思德为人民服务",
+        "《董存瑞舍身炸暗堡》表现英雄气概"
+      ],
+      "confusions": [
+        "记错《马诗》作者",
+        "把《石灰吟》与《竹石》弄混",
+        "忽略《十六年前的回忆》的倒叙手法"
+      ],
+      "typical_types": [
+        "课文内容与背景",
+        "写作顺序分析",
+        "人物形象分析"
+      ],
+      "mastery_signs": [
+        "能默写「粉骨碎身浑不怕」",
+        "能说明《十六年前的回忆》的倒叙作用"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_6a_5_1",
+      "name": "第五单元 习作单元与说明文",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 5,
+      "chapter": "第五单元 习作单元",
+      "section": "5.1 说明文与习作",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_6a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考·说明文",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《太阳》与《松鼠》分别是事物说明文与事理说明文",
+        "说明方法有举例子、列数字、作比较、分类别与打比方",
+        "《只有一个地球》倡导保护地球",
+        "习作要围绕中心意思选材并分清主次"
+      ],
+      "confusions": [
+        "把《太阳》当作事理说明文",
+        "认为说明文不需要生动",
+        "忽略中心意思对选材的约束"
+      ],
+      "typical_types": [
+        "说明方法辨析",
+        "说明文主旨概括",
+        "习作选材分析"
+      ],
+      "mastery_signs": [
+        "能指出《太阳》中用具体数字说明距离",
+        "能说出《只有一个地球》的中心意思"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_6a_6_1",
+      "name": "第六单元 古诗文与文言文",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "六年级上册",
+      "book_id": "6a",
+      "chapter_no": 6,
+      "chapter": "第六单元 古诗文",
+      "section": "6.1 古诗文背诵与文言文",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_6a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·古诗文",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《宿建德江》写羁旅愁思",
+        "《六月二十七日望湖楼醉书》写夏日骤雨",
+        "《西江月·夜行黄沙道中》写丰收喜悦",
+        "《伯牙鼓琴》与《书戴嵩画牛》都是文言文"
+      ],
+      "confusions": [
+        "把《西江月》作者记成苏轼",
+        "记错《伯牙鼓琴》的寓意",
+        "把两首词的顺序弄反"
+      ],
+      "typical_types": [
+        "古诗背诵与默写",
+        "诗歌情感分析",
+        "文言文实词与寓意"
+      ],
+      "mastery_signs": [
+        "能默写「稻花香里说丰年，听取蛙声一片」",
+        "能说出《书戴嵩画牛》的道理"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_6a_1_1_01",
+      "kp_id": "cnm_p_yuwen_6a_1_1",
+      "type": "single",
+      "stem": "《草原》的作者是（ ）",
+      "options": [
+        "老舍",
+        "萧红",
+        "巴金",
+        "冰心"
+      ],
+      "answer": [
+        "老舍"
+      ],
+      "explanation": [
+        "《草原》是老舍先生访问内蒙古后写的散文",
+        "按地点顺序描写草原风景与迎客场面",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "草原|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_1_1_02",
+      "kp_id": "cnm_p_yuwen_6a_1_1",
+      "type": "fill",
+      "stem": "《古诗词三首》中《宿建德江》的作者是 ____。",
+      "options": [],
+      "answer": [
+        "孟浩然"
+      ],
+      "explanation": [
+        "《宿建德江》作者孟浩然，写羁旅他乡的愁思",
+        "与《六月二十七日望湖楼醉书》苏轼、《西江月》辛弃疾不同",
+        "所以填「孟浩然」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "宿建德江|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_1_1_03",
+      "kp_id": "cnm_p_yuwen_6a_1_1",
+      "type": "judge",
+      "stem": "《丁香结》是一篇单纯描写丁香花外形的写景文。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《丁香结》先写丁香花的外形与特点",
+        "后由物及理，寄寓对人生挫折与解不开的结的感悟",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "丁香结|主旨"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_2_1_01",
+      "kp_id": "cnm_p_yuwen_6a_2_1",
+      "type": "single",
+      "stem": "《七律·长征》的作者是（ ）",
+      "options": [
+        "毛泽东",
+        "周恩来",
+        "朱德",
+        "刘少奇"
+      ],
+      "answer": [
+        "毛泽东"
+      ],
+      "explanation": [
+        "《七律·长征》写于1935年10月红军长征即将胜利之时",
+        "表现革命乐观主义精神",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "七律长征|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_2_1_02",
+      "kp_id": "cnm_p_yuwen_6a_2_1",
+      "type": "fill",
+      "stem": "《狼牙山五壮士》中纵身跳下悬崖的班长是 ____。",
+      "options": [],
+      "answer": [
+        "马宝玉"
+      ],
+      "explanation": [
+        "五壮士依次为马宝玉、葛振林、宋学义、胡德林、胡福才",
+        "班长马宝玉把枪砸碎后纵身跳下悬崖",
+        "所以填「马宝玉」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "狼牙山五壮士|人物"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_2_1_03",
+      "kp_id": "cnm_p_yuwen_6a_2_1",
+      "type": "judge",
+      "stem": "《灯光》这篇课文以「灯光」为线索展开叙述。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "课文以天安门前的灯光为线索",
+        "由天安门灯光回忆郝副营长的牺牲",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "灯光|线索"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_3_1_01",
+      "kp_id": "cnm_p_yuwen_6a_3_1",
+      "type": "single",
+      "stem": "《宇宙生命之谜》的作者是（ ）",
+      "options": [
+        "王晋康",
+        "萧红",
+        "老舍",
+        "冰心"
+      ],
+      "answer": [
+        "王晋康"
+      ],
+      "explanation": [
+        "《宇宙生命之谜》是科幻作家王晋康的作品",
+        "提出并探索地球外是否有生命的问题",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "宇宙生命之谜|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_3_1_02",
+      "kp_id": "cnm_p_yuwen_6a_3_1",
+      "type": "fill",
+      "stem": "《穷人》中收养邻居孤儿并ffered他们吃住的女主人公是 ____。",
+      "options": [],
+      "answer": [
+        "桑娜"
+      ],
+      "explanation": [
+        "《穷人》作者是列夫·托尔斯",
+        "主人公桑娜在丈夫出海未归时收养邻居孤儿",
+        "所以填「桑娜」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "穷人|人物"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_3_1_03",
+      "kp_id": "cnm_p_yuwen_6a_3_1",
+      "type": "judge",
+      "stem": "《竹节人》的作者批评了自制玩具这种行为。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "课文主要写童年自制竹节人带来的快乐",
+        "后段写老师也玩竹节人，表达了对手艺与童趣的欣赏",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "竹节人|主旨"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_4_1_01",
+      "kp_id": "cnm_p_yuwen_6a_4_1",
+      "type": "single",
+      "stem": "《马诗》的作者是（ ）",
+      "options": [
+        "李贺",
+        "陆游",
+        "毛泽东",
+        "于谦"
+      ],
+      "answer": [
+        "李贺"
+      ],
+      "explanation": [
+        "《马诗》作者李贺，借马抒发建功立业的抱负",
+        "与《石灰吟》于谦、《竹石》郑燮不同",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "马诗|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_4_1_02",
+      "kp_id": "cnm_p_yuwen_6a_4_1",
+      "type": "fill",
+      "stem": "《石灰吟》中「粉骨碎身浑不怕，要留清白在人间」的作者是 ____。",
+      "options": [],
+      "answer": [
+        "于谦"
+      ],
+      "explanation": [
+        "《石灰吟》作者于谦，借石灰表达清白品格",
+        "名句「粉骨碎身浑不怕」即出自此诗",
+        "所以填「于谦」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "石灰吟|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_4_1_03",
+      "kp_id": "cnm_p_yuwen_6a_4_1",
+      "type": "judge",
+      "stem": "《十六年前的回忆》按照事情发展的先后顺序记叙。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "课文开头先写李大钊被捕就义，再倒叙被捕前的经历",
+        "这种倒叙能突出人物形象与思想",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "十六年前的回忆|写作顺序"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_5_1_01",
+      "kp_id": "cnm_p_yuwen_6a_5_1",
+      "type": "single",
+      "stem": "《松鼠》一文在介绍松鼠时主要运用的说明方法是（ ）",
+      "options": [
+        "文艺性说明（文艺说明）",
+        "列数字与作比较",
+        "举例子与分类别",
+        "下定义与作诠释"
+      ],
+      "answer": [
+        "文艺性说明（文艺说明）"
+      ],
+      "explanation": [
+        "《松鼠》用生动形象的语言介绍松鼠，属文艺性说明文",
+        "《太阳》则用数字与比较属平实说明",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "松鼠|说明方法"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_5_1_02",
+      "kp_id": "cnm_p_yuwen_6a_5_1",
+      "type": "fill",
+      "stem": "说明事物特点时可以运用 ____、列数字、作比较等说明方法。",
+      "options": [],
+      "answer": [
+        "举例子"
+      ],
+      "explanation": [
+        "常见说明方法有举例子、列数字、作比较、分类别、打比方",
+        "举例子用具体事例说明特点",
+        "所以填「举例子」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "说明方法|类型"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_5_1_03",
+      "kp_id": "cnm_p_yuwen_6a_5_1",
+      "type": "judge",
+      "stem": "《只有一个地球》的中心意思是保护地球是我们共同的责任。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "课文以只有一个地球为切入，说明地球对人类的珍贵",
+        "呼吁人们珍爱地球家园",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "只有一个地球|中心意思"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_6_1_01",
+      "kp_id": "cnm_p_yuwen_6a_6_1",
+      "type": "single",
+      "stem": "《西江月·夜行黄沙道中》的词牌作者是（ ）",
+      "options": [
+        "辛弃疾",
+        "苏轼",
+        "李清照",
+        "陆游"
+      ],
+      "answer": [
+        "辛弃疾"
+      ],
+      "explanation": [
+        "《西江月·夜行黄沙道中》作者辛弃疾",
+        "词中「稻花香里说丰年」写丰收喜悦",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "西江月|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_6_1_02",
+      "kp_id": "cnm_p_yuwen_6a_6_1",
+      "type": "fill",
+      "stem": "补写名句：明月别枝惊鹊，清风半夜 ____。",
+      "options": [],
+      "answer": [
+        "鸣蝉"
+      ],
+      "explanation": [
+        "原句为「明月别枝惊鹊，清风半夜鸣蝉」",
+        "出自辛弃疾《西江月·夜行黄沙道中》",
+        "所以填「鸣蝉」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "西江月|默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_6a_6_1_03",
+      "kp_id": "cnm_p_yuwen_6a_6_1",
+      "type": "judge",
+      "stem": "《书戴嵩画牛》告诉我们的道理是做事要亲自实践、认真观察。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "牧童指出画中斗牛掉尾之误，戴嵩因此改画",
+        "说明要尊重事实、亲自观察实践",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "书戴嵩画牛|寓意"
+      ]
+    }
+  ]
+}

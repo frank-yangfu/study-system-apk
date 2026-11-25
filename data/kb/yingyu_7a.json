@@ -1,0 +1,1523 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "7a",
+    "stage": "初中",
+    "grade": "七年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_yingyu_7a_1_1",
+      "name": "be 动词与人称代词的搭配",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 My name's Gina",
+      "section": "Unit 1 语法·be 动词",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_6b_5_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·be 动词用法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "be 动词一般现在时有 am、is、are 三个形式",
+        "I 用 am，you 和复数主语用 are，he、she、it 用 is",
+        "主语是人名或单数名词时，be 动词用 is",
+        "be 动词要随主语的人称和数变化，不能随意使用"
+      ],
+      "confusions": [
+        "把 He 与 are 搭配，写成 He are a student",
+        "把 I 与 is 搭配，误写为 I is from Xining",
+        "看到 parents 这类复数主语仍用 is"
+      ],
+      "typical_types": [
+        "选择 be 动词填空",
+        "把句子改为复数并改 be 动词",
+        "判断 be 动词搭配正误"
+      ],
+      "mastery_signs": [
+        "能说出 am、is、are 各自的主语",
+        "能正确写出 He is a student. 这类句子"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_2_1",
+      "name": "be 动词的否定句与一般疑问句",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 This is my sister",
+      "section": "Unit 2 语法·be 动词句式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·be 动词句型转换",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "否定句在 be 动词后加 not，如 She is not here",
+        "一般疑问句把 be 动词提到主语前面",
+        "肯定回答 Yes, 主语 + be；否定回答 No, 主语 + be + not",
+        "is not 可缩写为 isn't，are not 可缩写为 aren't"
+      ],
+      "confusions": [
+        "改疑问句时忘记把 my 改成 your",
+        "否定回答写成 No, she is.，前后矛盾",
+        "肯定回答误写成 Yes, I'm."
+      ],
+      "typical_types": [
+        "把陈述句改为一般疑问句",
+        "写否定回答",
+        "判断简略回答正误"
+      ],
+      "mastery_signs": [
+        "能独立完成 be 动词句型的三种转换",
+        "能正确写出 Yes, I am. 与 No, I'm not."
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_3_1",
+      "name": "形容词性物主代词与名词性物主代词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Is this your pencil",
+      "section": "Unit 3 语法·物主代词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·物主代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "形容词性物主代词 my、your、his、her、our、their 后必须接名词",
+        "名词性物主代词 mine、yours、his、hers、ours、theirs 后不接名词",
+        "名词性物主代词相当于「形容词性物主代词 + 名词」",
+        "his 既是形容词性也是名词性物主代词"
+      ],
+      "confusions": [
+        "把 her 写成 hers 后再接名词，如 hers book",
+        "hers 误写成 her's",
+        "介词后用主格 she 而不用宾格 her"
+      ],
+      "typical_types": [
+        "选择物主代词填空",
+        "名词性物主代词改写句子",
+        "判断 hers 与 her 的用法"
+      ],
+      "mastery_signs": [
+        "能区分 her pen 与 The pen is hers",
+        "能把给定句子中的 her pen 换成 hers"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_3_2",
+      "name": "指示代词 this、that、these、those",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Is this your pencil",
+      "section": "Unit 3 语法·指示代词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·指示代词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "this 指近处单数，复数是 these",
+        "that 指远处单数，复数是 those",
+        "this 与 these 作主语时谓语分别用 is 和 are",
+        "回答 Is this...? 时用 it 代替 this"
+      ],
+      "confusions": [
+        "把 this 的复数写成 thises 或 theses",
+        "改复数时漏掉把 is 改成 are",
+        "回答 Is this your pen? 时用 Yes, this is."
+      ],
+      "typical_types": [
+        "改复数句",
+        "选择近指或远指的指示代词",
+        "判断指示代词与 be 动词搭配"
+      ],
+      "mastery_signs": [
+        "能写出四种指示代词的对应关系",
+        "能把 This is an apple. 改为 These are apples."
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_4_1",
+      "name": "可数名词复数的构成规则",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 Where's my schoolbag",
+      "section": "Unit 4 语法·名词复数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·名词复数变化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般名词加 -s，如 book→books、pen→pens",
+        "以 s、x、ch、sh 结尾加 -es，如 box→boxes、watch→watches",
+        "以辅音字母加 y 结尾，变 y 为 i 再加 -es，如 city→cities",
+        "不规则变化要记：man→men、child→children、foot→feet"
+      ],
+      "confusions": [
+        "把 photo 写成 photoes",
+        "把 knife 写成 knifes，忘记变 f 为 v",
+        "把 sheep 写成 sheeps"
+      ],
+      "typical_types": [
+        "写出名词的复数形式",
+        "选择正确的复数拼写",
+        "在句中用复数名词填空"
+      ],
+      "mastery_signs": [
+        "能按规则写出大多数名词的复数",
+        "能默写 6 个以上不规则复数"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_4_2",
+      "name": "名词所有格 's 的用法",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 Where's my schoolbag",
+      "section": "Unit 4 语法·名词所有格",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·名词所有格",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "单数名词后加 's 表示所有，如 Lucy's bag",
+        "以 s 结尾的复数名词只加 '，如 the students' books",
+        "不以 s 结尾的复数名词仍加 's，如 Children's Day",
+        "并列名词共用一个 's 表示共同所有"
+      ],
+      "confusions": [
+        "把 Lucy's 写成 Lucys'",
+        "把 Women's Day 写成 Womans' Day",
+        "误以为 father and mother's room 是两间房"
+      ],
+      "typical_types": [
+        "选择所有格形式",
+        "判断共有与各自所有",
+        "翻译节日名称"
+      ],
+      "mastery_signs": [
+        "能正确写出单数与复数名词的所有格",
+        "能区分 Lucy and Lily's room 与 Lucy's and Lily's rooms"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_4_3",
+      "name": "方位介词 in、on、under、between",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 Where's my schoolbag",
+      "section": "Unit 4 语法·方位介词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·方位介词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "in 表示在某一空间内部，如 in the box",
+        "on 表示在某一表面上，如 on the desk",
+        "under 表示在正下方，behind 表示在后面",
+        "between 表示在两者之间，常与 and 连用"
+      ],
+      "confusions": [
+        "把 between 用于三者之间",
+        "把 across 与 through 混用",
+        "把 on the wall 写成 in the wall"
+      ],
+      "typical_types": [
+        "介词填空",
+        "根据图示选择方位介词",
+        "判断介词使用正误"
+      ],
+      "mastery_signs": [
+        "能看图说出 6 个方位介词",
+        "能正确使用 between... and..."
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_5_1",
+      "name": "行为动词的一般现在时",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Do you have a soccer ball",
+      "section": "Unit 5 语法·一般现在时",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·一般现在时三单",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般现在时表示经常性、习惯性的动作或客观事实",
+        "主语是第三人称单数时，行为动词加 -s 或 -es",
+        "一般疑问句用助动词 do 或 does 提问",
+        "does 后面的实义动词要用原形"
+      ],
+      "confusions": [
+        "Does 后面误用动词三单，如 Does he likes",
+        "第三人称单数漏加 -s",
+        "否定句写成 He doesn't likes 或 He not likes"
+      ],
+      "typical_types": [
+        "动词三单形式填空",
+        "do 与 does 选择",
+        "改否定句和疑问句"
+      ],
+      "mastery_signs": [
+        "能准确写出 10 个动词的三单形式",
+        "能独立完成一般现在时的句型转换"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_5_2",
+      "name": "频度副词与 how often",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Do you have a soccer ball",
+      "section": "Unit 5 语法·频度副词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·频度副词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "常见频度副词按频率由高到低：always、usually、often、sometimes、never",
+        "频度副词放在实义动词之前、be 动词之后",
+        "how often 提问频率，答语用 once a week 这类表达",
+        "how long 提问时长，答语用 for two hours"
+      ],
+      "confusions": [
+        "把 How often 的答语写成 for two hours",
+        "把 usually 放在实义动词之后",
+        "把 never 与 not 重复使用，如 don't never"
+      ],
+      "typical_types": [
+        "按频率排序",
+        "选择 how often 的答语",
+        "判断频度副词位置"
+      ],
+      "mastery_signs": [
+        "能默写 5 个频度副词并排序",
+        "能正确回答 How often 的提问"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_6_1",
+      "name": "可数名词与不可数名词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 6,
+      "chapter": "第六单元 Do you like bananas",
+      "section": "Unit 6 语法·名词的数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·可数与不可数",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "可数名词有单复数，不可数名词没有复数形式",
+        "milk、bread、water、rice 等都是不可数名词",
+        "不可数名词计量用 a piece of、a glass of 等结构",
+        "There be 句型遵循就近原则"
+      ],
+      "confusions": [
+        "把 bread 写成 breads",
+        "把 three pieces of bread 写成 three piece of breads",
+        "误以为 many 可以修饰 milk"
+      ],
+      "typical_types": [
+        "选择 some 或 any",
+        "判断名词可数性",
+        "数量短语填空"
+      ],
+      "mastery_signs": [
+        "能各举 5 个可数与不可数名词",
+        "能用 a piece of 结构表示数量"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_7_1",
+      "name": "特殊疑问句与疑问词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 7,
+      "chapter": "第七单元 How much are these socks",
+      "section": "Unit 7 语法·特殊疑问句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·疑问词辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "what 问事物或职业，who 问人",
+        "where 问地点，when 问时间",
+        "how 问方式或状态，why 问原因",
+        "how much 问价钱，how many 问可数名词的数量"
+      ],
+      "confusions": [
+        "把 By bike 的提问词写成 What",
+        "把 What is your father? 误答成人名",
+        "how much 与 how many 混用"
+      ],
+      "typical_types": [
+        "根据答语选疑问词",
+        "对划线部分提问",
+        "判断疑问词使用正误"
+      ],
+      "mastery_signs": [
+        "能按答语反推 6 个疑问词",
+        "能独立完成对划线部分提问"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_8_1",
+      "name": "时间介词 at、on、in",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 8,
+      "chapter": "第八单元 When is your birthday",
+      "section": "Unit 8 语法·时间介词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·时间介词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "at 用于具体时刻，如 at seven o'clock",
+        "on 用于具体某天或某天的上下午，如 on Monday morning",
+        "in 用于年、月、季节等较长时间，如 in October",
+        "in the morning 是泛指，具体某天上午要改用 on"
+      ],
+      "confusions": [
+        "把 on Monday morning 写成 in Monday morning",
+        "把具体日期前的 on 写成 in",
+        "把 at 用于月份前"
+      ],
+      "typical_types": [
+        "时间介词填空",
+        "判断 on 与 in 的正误",
+        "按时间长短归类"
+      ],
+      "mastery_signs": [
+        "能说出 at、on、in 各自的适用场合",
+        "能正确写出 on the morning of May 1st"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7a_9_1",
+      "name": "情态动词 can 与 must",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 9,
+      "chapter": "第九单元 My favorite subject is science",
+      "section": "Unit 9 语法·情态动词",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·情态动词",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "情态动词没有人称和数的变化，第三人称单数也不加 -s",
+        "情态动词后接动词原形，不加 to",
+        "can 表示能力或许可，must 表示必须",
+        "can 的一般疑问句用 can 提问并用 can 回答"
+      ],
+      "confusions": [
+        "把 he can 写成 he cans",
+        "在 can 后加 to，如 can to swim",
+        "用 do 回答 Can you...? 的提问"
+      ],
+      "typical_types": [
+        "选择情态动词",
+        "改一般疑问句并作答",
+        "判断情态动词后动词形式"
+      ],
+      "mastery_signs": [
+        "能正确使用 can 与 must 造句",
+        "能区分 Can you...? 与 Do you...? 的答语"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_7a_1_1_1",
+      "kp_id": "cnm_j_yingyu_7a_1_1",
+      "type": "single",
+      "stem": "用 be 动词的适当形式填空：He ___ a middle school student, and his parents ___ teachers.",
+      "options": [
+        "is; are",
+        "are; is",
+        "is; is",
+        "are; are"
+      ],
+      "answer": [
+        "is; are"
+      ],
+      "explanation": [
+        "主语 He 指单个学生，be 动词用 is，写成 He is a student。",
+        "主语 his parents 是复数，be 动词用 are，写成 are teachers。",
+        "be 动词有 am、is、are 三种形式，要随主语变化。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "be动词",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_1_1_2",
+      "kp_id": "cnm_j_yingyu_7a_1_1",
+      "type": "single",
+      "stem": "I ___ from Xining, but my friend Tony ___ from London.",
+      "options": [
+        "am; is",
+        "is; am",
+        "am; are",
+        "are; is"
+      ],
+      "answer": [
+        "am; is"
+      ],
+      "explanation": [
+        "主语 I 用 am，第一空写成 I am from Xining。",
+        "Tony 是单数第三人称，用 is，写成 Tony is from London。",
+        "you 和复数主语才用 are，如 You are my friend。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "be动词",
+        "人称"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_1_1_3",
+      "kp_id": "cnm_j_yingyu_7a_1_1",
+      "type": "judge",
+      "stem": "在一般现在时中，be 动词的形式只由主语的单复数决定，与主语的人称无关。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "第一人称单数 I 只能用 am，与一般单数主语不同。",
+        "第三人称单数用 is，如 She is a nurse；复数用 are，如 They are here。",
+        "口诀是 I 用 am，you 和复数用 are，he、she、it 用 is。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "be动词",
+        "人称"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_1_2_1",
+      "kp_id": "cnm_j_yingyu_7a_2_1",
+      "type": "single",
+      "stem": "把「She is my sister.」改为一般疑问句并作否定回答，正确的是（ ）",
+      "options": [
+        "Is she your sister? No, she isn't.",
+        "She is your sister? No, she is.",
+        "Does she your sister? No, she doesn't.",
+        "Is she my sister? Yes, she isn't."
+      ],
+      "answer": [
+        "Is she your sister? No, she isn't."
+      ],
+      "explanation": [
+        "把 be 动词 is 提到句首，my 改为 your，得到 Is she your sister?",
+        "否定回答用 No, she isn't.，肯定回答才是 Yes, she is.。",
+        "「Yes, she isn't.」前后矛盾，肯定否定不能混搭。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "be动词",
+        "句型转换"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_1_2_2",
+      "kp_id": "cnm_j_yingyu_7a_2_1",
+      "type": "fill",
+      "stem": "用括号内所给动词的适当形式填空：My brother ___ (not be) at home now.",
+      "options": [],
+      "answer": [
+        "isn't",
+        "is not"
+      ],
+      "explanation": [
+        "主语 My brother 是单数第三人称，be 动词用 is。",
+        "否定句在 is 后加 not，写成 My brother isn't at home。",
+        "is not 可缩写为 isn't，are not 可缩写为 aren't。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "be动词",
+        "否定句"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_1_2_3",
+      "kp_id": "cnm_j_yingyu_7a_2_1",
+      "type": "judge",
+      "stem": "回答「Are you a student?」时应说「Yes, I am.」，不能缩写成「Yes, I'm.」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "肯定简略回答中 am 后面不再接别的词，所以用 Yes, I am.。",
+        "缩写 I'm 只用在句中还有后续成分时，如 I'm a student.。",
+        "否定回答是 No, I'm not.，这里反而要用缩写。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "be动词",
+        "简略回答"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_2_1_1",
+      "kp_id": "cnm_j_yingyu_7a_3_1",
+      "type": "single",
+      "stem": "This is ___ English book. Please give it to ___, Lucy.",
+      "options": [
+        "her; her",
+        "hers; her",
+        "her; hers",
+        "she; her"
+      ],
+      "answer": [
+        "her; her"
+      ],
+      "explanation": [
+        "第一空后有名词 English book，用形容词性物主代词 her。",
+        "介词 to 后面接宾格 her，不能用主格 she。",
+        "hers 是名词性物主代词，后面不能再接名词，如 The book is hers。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "物主代词",
+        "宾格"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_2_1_2",
+      "kp_id": "cnm_j_yingyu_7a_3_1",
+      "type": "single",
+      "stem": "— My pen is broken. Can I use ___? — Sure. ___ is on the desk.",
+      "options": [
+        "yours; Mine",
+        "your; My",
+        "yours; My",
+        "you; Mine"
+      ],
+      "answer": [
+        "yours; Mine"
+      ],
+      "explanation": [
+        "第一空后没有名词，用名词性物主代词 yours，相当于 your pen。",
+        "第二空作主语且后面没有名词，用 Mine，句首字母大写。",
+        "your 和 my 都是形容词性，后面必须接名词，如 your pen。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "物主代词",
+        "名词性物主代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_2_1_3",
+      "kp_id": "cnm_j_yingyu_7a_3_1",
+      "type": "fill",
+      "stem": "用括号内代词的适当形式填空：The red bike is not my bike. It is ___ (she).",
+      "options": [],
+      "answer": [
+        "hers"
+      ],
+      "explanation": [
+        "空后没有名词，要用名词性物主代词 hers。",
+        "hers 相当于 her bike，mine 相当于 my bike。",
+        "hers 不能写成 her's，名词性物主代词一律不加撇号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物主代词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_2_2_1",
+      "kp_id": "cnm_j_yingyu_7a_3_2",
+      "type": "single",
+      "stem": "在鞋店里，你指着远处货架上的几双鞋说：「Look! ___ are very nice.」",
+      "options": [
+        "Those",
+        "That",
+        "This",
+        "It"
+      ],
+      "answer": [
+        "Those"
+      ],
+      "explanation": [
+        "shoes 是复数，指远处的几双鞋用 Those。",
+        "Those are very nice. 中用 are，与复数主语一致。",
+        "That 和 This 后要接单数名词或 is，如 That is a shoe。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "指示代词",
+        "远近"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_2_2_2",
+      "kp_id": "cnm_j_yingyu_7a_3_2",
+      "type": "single",
+      "stem": "把「This is an apple.」改为复数句，正确的是（ ）",
+      "options": [
+        "These are apples.",
+        "These is apples.",
+        "This are apples.",
+        "These are apple."
+      ],
+      "answer": [
+        "These are apples."
+      ],
+      "explanation": [
+        "this 的复数是 these，is 要改成 are。",
+        "apple 前的不定冠词 an 在复数句中要去掉。",
+        "这些和 are 搭配，写成 These are apples. 才正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "指示代词",
+        "单复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_2_2_3",
+      "kp_id": "cnm_j_yingyu_7a_3_2",
+      "type": "judge",
+      "stem": "「that」的复数形式是「those」，those 可以单独作主语，如「Those are my books.」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "that 的复数是 those，this 的复数是 these。",
+        "those 作主语时谓语用 are，写成 Those are my books.。",
+        "those 后面也可接复数名词，如 those books，但不能接单数名词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "指示代词",
+        "复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_3_1_1",
+      "kp_id": "cnm_j_yingyu_7a_4_1",
+      "type": "single",
+      "stem": "把 box、knife、child 三个名词变成复数，正确的一组是（ ）",
+      "options": [
+        "boxes, knives, children",
+        "boxs, knifes, childs",
+        "boxes, knifes, childrens",
+        "boxies, knives, childes"
+      ],
+      "answer": [
+        "boxes, knives, children"
+      ],
+      "explanation": [
+        "box 以 x 结尾，加 -es 变成 boxes。",
+        "knife 以 fe 结尾，变 f 为 v 再加 -es，得到 knives。",
+        "child 是不规则名词，复数是 children，不是 childs。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词复数",
+        "不规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_3_1_2",
+      "kp_id": "cnm_j_yingyu_7a_4_1",
+      "type": "single",
+      "stem": "There are many ___ and some ___ on the farm.",
+      "options": [
+        "sheep; geese",
+        "sheeps; gooses",
+        "sheep; gooses",
+        "sheeps; geese"
+      ],
+      "answer": [
+        "sheep; geese"
+      ],
+      "explanation": [
+        "sheep 单复数同形，many sheep 不加 -s。",
+        "goose 的复数是 geese，属于 oo 变 ee 的不规则变化。",
+        "类似的不规则复数还有 foot→feet、tooth→teeth、man→men。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词复数",
+        "不规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_3_1_3",
+      "kp_id": "cnm_j_yingyu_7a_4_1",
+      "type": "fill",
+      "stem": "写出名词 photo 的复数形式：___",
+      "options": [],
+      "answer": [
+        "photos"
+      ],
+      "explanation": [
+        "photo 是 photograph 的缩略形式，不属于 o 结尾加 -es 的词。",
+        "以 o 结尾加 -es 的常见词只有 potato、tomato、hero 等少数几个。",
+        "所以 photo 的复数是 photos，不要写成 photoes。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "名词复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_3_2_1",
+      "kp_id": "cnm_j_yingyu_7a_4_2",
+      "type": "single",
+      "stem": "— Whose bag is this? — It's ___. She lost it on the playground.",
+      "options": [
+        "Lucy's",
+        "Lucy",
+        "Lucys'",
+        "of Lucy"
+      ],
+      "answer": [
+        "Lucy's"
+      ],
+      "explanation": [
+        "表示某人所有，单数名词后加's，写成 Lucy's。",
+        "Lucys' 这种形式根本不存在，Lucy 是以 y 结尾的单数名词。",
+        "of 短语多用于无生命事物，如 the door of the room。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "名词所有格"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_3_2_2",
+      "kp_id": "cnm_j_yingyu_7a_4_2",
+      "type": "single",
+      "stem": "3 月 8 日是国际劳动妇女节，我们把它叫做 ___ Day。",
+      "options": [
+        "Women's",
+        "Womans'",
+        "Womens'",
+        "Woman's"
+      ],
+      "answer": [
+        "Women's"
+      ],
+      "explanation": [
+        "woman 的复数是 women，属于不规则变化，不是 womans。",
+        "women 不以 s 结尾，所有格仍加's，写成 Women's Day。",
+        "以 s 结尾的复数名词才只加'，如 Teachers' Day。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "名词所有格",
+        "节日"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_3_2_3",
+      "kp_id": "cnm_j_yingyu_7a_4_2",
+      "type": "judge",
+      "stem": "「my father and mother's room」的意思是「我爸爸和妈妈各自的房间」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "并列名词共用最后一个's，表示两人共同拥有，这间房是共用的。",
+        "若要表示各自拥有，须写成 my father's and mother's rooms。",
+        "如 Lucy and Lily's desk 指两人共用的一张桌子。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "名词所有格",
+        "共同所有"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_4_1_1",
+      "kp_id": "cnm_j_yingyu_7a_4_3",
+      "type": "single",
+      "stem": "The bank is ___ the post office and the hotel, so it is easy to find.",
+      "options": [
+        "between",
+        "among",
+        "in",
+        "behind"
+      ],
+      "answer": [
+        "between"
+      ],
+      "explanation": [
+        "表示在两者之间用 between，常与 and 连用。",
+        "among 用于三者或三者以上之间，如 among the trees。",
+        "in 表示在内部，behind 表示在后面，都不符合语境。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方位介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_4_1_2",
+      "kp_id": "cnm_j_yingyu_7a_4_3",
+      "type": "single",
+      "stem": "My keys are ___ the drawer, and my glasses are ___ the desk.",
+      "options": [
+        "in; on",
+        "on; in",
+        "under; on",
+        "in; under"
+      ],
+      "answer": [
+        "in; on"
+      ],
+      "explanation": [
+        "钥匙在抽屉内部，用 in the drawer。",
+        "眼镜在桌面表面，用 on the desk。",
+        "on 强调接触表面，in 强调在内部空间，under 表示正下方。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "方位介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_4_1_3",
+      "kp_id": "cnm_j_yingyu_7a_4_3",
+      "type": "fill",
+      "stem": "用适当的介词填空：Walk ___ the bridge, and you will see the museum.（沿着桥走过去）",
+      "options": [],
+      "answer": [
+        "across"
+      ],
+      "explanation": [
+        "across 表示从一边到另一边，walk across the bridge 意为走过桥。",
+        "through 指从内部穿过，如 walk through the forest。",
+        "over 指从上方跨越，如 fly over the city。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "方位介词",
+        "across"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_5_1_1",
+      "kp_id": "cnm_j_yingyu_7a_5_1",
+      "type": "single",
+      "stem": "My sister ___ her homework in the evening, but she ___ TV on Sunday.",
+      "options": [
+        "does; watches",
+        "do; watch",
+        "does; watch",
+        "do; watches"
+      ],
+      "answer": [
+        "does; watches"
+      ],
+      "explanation": [
+        "主语 My sister 是第三人称单数，行为动词用 does。",
+        "she 也是第三人称单数，watch 以 ch 结尾加 -es，得 watches。",
+        "in the evening 表示经常性时间，用一般现在时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般现在时",
+        "三单"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_5_1_2",
+      "kp_id": "cnm_j_yingyu_7a_5_1",
+      "type": "single",
+      "stem": "— ___ your brother like playing basketball? — Yes, he ___.",
+      "options": [
+        "Does; does",
+        "Do; do",
+        "Does; do",
+        "Do; does"
+      ],
+      "answer": [
+        "Does; does"
+      ],
+      "explanation": [
+        "主语 your brother 是第三人称单数，疑问句用助动词 Does。",
+        "简略回答要与助动词保持一致，用 Yes, he does.。",
+        "Does 后面的实义动词 like 要用原形，不能加 -s。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "一般现在时",
+        "助动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_5_1_3",
+      "kp_id": "cnm_j_yingyu_7a_5_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：Tom often ___ (go) to school by bike.",
+      "options": [],
+      "answer": [
+        "goes"
+      ],
+      "explanation": [
+        "主语 Tom 是第三人称单数，动词 go 加 -es，得 goes。",
+        "以 o 结尾的动词变三单加 -es，如 do→does、go→goes。",
+        "时间状语 often 表示经常，说明用一般现在时。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "一般现在时",
+        "三单"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_5_2_1",
+      "kp_id": "cnm_j_yingyu_7a_5_2",
+      "type": "single",
+      "stem": "在 always、usually、often、sometimes、never 中，表示「从不」的副词是（ ）",
+      "options": [
+        "never",
+        "always",
+        "usually",
+        "often"
+      ],
+      "answer": [
+        "never"
+      ],
+      "explanation": [
+        "never 意为从不，表示零频率。",
+        "always 意为总是，频率最高，如 He always helps others.。",
+        "频率由高到低为 always、usually、often、sometimes、never。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频度副词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_5_2_2",
+      "kp_id": "cnm_j_yingyu_7a_5_2",
+      "type": "single",
+      "stem": "— How often do you exercise? — ___.",
+      "options": [
+        "Twice a week",
+        "For two hours",
+        "At seven",
+        "By bus"
+      ],
+      "answer": [
+        "Twice a week"
+      ],
+      "explanation": [
+        "How often 提问频率，答语要用次数，如 Twice a week。",
+        "How long 才问时长，答语用 for two hours。",
+        "What time 问具体时刻，答语是 at seven。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "频度副词",
+        "情景交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_5_2_3",
+      "kp_id": "cnm_j_yingyu_7a_5_2",
+      "type": "judge",
+      "stem": "频度副词 usually 一般放在实义动词之前、be 动词之后，如「He usually gets up at six.」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "usually 放在实义动词 gets 之前，符合语序规则。",
+        "句中有 be 动词时，频度副词要放在 be 之后，如 He is always late。",
+        "always、often、never 等频度副词都遵循这一位置规律。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "频度副词",
+        "语序"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_6_1_1",
+      "kp_id": "cnm_j_yingyu_7a_6_1",
+      "type": "single",
+      "stem": "There ___ some milk and two eggs in the fridge.",
+      "options": [
+        "is",
+        "are",
+        "have",
+        "has"
+      ],
+      "answer": [
+        "is"
+      ],
+      "explanation": [
+        "There be 句型遵循就近原则，靠近 be 的是主语 some milk。",
+        "milk 是不可数名词，作主语视为单数，be 动词用 is。",
+        "若改成 two eggs and some milk，be 动词就要用 are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "there be",
+        "不可数名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_6_1_2",
+      "kp_id": "cnm_j_yingyu_7a_6_1",
+      "type": "single",
+      "stem": "I'd like ___ apples, but I don't want ___ milk.",
+      "options": [
+        "some; any",
+        "any; some",
+        "some; some",
+        "any; any"
+      ],
+      "answer": [
+        "some; any"
+      ],
+      "explanation": [
+        "肯定句中用 some 修饰可数名词复数 apples。",
+        "否定句中用 any 修饰不可数名词 milk。",
+        "some 也用于表示请求的疑问句，如 Would you like some tea?"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "some",
+        "any"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_6_1_3",
+      "kp_id": "cnm_j_yingyu_7a_6_1",
+      "type": "fill",
+      "stem": "用括号内单词的适当形式填空：There are three ___ (piece) of bread on the plate.",
+      "options": [],
+      "answer": [
+        "pieces"
+      ],
+      "explanation": [
+        "three 后面接可数名词复数，piece 加 -s 变成 pieces。",
+        "不可数名词 bread 用 a piece of bread 计量。",
+        "复数是 three pieces of bread，bread 本身不加 -s。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "不可数名词",
+        "量词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_7_1_1",
+      "kp_id": "cnm_j_yingyu_7a_7_1",
+      "type": "single",
+      "stem": "— ___ is your new bike? — It's black and white.",
+      "options": [
+        "What colour",
+        "How",
+        "Where",
+        "Who"
+      ],
+      "answer": [
+        "What colour"
+      ],
+      "explanation": [
+        "答语 black and white 回答颜色，所以问 What colour。",
+        "Where 问地点，答语应是 in the park 之类。",
+        "Who 问人，How 问方式或状态，都不符合答语。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "疑问词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_7_1_2",
+      "kp_id": "cnm_j_yingyu_7a_7_1",
+      "type": "single",
+      "stem": "— ___ do you go to school? — By bike.",
+      "options": [
+        "How",
+        "What",
+        "Why",
+        "When"
+      ],
+      "answer": [
+        "How"
+      ],
+      "explanation": [
+        "答语 By bike 表示交通方式，用 How 提问。",
+        "When 问时间，答语应是 at seven o'clock。",
+        "Why 问原因，答语要用 because 引导。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "疑问词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_7_1_3",
+      "kp_id": "cnm_j_yingyu_7a_7_1",
+      "type": "fill",
+      "stem": "对划线部分提问：My father is a doctor.（对 a doctor 提问）— ___ is your father?",
+      "options": [],
+      "answer": [
+        "What"
+      ],
+      "explanation": [
+        "a doctor 表示职业，用 What 提问，写成 What is your father?",
+        "问职业也可以说 What does your father do?。",
+        "Who 问「是谁」，答语应是人名，如 My father is Mr. Li。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "疑问词",
+        "对划线部分提问"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_8_1_1",
+      "kp_id": "cnm_j_yingyu_7a_8_1",
+      "type": "single",
+      "stem": "We have an English class ___ Monday morning, and the school sports meeting is ___ October.",
+      "options": [
+        "on; in",
+        "in; on",
+        "at; in",
+        "on; on"
+      ],
+      "answer": [
+        "on; in"
+      ],
+      "explanation": [
+        "Monday morning 是具体某天的上午，介词用 on。",
+        "October 是大月份，介词用 in，即 in October。",
+        "只有具体时刻才用 at，如 at eight o'clock。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时间介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_8_1_2",
+      "kp_id": "cnm_j_yingyu_7a_8_1",
+      "type": "single",
+      "stem": "My birthday is ___ May 4th, and the party begins ___ 7:00 p.m.",
+      "options": [
+        "on; at",
+        "in; on",
+        "at; in",
+        "on; in"
+      ],
+      "answer": [
+        "on; at"
+      ],
+      "explanation": [
+        "May 4th 是具体日期，前面用 on。",
+        "7:00 p.m. 是具体时刻，前面用 at。",
+        "只有年、月、季节前才用 in，如 in 2025、in May。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "时间介词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_8_1_3",
+      "kp_id": "cnm_j_yingyu_7a_8_1",
+      "type": "judge",
+      "stem": "因为只能说「in the morning」，所以「在周一上午」也可以写成「in Monday morning」。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "泛指上午用 in the morning，如 I read in the morning.。",
+        "具体某天的上午要改用 on，即 on Monday morning。",
+        "同理还有 on Sunday afternoon、on the morning of May 1st。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时间介词",
+        "on"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_9_1_1",
+      "kp_id": "cnm_j_yingyu_7a_9_1",
+      "type": "single",
+      "stem": "— Can you swim? — ___. I want to learn it this summer.",
+      "options": [
+        "No, I can't",
+        "Yes, I can",
+        "No, I don't",
+        "Yes, I do"
+      ],
+      "answer": [
+        "No, I can't"
+      ],
+      "explanation": [
+        "后半句 I want to learn it 说明现在还不会游泳。",
+        "can 的否定回答是 No, I can't.，与助动词 can 对应。",
+        "Yes, I do 回答的是 Do you...? 句型，与 can 不对应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "情态动词",
+        "简略回答"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_9_1_2",
+      "kp_id": "cnm_j_yingyu_7a_9_1",
+      "type": "single",
+      "stem": "My little brother is only five, but he ___ read many English words.",
+      "options": [
+        "can",
+        "cans",
+        "can to",
+        "is can"
+      ],
+      "answer": [
+        "can"
+      ],
+      "explanation": [
+        "情态动词 can 没有人称和数的变化，第三人称单数也不加 -s。",
+        "can 后接动词原形 read，不能加 to，也不能与 is 连用。",
+        "所以写成 he can read many English words。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7a_9_1_3",
+      "kp_id": "cnm_j_yingyu_7a_9_1",
+      "type": "fill",
+      "stem": "用括号内词的适当形式填空：You must ___ (finish) your homework before dinner.",
+      "options": [],
+      "answer": [
+        "finish"
+      ],
+      "explanation": [
+        "情态动词 must 后接动词原形，填 finish。",
+        "must、can、may 后面都用原形，不加 -s、-ed，也不加 to。",
+        "如 She must go now.、You can use my pen.。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "情态动词"
+      ]
+    }
+  ]
+}

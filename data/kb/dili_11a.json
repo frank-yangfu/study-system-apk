@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "地理",
+    "book_id": "11a",
+    "stage": "高中",
+    "grade": "高二上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_dili_11a_1_1",
+      "name": "地球与地图、地理信息技术",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 地球与地图",
+      "section": "1.1 地球与地球仪",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_10b_7_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·地球与地图",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "地球是一个不透明球体，平均半径约6371千米",
+        "地球自转产生昼夜交替和地方时差异",
+        "经纬网定位是地理定位的基础",
+        "地图三要素是比例尺、方向和图例"
+      ],
+      "confusions": [
+        "认为地球是标准正圆体",
+        "把经度与纬度概念弄反",
+        "认为比例尺越大表示范围越大"
+      ],
+      "typical_types": [
+        "经纬网定位",
+        "地图三要素应用",
+        "比例尺与方向判读"
+      ],
+      "mastery_signs": [
+        "能由经纬度判断大致位置与半球",
+        "能计算两地的实际距离与方位"
+      ]
+    },
+    {
+      "id": "cnm_s_dili_11a_1_2",
+      "name": "地理信息技术与遥感",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 1,
+      "chapter": "第一章 地球与地图",
+      "section": "1.2 地理信息技术",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·地理信息",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "全球定位系统 GPS 可定位与导航",
+        "遥感 RS 可获取大范围地表信息",
+        "地理信息系统 GIS 可查询、分析空间数据",
+        "三种技术在灾害监测与资源管理中各有应用"
+      ],
+      "confusions": [
+        "把 GPS 与 RS 的功能混淆",
+        "认为遥感需要现场到达",
+        "忽略 GIS 的分析与模拟功能"
+      ],
+      "typical_types": [
+        "三种技术功能辨析",
+        "实际应用场景判断",
+        "案例分析"
+      ],
+      "mastery_signs": [
+        "能根据应用场景选择合适的地理技术",
+        "能说明 RS 在灾前灾后监测中的作用"
+      ]
+    },
+    {
+      "id": "cnm_s_dili_11a_2_1",
+      "name": "大气运动与气候",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 大气与气候",
+      "section": "2.1 大气受热过程与风",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·大气运动",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "太阳辐射是地面能量根本来源",
+        "地面辐射是近地面大气主要直接热源",
+        "热力环流由冷热不均引起",
+        "大气的水平运动受水平气压梯度力、地转偏向力与摩擦力影响"
+      ],
+      "confusions": [
+        "把太阳辐射当作近地面大气直接热源",
+        "认为热力环流是水平运动",
+        "混淆地转偏向力的左右方向"
+      ],
+      "typical_types": [
+        "热力环流判断",
+        "风向与受力分析",
+        "气候要素判读"
+      ],
+      "mastery_signs": [
+        "能判断城市热岛环流的风向",
+        "能解释近地面风与高空风风向相反"
+      ]
+    },
+    {
+      "id": "cnm_s_dili_11a_2_2",
+      "name": "世界气候类型与自然带",
+      "subject": "地理",
+      "stage": "高中",
+      "grade": "高二上册",
+      "book_id": "11a",
+      "chapter_no": 2,
+      "chapter": "第二章 大气与气候",
+      "section": "2.2 气候类型与自然带",
+      "prerequisites": [
+        {
+          "id": "cnm_s_dili_11a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·世界气候",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "热带雨林气候全年高温多雨",
+        "地中海气候夏季炎热干燥、冬季温和多雨",
+        "温带海洋性气候终年温和湿润",
+        "气候类型判断要素是气温与降水的季节分配"
+      ],
+      "confusions": [
+        "把地中海气候与亚热带季风气候混淆",
+        "认为温带海洋性气候只分布在西欧",
+        "忽略气候类型判断要看雨热同期关系"
+      ],
+      "typical_types": [
+        "气候类型判读",
+        "自然带与气候对应",
+        "成因分析"
+      ],
+      "mastery_signs": [
+        "能根据气温降水数据判断气候类型",
+        "能说明地中海气候夏季干燥的形成原因"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_dili_11a_1_1_01",
+      "kp_id": "cnm_s_dili_11a_1_1",
+      "type": "single",
+      "stem": "某地的经纬度是（40°N，116°E），该地位于（ ）",
+      "options": [
+        "北半球、东半球",
+        "北半球、西半球",
+        "南半球、东半球",
+        "南半球、西半球"
+      ],
+      "answer": [
+        "北半球、东半球"
+      ],
+      "explanation": [
+        "纬度北纬40°位于北半球",
+        "东经116°在东半球范围（20°W以东到160°E）",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "经纬网|半球判断"
+      ]
+    },
+    {
+      "id": "q_dili_11a_1_1_02",
+      "kp_id": "cnm_s_dili_11a_1_1",
+      "type": "fill",
+      "stem": "地图的三要素是比例尺、方向和 ____。",
+      "options": [],
+      "answer": [
+        "图例"
+      ],
+      "explanation": [
+        "地图三要素包括比例尺、方向和图例",
+        "图例表示图中各种符号的含义",
+        "所以填「图例」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "地图|三要素"
+      ]
+    },
+    {
+      "id": "q_dili_11a_1_1_03",
+      "kp_id": "cnm_s_dili_11a_1_1",
+      "type": "judge",
+      "stem": "比例尺越大，地图所表示的实际范围越大。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "比例尺是图上距离与实际距离之比",
+        "比例尺越大表示的内容越详细、范围越小",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "地图|比例尺"
+      ]
+    },
+    {
+      "id": "q_dili_11a_1_2_01",
+      "kp_id": "cnm_s_dili_11a_1_2",
+      "type": "single",
+      "stem": "能够对地理信息进行查询、分析和模拟的技术是（ ）",
+      "options": [
+        "地理信息系统 GIS",
+        "遥感 RS",
+        "全球定位系统 GPS",
+        "全球定位系统"
+      ],
+      "answer": [
+        "地理信息系统 GIS"
+      ],
+      "explanation": [
+        "GIS 的核心功能是地理信息的查询、分析与模拟",
+        "RS 获取地表信息，GPS 定位导航",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "地理信息|GIS"
+      ]
+    },
+    {
+      "id": "q_dili_11a_1_2_02",
+      "kp_id": "cnm_s_dili_11a_1_2",
+      "type": "fill",
+      "stem": "在灾前监测中，可利用 ____ 技术快速获取大范围地表信息。",
+      "options": [],
+      "answer": [
+        "遥感"
+      ],
+      "explanation": [
+        "遥感可在不接触地面的情况下获取大范围地表信息",
+        "适合灾前监测与灾后评估",
+        "所以填「遥感」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "遥感|应用"
+      ]
+    },
+    {
+      "id": "q_dili_11a_1_2_03",
+      "kp_id": "cnm_s_dili_11a_1_2",
+      "type": "judge",
+      "stem": "使用全球定位系统 GPS 定位时，必须先到达目标现场才能完成。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "GPS 通过接收卫星信号实现定位与导航",
+        "无需到达现场即可定位",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "GPS|特点"
+      ]
+    },
+    {
+      "id": "q_dili_11a_2_1_01",
+      "kp_id": "cnm_s_dili_11a_2_1",
+      "type": "single",
+      "stem": "城市热岛环流中，近地面空气的流向是（ ）",
+      "options": [
+        "由郊区吹向城市",
+        "由城市吹向郊区",
+        "自高空下沉到地面",
+        "不发生水平运动"
+      ],
+      "answer": [
+        "由郊区吹向城市"
+      ],
+      "explanation": [
+        "城市热岛温度高，空气受热上升形成低压",
+        "郊区温度低，空气下沉形成高压",
+        "近地面气流由郊区流向城市，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "热力环流|城市热岛"
+      ]
+    },
+    {
+      "id": "q_dili_11a_2_1_02",
+      "kp_id": "cnm_s_dili_11a_2_1",
+      "type": "fill",
+      "stem": "近地面大气的直接热源是 ____ 辐射。",
+      "options": [],
+      "answer": [
+        "地面"
+      ],
+      "explanation": [
+        "太阳辐射穿过大气层到达地面",
+        "地面吸收后以地面辐射的形式加热近���面大气",
+        "所以填「地面」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "大气受热|地面辐射"
+      ]
+    },
+    {
+      "id": "q_dili_11a_2_1_03",
+      "kp_id": "cnm_s_dili_11a_2_1",
+      "type": "judge",
+      "stem": "近地面风向与高空风向通常相同。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "近地面风受摩擦力影响明显，风向斜穿等压线",
+        "高空摩擦力小，风向基本平行于等压线",
+        "两者常相反，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "大气水平运动|风向"
+      ]
+    },
+    {
+      "id": "q_dili_11a_2_2_01",
+      "kp_id": "cnm_s_dili_11a_2_2",
+      "type": "single",
+      "stem": "某地气候特征为夏季炎热干燥、冬季温和多雨，该气候类型是（ ）",
+      "options": [
+        "地中海气候",
+        "亚热带季风气候",
+        "热带雨林气候",
+        "温带海洋性气候"
+      ],
+      "answer": [
+        "地中海气候"
+      ],
+      "explanation": [
+        "地中海气候夏季受副热带高压控制炎热干燥",
+        "冬季受西风带影响温和多雨",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "气候类型|判读"
+      ]
+    },
+    {
+      "id": "q_dili_11a_2_2_02",
+      "kp_id": "cnm_s_dili_11a_2_2",
+      "type": "fill",
+      "stem": "判断气候类型的两个主要要素是气温和 ____。",
+      "options": [],
+      "answer": [
+        "降水"
+      ],
+      "explanation": [
+        "气候由气温和降水两大要素共同表征",
+        "还要看二者的季节分配情况",
+        "所以填「降水」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "气候类型|判断要素"
+      ]
+    },
+    {
+      "id": "q_dili_11a_2_2_03",
+      "kp_id": "cnm_s_dili_11a_2_2",
+      "type": "judge",
+      "stem": "温带海洋性气候只分布在西欧地区。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "温带海洋性气候广布于南北纬40到60度的大陆西岸",
+        "除西欧外还分布于南北美洲西岸与澳_new西兰等地",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "温带海洋性|分布"
+      ]
+    }
+  ]
+}

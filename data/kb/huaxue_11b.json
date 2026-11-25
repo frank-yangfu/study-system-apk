@@ -1,0 +1,589 @@
+{
+  "meta": {
+    "subject": "化学",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_huaxue_11b_1_1",
+      "name": "物质结构与性质综合",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一章 物质结构与性质",
+      "section": "1.1 原子结构与元素周期律",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11a_3_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·物质结构",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "核外电子排布遵循能量最低、泡利不相容、洪特规则",
+        "同周期从左到右原子半径减小、非金属性增强",
+        "同主族从上到下原子半径增大、金属性增强",
+        "元素周期表的分区：s、p、d、ds、f 区"
+      ],
+      "confusions": [
+        "原子半径大小规律记反",
+        "把电负性与金属性混为一谈",
+        "把周期表的族序数与最外层电子数关系记错"
+      ],
+      "typical_types": [
+        "原子半径与金属性比较",
+        "电负性应用",
+        "核外电子排布判断"
+      ],
+      "mastery_signs": [
+        "能由原子序数判断元素在周期表中的位置",
+        "能说明同周期元素非金属性增强的规律"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11b_1_2",
+      "name": "有机化学基础综合",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第二章 有机化学基础",
+      "section": "2.1 有机反应与推断",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·有机推断",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "加成反应使不饱和度降低，取代反应使碳骨架不变",
+        "消去反应生成不饱和键，氧化反应使碳元素价态升高",
+        "酯化反应是羧酸与醇生成酯和水的缩合反应",
+        "高分子化合物的单体可通过缩聚或加聚逆推"
+      ],
+      "confusions": [
+        "加成与取代的判断搞反",
+        "聚合方式判断错误（加聚还是缩聚）",
+        "单体拆分时漏掉小分子"
+      ],
+      "typical_types": [
+        "有机反应类型判断",
+        "单体拆分推断",
+        "有机合成路线分析"
+      ],
+      "mastery_signs": [
+        "能由高分子结构简式拆分出单体",
+        "能判断含氧官能团的转化路线"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11b_2_1",
+      "name": "化学反应原理综合",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第三章 化学反应原理",
+      "section": "3.1 平衡与电化学",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·化学反应原理",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "化学平衡常数 K 只与温度有关",
+        "勒夏特列原理：条件改变，平衡向减弱这种改变的方向移动",
+        "电解池阳极发生氧化，阴极发生还原",
+        "燃料电池是化学能转电能，效率高于燃烧"
+      ],
+      "confusions": [
+        "认为增大压强对所有平衡都有利",
+        "把平衡移动方向与速率变化混淆",
+        "燃料电池与普通电池的正负极混淆"
+      ],
+      "typical_types": [
+        "平衡移动方向判断",
+        "平衡常数计算",
+        "燃料电池电极反应"
+      ],
+      "mastery_signs": [
+        "能由 K 值大小比较反应进行程度",
+        "能判断升温对放热平衡的影响"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11b_2_2",
+      "name": "工艺流程与除杂",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第三章 实验与工艺",
+      "section": "3.2 工艺流程与除杂",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·除杂",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "除杂三原则：不引入新杂质、不减少主要成分、杂质转化为主要成分",
+        "氧化还原顺序取决于氧化剂氧化性强弱",
+        "产率与转化率计算要注意原料纯度",
+        "焙烧、煅烧、浸取、过滤、结晶是常见工艺单元"
+      ],
+      "confusions": [
+        "除杂时引入新杂质",
+        "氧化还原顺序排反",
+        "产率计算漏乘纯度"
+      ],
+      "typical_types": [
+        "除杂试剂选择",
+        "流程图填空",
+        "产率与转化率计算"
+      ],
+      "mastery_signs": [
+        "能说明除杂试剂选择的依据",
+        "能完成简单流程图中的物质转化"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_11b_3_1",
+      "name": "实验综合与工艺流程",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 3,
+      "chapter": "第四章 实验与工艺",
+      "section": "4.1 工艺流程与实验",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·工艺流程",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "工艺流程题要抓「原料→步骤→产品」的主线",
+        "除杂试剂要同时满足不引入新杂质、不减少主要成分",
+        "氧化还原顺序取决于氧化性强弱",
+        "产率与转化率计算要注意纯度"
+      ],
+      "confusions": [
+        "除杂时引入新杂质",
+        "氧化还原顺序排反",
+        "产率计算漏乘纯度"
+      ],
+      "typical_types": [
+        "工艺流程填空",
+        "除杂试剂选择",
+        "产率与转化率计算"
+      ],
+      "mastery_signs": [
+        "能说明除杂试剂选择的依据",
+        "能完成简单流程图中的物质转化"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_huaxue_11b_1_1_01",
+      "kp_id": "cnm_s_huaxue_11b_1_1",
+      "type": "single",
+      "stem": "下列元素中，原子半径最小的是（ ）",
+      "options": [
+        "Cl",
+        "Na",
+        "K",
+        "Rb"
+      ],
+      "answer": [
+        "Cl"
+      ],
+      "explanation": [
+        "Na、K、Rb 都在第 1 族，同主族从上到下原子半径增大",
+        "Cl 与 Na 都在第 3 周期，同周期从左到右半径减小",
+        "Cl 在最右，所以半径最小，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "原子半径",
+        "元素周期律"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_1_1_02",
+      "kp_id": "cnm_s_huaxue_11b_1_1",
+      "type": "fill",
+      "stem": "元素周期表中共有 ____ 个周期、____ 个族。",
+      "options": [],
+      "answer": [
+        "7",
+        "16",
+        "7 个周期、16 个族"
+      ],
+      "explanation": [
+        "周期表的横行称为周期，共有 7 个周期",
+        "纵列称为族，共有 16 个族",
+        "所以填 7 和 16"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "元素周期表",
+        "结构"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_1_1_03",
+      "kp_id": "cnm_s_huaxue_11b_1_1",
+      "type": "judge",
+      "stem": "同周期元素从左到右，非金属性逐渐增强。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "同周期从左到右原子半径减小，得电子能力增强",
+        "即非金属性逐渐增强",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "元素周期律",
+        "非金属性"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_1_2_01",
+      "kp_id": "cnm_s_huaxue_11b_1_2",
+      "type": "single",
+      "stem": "某有机物分子式为 C₄H₈O₂，能与 NaOH 溶液反应，也能发生银镜反应，则该有机物可能是（ ）",
+      "options": [
+        "CH₃CH(OH)COOH",
+        "CH₃COOCH₃",
+        "CH₃CH₂COOH",
+        "CH₃CH=CHOH"
+      ],
+      "answer": [
+        "CH₃CH(OH)COOH"
+      ],
+      "explanation": [
+        "能与 NaOH 反应说明含羧基，能发生银镜反应说明含醛基",
+        "CH₃CH(OH)COOH 同时含羧基与羟基，可被氧化为醛",
+        "答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "官能团",
+        "有机推断"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_1_2_02",
+      "kp_id": "cnm_s_huaxue_11b_1_2",
+      "type": "fill",
+      "stem": "由苯制取苯酚的大致路线为：苯 → ____（取代）→ 苯酚。",
+      "options": [],
+      "answer": [
+        "溴苯"
+      ],
+      "explanation": [
+        "苯先与液溴在 FeBr₃ 催化下发生取代生成溴苯",
+        "溴苯再与 NaOH 溶液共热，水解生成苯酚",
+        "所以中间产物是溴苯"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "有机合成",
+        "苯酚"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_1_2_03",
+      "kp_id": "cnm_s_huaxue_11b_1_2",
+      "type": "judge",
+      "stem": "加成反应使有机物分子的不饱和度降低。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "加成反应中碳碳双键或三键断裂并结合新原子",
+        "不饱和键数目减少，不饱和度随之降低",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "加成反应",
+        "不饱和度"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_2_1_01",
+      "kp_id": "cnm_s_huaxue_11b_2_1",
+      "type": "single",
+      "stem": "对于反应 N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH < 0，下列措施能使平衡正向移动的是（ ）",
+      "options": [
+        "升高温度",
+        "增大压强",
+        "加入催化剂",
+        "减小氮气浓度"
+      ],
+      "answer": [
+        "增大压强"
+      ],
+      "explanation": [
+        "正反应是气体分子数减小的方向，增大压强平衡正向移动",
+        "升温对放热反应使平衡逆向移动",
+        "催化剂不改变平衡位置，减小反应物浓度使平衡逆向，答案选 B"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "化学平衡",
+        "勒夏特列原理"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_2_1_02",
+      "kp_id": "cnm_s_huaxue_11b_2_1",
+      "type": "fill",
+      "stem": "化学平衡常数 K 只与温度有关，与反应物、生成物的 ____ 无关。",
+      "options": [],
+      "answer": [
+        "浓度",
+        "浓度（起始浓度）",
+        "压强"
+      ],
+      "explanation": [
+        "平衡常数是温度的函数",
+        "体系各组分的浓度或压强改变时 K 不变，只是平衡发生移动",
+        "所以填「浓度」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "平衡常数",
+        "影响因素"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_2_1_03",
+      "kp_id": "cnm_s_huaxue_11b_2_1",
+      "type": "judge",
+      "stem": "加入催化剂能提高可逆反应中产物的最终产率。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "催化剂同时加快正逆反应速率",
+        "只是更快达到平衡，平衡位置不变",
+        "所以最终产率不变，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "催化剂",
+        "化学平衡"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_2_2_01",
+      "kp_id": "cnm_s_huaxue_11b_2_2",
+      "type": "single",
+      "stem": "用 H₂S 沉淀 Cu²⁺ 除去溶液中杂质铜离子，若溶液中还含有 Fe³⁺，则可能引入的杂质是（ ）",
+      "options": [
+        "FeS",
+        "Fe₂S₃",
+        "Fe(OH)₃",
+        "FeS₂"
+      ],
+      "answer": [
+        "FeS"
+      ],
+      "explanation": [
+        "Fe³⁺ 与 S²⁻ 反应生成 Fe₂S₃ 沉淀",
+        "但 Fe²⁺ 与 S²⁻ 生成 FeS 沉淀，会引入新杂质",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "除杂",
+        "工艺流程"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_2_2_02",
+      "kp_id": "cnm_s_huaxue_11b_2_2",
+      "type": "fill",
+      "stem": "10 g 含杂质的石灰石与足量盐酸反应，生成 4.4 g CO₂，则石灰石中碳酸钙的质量分数为 ____（保留一位小数）。",
+      "options": [],
+      "answer": [
+        "99%",
+        "99.0%",
+        "99"
+      ],
+      "explanation": [
+        "CO₂ 的物质的量 n = 4.4/44 = 0.1 mol",
+        "由 CaCO₃ + 2HCl = CaCl₂ + H₂O + CO₂↑ 知 CaCO₃ 为 0.1 mol",
+        "质量 = 0.1×100 = 10 g，质量分数 10/10 = 99.0%"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "产率计算",
+        "化学方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_2_2_03",
+      "kp_id": "cnm_s_huaxue_11b_2_2",
+      "type": "judge",
+      "stem": "除去溶液中混有的少量 NaCl，可采用蒸发结晶的方法。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "NaCl 与主溶质的溶解度随温度变化相近",
+        "蒸发结晶不能除去少量杂质",
+        "除杂应遵循不引入新杂质、不减少主要成分的原则，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "除杂",
+        "结晶方法"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_3_1_01",
+      "kp_id": "cnm_s_huaxue_11b_3_1",
+      "type": "single",
+      "stem": "工业上以硫铁矿（主要成分 FeS₂）为原料制硫酸，煅烧时发生反应 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂。硫铁矿中硫元素被氧化，该反应中 FeS₂ 中硫元素的化合价由 -1 升高到（ ）",
+      "options": [
+        "+4",
+        "+6",
+        "+2",
+        "0"
+      ],
+      "answer": [
+        "+4"
+      ],
+      "explanation": [
+        "SO₂ 中硫元素为 +4 价",
+        "FeS₂ 中铁为 +2 价，故硫为 -1 价",
+        "反应中硫由 -1 升高到 +4，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "化合价",
+        "氧化还原"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_3_1_02",
+      "kp_id": "cnm_s_huaxue_11b_3_1",
+      "type": "fill",
+      "stem": "在酸浸工艺中，常用浓硫酸或浓硝酸浸取矿粉，浸取的目的是 ____。",
+      "options": [],
+      "answer": [
+        "把矿石中的金属元素转化为可溶性盐"
+      ],
+      "explanation": [
+        "矿石中的金属常为难溶的氧化物或硫化物",
+        "酸浸使其转化为可溶性金属离子进入溶液",
+        "便于后续除杂与结晶，所以填这个意思"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "工艺流程",
+        "酸浸"
+      ]
+    },
+    {
+      "id": "q_huaxue_11b_3_1_03",
+      "kp_id": "cnm_s_huaxue_11b_3_1",
+      "type": "judge",
+      "stem": "工业上冶炼铜的主要方法是热分解法。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "工业上用含铜矿石在炉中冶炼或电解精炼铜",
+        "热分解法只适用于少数不稳定化合物",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "工艺流程",
+        "炼铜"
+      ]
+    }
+  ]
+}

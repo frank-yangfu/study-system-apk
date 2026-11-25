@@ -1,0 +1,587 @@
+{
+  "meta": {
+    "subject": "化学",
+    "book_id": "12a",
+    "stage": "高中",
+    "grade": "高三上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_huaxue_12a_1_1",
+      "name": "化学基本概念与元素化合物",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 化学基本概念",
+      "section": "1.1 物质的量与化学用语",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_11b_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·物质的量",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "物质的量 n = m/M，单位 mol",
+        "气体摩尔体积 Vm 约 22.4 L/mol（标准状况）",
+        "阿伏加德罗常数 NA 约 6.02×10²³ mol⁻¹",
+        "氧化还原反应的本质是电子转移，特征是元素化合价变化"
+      ],
+      "confusions": [
+        "把物质的量与质量混淆",
+        "标准状况下的气体摩尔体积记成 24.5 L/mol",
+        "氧化还原只看元素个数不看化合价变化"
+      ],
+      "typical_types": [
+        "物质的量计算",
+        "气体摩尔体积应用",
+        "氧化还原判断"
+      ],
+      "mastery_signs": [
+        "能由 n = m/M 计算物质的量",
+        "能判断某反应是否为氧化还原反应"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12a_1_2",
+      "name": "化学实验与基本操作",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 1,
+      "chapter": "第一章 化学实验",
+      "section": "1.2 化学实验基本操作",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "高考常考·实验操作",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "过滤要「一贴二低三靠」",
+        "蒸发时用玻璃棒不断搅拌，防止局部过热飞溅",
+        "容量瓶使用前必须检漏",
+        "滴定操作眼睛注视锥形瓶内溶液颜色变化"
+      ],
+      "confusions": [
+        "过滤时液面高于滤纸边缘",
+        "蒸发时忘记搅拌",
+        "容量瓶未检漏就使用"
+      ],
+      "typical_types": [
+        "实验操作正误判断",
+        "仪器用途选择",
+        "误差来源分析"
+      ],
+      "mastery_signs": [
+        "能指出过滤操作的三个注意点",
+        "能说明滴定终点判断的依据"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12a_2_1",
+      "name": "元素化合物综合",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 元素化合物",
+      "section": "2.1 常见元素化合物",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·元素化合物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Na 与水反应：2Na + 2H₂O = 2NaOH + H₂↑",
+        "Fe 与水蒸气反应生成 Fe₃O₄ 而非 Fe₂O₃",
+        "Cl₂ 与金属反应：2Fe + 3Cl₂ 点燃 → 2FeCl₃",
+        "SO₂ 使品红褪色，加热又恢复红色"
+      ],
+      "confusions": [
+        "Na 与水反应产物写成 Na₂O",
+        "铁与水蒸气反应写成 Fe₂O₃",
+        "SO₂ 漂白与 HClO 漂白混淆"
+      ],
+      "typical_types": [
+        "方程式书写",
+        "现象描述",
+        "性质与用途对应"
+      ],
+      "mastery_signs": [
+        "能写出 Na 与水反应的离子方程式",
+        "能说明 SO₂ 漂白可逆而 HClO 漂白不可逆"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12a_2_2",
+      "name": "有机化学与合成",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 2,
+      "chapter": "第二章 有机化学",
+      "section": "2.2 有机合成与推断",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·有机合成",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "酯化反应：CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+        "水解反应在酸性或碱性条件下进行",
+        "消去反应需要浓硫酸加热",
+        "新制 Cu(OH)₂ 可检验醛基并加热产生砖红沉淀"
+      ],
+      "confusions": [
+        "酯化方程式漏写可逆符号",
+        "水解产物写错",
+        "检验醛基忘记加热"
+      ],
+      "typical_types": [
+        "有机方程式书写",
+        "合成路线设计",
+        "官能团检验"
+      ],
+      "mastery_signs": [
+        "能写出乙酸乙酯水解的化学方程式",
+        "能说明醛基检验必须加热"
+      ]
+    },
+    {
+      "id": "cnm_s_huaxue_12a_3_1",
+      "name": "化学计算与图像",
+      "subject": "化学",
+      "stage": "高中",
+      "grade": "高三上册",
+      "book_id": "12a",
+      "chapter_no": 3,
+      "chapter": "第三章 化学计算",
+      "section": "3.1 化学计算专题",
+      "prerequisites": [
+        {
+          "id": "cnm_s_huaxue_12a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·化学计算",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "溶质质量分数等于 m(溶质)除以 m(溶液)再乘 100%",
+        "稀释前后溶质的物质的量守恒",
+        "滴定计算中 c(待测) 等于 c(标准)乘 V(标准)除以 V(待测)",
+        "产率、转化率与纯度换算要统一基准"
+      ],
+      "confusions": [
+        "把溶液质量当成溶剂质量加溶质时漏掉溶解的量",
+        "稀释时误认为溶质质量也变",
+        "滴定体积读数误差方向判断错"
+      ],
+      "typical_types": [
+        "溶液浓度计算",
+        "滴定计算",
+        "产率与转化率计算"
+      ],
+      "mastery_signs": [
+        "能由 c = n/V 计算溶液浓度",
+        "能完成中和滴定的标准计算"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_huaxue_12a_1_1_01",
+      "kp_id": "cnm_s_huaxue_12a_1_1",
+      "type": "single",
+      "stem": "标准状况下，11.2 L 的 CO₂ 气体的物质的量是（ ）",
+      "options": [
+        "0.5 mol",
+        "1 mol",
+        "2 mol",
+        "0.25 mol"
+      ],
+      "answer": [
+        "0.5 mol"
+      ],
+      "explanation": [
+        "标准状况下气体摩尔体积 Vm = 22.4 L/mol",
+        "所以 n = V/Vm = 11.2/22.4 = 0.5 mol",
+        "答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "物质的量",
+        "气体摩尔体积"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_1_1_02",
+      "kp_id": "cnm_s_huaxue_12a_1_1",
+      "type": "fill",
+      "stem": "0.5 mol NaOH 的质量是 ____ g。（NaOH 的摩尔质量为 40 g/mol）",
+      "options": [],
+      "answer": [
+        "20",
+        "20g",
+        "20 g"
+      ],
+      "explanation": [
+        "由 n = m/M 得 m = nM",
+        "代入得 0.5 mol × 40 g/mol",
+        "计算得 20 g"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "物质的量",
+        "摩尔质量"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_1_1_03",
+      "kp_id": "cnm_s_huaxue_12a_1_1",
+      "type": "judge",
+      "stem": "2Na + 2H₂O = 2NaOH + H₂↑ 中，Na 是还原剂，H₂O 是氧化剂。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "Na 从 0 价升到 +1 价，被氧化，是还原剂",
+        "水中部分氢由 +1 价降为 0 价，H₂O 作氧化剂",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "氧化还原",
+        "角色判断"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_1_2_01",
+      "kp_id": "cnm_s_huaxue_12a_1_2",
+      "type": "single",
+      "stem": "下列实验操作中，正确的是（ ）",
+      "options": [
+        "过滤时液面低于滤纸边缘",
+        "用玻璃棒搅拌蒸发皿中的液体",
+        "容量瓶使用前未检漏就配制溶液",
+        "滴定时俯视读数"
+      ],
+      "answer": [
+        "用玻璃棒搅拌蒸发皿中的液体"
+      ],
+      "explanation": [
+        "蒸发时不断搅拌可防止局部温度过高造成液滴飞溅",
+        "A 项液面应低于滤纸边缘，C 项容量瓶必须检漏",
+        "D 项俯视读数会使读数偏小，答案选 B"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "实验操作",
+        "正误判断"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_1_2_02",
+      "kp_id": "cnm_s_huaxue_12a_1_2",
+      "type": "fill",
+      "stem": "容量瓶使用前必须检查是否漏液，这一操作的名称是 ____。",
+      "options": [],
+      "answer": [
+        "检漏"
+      ],
+      "explanation": [
+        "容量瓶配制溶液前必须检漏",
+        "否则溶液会渗出导致浓度偏低",
+        "所以这个操作叫检漏"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "容量瓶",
+        "检漏"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_1_2_03",
+      "kp_id": "cnm_s_huaxue_12a_1_2",
+      "type": "judge",
+      "stem": "用容量瓶配制溶液时，若定容时仰视刻度线，所得溶液浓度偏低。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "定容时仰视，水面超过刻度线",
+        "溶液体积偏大而溶质不变",
+        "浓度偏低的是俯视，所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "定容",
+        "误差分析"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_2_1_01",
+      "kp_id": "cnm_s_huaxue_12a_2_1",
+      "type": "single",
+      "stem": "铁与水蒸气反应的产物是（ ）",
+      "options": [
+        "Fe₃O₄",
+        "Fe₂O₃",
+        "FeO",
+        "Fe"
+      ],
+      "answer": [
+        "Fe₃O₄"
+      ],
+      "explanation": [
+        "铁与水蒸气在高温下反应生成四氧化三铁",
+        "3Fe + 4H₂O(g) → Fe₃O₄ + 4H₂",
+        "与氧气直接反应才是 Fe₂O₃，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "铁",
+        "方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_2_1_02",
+      "kp_id": "cnm_s_huaxue_12a_2_1",
+      "type": "fill",
+      "stem": "Na 与水反应的化学方程式是 2Na + 2H₂O = 2____ + H₂↑。",
+      "options": [],
+      "answer": [
+        "NaOH",
+        "氢氧化钠"
+      ],
+      "explanation": [
+        "钠置换出水中的氢，生成氢氧化钠和氢气",
+        "配平后 Na 与 NaOH 系数均为 2",
+        "所以填 NaOH"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "钠",
+        "方程式"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_2_1_03",
+      "kp_id": "cnm_s_huaxue_12a_2_1",
+      "type": "judge",
+      "stem": "SO₂ 使品红溶液褪色，加热后又变红，说明 SO₂ 的漂白具有可逆性。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "SO₂ 与品红结合生成不稳定的无色物质",
+        "受热后该物质分解，品红恢复红色",
+        "所以漂白可逆，命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "二氧化硫",
+        "漂白性"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_2_2_01",
+      "kp_id": "cnm_s_huaxue_12a_2_2",
+      "type": "single",
+      "stem": "下列反应中，属于酯化反应的是（ ）",
+      "options": [
+        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+        "C₂H₅OH + Na → C₂H₅ONa + H₂",
+        "C₂H₄ + H₂O → C₂H₅OH",
+        "CH₃COOH + NaOH → CH₃COONa + H₂O"
+      ],
+      "answer": [
+        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O"
+      ],
+      "explanation": [
+        "酯化是羧酸与醇生成酯和水的缩合反应",
+        "B 是置换反应，C 是加成反应，D 是中和反应",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "酯化反应",
+        "有机反应类型"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_2_2_02",
+      "kp_id": "cnm_s_huaxue_12a_2_2",
+      "type": "fill",
+      "stem": "检验醛基时，需要加入新制 Cu(OH)₂ 悬浊液并 ____，产生砖红色沉淀。",
+      "options": [],
+      "answer": [
+        "加热"
+      ],
+      "explanation": [
+        "醛基与新制氢氧化铜的反应需要在加热条件下进行",
+        "生成砖红色的 Cu₂O 沉淀",
+        "所以要填「加热」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "醛基",
+        "检验"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_2_2_03",
+      "kp_id": "cnm_s_huaxue_12a_2_2",
+      "type": "judge",
+      "stem": "乙酸乙酯在碱性条件下水解的产物是乙酸和乙醇。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "碱性条件下水解生成乙酸钠和乙醇",
+        "因为生成的乙酸会立即与碱反应",
+        "所以产物是乙酸钠，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "水解",
+        "酯"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_3_1_01",
+      "kp_id": "cnm_s_huaxue_12a_3_1",
+      "type": "single",
+      "stem": "将 100 mL 1 mol/L 的盐酸稀释到 500 mL，所得盐酸的浓度是（ ）",
+      "options": [
+        "0.2 mol/L",
+        "0.5 mol/L",
+        "2 mol/L",
+        "1 mol/L"
+      ],
+      "answer": [
+        "0.2 mol/L"
+      ],
+      "explanation": [
+        "稀释时溶质的物质的量守恒",
+        "n = 0.1 L × 1 mol/L = 0.1 mol",
+        "新浓度 c = 0.1 mol ÷ 0.5 L = 0.2 mol/L，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "溶液浓度",
+        "稀释"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_3_1_02",
+      "kp_id": "cnm_s_huaxue_12a_3_1",
+      "type": "fill",
+      "stem": "用 0.100 mol/L NaOH 溶液滴定 20.00 mL 未知浓度的盐酸，消耗 NaOH 溶液 15.00 mL，则盐酸的浓度是 ____ mol/L。",
+      "options": [],
+      "answer": [
+        "0.0750",
+        "0.075"
+      ],
+      "explanation": [
+        "滴定中 c(待测)×V(待测) = c(标准)×V(标准)",
+        "所以 c = 0.100 × 15.00/20.00 = 0.0750 mol/L",
+        "故盐酸浓度为 0.0750 mol/L"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "滴定",
+        "浓度计算"
+      ]
+    },
+    {
+      "id": "q_huaxue_12a_3_1_03",
+      "kp_id": "cnm_s_huaxue_12a_3_1",
+      "type": "judge",
+      "stem": "配制 100 g 质量分数为 10% 的 NaCl 溶液，需要 NaCl 固体 10 g。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "所需溶质质量 = 溶液质量 × 质量分数 = 100 g × 10%",
+        "计算得 10 g NaCl",
+        "所以命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "质量分数",
+        "配制"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "meta": {
+    "subject": "道德与法治",
+    "book_id": "11b",
+    "stage": "高中",
+    "grade": "高二下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_daode_11b_1_1",
+      "name": "经济与社会：共同富裕",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一单元 经济与社会",
+      "section": "1.1 我国的计划经济与市场经济",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11a_2_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·市场经济",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "市场决定资源配置是市场经济的一般规律",
+        "市场调节通过价格、供求与竞争机制实现",
+        "政府的经济职能主要是宏观调控与市场监管",
+        "我国坚持和完善社会主义市场经济体制"
+      ],
+      "confusions": [
+        "认为市场调节能解决一切经济问题",
+        "把政府宏观调控与市场调节对立",
+        "忽略市场经济条件下仍需政府监管"
+      ],
+      "typical_types": [
+        "市场调节弊端分析",
+        "宏观调控手段辨析",
+        "案例经济分析"
+      ],
+      "mastery_signs": [
+        "能说明市场调节的三个优点",
+        "能举出宏观调控的具体手段"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_11b_1_2",
+      "name": "我国的个人收入分配与社会保障",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 1,
+      "chapter": "第一单元 经济与社会",
+      "section": "1.2 收入分配与社会保障",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·收入分配",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "我国坚持按劳分配为主体、多种分配方式并存",
+        "按劳分配适用于公有制经济中的劳动者",
+        "生产要素按贡献参与分配",
+        "我国实行按劳分配为主体、多种分配方式并存、兼顾效率与公平"
+      ],
+      "confusions": [
+        "把按劳分配与按生产要素分配混为一谈",
+        "认为效率与公平只能二选一",
+        "忽略再分配调节收入差距的作用"
+      ],
+      "typical_types": [
+        "分配方式辨析",
+        "效率公平关系",
+        "社会保障功能分析"
+      ],
+      "mastery_signs": [
+        "能区分按劳分配与劳动要素分配的适用范围",
+        "能说明再分配的作用"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_11b_2_1",
+      "name": "当代中国政治与治国理政",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二单元 政治与法治",
+      "section": "2.1 中国共产党与人民当家作主",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·党的领导",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "中国共产党是中国特色社会主义事业的领导核心",
+        "党的根本宗旨是全心全意为人民服务",
+        "人民代表大会制度是根本政治制度",
+        "全过程人民民主是社会主义民主政治的本质属性"
+      ],
+      "confusions": [
+        "认为党的领导与人民当家作主相互矛盾",
+        "忽略人民民主的广泛性与真实性",
+        "把政治协商制度当作根本政治制度"
+      ],
+      "typical_types": [
+        "党的领导地位分析",
+        "民主制度辨析",
+        "案例分析"
+      ],
+      "mastery_signs": [
+        "能说明党领导人民当家作主的关系",
+        "能列举社会主义民主政治的特点"
+      ]
+    },
+    {
+      "id": "cnm_s_daode_11b_2_2",
+      "name": "全面依法治国与国家治理",
+      "subject": "道德与法治",
+      "stage": "高中",
+      "grade": "高二下册",
+      "book_id": "11b",
+      "chapter_no": 2,
+      "chapter": "第二单元 政治与法治",
+      "section": "2.2 全面依法治国",
+      "prerequisites": [
+        {
+          "id": "cnm_s_daode_11b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高中高频·依法治国",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "全面依法治国是新时代中国特色社会主义的本质要求",
+        "法治国家、法治政府、法治社会一体建设",
+        "法治是国家治理体系和治理能力的重要依托",
+        "科学立法、严格执法、公正司法、全民守法是全面依法治国要求"
+      ],
+      "confusions": [
+        "把依法治国等同于以法治德治",
+        "忽略司法公正的重要作用",
+        "认为法律不需要随着社会发展完善"
+      ],
+      "typical_types": [
+        "依法治国要求分析",
+        "法治建设举措评价",
+        "国家治理与法治关系"
+      ],
+      "mastery_signs": [
+        "能说明全面依法治国的总目标要求",
+        "能区分科学立法与严格执法的主体"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_daode_11b_1_1_01",
+      "kp_id": "cnm_s_daode_11b_1_1",
+      "type": "single",
+      "stem": "市场经济中配置资源的主要手段是（ ）",
+      "options": [
+        "市场调节",
+        "政府直接配置",
+        "计划指令",
+        "行政命令"
+      ],
+      "answer": [
+        "市场调节"
+      ],
+      "explanation": [
+        "市场通过价格、供求、竞争机制配置资源",
+        "这是市场经济的一般规律",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "市场经济|资源配置"
+      ]
+    },
+    {
+      "id": "q_daode_11b_1_1_02",
+      "kp_id": "cnm_s_daode_11b_1_1",
+      "type": "fill",
+      "stem": "市场经济条件下政府的经济职能主要包括宏观调控和 ____ 监管。",
+      "options": [],
+      "answer": [
+        "市场"
+      ],
+      "explanation": [
+        "政府经济职能包括宏观调控与市场监管",
+        "弥补市场调节的不足与缺陷",
+        "所以填「市场」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "政府|经济职能"
+      ]
+    },
+    {
+      "id": "q_daode_11b_1_1_03",
+      "kp_id": "cnm_s_daode_11b_1_1",
+      "type": "judge",
+      "stem": "市场调节具有自发性等固有弊端，因此可以通过计划手段取代市场在资源配置中的作用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "市场在资源配置中起决定性作用是市场经济的一般规律",
+        "其弊端需通过政府宏观调控弥补，而非取消市场",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "市场调节|与计划"
+      ]
+    },
+    {
+      "id": "q_daode_11b_1_2_01",
+      "kp_id": "cnm_s_daode_11b_1_2",
+      "type": "single",
+      "stem": "在公有制经济中，劳动成果归劳动者所有并直接分配给劳动者的分配方式是（ ）",
+      "options": [
+        "按劳分配",
+        "按生产要素分配",
+        "按需分配",
+        "按资历分配"
+      ],
+      "answer": [
+        "按劳分配"
+      ],
+      "explanation": [
+        "按劳分配是社会主义分配制度的主体",
+        "适用于公有制经济中的劳动者",
+        "按生产要素分配适用于各种所有制经济，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "分配方式|按劳分配"
+      ]
+    },
+    {
+      "id": "q_daode_11b_1_2_02",
+      "kp_id": "cnm_s_daode_11b_1_2",
+      "type": "fill",
+      "stem": "初次分配和再分配都要兼顾效率与公平，再分配更注重 ____。",
+      "options": [],
+      "answer": [
+        "公平"
+      ],
+      "explanation": [
+        "初次分配注重效率，再分配更注重公平",
+        "通过税收、社会保障、转移支付等手段调节收入差距",
+        "所以填「公平」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "收入分配|效率与公平"
+      ]
+    },
+    {
+      "id": "q_daode_11b_1_2_03",
+      "kp_id": "cnm_s_daode_11b_1_2",
+      "type": "judge",
+      "stem": "效率与公平是相互矛盾的，只能优先选择其中一个。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "效率是公平的物质前提，公平是提高经济效率的保证",
+        "二者相辅相成，应统一兼顾",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "效率与公平|关系"
+      ]
+    },
+    {
+      "id": "q_daode_11b_2_1_01",
+      "kp_id": "cnm_s_daode_11b_2_1",
+      "type": "single",
+      "stem": "中国共产党的根本宗旨是（ ）",
+      "options": [
+        "全心全意为人民服务",
+        "实现共产主义",
+        "解放和发展生产力",
+        "提高人民生活水平"
+      ],
+      "answer": [
+        "全心全意为人民服务"
+      ],
+      "explanation": [
+        "党的根本宗旨是全心全意为人民服务",
+        "党的一切工作都是为了人民",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "中国共产党|宗旨"
+      ]
+    },
+    {
+      "id": "q_daode_11b_2_1_02",
+      "kp_id": "cnm_s_daode_11b_2_1",
+      "type": "fill",
+      "stem": "社会主义民主政治的本质属性是 ____ 人民民主。",
+      "options": [],
+      "answer": [
+        "全过程"
+      ],
+      "explanation": [
+        "人民当家作主是社会主义民主政治的本质和核心",
+        "发展全过程人民民主是社会主义民主政治的本质属性",
+        "所以填「全过程」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "人民民主|本质属性"
+      ]
+    },
+    {
+      "id": "q_daode_11b_2_1_03",
+      "kp_id": "cnm_s_daode_11b_2_1",
+      "type": "judge",
+      "stem": "党的领导与人民当家作主是相互对立的关系。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "党的领导是人民当家作主的根本保证",
+        "人民当家作主是党的领导的目标和归宿",
+        "二者统一于社会主义民主政治，命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "党的领导|人民当家作主"
+      ]
+    },
+    {
+      "id": "q_daode_11b_2_2_01",
+      "kp_id": "cnm_s_daode_11b_2_2",
+      "type": "single",
+      "stem": "全面依法治国的总目标要求是（ ）",
+      "options": [
+        "建设中国特色社会主义法治体系，建设社会主义法治国家",
+        "实现全体人民直接行使国家权力",
+        "取消法律以德治国",
+        "只严格执法不需立法"
+      ],
+      "answer": [
+        "建设中国特色社会主义法治体系，建设社会主义法治国家"
+      ],
+      "explanation": [
+        "这是全面依法治国的总目标要求",
+        "其中科学立法是前提、严格执法是关键",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "全面依法治国|总目标"
+      ]
+    },
+    {
+      "id": "q_daode_11b_2_2_02",
+      "kp_id": "cnm_s_daode_11b_2_2",
+      "type": "fill",
+      "stem": "全面依法治国要求科学立法、严格执法、____司法、全民守法。",
+      "options": [],
+      "answer": [
+        "公正"
+      ],
+      "explanation": [
+        "公正司法是维护社会公平正义的最后一道防线",
+        "是全面依法治国要求的重要环节",
+        "所以填「公正」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "全面依法治国|要求"
+      ]
+    },
+    {
+      "id": "q_daode_11b_2_2_03",
+      "kp_id": "cnm_s_daode_11b_2_2",
+      "type": "judge",
+      "stem": "法律制定后不需要随着社会发展不断修改完善。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "法律需要随着经济社会发展和改革完善",
+        "及时修改不适应发展的规定",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "科学立法|立法完善"
+      ]
+    }
+  ]
+}

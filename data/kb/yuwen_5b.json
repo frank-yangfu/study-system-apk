@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "subject": "语文",
+    "book_id": "5b",
+    "stage": "小学",
+    "grade": "五年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yuwen_5b_1_1",
+      "name": "第一单元 童年往事",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 1,
+      "chapter": "第一单元 童年往事",
+      "section": "1.1 童年往事类文本",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5a_8_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·童年主题",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《祖父的园子》中的萧红回忆童年生活",
+        "《月是故乡明》中的思乡之情",
+        "《梅花魂》中的梅花与思乡",
+        "《童年的发现》中的幽默与自省"
+      ],
+      "confusions": [
+        "把《祖父的园子》的作者记成鲁迅",
+        "把《梅花魂》的国别弄错",
+        "误以为《童年的发现》写的是童年的欢乐"
+      ],
+      "typical_types": [
+        "课文内容概括",
+        "人物形象分析",
+        "主题情感把握"
+      ],
+      "mastery_signs": [
+        "能说出《祖父的园子》中「我」自由的身影",
+        "能概括《梅花魂》的思乡主题"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_5b_2_1",
+      "name": "第二单元 古典名著之旅",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 2,
+      "chapter": "第二单元 古典名著之旅",
+      "section": "2.1 走进古典名著",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·古典名著",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《草船借箭》出自《三国演义》",
+        "《景阳冈》出自《水浒传》",
+        "《猴王出世》出自《西游记》",
+        "《红楼春趣》出自《红楼梦》"
+      ],
+      "confusions": [
+        "把《草船借箭》当成《水浒传》情节",
+        "记错武松与鲁智深等人物",
+        "把《红楼春趣》与《黛玉进贾府》混淆"
+      ],
+      "typical_types": [
+        "名著常识",
+        "情节概括",
+        "人物形象分析"
+      ],
+      "mastery_signs": [
+        "能说出诸葛亮草船借箭的计策",
+        "能概括武松景阳冈打虎的经过"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_5b_3_1",
+      "name": "第三单元 综合性学习与习作",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 3,
+      "chapter": "第三单元 综合性学习与习作",
+      "section": "3.1 遨游汉字王国",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考·综合性学习",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "汉字是世界上最古老的文字之一",
+        "甲骨文是已发现的较早成熟文字",
+        "汉字演变经历甲骨文、金文、小篆、隶书、楷书",
+        "书法艺术有篆书、隶书、楷书、行书、草书"
+      ],
+      "confusions": [
+        "认为汉字只有简化后才美观",
+        "把甲骨文与金文顺序弄反",
+        "把行书与草书特点混淆"
+      ],
+      "typical_types": [
+        "汉字知识梳理",
+        "活动策划与设计",
+        "习作要点掌握"
+      ],
+      "mastery_signs": [
+        "能按顺序说出汉字书体演变",
+        "能设计一次汉字活动方案"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_5b_4_1",
+      "name": "第四单元 家国情怀与习作",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 4,
+      "chapter": "第四单元 家国情怀",
+      "section": "4.1 古诗三首与少年中国说",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·家国情怀",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《从军行》与《秋夜将晓出篱门迎凉有感》表达爱国之情",
+        "《闻官军收河南河北》抒发诗人闻捷报后的喜悦",
+        "《青山处处埋忠骨》表现毛泽东的丧子之痛与宽广胸襟",
+        "《少年中国说》提出少年强则国强"
+      ],
+      "confusions": [
+        "把《闻官军收河南河北》作者记成杜甫",
+        "误认为《青山处处埋忠骨》表现的是丧亲之悲",
+        "把《从军行》与《秋夜将晓》弄混"
+      ],
+      "typical_types": [
+        "名句默写",
+        "诗歌情感分析",
+        "人物形象与主旨把握"
+      ],
+      "mastery_signs": [
+        "能默写「黄沙百战穿金甲，不破楼兰终不还」",
+        "能说明《少年中国说》的核心论点"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_5b_5_1",
+      "name": "第五单元 说明文与习作",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 5,
+      "chapter": "第五单元 说明文",
+      "section": "5.1 说明文阅读与习作",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考·说明文",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "说明文分事物说明文与事理说明文",
+        "说明方法有举例子、列数字、作比较、打比方、分类别",
+        "说明文语言要求准确、严密",
+        "《太阳》与《松鼠》是经典说明文"
+      ],
+      "confusions": [
+        "把说明方法与修辞手法混淆",
+        "认为打比方只能用于散文",
+        "忽略说明文语言的准确性"
+      ],
+      "typical_types": [
+        "说明方法辨析",
+        "说明文内容概括",
+        "习作要点掌握"
+      ],
+      "mastery_signs": [
+        "能指出某句用了列数字并说明作用",
+        "能写出说明文的一段话"
+      ]
+    },
+    {
+      "id": "cnm_p_yuwen_5b_6_1",
+      "name": "第六单元 思维与习作",
+      "subject": "语文",
+      "stage": "小学",
+      "grade": "五年级下册",
+      "book_id": "5b",
+      "chapter_no": 6,
+      "chapter": "第六单元 思维与习作",
+      "section": "6.1 思维与习作",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yuwen_5b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学常考·思维习作",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "《自相矛盾》出自《韩非子》",
+        "《田忌赛马》说明善于思考的重要",
+        "《跳水》中船长命令孩子跳水救人",
+        "习作要学会用不同方法介绍一种事物"
+      ],
+      "confusions": [
+        "把《自相矛盾》当成《扁鹊见蔡桓公》",
+        "记错田忌赛马中谁赢了",
+        "认为《跳水》中船长犹豫不决"
+      ],
+      "typical_types": [
+        "文言文理解",
+        "寓意概括",
+        "思维方法分析"
+      ],
+      "mastery_signs": [
+        "能说出《田忌赛马》的孙膑对策",
+        "能说明《跳水》中船长命令的理由"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yuwen_5b_1_1_01",
+      "kp_id": "cnm_p_yuwen_5b_1_1",
+      "type": "single",
+      "stem": "《祖父的园子》的作者是（ ）",
+      "options": [
+        "萧红",
+        "鲁迅",
+        "老舍",
+        "冰心"
+      ],
+      "answer": [
+        "萧红"
+      ],
+      "explanation": [
+        "《祖父的园子》是萧红回忆童年生活的散文",
+        "作者用儿童视角写东北乡村的乐园",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "祖父的园子|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_1_1_02",
+      "kp_id": "cnm_p_yuwen_5b_1_1",
+      "type": "fill",
+      "stem": "《梅花魂》的作者是 ____，文中的华侨老人名叫洁如。",
+      "options": [],
+      "answer": [
+        "林徽因"
+      ],
+      "explanation": [
+        "《梅花魂》作者是林徽因",
+        "文中老人名叫洁如，寄托了海外游子的思乡之情",
+        "所以填「林徽因」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "梅花魂|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_1_1_03",
+      "kp_id": "cnm_p_yuwen_5b_1_1",
+      "type": "judge",
+      "stem": "《童年的发现》主要写的是作者童年生活的欢乐。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "课文主要写作者发现胚胎发育规律的趣事",
+        "其中包含幽默与自省，也带有当时理解的局限",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "童年的发现|主旨"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_2_1_01",
+      "kp_id": "cnm_p_yuwen_5b_2_1",
+      "type": "single",
+      "stem": "《草船借箭》这篇课文出自（ ）",
+      "options": [
+        "《三国演义》",
+        "《水浒传》",
+        "《西游记》",
+        "《红楼梦》"
+      ],
+      "answer": [
+        "《三国演义》"
+      ],
+      "explanation": [
+        "《草船借箭》节选自《三国演义》",
+        "写诸葛亮草船借箭的智慧与周瑜的气量",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "草船借箭|出处"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_2_1_02",
+      "kp_id": "cnm_p_yuwen_5b_2_1",
+      "type": "fill",
+      "stem": "《景阳冈》中打死老虎的英雄是 ____。",
+      "options": [],
+      "answer": [
+        "武松"
+      ],
+      "explanation": [
+        "《景阳冈》选自《水浒传》",
+        "武松在景阳冈喝十八碗酒上山打死猛虎",
+        "所以填「武松」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "景阳冈|人物"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_2_1_03",
+      "kp_id": "cnm_p_yuwen_5b_2_1",
+      "type": "judge",
+      "stem": "《猴王出世》讲的是孙悟空大闹天宫的故事。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "《猴王出世》讲石猴出世与拜师学艺",
+        "大闹天宫是《西游记》的另一个故事",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "猴王出世|情节"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_3_1_01",
+      "kp_id": "cnm_p_yuwen_5b_3_1",
+      "type": "single",
+      "stem": "我国已发现的较早的成熟文字是（ ）",
+      "options": [
+        "甲骨文",
+        "金文",
+        "小篆",
+        "隶书"
+      ],
+      "answer": [
+        "甲骨文"
+      ],
+      "explanation": [
+        "甲骨文是商代刻在龟甲兽骨上的文字",
+        "是我国已发现的较早的成熟文字",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "汉字|甲骨文"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_3_1_02",
+      "kp_id": "cnm_p_yuwen_5b_3_1",
+      "type": "fill",
+      "stem": "汉字的演变顺序是甲骨文、金文、小篆、____、楷书。",
+      "options": [],
+      "answer": [
+        "隶书"
+      ],
+      "explanation": [
+        "汉字演变经历甲骨文、金文、小篆、隶书、楷书等阶段",
+        "隶书是古字与今字的分水岭",
+        "所以填「隶书」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "汉字|演变"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_3_1_03",
+      "kp_id": "cnm_p_yuwen_5b_3_1",
+      "type": "judge",
+      "stem": "打比方是一种说明方法，专门用来把事物写得生动。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "打比方确实能使说明形象生动，但目的是说明事物特征",
+        "它属于说明方法而不是单纯修辞",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "说明方法|打比方"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_4_1_01",
+      "kp_id": "cnm_p_yuwen_5b_4_1",
+      "type": "single",
+      "stem": "诗句「黄沙百战穿金甲，不破楼兰终不还」的作者是（ ）",
+      "options": [
+        "王昌龄",
+        "李白",
+        "杜甫",
+        "陆游"
+      ],
+      "answer": [
+        "王昌龄"
+      ],
+      "explanation": [
+        "这两句出自王昌龄的《从军行》",
+        "表达戍边将士誓死报国的豪情",
+        "所以答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "从军行|作者"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_4_1_02",
+      "kp_id": "cnm_p_yuwen_5b_4_1",
+      "type": "fill",
+      "stem": "补写名句：剑外忽传收蓟北，________。",
+      "options": [],
+      "answer": [
+        "初闻涕泪满衣裳"
+      ],
+      "explanation": [
+        "《闻官军收河南河北》原句为「剑外忽传收蓟北，初闻涕泪满衣裳」",
+        "诗人抒发闻捷报后的惊喜与悲喜交集",
+        "所以填「初闻涕泪满衣裳」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "闻官军收河南河北|默写"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_4_1_03",
+      "kp_id": "cnm_p_yuwen_5b_4_1",
+      "type": "judge",
+      "stem": "《青山处处埋忠骨》主要表现了毛泽东因丧子而悲痛欲绝。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "课文既写毛泽东的丧子之痛，也展现他顾全大局的宽广胸襟",
+        "悲痛但不被悲痛淹没才是主旨所在",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "青山处处埋忠骨|主旨"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_5_1_01",
+      "kp_id": "cnm_p_yuwen_5b_5_1",
+      "type": "single",
+      "stem": "「赵州桥长 50.82 米，是世界最长的石拱桥」这句话使用的说明方法是（ ）",
+      "options": [
+        "列数字",
+        "打比方",
+        "作比较",
+        "举例子"
+      ],
+      "answer": [
+        "列数字"
+      ],
+      "explanation": [
+        "句中给出具体数据 50.82 米，用准确数据说明特点",
+        "这属于列数字的说明方法",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "说明方法|列数字"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_5_1_02",
+      "kp_id": "cnm_p_yuwen_5b_5_1",
+      "type": "fill",
+      "stem": "说明文语言的基本要求是准确和 ____。",
+      "options": [],
+      "answer": [
+        "严密"
+      ],
+      "explanation": [
+        "说明文以说明事物特征为主",
+        "语言要求准确严密，不能含混",
+        "所以填「严密」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "说明文|语言要求"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_5_1_03",
+      "kp_id": "cnm_p_yuwen_5b_5_1",
+      "type": "judge",
+      "stem": "说明文只讲科学性，可以完全不讲生动性。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "说明文可以借助修辞增强生动性",
+        "如打比方能使抽象事理更形象",
+        "生动性不损害科学性，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "说明文|生动性"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_6_1_01",
+      "kp_id": "cnm_p_yuwen_5b_6_1",
+      "type": "single",
+      "stem": "《自相矛盾》出自（ ）",
+      "options": [
+        "《韩非子》",
+        "《孟子》",
+        "《战国策》",
+        "《左传》"
+      ],
+      "answer": [
+        "《韩非子》"
+      ],
+      "explanation": [
+        "《自相矛盾》选自《韩非子·难一》",
+        "用寓言讽刺说话做事前后抵触",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "自相矛盾|出处"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_6_1_02",
+      "kp_id": "cnm_p_yuwen_5b_6_1",
+      "type": "fill",
+      "stem": "《田忌赛马》中帮助田忌取胜的是 ____。",
+      "options": [],
+      "answer": [
+        "孙膑"
+      ],
+      "explanation": [
+        "《田忌赛马》写孙膑为田忌制定赛马策略",
+        "孙膑用调整出场顺序的办法取胜",
+        "所以填「孙膑」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "田忌赛马|人物"
+      ]
+    },
+    {
+      "id": "q_yuwen_5b_6_1_03",
+      "kp_id": "cnm_p_yuwen_5b_6_1",
+      "type": "judge",
+      "stem": "《跳水》中船长迟迟不敢下令，是因为他犹豫不决、不知所措。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "船长经过短暂权衡果断下令孩子跳水",
+        "因为他判断没有时间实施其他营救手段",
+        "体现其遇事沉着、果断，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "跳水|船长形象"
+      ]
+    }
+  ]
+}

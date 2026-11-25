@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "12b",
+    "stage": "高中",
+    "grade": "高三下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_s_yingyu_12b_1_1",
+      "name": "阅读理解与信息提取",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第一单元 阅读理解",
+      "section": "1.1 细节理解与主旨大意",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12a_5_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·阅读理解",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "细节理解题答案依据原文，可通过同义替换定位",
+        "主旨大意题需概括全文而非某一段",
+        "推理判断题不能超出原文提供的依据",
+        "词义猜测题要结合上下文与构词法推断"
+      ],
+      "confusions": [
+        "凭个人感觉选答案而不回到原文",
+        "把选项中原文没提到的内容当作正确推断",
+        "忽略题干中的限定词"
+      ],
+      "typical_types": [
+        "细节定位与同义替换",
+        "主旨概括",
+        "推理判断与词义猜测"
+      ],
+      "mastery_signs": [
+        "能指出题干在原文中的定位句",
+        "能说明干扰项常见的两种设置方式"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12b_1_2",
+      "name": "完形填空的上下文推断",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 1,
+      "chapter": "第二单元 完形填空",
+      "section": "2.1 语境与固定搭配",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·完形填空",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "完形填空考查语境理解、固定搭配与词义辨析",
+        "空前空后往往提供提示信息",
+        "动词要看主谓一致与时态语态",
+        "形容词与副词要注意修饰对象"
+      ],
+      "confusions": [
+        "只凭语感不结合上下文",
+        "忽略搭配固定用法",
+        "主谓一致与时态判断失误"
+      ],
+      "typical_types": [
+        "语境线索分析",
+        "固定搭配运用",
+        "词义辨析"
+      ],
+      "mastery_signs": [
+        "能利用上下文的转折与因果关系推断",
+        "能识别常见的固定搭配"
+      ]
+    },
+    {
+      "id": "cnm_s_yingyu_12b_2_1",
+      "name": "语法填空与写作应用文",
+      "subject": "英语",
+      "stage": "高中",
+      "grade": "高三下册",
+      "book_id": "12b",
+      "chapter_no": 2,
+      "chapter": "第三单元 语法与写作",
+      "section": "3.1 语法填空与应用文",
+      "prerequisites": [
+        {
+          "id": "cnm_s_yingyu_12b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "高考高频·语法填空",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "有提示词的填空考查词形变化",
+        "无提示词的填空考查时态语态与主谓一致",
+        "应用文写作要覆盖所有要点并使用得体的连接词",
+        "应用文格式包含称呼、正文与结尾"
+      ],
+      "confusions": [
+        "时态与主谓一致判断失误",
+        "遗漏提示词所要求的词形变化",
+        "应用文漏写要点或格式不规范"
+      ],
+      "typical_types": [
+        "词形变化题",
+        "时态语态与主谓一致",
+        "应用文格式与要点覆盖"
+      ],
+      "mastery_signs": [
+        "能根据句意与谓语判断谓语动词形式",
+        "能列出应用文的三部分结构"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_12b_1_1_01",
+      "kp_id": "cnm_s_yingyu_12b_1_1",
+      "type": "single",
+      "stem": "阅读理解中做主旨大意题时，正确做法是（ ）",
+      "options": [
+        "通读全文后概括各段核心意思再综合",
+        "只看第一段就下结论",
+        "选择含有具体数字的选项",
+        "选择最长���选项"
+      ],
+      "answer": [
+        "通读全文后概括各段核心意思再综合"
+      ],
+      "explanation": [
+        "主旨大意题要求概括全文而非局部",
+        "各段核心意思综合后才得到主旨",
+        "含具体数字的选项往往只是细节，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "阅读理解|主旨大意"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_1_1_02",
+      "kp_id": "cnm_s_yingyu_12b_1_1",
+      "type": "fill",
+      "stem": "做细节理解题时，最有效的方法是在原文中找到与题干对应的 ____ 句。",
+      "options": [],
+      "answer": [
+        "定位"
+      ],
+      "explanation": [
+        "细节题答案一定来自原文",
+        "先在原文定位相关句子再比对选项",
+        "所以填「定位」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "阅读理解|细节定位"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_1_1_03",
+      "kp_id": "cnm_s_yingyu_12b_1_1",
+      "type": "judge",
+      "stem": "推理判断题的正确选项可以包含原文没有直接提到但合理推论出的内容。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "推理判断题允许合理推断但不能凭空发挥",
+        "推断必须以原文提供的依据为基础",
+        "所以命题正确"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "阅读理解|推理判断"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_1_2_01",
+      "kp_id": "cnm_s_yingyu_12b_1_2",
+      "type": "single",
+      "stem": "完形填空中考查固定搭配：She is very ____ with her spoken English.",
+      "options": [
+        "good",
+        "well",
+        "nice",
+        "kind"
+      ],
+      "answer": [
+        "good"
+      ],
+      "explanation": [
+        "be good at 表示擅长，与 with her spoken English 搭配",
+        "well 是副词不能修饰 be 动词后的形容词",
+        "所以答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空|固定搭配"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_1_2_02",
+      "kp_id": "cnm_s_yingyu_12b_1_2",
+      "type": "fill",
+      "stem": "完形填空中常借助上下文的 ____ 关系与因果关系来推断答案。",
+      "options": [],
+      "answer": [
+        "转折"
+      ],
+      "explanation": [
+        "上下文的转折、因果、并列等逻辑关系是重要线索",
+        "转折词后往往与前文意思相反",
+        "所以填「转折」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "完形填空|语境线索"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_1_2_03",
+      "kp_id": "cnm_s_yingyu_12b_1_2",
+      "type": "judge",
+      "stem": "完形填空可以只凭语感逐空选择，不必通读全文。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "完形填空强调整体理解与上下文呼应",
+        "孤立看单句容易选到前后矛盾的答案",
+        "所以命题错误"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "完形填空|解题策略"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_2_1_01",
+      "kp_id": "cnm_s_yingyu_12b_2_1",
+      "type": "single",
+      "stem": "语法填空：I ____ to Xining three times since 2019.",
+      "options": [
+        "have been;have been",
+        "have been",
+        "has been",
+        "am"
+      ],
+      "answer": [
+        "have been"
+      ],
+      "explanation": [
+        "since 2019 表明动作持续到现在",
+        "主语 I 用现在完成时，have been to 表示去过某地多次",
+        "所以答案选 B"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "语法填空|现在完成时"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_2_1_02",
+      "kp_id": "cnm_s_yingyu_12b_2_1",
+      "type": "fill",
+      "stem": "语法填空中的无提示词填空主要考查时态、语态和 ____ 一致。",
+      "options": [],
+      "answer": [
+        "主谓"
+      ],
+      "explanation": [
+        "无提示词时无从推断词形变化",
+        "只能从句法关系入手",
+        "考查时态、语态与主谓一致，填「主谓」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "语法填空|主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_12b_2_1_03",
+      "kp_id": "cnm_s_yingyu_12b_2_1",
+      "type": "judge",
+      "stem": "应用文写作只需表达清楚一件事即可，不必覆盖全部要点。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "应用文评分要求覆盖所有给定要点",
+        "遗漏要点会直接扣分",
+        "同时要注意语言准确与格式规范",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "应用文|要点覆盖"
+      ]
+    }
+  ]
+}

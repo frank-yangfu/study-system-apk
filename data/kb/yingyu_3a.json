@@ -1,0 +1,1442 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "3a",
+    "stage": "小学",
+    "grade": "三年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_p_yingyu_3a_1_1",
+      "name": "问候与自我介绍",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 1,
+      "chapter": "第一单元 Hello!",
+      "section": "Unit 1 Hello! Part A Let's talk",
+      "prerequisites": [],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·问候与姓名",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "见面的常用问候语有 Hello! / Hi! / Good morning!",
+        "问名字用 What's your name?，答语 My name is ... 或 I'm ...",
+        "初次见面说 Nice to meet you.，答语是 Nice to meet you, too.",
+        "Good morning 用于上午，Good night 是晚上道别或睡前用语"
+      ],
+      "confusions": [
+        "把 Good night 当成晚上见面问好，实际是道别语",
+        "答 What's your name? 时误用 I'm fine, thank you.",
+        "把 Nice to meet you. 与 How are you? 的答语混用"
+      ],
+      "typical_types": [
+        "选择恰当的问候语",
+        "补全自我介绍句型",
+        "判断情景交际用语是否恰当"
+      ],
+      "mastery_signs": [
+        "能对 What's your name? 答出 My name is Lily.",
+        "能分辨 Good morning 与 Good night 的使用场合"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_1_2",
+      "name": "文具词汇与 This is ... 句型",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 1,
+      "chapter": "第一单元 Hello!",
+      "section": "Unit 1 Hello! Part B Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·文具与介绍",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "文具类单词：ruler 尺子、eraser 橡皮、crayon 蜡笔、pencil 铅笔、bag 书包",
+        "还有 pen 钢笔、pencil box 铅笔盒、book 书",
+        "This is ... 用来介绍离自己较近的人或物",
+        "eraser 以元音音素开头，前面用 an"
+      ],
+      "confusions": [
+        "把 pencil box 写成一个词 pencilbox",
+        "把 eraser 前面的冠词写成 a",
+        "把 crayon（蜡笔）与 pencil（铅笔）混淆"
+      ],
+      "typical_types": [
+        "看中文选单词",
+        "用 This is ... 补全句子",
+        "判断文具单词的词义"
+      ],
+      "mastery_signs": [
+        "能正确拼写 ruler、eraser、crayon、pencil、bag",
+        "能说 This is my pencil box."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_2_1",
+      "name": "颜色词汇与 What colour 句型",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 2,
+      "chapter": "第二单元 Colours",
+      "section": "Unit 2 Colours Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·颜色问答",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "颜色单词：red 红、green 绿、yellow 黄、blue 蓝",
+        "还有 black 黑、brown 棕、white 白、orange 橙",
+        "问颜色用 What colour is it?，答语 It's + 颜色",
+        "颜色词作表语时前面不加 a"
+      ],
+      "confusions": [
+        "答颜色时说 It's a red.，多加了冠词 a",
+        "把 orange（橙色）与 yellow 混淆",
+        "问颜色错用 What's colour"
+      ],
+      "typical_types": [
+        "看实物颜色选单词",
+        "补全颜色问答",
+        "判断颜色词使用是否正确"
+      ],
+      "mastery_signs": [
+        "能说出 red、green、yellow、blue 等 8 个颜色词",
+        "能对 What colour is it? 正确作答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_2_2",
+      "name": "I see ... 与颜色描述",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 2,
+      "chapter": "第二单元 Colours",
+      "section": "Unit 2 Colours Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·描述颜色",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "I see ... 意为「我看见……」，用来描述看到的颜色或物品",
+        "black and white 表示黑白相间的颜色组合",
+        "It's + 颜色 用来回答单数物品的颜色",
+        "They are + 颜色 用于回答复数物品"
+      ],
+      "confusions": [
+        "把 I see red 译成「我看见红钢笔」，漏掉 a red pen",
+        "问单数物品时用 They are 作答",
+        "把 and 连接的两种颜色顺序读反后误判"
+      ],
+      "typical_types": [
+        "翻译颜色描述句",
+        "选择正确的颜色答语",
+        "补全 It's ... 句型"
+      ],
+      "mastery_signs": [
+        "能译出 I see black and white.",
+        "能区分 It's 与 They are 的答语"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_3_1",
+      "name": "身体部位词汇与 my 的用法",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Look at me!",
+      "section": "Unit 3 Look at me! Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·身体部位",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "身体部位：face 脸、ear 耳朵、eye 眼睛、nose 鼻子、mouth 嘴",
+        "还有 arm 胳膊、hand 手、head 头、body 身体、leg 腿、foot 脚",
+        "my 是形容词性物主代词，后直接接名词",
+        "foot 的复数是 feet，eye 的复数是 eyes"
+      ],
+      "confusions": [
+        "把 foot 的复数写成 foots",
+        "my 后面多加 the，如 my the nose",
+        "把 ear 与 eye 的读音和词义混淆"
+      ],
+      "typical_types": [
+        "看中文选身体部位单词",
+        "用 my 补全句子",
+        "区分单复数形式"
+      ],
+      "mastery_signs": [
+        "能说出 10 个以上身体部位单词",
+        "能说 This is my head. / These are my eyes."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_3_2",
+      "name": "祈使句指令 Touch your ... / Show me ...",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 3,
+      "chapter": "第三单元 Look at me!",
+      "section": "Unit 3 Look at me! Part B Let's do",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·课堂指令",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "祈使句以动词原形开头，省略主语 you",
+        "Touch your nose. 意为「摸摸你的鼻子」",
+        "Show me your pen. 意为「给我看看你的钢笔」",
+        "Close your eyes. 与 Open your eyes. 意思相反"
+      ],
+      "confusions": [
+        "把 act like 译成「喜欢」",
+        "指令中漏掉 your，说成 Touch nose",
+        "把 close（闭上）与 open（睁开）弄反"
+      ],
+      "typical_types": [
+        "按指令选择动作",
+        "补全祈使句",
+        "判断指令译文是否正确"
+      ],
+      "mastery_signs": [
+        "能听懂并做出 Close your eyes. 等指令",
+        "能写出 Show me your ruler."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_4_1",
+      "name": "动物词汇与 What's this? 问答",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 4,
+      "chapter": "第四单元 We love animals",
+      "section": "Unit 4 We love animals Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·动物词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "动物单词：duck 鸭子、pig 猪、cat 猫、bear 熊、elephant 大象",
+        "还有 monkey 猴子、bird 鸟、tiger 老虎、panda 熊猫",
+        "What's this? 问单数物品，答语 It's a + 名词",
+        "可数名词单数前要加 a 或 an"
+      ],
+      "confusions": [
+        "答语漏掉冠词，说成 It's duck",
+        "把 monkey 的复数写成 monkys",
+        "把 bear（熊）与 bird（鸟）混淆"
+      ],
+      "typical_types": [
+        "看中文选动物单词",
+        "补全 What's this? 问答",
+        "判断名词单复数"
+      ],
+      "mastery_signs": [
+        "能拼写 9 个动物单词",
+        "能对 What's this? 答 It's a duck."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_4_2",
+      "name": "Act like ... 与动物特征描述",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 4,
+      "chapter": "第四单元 We love animals",
+      "section": "Unit 4 We love animals Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·模仿与描述",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Act like a monkey. 意为「模仿猴子的动作」",
+        "act like 意为「像……那样做」",
+        "Look at the elephant. 意为「看那头大象」",
+        "It's so big. 中的 so 意为「如此、这么」"
+      ],
+      "confusions": [
+        "把 Act like 理解成「喜欢」",
+        "描述动物特征时把 long nose 与 long neck 弄混",
+        "忽略 It's 中 it 指代前文动物"
+      ],
+      "typical_types": [
+        "按指令做动作",
+        "补全动物描述句",
+        "判断动物特征描述"
+      ],
+      "mastery_signs": [
+        "能译出 Act like a duck.",
+        "能用 It has a long nose. 描述大象"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_5_1",
+      "name": "食物词汇与 I'd like ...",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Let's eat!",
+      "section": "Unit 5 Let's eat! Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·食物词汇",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "食物单词：bread 面包、juice 果汁、egg 鸡蛋、milk 牛奶",
+        "还有 water 水、cake 蛋糕、fish 鱼、rice 米饭",
+        "I'd like ... 意为「我想要……」，是礼貌表达",
+        "bread、juice、milk、rice 是不可数名词，不加 s"
+      ],
+      "confusions": [
+        "把不可数名词 rice 写成 rices",
+        "把 juice（果汁）与 milk（牛奶）混淆",
+        "I'd like 后面漏掉 some"
+      ],
+      "typical_types": [
+        "看中文选食物单词",
+        "用 I'd like 补全句子",
+        "判断可数与否"
+      ],
+      "mastery_signs": [
+        "能拼写 8 个食物单词",
+        "能说 I'd like some juice."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_5_2",
+      "name": "招待与请求 Have some ... / Can I have ...?",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 5,
+      "chapter": "第五单元 Let's eat!",
+      "section": "Unit 5 Let's eat! Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·餐桌交际",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "Have some bread. 意为「吃点面包吧」，用于招待别人",
+        "Can I have some water? 意为「我可以喝点水吗」，用于请求",
+        "肯定答语 Sure. Here you are. 意为「当然，给你」",
+        "接受别人给的食物要说 Thank you."
+      ],
+      "confusions": [
+        "把 Have some ... 当成「我想要」，与 I'd like 混用",
+        "请求句型漏掉 Can，写成 I have some water?",
+        "把 Here you are. 译成「你在这里」"
+      ],
+      "typical_types": [
+        "选择恰当的招待用语",
+        "补全请求与应答",
+        "判断餐桌交际是否得体"
+      ],
+      "mastery_signs": [
+        "能用 Have some ... 招待客人",
+        "能对 Can I have ...? 作出 Here you are. 的应答"
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_6_1",
+      "name": "数字 1-10 与 How many 问答",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 6,
+      "chapter": "第六单元 Happy birthday!",
+      "section": "Unit 6 Happy birthday! Part A Let's learn",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_5_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "小学高频·数字与数量",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "1-10 的英语：one, two, three, four, five, six, seven, eight, nine, ten",
+        "How many ...? 用来询问数量，后接可数名词复数",
+        "答语直接给数字，也可说数字 + 名词复数",
+        "How many books? 答 Five books."
+      ],
+      "confusions": [
+        "How many 后面的名词忘了用复数",
+        "把 eight（8）与 eleven（11）混淆",
+        "答数量时写 five book，漏掉复数 s"
+      ],
+      "typical_types": [
+        "数字与英文互译",
+        "补全 How many 问答",
+        "判断数量表达"
+      ],
+      "mastery_signs": [
+        "能顺序背出 1-10 的英文",
+        "能对 How many plates? 答 Five."
+      ]
+    },
+    {
+      "id": "cnm_p_yingyu_3a_6_2",
+      "name": "年龄与生日祝福",
+      "subject": "英语",
+      "stage": "小学",
+      "grade": "三年级上册",
+      "book_id": "3a",
+      "chapter_no": 6,
+      "chapter": "第六单元 Happy birthday!",
+      "section": "Unit 6 Happy birthday! Part B Let's talk",
+      "prerequisites": [
+        {
+          "id": "cnm_p_yingyu_3a_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "小学中频·年龄与祝福",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "How old are you? 意为「你几岁了？」，问年龄",
+        "答语 I'm + 数字，如 I'm six.",
+        "Happy birthday! 意为「生日快乐！」，答语常为 Thank you.",
+        "How old 问年龄，How many 问数量"
+      ],
+      "confusions": [
+        "把 How old 与 How many 混用",
+        "生日祝福答语错用 You're welcome.",
+        "答年龄时漏掉 I'm，只说 six 不完整"
+      ],
+      "typical_types": [
+        "补全年龄问答",
+        "选择生日祝福语",
+        "判断疑问词组用法"
+      ],
+      "mastery_signs": [
+        "能对 How old are you? 答 I'm six.",
+        "能在生日场合说 Happy birthday!"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_3a_1_01",
+      "kp_id": "cnm_p_yingyu_3a_1_1",
+      "type": "single",
+      "stem": "早上在校门口遇到英语老师，下面哪句问候语最恰当（ ）",
+      "options": [
+        "Good morning!",
+        "Good night!",
+        "Goodbye!",
+        "Thank you."
+      ],
+      "answer": [
+        "Good morning!"
+      ],
+      "explanation": [
+        "早上见面用 Good morning! 问候，答语也是 Good morning!。",
+        "Good night! 是晚上道别或睡前说的话，不能用于早上。",
+        "Goodbye! 是告别语，Thank you. 表示感谢，都不合早上问候。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "问候语",
+        "Good morning",
+        "情景交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_1_02",
+      "kp_id": "cnm_p_yingyu_3a_1_1",
+      "type": "fill",
+      "stem": "你想告诉新同学「我叫李明」，补全句子：My name ____ Li Ming.",
+      "options": [],
+      "answer": [
+        "is",
+        "is."
+      ],
+      "explanation": [
+        "My name is ... 是自我介绍姓名的固定句型。",
+        "my name 是单数，be 动词要用 is，不能用 are。",
+        "中文姓名「李明」用拼音写作 Li Ming，姓在前名在后。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "自我介绍",
+        "My name is",
+        "be 动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_1_03",
+      "kp_id": "cnm_p_yingyu_3a_1_1",
+      "type": "single",
+      "stem": "同学 Amy 问你 What's your name?，下面哪个答语正确（ ）",
+      "options": [
+        "My name is Lily.",
+        "I'm fine, thank you.",
+        "Nice to meet you, too.",
+        "This is my bag."
+      ],
+      "answer": [
+        "My name is Lily."
+      ],
+      "explanation": [
+        "What's your name? 问的是名字，答语用 My name is + 名字。",
+        "I'm fine, thank you. 回答的是 How are you?，问的是近况。",
+        "Nice to meet you, too. 是 Nice to meet you. 的答语，答非所问。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "What's your name",
+        "答语选择",
+        "情景交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_1_04",
+      "kp_id": "cnm_p_yingyu_3a_1_2",
+      "type": "single",
+      "stem": "「橡皮」的英语单词是下面哪一个（ ）",
+      "options": [
+        "eraser",
+        "ruler",
+        "crayon",
+        "pencil"
+      ],
+      "answer": [
+        "eraser"
+      ],
+      "explanation": [
+        "eraser 意为「橡皮」，复数是 erasers。",
+        "ruler 是尺子，crayon 是蜡笔，pencil 是铅笔。",
+        "eraser 以元音音素开头，「一块橡皮」说 an eraser。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "文具词汇",
+        "eraser",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_1_05",
+      "kp_id": "cnm_p_yingyu_3a_1_2",
+      "type": "fill",
+      "stem": "向同学介绍自己的铅笔盒，补全句子：This is my ____.",
+      "options": [],
+      "answer": [
+        "pencil box",
+        "pencil-box",
+        "pencilbox"
+      ],
+      "explanation": [
+        "This is ... 用来介绍离自己较近的物品。",
+        "铅笔盒写作 pencil box，两个单词中间空一格。",
+        "my 表示「我的」，This is my pencil box 即「这是我的铅笔盒」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "This is",
+        "pencil box",
+        "介绍物品"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_1_06",
+      "kp_id": "cnm_p_yingyu_3a_1_2",
+      "type": "judge",
+      "stem": "判断：句子 This is my bag. 中的 bag 意思是「书包」，整句可译为「这是我的书包」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "bag 意为「包、书包」，This is my bag 就是「这是我的书包」。",
+        "This is 表示「这是」，my 表示「我的」，是主系表结构。",
+        "若指铅笔袋则用 pencil case，与 bag 不是同一个词。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "bag",
+        "句意翻译",
+        "主系表"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_2_01",
+      "kp_id": "cnm_p_yingyu_3a_2_1",
+      "type": "single",
+      "stem": "成熟的香蕉是什么颜色，对应的英语单词是（ ）",
+      "options": [
+        "yellow",
+        "blue",
+        "black",
+        "red"
+      ],
+      "answer": [
+        "yellow"
+      ],
+      "explanation": [
+        "香蕉成熟后是黄色的，黄色英语是 yellow。",
+        "blue 是蓝色，red 是红色，black 是黑色。",
+        "问颜色用 What colour is it?，答 It's yellow."
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "颜色词汇",
+        "yellow",
+        "生活常识"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_2_02",
+      "kp_id": "cnm_p_yingyu_3a_2_1",
+      "type": "fill",
+      "stem": "补全问答：— ____ colour is the ruler? — It's blue.",
+      "options": [],
+      "answer": [
+        "What",
+        "what"
+      ],
+      "explanation": [
+        "对颜色提问用 What colour ...? 句型。",
+        "答语 It's blue 说明问的是颜色，blue 是蓝色。",
+        "What 位于句首，首字母必须大写，句末用问号。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "What colour",
+        "提问词",
+        "颜色问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_2_03",
+      "kp_id": "cnm_p_yingyu_3a_2_1",
+      "type": "single",
+      "stem": "句子 It's black and white. 描述的是哪两种颜色（ ）",
+      "options": [
+        "黑色和白色",
+        "黑色和红色",
+        "蓝色和白色",
+        "黄色和黑色"
+      ],
+      "answer": [
+        "黑色和白色"
+      ],
+      "explanation": [
+        "black 是黑色，white 是白色，and 连接两种颜色。",
+        "It's black and white 意为「它是黑白相间的」。",
+        "熊猫 panda 就是 black and white 的动物。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "black and white",
+        "颜色组合",
+        "句意理解"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_2_04",
+      "kp_id": "cnm_p_yingyu_3a_2_2",
+      "type": "judge",
+      "stem": "判断：句子 I see red. 的意思是「我看见红色」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "see 意为「看见」，I see 相当于「我看见、我看到」。",
+        "red 是红色，I see red 可译作「我看见红色」。",
+        "若说 I see a red pen，才指「我看见一支红色的钢笔」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "I see",
+        "句意翻译",
+        "颜色描述"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_2_05",
+      "kp_id": "cnm_p_yingyu_3a_2_2",
+      "type": "single",
+      "stem": "老师举起一支绿色铅笔问 What colour is it?，你应当回答（ ）",
+      "options": [
+        "It's green.",
+        "It's a green.",
+        "They are green.",
+        "Yes, it is."
+      ],
+      "answer": [
+        "It's green."
+      ],
+      "explanation": [
+        "问单数物品的颜色，答语用 It's + 颜色。",
+        "green 是绿色，颜色词作表语，前面不能加冠词 a。",
+        "They are green 用于复数物品；Yes, it is. 答的是 Is it ...? 问句。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "颜色答语",
+        "It's green",
+        "单复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_2_06",
+      "kp_id": "cnm_p_yingyu_3a_2_2",
+      "type": "fill",
+      "stem": "补全对话：— What colour is your bag? — ____ red.",
+      "options": [],
+      "answer": [
+        "It's",
+        "It is",
+        "it's"
+      ],
+      "explanation": [
+        "答句中主语用 it 指代上句里的 your bag。",
+        "It's 是 It is 的缩写，后面直接接颜色 red。",
+        "完整答句为 It's red，意为「它是红色的」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "It's red",
+        "缩写",
+        "指代"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_3_01",
+      "kp_id": "cnm_p_yingyu_3a_3_1",
+      "type": "single",
+      "stem": "我们用来「看」东西的身体部位，英语单词是（ ）",
+      "options": [
+        "eye",
+        "ear",
+        "nose",
+        "mouth"
+      ],
+      "answer": [
+        "eye"
+      ],
+      "explanation": [
+        "eye 意为「眼睛」，用来看东西，复数是 eyes。",
+        "ear 是耳朵管听，nose 是鼻子管闻，mouth 是嘴。",
+        "「两只眼睛」说 two eyes，注意用复数形式。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "身体部位",
+        "eye",
+        "功能辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_3_02",
+      "kp_id": "cnm_p_yingyu_3a_3_1",
+      "type": "fill",
+      "stem": "补全句子：This is my ____.（这是我的鼻子）",
+      "options": [],
+      "answer": [
+        "nose"
+      ],
+      "explanation": [
+        "鼻子是 nose，This is my nose 意为「这是我的鼻子」。",
+        "my 是形容词性物主代词，后面直接接名词，不能再加 the。",
+        "鼻子的复数 noses 指多个鼻子，这里只有一个。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "身体部位",
+        "nose",
+        "my 的用法"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_3_03",
+      "kp_id": "cnm_p_yingyu_3a_3_1",
+      "type": "single",
+      "stem": "下面哪个单词表示「手」，它的复数是 hands（ ）",
+      "options": [
+        "hand",
+        "head",
+        "leg",
+        "foot"
+      ],
+      "answer": [
+        "hand"
+      ],
+      "explanation": [
+        "hand 意为「手」，复数是 hands。",
+        "head 是头，leg 是腿，foot 是脚且复数为 feet。",
+        "Touch your hand 意为「摸摸你的手」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "hand",
+        "身体部位",
+        "复数"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_3_04",
+      "kp_id": "cnm_p_yingyu_3a_3_2",
+      "type": "single",
+      "stem": "英语课上老师说 Touch your nose.，这时你应当（ ）",
+      "options": [
+        "摸摸鼻子",
+        "摸摸耳朵",
+        "闭上眼睛",
+        "张开嘴巴"
+      ],
+      "answer": [
+        "摸摸鼻子"
+      ],
+      "explanation": [
+        "touch 意为「触摸」，your nose 意为「你的鼻子」。",
+        "Touch your nose 就是「摸摸你的鼻子」。",
+        "ear 是耳朵，eye 是眼睛，mouth 是嘴，都不是 nose。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "课堂指令",
+        "Touch your",
+        "动作理解"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_3_05",
+      "kp_id": "cnm_p_yingyu_3a_3_2",
+      "type": "fill",
+      "stem": "按中文提示补全句子：____ me your pen.（给我看看你的钢笔）",
+      "options": [],
+      "answer": [
+        "Show",
+        "show"
+      ],
+      "explanation": [
+        "Show me ... 是「给我看看……」的固定说法。",
+        "show 意为「展示、给……看」，位于句首要大写为 Show。",
+        "Show me your pen 是祈使句，省略了主语 you。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Show me",
+        "祈使句",
+        "课堂用语"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_3_06",
+      "kp_id": "cnm_p_yingyu_3a_3_2",
+      "type": "judge",
+      "stem": "判断：英语课堂指令 Close your eyes. 的意思是「闭上眼睛」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "close 意为「闭上、关上」，eyes 是 eye 的复数。",
+        "your eyes 指「你的眼睛」，Close your eyes 即「闭上眼睛」。",
+        "「睁开眼睛」是 Open your eyes，open 与 close 意思相反。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Close your eyes",
+        "指令翻译",
+        "反义词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_4_01",
+      "kp_id": "cnm_p_yingyu_3a_4_1",
+      "type": "single",
+      "stem": "「熊猫」的英语单词是下面哪一个（ ）",
+      "options": [
+        "panda",
+        "tiger",
+        "monkey",
+        "elephant"
+      ],
+      "answer": [
+        "panda"
+      ],
+      "explanation": [
+        "panda 意为「熊猫」，是中国的国宝动物。",
+        "tiger 是老虎，monkey 是猴子，elephant 是大象。",
+        "panda 的复数是 pandas，如 two pandas。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "动物词汇",
+        "panda",
+        "词义辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_4_02",
+      "kp_id": "cnm_p_yingyu_3a_4_1",
+      "type": "fill",
+      "stem": "补全问答：— What's this? — ____ a duck.",
+      "options": [],
+      "answer": [
+        "It's",
+        "It is",
+        "it's"
+      ],
+      "explanation": [
+        "What's this? 问「这是什么？」，答语用 It's a + 名词。",
+        "duck 是鸭子，可数名词单数前要加冠词 a。",
+        "完整答句为 It's a duck，意为「它是一只鸭子」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "What's this",
+        "It's a",
+        "冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_4_03",
+      "kp_id": "cnm_p_yingyu_3a_4_1",
+      "type": "single",
+      "stem": "句子 I have a cat. 中 cat 的意思是（ ）",
+      "options": [
+        "猫",
+        "狗",
+        "鸟",
+        "猪"
+      ],
+      "answer": [
+        "猫"
+      ],
+      "explanation": [
+        "cat 意为「猫」，复数是 cats。",
+        "dog 是狗，bird 是鸟，pig 是猪。",
+        "I have a cat 意为「我有一只猫」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "cat",
+        "词义",
+        "I have"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_4_04",
+      "kp_id": "cnm_p_yingyu_3a_4_2",
+      "type": "judge",
+      "stem": "判断：指令 Act like a monkey. 的意思是「模仿猴子的动作」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "act like 意为「像……那样做、模仿」。",
+        "monkey 是猴子，Act like a monkey 即「模仿猴子」。",
+        "课堂常用 Act like a duck 等指令做动物模仿游戏。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Act like",
+        "指令",
+        "动词短语"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_4_05",
+      "kp_id": "cnm_p_yingyu_3a_4_2",
+      "type": "single",
+      "stem": "大象 elephant 最显著的身体特征是（ ）",
+      "options": [
+        "长鼻子",
+        "长脖子",
+        "黑白条纹",
+        "会飞的翅膀"
+      ],
+      "answer": [
+        "长鼻子"
+      ],
+      "explanation": [
+        "elephant 意为「大象」，最显著的特征是长鼻子 long nose。",
+        "长脖子的是 giraffe（长颈鹿），黑白条纹的是 zebra（斑马）。",
+        "会飞的动物如 bird，与 elephant 都不是一类。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "elephant",
+        "动物特征",
+        "常识结合"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_4_06",
+      "kp_id": "cnm_p_yingyu_3a_4_2",
+      "type": "fill",
+      "stem": "补全句子：Look at the ____. It's so big.（看那头大象，它好大）",
+      "options": [],
+      "answer": [
+        "elephant"
+      ],
+      "explanation": [
+        "由中文「看那头大象」可知空格应填 elephant。",
+        "Look at ... 意为「看……」，the 后接具体的名词。",
+        "It's so big 中的 it 指代前文的 the elephant。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "elephant",
+        "Look at",
+        "指代"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_5_01",
+      "kp_id": "cnm_p_yingyu_3a_5_1",
+      "type": "single",
+      "stem": "早餐常喝的白色饮品，其英语单词是（ ）",
+      "options": [
+        "milk",
+        "juice",
+        "water",
+        "bread"
+      ],
+      "answer": [
+        "milk"
+      ],
+      "explanation": [
+        "milk 意为「牛奶」，是白色的饮品。",
+        "juice 是果汁，water 是水，bread 是面包。",
+        "「一杯牛奶」说 a glass of milk。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "食物词汇",
+        "milk",
+        "生活常识"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_5_02",
+      "kp_id": "cnm_p_yingyu_3a_5_1",
+      "type": "fill",
+      "stem": "补全句子：I'd like some ____.（我想要一些果汁）",
+      "options": [],
+      "answer": [
+        "juice"
+      ],
+      "explanation": [
+        "I'd like ... 意为「我想要……」，是礼貌的说法。",
+        "juice 意为果汁，some 后接不可数名词，不加 s。",
+        "I'd like some juice 也可说 Can I have some juice?"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "I'd like",
+        "juice",
+        "不可数名词"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_5_03",
+      "kp_id": "cnm_p_yingyu_3a_5_1",
+      "type": "single",
+      "stem": "下面表示「米饭」的单词是哪一个（ ）",
+      "options": [
+        "rice",
+        "fish",
+        "egg",
+        "cake"
+      ],
+      "answer": [
+        "rice"
+      ],
+      "explanation": [
+        "rice 意为「米饭、大米」，是不可数名词。",
+        "fish 是鱼，egg 是鸡蛋，cake 是蛋糕。",
+        "「一碗米饭」说 a bowl of rice，词尾不加 s。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "rice",
+        "食物词汇",
+        "不可数"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_5_04",
+      "kp_id": "cnm_p_yingyu_3a_5_2",
+      "type": "single",
+      "stem": "你想请同学吃点面包，下面哪句最恰当（ ）",
+      "options": [
+        "Have some bread.",
+        "I'd like some bread.",
+        "How old are you?",
+        "What's your name?"
+      ],
+      "answer": [
+        "Have some bread."
+      ],
+      "explanation": [
+        "Have some ... 意为「吃、喝点……」，用来招待别人。",
+        "bread 是面包，不可数名词，词尾不加 s。",
+        "I'd like some bread. 是「我想要点面包」，表达自己的需求。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Have some",
+        "招待用语",
+        "bread"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_5_05",
+      "kp_id": "cnm_p_yingyu_3a_5_2",
+      "type": "fill",
+      "stem": "你走进餐厅想喝点水，补全句子：____ I have some water?",
+      "options": [],
+      "answer": [
+        "Can",
+        "can",
+        "May",
+        "may"
+      ],
+      "explanation": [
+        "Can I have ...? 意为「我可以……吗？」，用于礼貌请求。",
+        "water 是水，不可数名词，前面用 some。",
+        "肯定答语是 Sure. Here you are. 意为「当然，给你」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Can I have",
+        "请求",
+        "water"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_5_06",
+      "kp_id": "cnm_p_yingyu_3a_5_2",
+      "type": "judge",
+      "stem": "判断：别人递给你食物说 Have some cake.，你可以回答 Thank you.。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "接受别人给的食物时要表示感谢，Thank you. 最常用。",
+        "Have some cake. 意为「吃点蛋糕吧」，是热情的招待。",
+        "更完整的答语可以是 Thank you. I'd like some."
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "Thank you",
+        "接受食物",
+        "餐桌交际"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_6_01",
+      "kp_id": "cnm_p_yingyu_3a_6_1",
+      "type": "single",
+      "stem": "数字「七」对应的英语单词是（ ）",
+      "options": [
+        "seven",
+        "six",
+        "eight",
+        "eleven"
+      ],
+      "answer": [
+        "seven"
+      ],
+      "explanation": [
+        "seven 意为「七」，在 1 到 10 中排第七。",
+        "six 是六，eight 是八，eleven 是十一。",
+        "数数顺序为 one, two, three, four, five, six, seven。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "数字",
+        "seven",
+        "1-10"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_6_02",
+      "kp_id": "cnm_p_yingyu_3a_6_1",
+      "type": "fill",
+      "stem": "补全答语：— How many books? — ____.（5 本）",
+      "options": [],
+      "answer": [
+        "Five",
+        "five",
+        "5",
+        "Five books",
+        "five books"
+      ],
+      "explanation": [
+        "How many 用来提问数量，答语直接给出数字。",
+        "5 的英语是 five，位于句首时可大写为 Five。",
+        "完整答句可说 Five books，books 必须用复数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "How many",
+        "five",
+        "数量问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_6_03",
+      "kp_id": "cnm_p_yingyu_3a_6_1",
+      "type": "single",
+      "stem": "生日蛋糕上插着 6 根蜡烛，表示「我六岁」，其中「6」的英语是（ ）",
+      "options": [
+        "six",
+        "seven",
+        "nine",
+        "ten"
+      ],
+      "answer": [
+        "six"
+      ],
+      "explanation": [
+        "6 的英语单词是 six，对应 6 根蜡烛。",
+        "seven 是 7，nine 是 9，ten 是 10。",
+        "回答 How old are you? 时说 I'm six，意为「我六岁」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "six",
+        "数字",
+        "生日情境"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_6_04",
+      "kp_id": "cnm_p_yingyu_3a_6_2",
+      "type": "fill",
+      "stem": "补全对话：— How old are you? — ____ six.（我六岁）",
+      "options": [],
+      "answer": [
+        "I'm",
+        "I am",
+        "i'm"
+      ],
+      "explanation": [
+        "How old are you? 意为「你几岁了？」，用来问年龄。",
+        "答语用 I'm + 数字，I'm 是 I am 的缩写。",
+        "I'm six 意为「我六岁」，与 6 根生日蜡烛对应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "How old",
+        "I'm six",
+        "年龄问答"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_6_05",
+      "kp_id": "cnm_p_yingyu_3a_6_2",
+      "type": "single",
+      "stem": "朋友今天过生日，你对他说的祝福语应当是（ ）",
+      "options": [
+        "Happy birthday!",
+        "Good morning!",
+        "How are you?",
+        "See you."
+      ],
+      "answer": [
+        "Happy birthday!"
+      ],
+      "explanation": [
+        "Happy birthday! 意为「生日快乐！」，是生日祝福语。",
+        "birthday 意为生日，happy 意为快乐的。",
+        "接受祝福时常答 Thank you.，表示谢意。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "Happy birthday",
+        "祝福语",
+        "birthday"
+      ]
+    },
+    {
+      "id": "q_yingyu_3a_6_06",
+      "kp_id": "cnm_p_yingyu_3a_6_2",
+      "type": "judge",
+      "stem": "判断：问数量用 How old，问年龄用 How many。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "How old 问的是年龄，如 How old are you? 你几岁。",
+        "How many 问的是数量，如 How many plates? 几个盘子。",
+        "两个疑问词组不能互换，否则答语会对不上。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "How old",
+        "How many",
+        "疑问词组"
+      ]
+    }
+  ]
+}

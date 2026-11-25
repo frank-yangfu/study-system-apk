@@ -1,0 +1,2225 @@
+{
+  "meta": {
+    "subject": "历史",
+    "book_id": "7a",
+    "stage": "初中",
+    "grade": "七年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_lishi_7a_1_1",
+      "name": "北京人与山顶洞人",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 史前时期",
+      "section": "中国境内早期人类与文明的起源",
+      "prerequisites": [],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·远古人类",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "北京人距今约 70 万—20 万年，发现于北京周口店龙骨山",
+        "北京人还保留猿的特征，能直立行走，使用打制石器，会使用天然火",
+        "山顶洞人距今约 3 万年，模样与现代人基本相同，已掌握磨光和钻孔技术",
+        "山顶洞人会人工取火，有审美观念，能缝制衣服"
+      ],
+      "confusions": [
+        "把北京人「使用天然火」与山顶洞人「人工取火」混为一谈",
+        "认为北京人已经会磨光钻孔，其实是山顶洞人的技术",
+        "记错两处遗址，都以为在周口店外的其他地点"
+      ],
+      "typical_types": [
+        "比较北京人与山顶洞人",
+        "根据特征判断属于哪一远古人类",
+        "判断生产技术早晚"
+      ],
+      "mastery_signs": [
+        "能说出北京人距今约 70 万—20 万年",
+        "能列出山顶洞人比北京人进步的 3 点表现"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_1_2",
+      "name": "原始农耕生活：河姆渡与半坡",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 史前时期",
+      "section": "原始农耕生活",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·原始农耕",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "河姆渡人距今约 7000 年，位于浙江余姚，种植水稻，住干栏式房屋",
+        "半坡居民距今约 6000 年，位于陕西西安半坡村，种植粟，住半地穴式房屋",
+        "干栏式房屋防潮通风，半地穴式房屋保暖，都与当地气候有关",
+        "河姆渡人使用骨耜，半坡居民制作彩陶，会纺织、制衣"
+      ],
+      "confusions": [
+        "把水稻与粟的种植者弄反：河姆渡种水稻，半坡种粟",
+        "把半地穴式房屋当成河姆渡人的住所",
+        "忘记两地分别代表长江流域与黄河流域"
+      ],
+      "typical_types": [
+        "判断农作物与遗址对应",
+        "解释房屋样式与气候的关系",
+        "比较南北方原始居民差异"
+      ],
+      "mastery_signs": [
+        "能说出水稻——河姆渡、粟——半坡的对应关系",
+        "能解释干栏式房屋适合南方潮湿环境的原因"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_1_3",
+      "name": "远古传说与早期国家产生",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 史前时期",
+      "section": "远古的传说",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_1_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·炎黄传说",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "炎帝与黄帝被尊为中华民族的人文初祖，海内外华人自称「炎黄子孙」",
+        "黄帝联合炎帝在阪泉之战打败炎帝，后在涿鹿之战打败蚩尤",
+        "尧舜禹实行禅让制，将部落联盟首领之位传给贤德之人",
+        "禹治水有功，采用疏导的方法，三过家门而不入"
+      ],
+      "confusions": [
+        "把禅让制当成世袭制，认为禹传位给自己的儿子",
+        "把涿鹿之战与阪泉之战的对象弄混：阪泉打炎帝，涿鹿打蚩尤",
+        "认为传说就是毫无依据的虚构，忽视传说蕴含的历史信息"
+      ],
+      "typical_types": [
+        "人文初祖的判断",
+        "禅让制的含义",
+        "传说与史实的区别"
+      ],
+      "mastery_signs": [
+        "能说出禅让制是传贤不传子",
+        "能讲出「炎黄子孙」说法的由来"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_2_1",
+      "name": "夏商周的更替",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 夏商周时期",
+      "section": "夏商周的更替",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_1_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·王朝更替",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "约公元前 2070 年，禹建立夏朝，这是中国历史上第一个王朝",
+        "启继承禹的位置，世袭制代替禅让制，「家天下」开始",
+        "约公元前 1600 年汤灭夏建商；公元前 1046 年牧野之战周武王灭商建周",
+        "西周灭亡于公元前 771 年；东周分春秋与战国两个阶段"
+      ],
+      "confusions": [
+        "把夏朝建立时间记成公元前 2070 年之前或之后的数字",
+        "把灭商建周的人说成周文王，其实是周武王",
+        "牧野之战与城濮之战等春秋战役混淆"
+      ],
+      "typical_types": [
+        "王朝建立时间排序",
+        "人物与事件对应",
+        "世袭制取代禅让制的意义"
+      ],
+      "mastery_signs": [
+        "能按顺序说出夏—商—西周的建立者与时间",
+        "能说出牧野之战发生在公元前 1046 年"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_2_2",
+      "name": "西周分封制",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 夏商周时期",
+      "section": "西周的制度",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·分封制",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "为稳定周初的政治形势，巩固疆土，周王根据血缘关系远近和功劳大小分封诸侯",
+        "诸侯需向周王进纳贡物，服从调兵，定期朝觐天子",
+        "分封制保证了周王朝对地方的控制，稳定了政局",
+        "分封的对象主要是宗亲、功臣以及先代贵族后裔"
+      ],
+      "confusions": [
+        "认为诸侯可以随意世袭地方官职而不必听命周王",
+        "把分封制与秦朝郡县制混淆",
+        "把分封的目的说成发展经济，其实是巩固统治"
+      ],
+      "typical_types": [
+        "分封制的内容与作用",
+        "诸侯义务的判断",
+        "分封制与郡县制比较"
+      ],
+      "mastery_signs": [
+        "能说出诸侯的两项以上义务",
+        "能说出分封制巩固了西周统治"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_2_3",
+      "name": "春秋争霸与战国变法",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 夏商周时期",
+      "section": "动荡的春秋与战国",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·春秋战国",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "春秋时期诸侯不再听从天子命令，齐桓公、晋文公、楚庄王等先后称霸",
+        "齐桓公任用管仲改革，提出「尊王攘夷」，成为春秋首霸",
+        "战国七雄是齐、楚、燕、韩、赵、魏、秦",
+        "战国时期著名的战役有桂陵之战、马陵之战、长平之战"
+      ],
+      "confusions": [
+        "把战国七雄的成员记漏或把「五霸」当成七雄",
+        "把长平之战的主角说成廉颇获胜，其实是赵括纸上谈兵导致赵军大败",
+        "忘记春秋与战国的分界大约在公元前 475 年"
+      ],
+      "typical_types": [
+        "春秋霸主的判断",
+        "战国七雄的方位记忆",
+        "战役与人物对应"
+      ],
+      "mastery_signs": [
+        "能完整写出战国七雄名称",
+        "能说出齐桓公成为首霸的原因"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_2_4",
+      "name": "铁农具牛耕与商鞅变法",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 夏商周时期",
+      "section": "社会变化与商鞅变法",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·商鞅变法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "春秋后期铁制农具和牛耕出现，促进了农业上的深耕细作",
+        "公元前 356 年，秦孝公任用商鞅主持变法",
+        "商鞅变法内容：政治上确立县制，废除贵族世袭特权；经济上废除井田制，允许土地自由买卖；军事上奖励军功",
+        "商鞅变法使秦国国力增强，为以后秦统一全国奠定了基础"
+      ],
+      "confusions": [
+        "把变法时间记成公元前 356 年以外的其他年份",
+        "认为变法得到贵族拥护，其实损害旧贵族利益，「作法自毙」反映阻力",
+        "把奖励军功与奖励耕织的作用混淆"
+      ],
+      "typical_types": [
+        "商鞅变法的内容归类",
+        "变法影响的评价",
+        "生产工具变化的判断"
+      ],
+      "mastery_signs": [
+        "能说出变法 3 条以上内容",
+        "能说明变法为秦统一奠定基础"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_2_5",
+      "name": "甲骨文与青铜器",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 夏商周时期",
+      "section": "甲骨文与青铜器",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·文字与青铜",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "甲骨文是商周时期刻在龟甲和牛、羊等兽骨上的文字",
+        "甲骨文使用象形、指事、会意、形声等多种造字方法，是汉字形成与发展的重要阶段",
+        "司母戊鼎（后母戊鼎）是迄今世界上出土的最重的青铜器，重达 832.84 千克",
+        "青铜器由食器发展到礼器，成为王公贵族身份地位乃至国家权力的象征"
+      ],
+      "confusions": [
+        "把甲骨文的载体说成竹简",
+        "认为最重青铜器是四羊方尊，其实司母戊鼎最重",
+        "把象形字「日」与形声字混淆"
+      ],
+      "typical_types": [
+        "甲骨文造字方法判断",
+        "青铜器名称与特点对应",
+        "文字发展顺序排序"
+      ],
+      "mastery_signs": [
+        "能说出甲骨文的两种造字方法",
+        "能说出司母戊鼎是出土最重的青铜器"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_3_1",
+      "name": "秦统一中国",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 秦汉时期",
+      "section": "秦统一中国",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_2_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·秦统一",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "公元前 221 年，秦王嬴政建立起我国历史上第一个统一的多民族的封建国家",
+        "秦统一后建立中央集权制度：国家最高统治者称皇帝，中央设丞相、太尉、御史大夫",
+        "地方废除分封制，建立由中央直接管辖的郡县制",
+        "统一文字为小篆，统一货币为圆形方孔半两钱，统一度量衡，车同轨"
+      ],
+      "confusions": [
+        "把统一时间写成公元前 221 年以外的数字",
+        "把统一文字说成隶书，其实规定使用小篆",
+        "认为地方仍实行分封制，其实已改行郡县制"
+      ],
+      "typical_types": [
+        "统一时间与人物",
+        "中央官职职能判断",
+        "巩固统一措施归类"
+      ],
+      "mastery_signs": [
+        "能说出公元前 221 年秦统一",
+        "能列出秦巩固统一的 3 项措施"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_3_2",
+      "name": "秦的暴政与秦末农民起义",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 秦汉时期",
+      "section": "秦末农民大起义",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·秦末起义",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "秦的暴政表现为赋税沉重、徭役兵役繁重、法律严苛、焚书坑儒",
+        "公元前 209 年，陈胜、吴广在大泽乡起义，「王侯将相宁有种乎」",
+        "大泽乡起义是中国历史上第一次农民大起义",
+        "公元前 207 年，项羽在巨鹿之战中以少胜多大败秦军；刘邦率军入咸阳，秦朝灭亡"
+      ],
+      "confusions": [
+        "把起义时间记成公元前 221 年或公元前 207 年",
+        "把巨鹿之战的主角说成刘邦，其实是项羽",
+        "认为陈胜吴广起义推翻了秦朝，其实秦亡于刘邦入咸阳"
+      ],
+      "typical_types": [
+        "起义时间与地点",
+        "战役与人物对应",
+        "秦亡原因分析"
+      ],
+      "mastery_signs": [
+        "能说出大泽乡起义是第一次农民大起义",
+        "能说出秦朝灭亡的时间与标志"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_3_3",
+      "name": "汉武帝巩固大一统王朝",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 秦汉时期",
+      "section": "汉代的大一统",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·汉武帝",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "汉武帝接受主父偃建议，颁布推恩令，削弱诸侯王势力",
+        "汉武帝接受董仲舒「罢黜百家，尊崇儒术」建议，把儒家学说立为正统思想",
+        "经济上把铸币权收归中央，统一铸造五铢钱；盐铁官营",
+        "汉武帝派卫青、霍去病北击匈奴，派张骞出使西域"
+      ],
+      "confusions": [
+        "把推恩令的建议者说成董仲舒，其实主父偃建议推恩、董仲舒建议尊儒",
+        "把「罢黜百家」当成禁绝所有学派著作",
+        "把五铢钱的铸造权说成仍在地方"
+      ],
+      "typical_types": [
+        "汉武帝措施归类",
+        "人物与建议对应",
+        "大一统局面评价"
+      ],
+      "mastery_signs": [
+        "能说出推恩令的作用",
+        "能说出思想上尊崇儒术的影响"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_3_4",
+      "name": "丝绸之路与西域经营",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 秦汉时期",
+      "section": "沟通中外文明的丝绸之路",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_3_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·丝绸之路",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "公元前 138 年和公元前 119 年，张骞两次出使西域",
+        "丝绸之路从长安出发，经河西走廊、今新疆地区，通往中亚、西亚，直至欧洲",
+        "丝绸之路上汉朝输出的主要有丝绸、漆器，输入的有良种马、香料、玻璃等",
+        "公元前 60 年，西汉设置西域都护，今新疆地区正式归属中央政权管辖"
+      ],
+      "confusions": [
+        "把出使西域的次数与时间记反",
+        "认为丝绸之路起点在洛阳，其实西汉时是长安",
+        "把西域都护设置时间与宣政院等后世机构混淆"
+      ],
+      "typical_types": [
+        "路线排序",
+        "交流物品判断",
+        "西域都护的意义"
+      ],
+      "mastery_signs": [
+        "能画出丝路大致路线",
+        "能说出公元前 60 年设西域都护的意义"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_3_5",
+      "name": "两汉科技与文化：造纸术·史记",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 秦汉时期",
+      "section": "两汉的科技和文化",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_3_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·两汉文化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "西汉时人们已懂得造纸基本方法；东汉蔡伦改进造纸术，原料易得、成本低",
+        "东汉张仲景写成《伤寒杂病论》，被尊为「医圣」；华佗发明「麻沸散」、创编「五禽戏」",
+        "司马迁的《史记》是中国古代第一部纪传体通史，记述了黄帝到汉武帝时期的历史",
+        "道教在东汉末年兴起，佛教在汉明帝时期传入中原"
+      ],
+      "confusions": [
+        "认为蔡伦发明了造纸术，其实是改进",
+        "把《史记》说成编年体通史，其实是纪传体通史",
+        "把华佗的《伤寒杂病论》与张仲景的成就混淆"
+      ],
+      "typical_types": [
+        "人物与成就对应",
+        "《史记》体例判断",
+        "宗教传入时间排序"
+      ],
+      "mastery_signs": [
+        "能说出蔡伦改进造纸术的意义",
+        "能说出《史记》的体例与记述范围"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_4_1",
+      "name": "三国鼎立",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 三国两晋南北朝时期",
+      "section": "三国鼎立",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·三国鼎立",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "公元 200 年官渡之战，曹操以少胜多大败袁绍，为统一北方打下基础",
+        "公元 208 年赤壁之战，孙权、刘备联军大败曹操，为三国鼎立局面形成奠定基础",
+        "220 年曹丕称帝，国号魏，定都洛阳；221 年刘备称帝，国号汉，史称蜀汉，定都成都；229 年孙权称帝，吴国建立，定都建业",
+        "三国鼎立局面形成的标志是孙权称帝建立吴国"
+      ],
+      "confusions": [
+        "把官渡之战与赤壁之战的交战双方弄反",
+        "把刘备称帝时间记成 220 年，其实是曹丕",
+        "把吴国都城建业说成长安"
+      ],
+      "typical_types": [
+        "战役与影响对应",
+        "三国建立时间排序",
+        "都城对应"
+      ],
+      "mastery_signs": [
+        "能按时间排出魏蜀吴建立顺序",
+        "能说出两次战役的不同影响"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_4_2",
+      "name": "两晋与南朝的更替",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 三国两晋南北朝时期",
+      "section": "两晋与南朝",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·两晋南朝",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "266 年司马炎篡夺皇位建立晋朝，定都洛阳，史称西晋",
+        "280 年西晋灭吴，统一全国；316 年内迁各族趁西晋内乱灭掉西晋",
+        "317 年司马睿重建晋王朝，定都建康，史称东晋",
+        "420—589 年南方相继出现宋、齐、梁、陈四个王朝，都城都在建康，合称南朝"
+      ],
+      "confusions": [
+        "把西晋建立者说成司马昭，其实是司马炎",
+        "把「八王之乱」当成西晋灭亡的直接原因，内乱之后才被内迁匈奴所灭",
+        "把南朝顺序记成宋陈梁齐"
+      ],
+      "typical_types": [
+        "西晋东晋时间排序",
+        "南朝四国顺序",
+        "人物与事件对应"
+      ],
+      "mastery_signs": [
+        "能说出西晋短暂统一的时间范围",
+        "能按顺序写出南朝四国"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_4_3",
+      "name": "北魏孝文帝改革与民族交融",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 三国两晋南北朝时期",
+      "section": "北魏政治和北方民族大交融",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·孝文帝改革",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "439 年北魏统一北方；孝文帝即位后决定迁都洛阳",
+        "改革措施：官员使用汉语，穿汉服，改汉姓，鼓励与汉人贵族联姻",
+        "孝文帝改革促进民族交融，也增强了北魏的实力",
+        "魏晋南北朝时期北方民族交融为中华民族发展注入新的活力"
+      ],
+      "confusions": [
+        "把迁都说成迁到长安或邺城，其实迁到洛阳",
+        "认为改革要求鲜卑人改用鲜卑姓氏，其实改汉姓",
+        "忽略改革是自上而下的封建化改革性质"
+      ],
+      "typical_types": [
+        "改革措施列举",
+        "改革影响评价",
+        "民族交融表现判断"
+      ],
+      "mastery_signs": [
+        "能说出 3 项以上汉化措施",
+        "能说明改革对民族交融的促进作用"
+      ]
+    },
+    {
+      "id": "cnm_j_lishi_7a_4_4",
+      "name": "魏晋南北朝科技与文化：祖冲之·王羲之",
+      "subject": "历史",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 4,
+      "chapter": "第四单元 三国两晋南北朝时期",
+      "section": "魏晋南北朝的科技与文化",
+      "prerequisites": [
+        {
+          "id": "cnm_j_lishi_7a_4_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·魏晋文化",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "南朝祖冲之把圆周率精确到小数点后第七位，领先世界近千年",
+        "北朝贾思勰的《齐民要术》是我国现存最早的一部完整的农书",
+        "东晋王羲之的《兰亭集序》被称为「天下第一行书」，他被后人称为「书圣」",
+        "东晋顾恺之的《女史箴图》《洛神赋图》是传世名画；北魏的云冈石窟、龙门石窟是雕刻艺术的代表"
+      ],
+      "confusions": [
+        "把祖冲之当成北朝科学家，其实他是南朝人",
+        "把《齐民要术》说成数学著作",
+        "把《兰亭集序》的作者说成颜真卿"
+      ],
+      "typical_types": [
+        "人物与成就对应",
+        "著作内容判断",
+        "艺术作品与作者对应"
+      ],
+      "mastery_signs": [
+        "能说出祖冲之的圆周率成就",
+        "能说出《齐民要术》的地位"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_lishi_7a_1_01",
+      "kp_id": "cnm_j_lishi_7a_1_1",
+      "type": "single",
+      "stem": "北京人生活在距今约 70 万—20 万年的北京周口店龙骨山。下列关于北京人的描述，正确的是（ ）",
+      "options": [
+        "已经会人工取火",
+        "能直立行走，使用打制石器",
+        "模样与现代人基本相同",
+        "已掌握磨光钻孔技术"
+      ],
+      "answer": [
+        "能直立行走，使用打制石器"
+      ],
+      "explanation": [
+        "北京人能直立行走，上肢与现代人相似，使用打制石器。",
+        "人工取火是山顶洞人的本领，北京人只会使用天然火。",
+        "「模样与现代人基本相同」也是山顶洞人的特征。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "北京人",
+        "远古人类"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_02",
+      "kp_id": "cnm_j_lishi_7a_1_1",
+      "type": "single",
+      "stem": "考古学家在某遗址发现了穿孔兽牙等装饰品，说明这里的远古居民已有审美观念。这一遗址最有可能是（ ）",
+      "options": [
+        "元谋人遗址",
+        "北京人遗址",
+        "山顶洞人遗址",
+        "半坡遗址"
+      ],
+      "answer": [
+        "山顶洞人遗址"
+      ],
+      "explanation": [
+        "山顶洞人会用骨针缝制衣服，制作装饰品。",
+        "穿孔兽牙是山顶洞人墓中的典型发现。",
+        "半坡是新石器时代农耕聚落，距今约 6000 年。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "山顶洞人",
+        "装饰品"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_03",
+      "kp_id": "cnm_j_lishi_7a_1_1",
+      "type": "fill",
+      "stem": "山顶洞人已经掌握磨光和钻孔技术，并且不再只能利用天然火，而是会＿＿＿取火。",
+      "options": [],
+      "answer": [
+        "人工",
+        "人工取火"
+      ],
+      "explanation": [
+        "山顶洞人距今约 3 万年，会人工取火。",
+        "北京人只会保存天然火种，不会人工取火。",
+        "人工取火是人类适应自然能力的一大进步。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "人工取火"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_04",
+      "kp_id": "cnm_j_lishi_7a_1_1",
+      "type": "judge",
+      "stem": "判断：北京人已经学会用骨针缝制衣服，并且掌握了磨光和钻孔技术。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "磨光钻孔和骨针属于山顶洞人的技术。",
+        "北京人使用打制石器，技术更为原始。",
+        "两项技能都是山顶洞人比北京人进步的表现。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "北京人",
+        "山顶洞人"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_05",
+      "kp_id": "cnm_j_lishi_7a_1_2",
+      "type": "single",
+      "stem": "生活在距今约 7000 年浙江余姚的河姆渡人，种植的主要农作物是（ ）",
+      "options": [
+        "粟",
+        "水稻",
+        "小麦",
+        "玉米"
+      ],
+      "answer": [
+        "水稻"
+      ],
+      "explanation": [
+        "河姆渡遗址在浙江余姚，出土炭化稻谷。",
+        "半坡居民种植的粮食作物是粟。",
+        "小麦、玉米当时尚未在我国普遍种植。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "河姆渡",
+        "水稻"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_06",
+      "kp_id": "cnm_j_lishi_7a_1_2",
+      "type": "single",
+      "stem": "半坡居民的房屋一半在地下、一半在地上，这种房屋样式的主要作用是（ ）",
+      "options": [
+        "防潮通风",
+        "防寒保暖",
+        "防野兽袭击",
+        "便于储藏粮食"
+      ],
+      "answer": [
+        "防寒保暖"
+      ],
+      "explanation": [
+        "半坡遗址在今陕西西安，冬季寒冷。",
+        "半地穴式房屋有灶坑取暖，利于御寒。",
+        "干栏式房屋建于木桩上，才利于防潮通风。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "半坡",
+        "房屋"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_07",
+      "kp_id": "cnm_j_lishi_7a_1_2",
+      "type": "judge",
+      "stem": "判断：河姆渡人住干栏式房屋，半坡居民住半地穴式房屋，两种房屋样式的差异与当地气候密切相关。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "半坡地处黄河流域，气候干燥寒冷。",
+        "河姆渡地处长江流域，气候温暖潮湿。",
+        "房屋样式是先民因地制宜的选择。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "房屋样式",
+        "气候"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_08",
+      "kp_id": "cnm_j_lishi_7a_1_2",
+      "type": "fill",
+      "stem": "半坡居民除了种植粟，还会制作精美的＿＿＿陶，用来盛水和煮食。",
+      "options": [],
+      "answer": [
+        "彩",
+        "彩陶"
+      ],
+      "explanation": [
+        "人面鱼纹彩陶盆是半坡彩陶的代表。",
+        "半坡居民还学会了纺线、织布、制衣。",
+        "河姆渡人多用黑陶，风格与彩陶不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "彩陶",
+        "半坡"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_09",
+      "kp_id": "cnm_j_lishi_7a_1_3",
+      "type": "single",
+      "stem": "传说中舜年老时让位于治水有功的禹。这种部落联盟首领传承制度被称为（ ）",
+      "options": [
+        "世袭制",
+        "禅让制",
+        "分封制",
+        "郡县制"
+      ],
+      "answer": [
+        "禅让制"
+      ],
+      "explanation": [
+        "尧传舜、舜传禹，都是传贤不传子。",
+        "世袭制从「启继禹位」才开始。",
+        "分封制、郡县制是后世的管理制度。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "禅让制",
+        "尧舜禹"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_10",
+      "kp_id": "cnm_j_lishi_7a_1_3",
+      "type": "single",
+      "stem": "相传黄帝联合炎帝在涿鹿打败蚩尤后，炎黄部落走向联合。后人尊炎帝和黄帝为中华民族的（ ）",
+      "options": [
+        "人文初祖",
+        "开国皇帝",
+        "部落首领",
+        "民族英雄"
+      ],
+      "answer": [
+        "人文初祖"
+      ],
+      "explanation": [
+        "炎帝教民耕种，黄帝建宫室、制衣裳。",
+        "海外华人常到黄帝陵祭拜寻根。",
+        "「炎黄子孙」的说法由此而来。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "人文初祖"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_1_11",
+      "kp_id": "cnm_j_lishi_7a_1_3",
+      "type": "judge",
+      "stem": "判断：禹死后，他的儿子启继承父位，从此世袭制代替了禅让制。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "启是禹的儿子，王位从此父子相传。",
+        "「家天下」指国家政权由一家一姓掌握。",
+        "夏朝建立后世袭制逐渐成为主流。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "世袭制",
+        "启"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_01",
+      "kp_id": "cnm_j_lishi_7a_2_1",
+      "type": "single",
+      "stem": "约公元前 2070 年建立夏朝、成为我国历史上第一个王朝缔造者的是（ ）",
+      "options": [
+        "黄帝",
+        "禹",
+        "汤",
+        "周武王"
+      ],
+      "answer": [
+        "禹"
+      ],
+      "explanation": [
+        "夏朝建立约在公元前 2070 年，都城相传在阳城。",
+        "禹治水 13 年，「三过家门而不入」。",
+        "夏朝的建立标志着中国早期国家的产生。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "夏朝",
+        "禹"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_02",
+      "kp_id": "cnm_j_lishi_7a_2_1",
+      "type": "single",
+      "stem": "公元前 1046 年，周武王联合各地势力在＿＿打败商军，商朝灭亡。此地之战被称为（ ）",
+      "options": [
+        "牧野之战",
+        "巨鹿之战",
+        "城濮之战",
+        "长平之战"
+      ],
+      "answer": [
+        "牧野之战"
+      ],
+      "explanation": [
+        "牧野之战发生在公元前 1046 年。",
+        "商军阵前倒戈，商纣王自焚身亡。",
+        "巨鹿之战是秦末项羽的战役。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "牧野之战",
+        "周武王"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_03",
+      "kp_id": "cnm_j_lishi_7a_2_1",
+      "type": "fill",
+      "stem": "商朝后期迁都到殷，此后商朝也称殷朝。把商朝都城遗址证实为殷的发现是殷墟出土的＿＿＿文。",
+      "options": [],
+      "answer": [
+        "甲骨",
+        "甲骨文"
+      ],
+      "explanation": [
+        "1899 年王懿荣首先认出甲骨上的文字。",
+        "殷墟位于今河南安阳，已出土带字甲骨约 16 万片。",
+        "甲骨文主要记录商王的占卜与征伐等活动。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "甲骨文",
+        "殷墟"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_04",
+      "kp_id": "cnm_j_lishi_7a_2_1",
+      "type": "judge",
+      "stem": "判断：启继承禹的王位后，「公天下」变成了「家天下」，世袭制从此代替禅让制。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "夏朝王位开始父子相传。",
+        "「家天下」指国家政权由一家一姓掌握。",
+        "这一变化是早期国家产生的重要标志。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "世袭制",
+        "家天下"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_05",
+      "kp_id": "cnm_j_lishi_7a_2_2",
+      "type": "single",
+      "stem": "西周为稳定政治形势、巩固疆土，周王把某地连同当地人民分封给诸侯管理。诸侯对周王承担的义务不包括（ ）",
+      "options": [
+        "进纳贡物",
+        "服从调兵",
+        "定期朝觐天子",
+        "自行铸造钱币"
+      ],
+      "answer": [
+        "自行铸造钱币"
+      ],
+      "explanation": [
+        "诸侯须向周王进献贡物，如地方特产。",
+        "周王调兵时，诸侯要派兵随从作战。",
+        "诸侯还要定期朝觐述职，接受考核。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "分封制",
+        "诸侯义务"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_06",
+      "kp_id": "cnm_j_lishi_7a_2_2",
+      "type": "single",
+      "stem": "西周实行分封制最主要的目的是（ ）",
+      "options": [
+        "发展农业生产",
+        "巩固周王朝的统治",
+        "促进商业繁荣",
+        "传播文字文化"
+      ],
+      "answer": [
+        "巩固周王朝的统治"
+      ],
+      "explanation": [
+        "西周初年疆域辽阔，需要有效管理。",
+        "分封诸侯巩固了对边远地区的控制。",
+        "发展经济只是客观效果。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "分封制",
+        "目的"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_07",
+      "kp_id": "cnm_j_lishi_7a_2_2",
+      "type": "judge",
+      "stem": "判断：西周分封制下，诸侯获得土地和人民，同时必须服从周王命令、承担随同作战等义务。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "诸侯从周王那里获得土地和人民。",
+        "义务包括镇守疆土、随从作战、交纳贡赋。",
+        "权利与义务结合是分封制的特点。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "分封制",
+        "权利义务"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_08",
+      "kp_id": "cnm_j_lishi_7a_2_3",
+      "type": "single",
+      "stem": "齐桓公任用管仲改革内政、发展生产，并以「尊王攘夷」为号召，成为春秋时期第一位霸主。管仲改革使齐国强大的原因不包括（ ）",
+      "options": [
+        "发展生产训练军队",
+        "以「尊王攘夷」号令诸侯",
+        "实行奖励军功",
+        "顺应民心扩充疆界"
+      ],
+      "answer": [
+        "实行奖励军功"
+      ],
+      "explanation": [
+        "管仲改革重在发展生产、整顿内政。",
+        "「尊王攘夷」是齐桓公的号召策略。",
+        "奖励军功属于战国商鞅变法。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "齐桓公",
+        "管仲"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_09",
+      "kp_id": "cnm_j_lishi_7a_2_3",
+      "type": "fill",
+      "stem": "战国七雄按方位大致分布：东方是齐国，南方是楚国，西方是秦国，北方是＿＿国，中间是韩、赵、魏三国。",
+      "options": [],
+      "answer": [
+        "燕",
+        "燕国"
+      ],
+      "explanation": [
+        "战国七雄口诀：「齐楚秦燕赵魏韩，东南西北到中间」。",
+        "燕国都城是蓟，在今北京地区。",
+        "齐国在东、楚国在南、秦国在西。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "战国七雄",
+        "方位"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_10",
+      "kp_id": "cnm_j_lishi_7a_2_3",
+      "type": "single",
+      "stem": "战国末期，秦军在长平与赵军决战。赵国主帅空谈兵法、贸然出击，导致 40 多万赵军被坑杀。这位主帅是（ ）",
+      "options": [
+        "廉颇",
+        "赵括",
+        "白起",
+        "李牧"
+      ],
+      "answer": [
+        "赵括"
+      ],
+      "explanation": [
+        "赵括只会空谈兵法，机械套用书本。",
+        "白起是秦军主将，佯败诱敌。",
+        "廉颇原用坚守策略，被赵括替换。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "长平之战",
+        "赵括"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_11",
+      "kp_id": "cnm_j_lishi_7a_2_3",
+      "type": "judge",
+      "stem": "判断：春秋时期周天子地位稳固，诸侯都听从天子号令。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "春秋时周王室实力衰微，直接管辖区域缩小。",
+        "诸侯各自为政，齐桓公以「尊王攘夷」号令诸侯。",
+        "周天子只在名义上仍是「天下共主」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "春秋",
+        "周王室"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_12",
+      "kp_id": "cnm_j_lishi_7a_2_4",
+      "type": "single",
+      "stem": "春秋后期，农业生产上出现了两件大事：铁制农具开始使用和＿＿耕推广，促进了深耕细作。这里的第二件大事是（ ）",
+      "options": [
+        "人力翻土",
+        "牛耕",
+        "水排鼓风",
+        "耧车播种"
+      ],
+      "answer": [
+        "牛耕"
+      ],
+      "explanation": [
+        "铁农具坚硬锋利，便于深耕翻土。",
+        "牛耕拉力大，二牛抬杠的耕作方式逐步推广。",
+        "水排是东汉冶铁鼓风工具，耧车是西汉发明。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "铁农具",
+        "牛耕"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_13",
+      "kp_id": "cnm_j_lishi_7a_2_4",
+      "type": "single",
+      "stem": "公元前 356 年，商鞅在秦国开始变法。下列属于商鞅变法内容的是（ ）",
+      "options": [
+        "建立由中央直接管辖的郡县制",
+        "奖励军功，对有军功者授予爵位并划分田宅",
+        "统一文字和货币",
+        "罢黜百家，尊崇儒术"
+      ],
+      "answer": [
+        "奖励军功，对有军功者授予爵位并划分田宅"
+      ],
+      "explanation": [
+        "变法内容包括废井田、奖军功、行县制。",
+        "统一文字货币是秦统一后的措施。",
+        "尊崇儒术发生在汉武帝时期。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "商鞅变法",
+        "奖励军功"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_14",
+      "kp_id": "cnm_j_lishi_7a_2_4",
+      "type": "fill",
+      "stem": "商鞅变法使秦国的国力大为增强，提高了军队战斗力，一跃成为最强盛的诸侯国，为以后秦统一＿＿奠定了基础。",
+      "options": [],
+      "answer": [
+        "全国",
+        "全国（中国）"
+      ],
+      "explanation": [
+        "变法后秦国军力大增，收复河西之地。",
+        "公元前 221 年秦完成统一全国大业。",
+        "变法是秦国崛起的关键一步。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "商鞅变法",
+        "影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_15",
+      "kp_id": "cnm_j_lishi_7a_2_4",
+      "type": "judge",
+      "stem": "判断：商鞅变法奖励耕织，生产粮食布帛多的人可以免除徭役，这说明变法重视发展农业生产。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "生产粮食、布帛多者可免除徭役。",
+        "商业被视为末业，抑制弃农经商。",
+        "重农政策保障了秦国的粮食供应。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "商鞅变法",
+        "重农"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_16",
+      "kp_id": "cnm_j_lishi_7a_2_5",
+      "type": "single",
+      "stem": "商周时期刻在龟甲和兽骨上的文字被称为甲骨文，它使用的造字方法中，「日」「月」属于（ ）",
+      "options": [
+        "象形",
+        "指事",
+        "会意",
+        "形声"
+      ],
+      "answer": [
+        "象形"
+      ],
+      "explanation": [
+        "「日」像太阳轮廓，「月」像弯月形状。",
+        "象形是最原始的造字方法之一。",
+        "「休」是人靠木，属会意字。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "甲骨文",
+        "象形"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_17",
+      "kp_id": "cnm_j_lishi_7a_2_5",
+      "type": "single",
+      "stem": "司母戊鼎重达 832.84 千克，是目前世界上出土的最重青铜器。它的铸造时期是（ ）",
+      "options": [
+        "夏朝",
+        "商朝",
+        "西周",
+        "春秋"
+      ],
+      "answer": [
+        "商朝"
+      ],
+      "explanation": [
+        "司母戊鼎 1939 年出土于河南安阳武官村。",
+        "鼎内壁铸有「司母戊」三字铭文。",
+        "商朝青铜冶铸技艺达到高峰。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "司母戊鼎",
+        "商朝"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_2_18",
+      "kp_id": "cnm_j_lishi_7a_2_5",
+      "type": "judge",
+      "stem": "判断：甲骨文是汉字形成与发展的重要阶段，我国有文字可考的历史从商朝开始。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "甲骨文已具备汉字的基本结构，如象形、会意。",
+        "至今出土的带字甲骨约 16 万片。",
+        "商朝由此成为我国有文字可考的朝代。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "甲骨文",
+        "文字史"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_01",
+      "kp_id": "cnm_j_lishi_7a_3_1",
+      "type": "single",
+      "stem": "公元前 221 年，秦王嬴政完成统一大业。秦朝在地方上管理制度方面采取的措施是（ ）",
+      "options": [
+        "实行分封制",
+        "建立郡县制",
+        "推行推恩令",
+        "设置西域都护"
+      ],
+      "answer": [
+        "建立郡县制"
+      ],
+      "explanation": [
+        "秦在地方废除分封制，全国设 36 郡。",
+        "郡的长官由朝廷直接任免。",
+        "推恩令是汉武帝的措施，时间在秦之后。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "郡县制",
+        "秦统一"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_02",
+      "kp_id": "cnm_j_lishi_7a_3_1",
+      "type": "single",
+      "stem": "秦统一后规定在全国范围内使用的标准文字是（ ）",
+      "options": [
+        "甲骨文",
+        "金文",
+        "小篆",
+        "楷书"
+      ],
+      "answer": [
+        "小篆"
+      ],
+      "explanation": [
+        "秦以小篆为全国通用文字，笔画规整。",
+        "民间书写渐用隶书，但官方标准是篆书。",
+        "甲骨文、金文都早于秦统一。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "统一文字",
+        "小篆"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_03",
+      "kp_id": "cnm_j_lishi_7a_3_1",
+      "type": "fill",
+      "stem": "秦始皇下令统一度量衡，并统一货币为圆形方孔的＿＿＿钱，方便了经济交流。",
+      "options": [],
+      "answer": [
+        "半两",
+        "半两钱"
+      ],
+      "explanation": [
+        "半两钱为圆形方孔，钱文「半两」。",
+        "战国时各国货币形状、重量各不相同。",
+        "统一货币有利于商品交换和赋税征收。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "统一货币",
+        "半两钱"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_04",
+      "kp_id": "cnm_j_lishi_7a_3_1",
+      "type": "judge",
+      "stem": "判断：秦朝的建立标志着中国历史上第一个统一的多民族的封建国家的诞生。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "秦朝建立于公元前 221 年，开国皇帝是嬴政。",
+        "皇帝制度、郡县制由秦首创并影响后世两千余年。",
+        "秦是我国第一个统一的多民族封建国家。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "秦朝",
+        "统一"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_05",
+      "kp_id": "cnm_j_lishi_7a_3_2",
+      "type": "single",
+      "stem": "公元前 209 年，陈胜、吴广领导的农民起义爆发。这次起义的地点和性质分别是（ ）",
+      "options": [
+        "大泽乡，中国历史上第一次农民大起义",
+        "巨鹿，推翻秦朝的战争",
+        "咸阳，诸侯争夺王位的战争",
+        "牧野，反抗商朝的战争"
+      ],
+      "answer": [
+        "大泽乡，中国历史上第一次农民大起义"
+      ],
+      "explanation": [
+        "起义爆发于公元前 209 年的大泽乡。",
+        "口号是「王侯将相宁有种乎」。",
+        "政权号「张楚」，后遭秦军镇压失败。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "陈胜吴广",
+        "大泽乡"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_06",
+      "kp_id": "cnm_j_lishi_7a_3_2",
+      "type": "single",
+      "stem": "秦朝灭亡的标志是（ ）",
+      "options": [
+        "陈胜吴广起义爆发",
+        "项羽巨鹿之战胜利",
+        "刘邦率军入咸阳，秦王子婴出降",
+        "汉武帝即位"
+      ],
+      "answer": [
+        "刘邦率军入咸阳，秦王子婴出降"
+      ],
+      "explanation": [
+        "公元前 207 年刘邦军队攻入咸阳。",
+        "秦王子婴向刘邦投降，秦朝灭亡。",
+        "巨鹿之战只是秦亡进程中的战役。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "秦朝灭亡",
+        "刘邦"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_07",
+      "kp_id": "cnm_j_lishi_7a_3_2",
+      "type": "fill",
+      "stem": "秦的暴政包括徭役繁重、赋税沉重、刑罚严苛，以及「＿＿＿坑儒」对思想的钳制。",
+      "options": [],
+      "answer": [
+        "焚书",
+        "焚书坑儒"
+      ],
+      "explanation": [
+        "「焚书坑儒」由秦始皇下令推行。",
+        "焚书烧毁民间收藏的诗书百家语。",
+        "暴政激化矛盾，埋下起义火种。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "焚书坑儒",
+        "暴政"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_08",
+      "kp_id": "cnm_j_lishi_7a_3_3",
+      "type": "single",
+      "stem": "汉武帝采纳主父偃的建议，允许诸侯王将封地分给子弟建立小侯国。这项措施被称为（ ）",
+      "options": [
+        "推恩令",
+        "削藩令",
+        "休养生息政策",
+        "均输平准"
+      ],
+      "answer": [
+        "推恩令"
+      ],
+      "explanation": [
+        "推恩令规定诸侯王须把封地分给诸子弟。",
+        "侯国不再隶属诸侯王，直接归郡管辖。",
+        "诸侯国越分越小，再无力对抗中央。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "推恩令",
+        "汉武帝"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_09",
+      "kp_id": "cnm_j_lishi_7a_3_3",
+      "type": "single",
+      "stem": "汉武帝接受董仲舒的建议，把儒家学说确立为正统思想。与此配合，他在长安兴办的最高学府是（ ）",
+      "options": [
+        "太学",
+        "国子监",
+        "书院",
+        "稷下学宫"
+      ],
+      "answer": [
+        "太学"
+      ],
+      "explanation": [
+        "太学建于汉武帝元朔五年（公元前 124 年）。",
+        "教材是《诗》《书》《礼》《易》《春秋》五经。",
+        "太学弟子学成后可考试做官。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "太学",
+        "尊儒"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_10",
+      "kp_id": "cnm_j_lishi_7a_3_3",
+      "type": "fill",
+      "stem": "汉武帝把铸币权收归中央，统一铸造五＿＿钱，又实行盐铁官营，加强了朝廷对经济的控制。",
+      "options": [],
+      "answer": [
+        "铢",
+        "五铢"
+      ],
+      "explanation": [
+        "五铢钱因重五铢得名，铸行 700 余年。",
+        "地方私铸被禁止，币制归于统一。",
+        "盐铁官营由国家垄断生产和销售。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "五铢钱",
+        "盐铁官营"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_11",
+      "kp_id": "cnm_j_lishi_7a_3_3",
+      "type": "judge",
+      "stem": "判断：汉武帝时期，西汉王朝在政治、思想、经济和军事上实现了大一统，开始进入鼎盛时期。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "政治上推恩令，思想上尊儒术。",
+        "经济上盐铁官营、铸五铢钱。",
+        "军事上卫青、霍去病北击匈奴。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "大一统",
+        "汉武帝"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_12",
+      "kp_id": "cnm_j_lishi_7a_3_4",
+      "type": "single",
+      "stem": "张骞第一次出使西域的时间是（ ）",
+      "options": [
+        "公元前 138 年",
+        "公元前 119 年",
+        "公元前 60 年",
+        "公元 73 年"
+      ],
+      "answer": [
+        "公元前 138 年"
+      ],
+      "explanation": [
+        "张骞第一次出使西域在公元前 138 年。",
+        "第二次出使在公元前 119 年。",
+        "出使目的先是联络大月氏夹击匈奴。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "张骞",
+        "出使西域"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_13",
+      "kp_id": "cnm_j_lishi_7a_3_4",
+      "type": "single",
+      "stem": "丝绸之路的路线起点是西汉的都城长安，其正确的行进顺序是（ ）",
+      "options": [
+        "长安→河西走廊→今新疆地区→中亚西亚→欧洲",
+        "长安→今新疆地区→河西走廊→欧洲→中亚",
+        "洛阳→河西走廊→长安→中亚→欧洲",
+        "长安→中亚→河西走廊→今新疆→欧洲"
+      ],
+      "answer": [
+        "长安→河西走廊→今新疆地区→中亚西亚→欧洲"
+      ],
+      "explanation": [
+        "丝路从长安出发，向西穿河西走廊。",
+        "经今新疆地区，越葱岭达中亚西亚。",
+        "最远抵达欧洲的大秦（罗马）。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "丝绸之路",
+        "路线"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_14",
+      "kp_id": "cnm_j_lishi_7a_3_4",
+      "type": "fill",
+      "stem": "公元前 60 年，西汉朝廷设置＿＿＿，标志着今新疆地区正式归属中央政权管辖。",
+      "options": [],
+      "answer": [
+        "西域都护",
+        "西域都护府"
+      ],
+      "explanation": [
+        "西域都护府治所在乌垒城。",
+        "它统辖天山南北的西域 36 国。",
+        "公元前 60 年设置，是新疆归属中央的开始。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "西域都护",
+        "公元前60年"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_15",
+      "kp_id": "cnm_j_lishi_7a_3_5",
+      "type": "single",
+      "stem": "东汉时期改进造纸术、使纸的质量大大提高而成本降低的人是（ ）",
+      "options": [
+        "蔡伦",
+        "张仲景",
+        "华佗",
+        "司马迁"
+      ],
+      "answer": [
+        "蔡伦"
+      ],
+      "explanation": [
+        "蔡伦用树皮、麻头、破布、旧渔网造纸。",
+        "西汉早期已有麻纸，故他是「改进」。",
+        "纸后来经丝绸之路传向世界。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "蔡伦",
+        "造纸术"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_16",
+      "kp_id": "cnm_j_lishi_7a_3_5",
+      "type": "single",
+      "stem": "《史记》记述了从传说中的黄帝到汉武帝时的史事。它的体例是（ ）",
+      "options": [
+        "编年体通史",
+        "纪传体通史",
+        "纪传体断代史",
+        "国别体史书"
+      ],
+      "answer": [
+        "纪传体通史"
+      ],
+      "explanation": [
+        "《史记》全书 130 篇，52 万余字。",
+        "以人物传记为中心，属纪传体。",
+        "鲁迅评之为「史家之绝唱，无韵之离骚」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "史记",
+        "纪传体"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_3_17",
+      "kp_id": "cnm_j_lishi_7a_3_5",
+      "type": "judge",
+      "stem": "判断：张仲景著有《伤寒杂病论》，提出「治未病」理论，被后人尊为「医圣」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "张仲景是东汉末年名医。",
+        "《伤寒杂病论》提出辨证施治原则。",
+        "「治未病」即预防疾病的思想。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "张仲景",
+        "医圣"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_01",
+      "kp_id": "cnm_j_lishi_7a_4_1",
+      "type": "single",
+      "stem": "公元 208 年，孙权、刘备联军以火攻大败曹操，为三国鼎立局面的形成奠定了基础。这次战役是（ ）",
+      "options": [
+        "官渡之战",
+        "赤壁之战",
+        "淝水之战",
+        "长平之战"
+      ],
+      "answer": [
+        "赤壁之战"
+      ],
+      "explanation": [
+        "赤壁之战发生在公元 208 年冬。",
+        "黄盖献火攻计，火烧曹军战船。",
+        "官渡之战是曹操对袁绍的战役。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "赤壁之战",
+        "三国鼎立"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_02",
+      "kp_id": "cnm_j_lishi_7a_4_1",
+      "type": "single",
+      "stem": "三国中最早建立的是魏国。曹丕称帝、定都洛阳的时间是（ ）",
+      "options": [
+        "208 年",
+        "220 年",
+        "221 年",
+        "229 年"
+      ],
+      "answer": [
+        "220 年"
+      ],
+      "explanation": [
+        "220 年曹丕称帝，国号魏，都洛阳。",
+        "221 年刘备称帝，都成都。",
+        "229 年孙权称帝，都建业。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "曹丕",
+        "220年"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_03",
+      "kp_id": "cnm_j_lishi_7a_4_1",
+      "type": "fill",
+      "stem": "官渡之战中，曹操以少胜多战胜＿＿，为以后统一北方打下基础。",
+      "options": [],
+      "answer": [
+        "袁绍"
+      ],
+      "explanation": [
+        "官渡之战发生在公元 200 年。",
+        "曹操夜袭乌巢，焚毁袁军粮草。",
+        "战后袁绍势力衰落，曹操统一北方。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "官渡之战",
+        "袁绍"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_04",
+      "kp_id": "cnm_j_lishi_7a_4_1",
+      "type": "judge",
+      "stem": "判断：三国鼎立局面最终形成的标志是孙权称帝，建立吴国。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "魏 220 年、蜀 221 年先后建立。",
+        "229 年孙权称帝，国号吴，都建业。",
+        "三国鼎立的地理格局基本均衡。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "三国鼎立",
+        "吴国"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_05",
+      "kp_id": "cnm_j_lishi_7a_4_2",
+      "type": "single",
+      "stem": "266 年篡夺曹魏皇位建立晋朝的西晋开国皇帝是（ ）",
+      "options": [
+        "司马懿",
+        "司马昭",
+        "司马炎",
+        "司马睿"
+      ],
+      "answer": [
+        "司马炎"
+      ],
+      "explanation": [
+        "司马炎是司马昭之子、司马懿之孙。",
+        "266 年他接受魏帝「禅让」称帝。",
+        "司马睿 317 年建立的是东晋。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "西晋",
+        "司马炎"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_06",
+      "kp_id": "cnm_j_lishi_7a_4_2",
+      "type": "single",
+      "stem": "420—589 年，南方先后出现宋、齐、梁、陈四个王朝，合称南朝。这四个王朝的都城都在（ ）",
+      "options": [
+        "洛阳",
+        "建康",
+        "长安",
+        "成都"
+      ],
+      "answer": [
+        "建康"
+      ],
+      "explanation": [
+        "建康即今江苏南京。",
+        "宋、齐、梁、陈四朝相继更替。",
+        "洛阳、长安是北方政权的都城。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "南朝",
+        "建康"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_07",
+      "kp_id": "cnm_j_lishi_7a_4_2",
+      "type": "fill",
+      "stem": "317 年，司马睿重建晋王朝，定都建康，史称＿＿晋。",
+      "options": [],
+      "answer": [
+        "东"
+      ],
+      "explanation": [
+        "西晋灭亡后司马睿于 317 年称晋王。",
+        "都城建康在长江之南，故称东晋。",
+        "北方同期进入十六国时期。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "东晋",
+        "司马睿"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_08",
+      "kp_id": "cnm_j_lishi_7a_4_2",
+      "type": "judge",
+      "stem": "判断：西晋统一全国后，由于「八王之乱」消耗国力，最终被内迁的匈奴贵族所灭，仅存在约 36 年。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "西晋于 280 年灭吴统一，316 年灭亡。",
+        "「八王之乱」持续 16 年，诸王混战。",
+        "匈奴贵族刘渊起兵，其势力攻陷洛阳、长安。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "西晋",
+        "八王之乱"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_09",
+      "kp_id": "cnm_j_lishi_7a_4_3",
+      "type": "single",
+      "stem": "北魏孝文帝迁都后推行汉化改革。下列措施属于这次改革的是（ ）",
+      "options": [
+        "官员在朝廷上必须使用汉语，禁用鲜卑语",
+        "把都城从洛阳迁到长安",
+        "鼓励鲜卑人说鲜卑语、穿鲜卑服",
+        "废除丞相制度"
+      ],
+      "answer": [
+        "官员在朝廷上必须使用汉语，禁用鲜卑语"
+      ],
+      "explanation": [
+        "孝文帝 494 年迁都洛阳。",
+        "朝廷禁用鲜卑语，须用汉语（正音）。",
+        "废丞相是明太祖朱元璋的措施。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "孝文帝改革",
+        "汉化"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_10",
+      "kp_id": "cnm_j_lishi_7a_4_3",
+      "type": "fill",
+      "stem": "孝文帝改鲜卑姓为汉姓，如把皇族「拓跋」姓改为＿＿姓。",
+      "options": [],
+      "answer": [
+        "元"
+      ],
+      "explanation": [
+        "拓跋氏改姓「元」，孝文帝本名拓跋宏。",
+        "丘穆陵改为穆，步六孤改为陆。",
+        "改汉姓便于与汉族高门联姻。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "改汉姓",
+        "拓跋"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_11",
+      "kp_id": "cnm_j_lishi_7a_4_3",
+      "type": "judge",
+      "stem": "判断：北魏孝文帝改革促进了民族交融，也增强了北魏的实力。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "汉语、汉服、汉姓减少了民族隔阂。",
+        "胡汉通婚使「胡」「汉」观念渐趋淡薄。",
+        "北方民族大交融为隋唐统一奠基。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "民族交融",
+        "改革影响"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_12",
+      "kp_id": "cnm_j_lishi_7a_4_4",
+      "type": "single",
+      "stem": "把圆周率精确到小数点后第七位（3.1415926—3.1415927 之间）的南朝科学家是（ ）",
+      "options": [
+        "贾思勰",
+        "祖冲之",
+        "郦道元",
+        "王羲之"
+      ],
+      "answer": [
+        "祖冲之"
+      ],
+      "explanation": [
+        "祖冲之是南朝宋、齐时的数学家。",
+        "圆周率精确到 3.1415926—3.1415927 之间。",
+        "贾思勰著《齐民要术》，郦道元著《水经注》。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "祖冲之",
+        "圆周率"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_13",
+      "kp_id": "cnm_j_lishi_7a_4_4",
+      "type": "single",
+      "stem": "我国现存最早的一部完整的农书，由北朝贾思勰编写，它是（ ）",
+      "options": [
+        "《水经注》",
+        "《齐民要术》",
+        "《伤寒杂病论》",
+        "《史记》"
+      ],
+      "answer": [
+        "《齐民要术》"
+      ],
+      "explanation": [
+        "《齐民要术》共 10 卷 92 篇。",
+        "内容涵盖作物栽培、畜牧、酿酒等。",
+        "「齐民」意为平民百姓。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "齐民要术",
+        "贾思勰"
+      ]
+    },
+    {
+      "id": "q_lishi_7a_4_14",
+      "kp_id": "cnm_j_lishi_7a_4_4",
+      "type": "judge",
+      "stem": "判断：东晋王羲之的字「飘若浮云，矫若惊龙」，其代表作《兰亭集序》被称为「天下第一行书」。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "王羲之被后人尊为「书圣」。",
+        "《兰亭集序》全篇 20 余个「之」字写法各异。",
+        "「飘若浮云，矫若惊龙」是对其书法的赞誉。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "王羲之",
+        "兰亭集序"
+      ]
+    }
+  ]
+}

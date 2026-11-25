@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "9a",
+    "stage": "初中",
+    "grade": "九年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_shengwu_9a_1_1",
+      "name": "生态系统的结构与功能",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一单元 生物和环境",
+      "section": "1.1 生态系统",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_8b_6_2",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·生态系统",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生态系统由生物成分与非生物成分组成",
+        "生产者主要是绿色植物，消费者主要是动物，分解者主要是细菌和真菌",
+        "食物链和食物网构成生态系统的营养结构",
+        "物质循环和能量流动是生态系统的主要功能"
+      ],
+      "confusions": [
+        "把分解者归入消费者",
+        "认为食物链的起点是消费者",
+        "能量流动是单向递减的，物质循环是反复利用"
+      ],
+      "typical_types": [
+        "生态系统成分判断",
+        "食物链书写与计算",
+        "生态系统的稳定性分析"
+      ],
+      "mastery_signs": [
+        "能写出「草→兔→狼」并数出营养级",
+        "能说明分解者在物质循环中的作用"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_9a_1_2",
+      "name": "生态系统的稳定性与保护",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 1,
+      "chapter": "第一单元 生物和环境",
+      "section": "1.2 生态系统的稳定性",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9a_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考常考·生态稳定",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生态系统具有一定的自我调节能力",
+        "负反馈调节是自我调节的基础",
+        "生态系统抵抗力和恢复力存在相反关系",
+        "保护生态系统的关键是保护生物多样性"
+      ],
+      "confusions": [
+        "认为生态系统自我调节能力是无限的",
+        "把抵抗力与恢复力关系记反",
+        "认为保护环境只要保护一种生物"
+      ],
+      "typical_types": [
+        "自我调节能力分析",
+        "生物多样性价值判断",
+        "生态保护措施评价"
+      ],
+      "mastery_signs": [
+        "能说明森林中物种多则自我调节能力强",
+        "能举例说明外来物种入侵的危害"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_9a_2_1",
+      "name": "生物体的结构层次",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二单元 生物体的结构",
+      "section": "2.1 细胞与组织",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·细胞结构",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "细胞是生命活动的基本单位",
+        "动植物细胞都有细胞膜、细胞质、细胞核",
+        "植物细胞特有细胞壁、液泡、叶绿体",
+        "显微镜放大倍数 = 目镜倍数×物镜倍数，放大的是长度或宽度"
+      ],
+      "confusions": [
+        "把动物细胞写成有叶绿体",
+        "显微镜放大倍数计算用除法",
+        "把放大倍数理解为面积放大倍数"
+      ],
+      "typical_types": [
+        "细胞结构图辨认",
+        "显微镜操作与计算",
+        "细胞分裂与分化"
+      ],
+      "mastery_signs": [
+        "能指出植物细胞与动物细胞的结构差异",
+        "能由目镜 10×、物镜 40× 算出 400 倍"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_9a_2_2",
+      "name": "人体的消化与呼吸",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "九年级上册",
+      "book_id": "9a",
+      "chapter_no": 2,
+      "chapter": "第二单元 生物体的结构",
+      "section": "2.2 消化与呼吸",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_9a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·消化呼吸",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "消化道包括口腔、食道、胃、小肠、大肠、肛门",
+        "唾液淀粉酶把淀粉初步分解为麦芽糖",
+        "小肠是消化和吸收的主要场所",
+        "肺与外界气体交换靠呼吸运动实现"
+      ],
+      "confusions": [
+        "把胃当作主要吸收场所",
+        "认为唾液能消化蛋白质",
+        "呼吸是肺与血液之间的气体交换"
+      ],
+      "typical_types": [
+        "消化过程与酶的对应",
+        "呼吸运动与气体交换",
+        "营养物质吸收途径"
+      ],
+      "mastery_signs": [
+        "能说明蛋白质初步消化场所是胃",
+        "能解释饭后剧烈运动为何不利消化"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_9a_1_1_01",
+      "kp_id": "cnm_j_shengwu_9a_1_1",
+      "type": "single",
+      "stem": "在「草→兔→狼」这条食物链中，狼属于（ ）",
+      "options": [
+        "消费者",
+        "生产者",
+        "分解者",
+        "非生物成分"
+      ],
+      "answer": [
+        "消费者"
+      ],
+      "explanation": [
+        "草是绿色植物，属于生产者",
+        "狼直接以兔为食，不能自己制造有机物",
+        "所以狼属于消费者，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "生态系统",
+        "成分"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_1_1_02",
+      "kp_id": "cnm_j_shengwu_9a_1_1",
+      "type": "fill",
+      "stem": "在「草→兔→狼」这条食物链中，共有 ____ 个营养级。",
+      "options": [],
+      "answer": [
+        "3",
+        "三个"
+      ],
+      "explanation": [
+        "食物链中的每个环节就是一个营养级",
+        "草是第一营养级，兔是第二，狼是第三",
+        "所以共有 3 个营养级"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "食物链",
+        "营养级"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_1_1_03",
+      "kp_id": "cnm_j_shengwu_9a_1_1",
+      "type": "judge",
+      "stem": "生态系统中的物质循环是单向的，而能量流动是往复循环的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "能量流动是单向递减的，最终以热能散失",
+        "物质循环则在生物群落与无机环境之间反复循环",
+        "两者恰好相反，命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "物质循环",
+        "能量流动"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_1_2_01",
+      "kp_id": "cnm_j_shengwu_9a_1_2",
+      "type": "single",
+      "stem": "下列生态系统中，自我调节能力最强的是（ ）",
+      "options": [
+        "热带雨林",
+        "北极苔原",
+        "农田生态系统",
+        "荒漠"
+      ],
+      "answer": [
+        "热带雨林"
+      ],
+      "explanation": [
+        "生态系统成分越多、营养结构越复杂，自我调节能力越强",
+        "热带雨林物种丰富，营养结构复杂",
+        "农田生态系统人为因素强，稳定性低，答案选 A"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "自我调节",
+        "稳定性"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_1_2_02",
+      "kp_id": "cnm_j_shengwu_9a_1_2",
+      "type": "fill",
+      "stem": "生态系统的自我调节能力的基础是 ____ 调节。",
+      "options": [],
+      "answer": [
+        "负反馈"
+      ],
+      "explanation": [
+        "负反馈调节使生态系统偏离平衡的变化被抵消",
+        "是自我调节的基础机制",
+        "所以填「负反馈」"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "负反馈",
+        "自我调节"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_1_2_03",
+      "kp_id": "cnm_j_shengwu_9a_1_2",
+      "type": "judge",
+      "stem": "生态系统的自我调节能力是无限的，即使受到破坏也能很快恢复。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "自我调节能力是有一定限度的",
+        "超过限度生态系统就会遭到破坏甚至崩溃",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "自我调节",
+        "限度"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_2_1_01",
+      "kp_id": "cnm_j_shengwu_9a_2_1",
+      "type": "single",
+      "stem": "下列结构中，动物细胞和植物细胞都有的是（ ）",
+      "options": [
+        "细胞膜、细胞质、细胞核",
+        "细胞壁、液泡、叶绿体",
+        "细胞壁、细胞膜、细胞核",
+        "叶绿体、液泡、细胞核"
+      ],
+      "answer": [
+        "细胞膜、细胞质、细胞核"
+      ],
+      "explanation": [
+        "细胞壁、液泡、叶绿体是植物细胞特有的结构",
+        "动物细胞没有这些结构",
+        "所以共有的前三项，答案选 A"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "细胞结构",
+        "动植物比较"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_2_1_02",
+      "kp_id": "cnm_j_shengwu_9a_2_1",
+      "type": "fill",
+      "stem": "显微镜目镜为 10×，物镜为 40×，则总放大倍数为 ____ 倍。",
+      "options": [],
+      "answer": [
+        "400",
+        "400倍"
+      ],
+      "explanation": [
+        "显微镜总放大倍数等于目镜倍数乘物镜倍数",
+        "代入得 10×40 = 400",
+        "所以总放大倍数为 400 倍"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "显微镜",
+        "放大倍数"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_2_1_03",
+      "kp_id": "cnm_j_shengwu_9a_2_1",
+      "type": "judge",
+      "stem": "显微镜下看到的物像是倒立的，所以标本移动方向与物像移动方向相反。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "显微镜成的是倒立虚像，但像与物的移动方向是相反的",
+        "即标本向左移，像也向左移",
+        "所以命题错误"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "显微镜",
+        "成像"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_2_2_01",
+      "kp_id": "cnm_j_shengwu_9a_2_2",
+      "type": "single",
+      "stem": "食物中的蛋白质被彻底分解成氨基酸的主要场所是（ ）",
+      "options": [
+        "小肠",
+        "胃",
+        "口腔",
+        "大肠"
+      ],
+      "answer": [
+        "小肠"
+      ],
+      "explanation": [
+        "口腔只有唾液淀粉酶，只分解淀粉",
+        "胃中胃蛋白酶把蛋白质初步分解为多肽",
+        "小肠中有肽酶等把蛋白质彻底分解为氨基酸",
+        "所以答案是小肠"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "消化",
+        "蛋白质"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_2_2_02",
+      "kp_id": "cnm_j_shengwu_9a_2_2",
+      "type": "fill",
+      "stem": "人体吸收营养物质的主要场所是 ____，其内壁有皱襞和小肠绒毛。",
+      "options": [],
+      "answer": [
+        "小肠"
+      ],
+      "explanation": [
+        "小肠是消化和吸收的主要场所",
+        "内壁的皱襞和小肠绒毛大大增加了吸收面积",
+        "所以填「小肠」"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "吸收",
+        "小肠"
+      ]
+    },
+    {
+      "id": "q_shengwu_9a_2_2_03",
+      "kp_id": "cnm_j_shengwu_9a_2_2",
+      "type": "judge",
+      "stem": "呼吸的全过程包括肺与外界的气体交换、肺泡与血液的气体交换以及血液与组织的气体交换。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "呼吸运动实现肺与外界的气体交换",
+        "肺泡与血液靠扩散交换气体",
+        "血液把氧气送到组织并运走二氧化碳",
+        "三个环节构成呼吸全过程，命题正确"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "呼吸",
+        "气体交换"
+      ]
+    }
+  ]
+}

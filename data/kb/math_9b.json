@@ -1,0 +1,1336 @@
+{
+  "meta": {
+    "subject": "数学",
+    "book_id": "9b",
+    "stage": "初中",
+    "grade": "九年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_math_9b_1_1",
+      "name": "反比例函数的概念与图象",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第一章 反比例函数",
+      "section": "26.1 反比例函数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·反比例函数",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "形如 y = k/x（k≠0）的函数叫反比例函数，k 叫比例系数",
+        "图象是双曲线，k>0 时位于第一、三象限，k<0 时位于第二、四象限",
+        "k>0 时在每个象限内 y 随 x 的增大而减小；k<0 时在每个象限内 y 随 x 的增大而增大",
+        "图象上任一点向两坐标轴作垂线，围成的矩形面积为 |k|"
+      ],
+      "confusions": [
+        "把「在每个象限内」这个前提漏掉，直接说 k<0 时 y 随 x 增大而增大（跨象限不成立）",
+        "求 k 时用 k = x+y 而不是 k = xy",
+        "认为反比例函数的图象与坐标轴有交点，实际双曲线永远不与坐标轴相交"
+      ],
+      "typical_types": [
+        "求比例系数 k",
+        "判断图象所在象限与增减性",
+        "由图象求面积"
+      ],
+      "mastery_signs": [
+        "能由过点 (2,3) 求出 k = 6",
+        "能说出 y = −4/x 图象在第二、四象限"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_1_2",
+      "name": "反比例函数的应用",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第一章 反比例函数",
+      "section": "26.2 实际问题与反比例函数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·反比例应用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "反比例函数在实际中常用于「乘积一定」的情境，如路程一定时速度与时间、压力一定时压强与面积",
+        "建立反比例函数模型的关键是找出两个变量的乘积为定值",
+        "求实际问题中的解析式后，自变量取值常受实际情况限制，图象可能只是一支的一部分",
+        "用反比例函数比较大小、求最值时要注意自变量的实际范围"
+      ],
+      "confusions": [
+        "把乘积一定的关系误列成正比例函数",
+        "忽略自变量的实际取值范围，把整条双曲线都当作符合实际的图象",
+        "比较函数值时跨象限直接套用增减性"
+      ],
+      "typical_types": [
+        "由实际情境求解析式",
+        "用函数解决工程、物理问题",
+        "确定自变量的取值范围"
+      ],
+      "mastery_signs": [
+        "能由「面积 12 的长方形长宽关系」写出 y = 12/x",
+        "能说明 x 只能取正值"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_1_3",
+      "name": "反比例函数与一次函数的综合",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 1,
+      "chapter": "第一章 反比例函数",
+      "section": "26.1 综合应用",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_1_1",
+          "type": "hard"
+        },
+        {
+          "id": "cnm_j_math_8b_4_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·函数综合",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "两个函数图象的交点坐标同时满足两个解析式，即方程组的解",
+        "比较两个函数值大小，可借助图象的上下位置关系判断",
+        "反比例函数与一次函数图象的交点关于原点对称（当一次函数过原点时）",
+        "求交点坐标时把 y = k/x 代入一次函数，转化为一元二次方程"
+      ],
+      "confusions": [
+        "把交点横坐标当作函数值直接比较，忽略纵坐标",
+        "解方程组后只取一个交点，漏掉另一个交点",
+        "比较大小看图时把上下位置与横坐标大小对应错"
+      ],
+      "typical_types": [
+        "求两函数交点坐标",
+        "由图象比较函数值大小",
+        "函数与面积的综合题"
+      ],
+      "mastery_signs": [
+        "能求出 y=x 与 y=4/x 的交点 (2,2) 和 (−2,−2)",
+        "能由图判断 x 取何值时一次函数值更大"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_2_1",
+      "name": "相似三角形的判定",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第二章 相似",
+      "section": "27.1 图形的相似 27.2 相似三角形",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_8a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·相似判定",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "对应角相等、对应边成比例的两个三角形叫相似三角形",
+        "判定方法：两角分别相等（AA）、两边成比例且夹角相等（SAS）、三边成比例（SSS）",
+        "平行于三角形一边的直线截其他两边，所截得的三角形与原三角形相似",
+        "相似比是有顺序的，写 △ABC∽△DEF 时对应顶点必须写在同一位置"
+      ],
+      "confusions": [
+        "把两角相等写成「两组边相等」，与全等判定混淆",
+        "两边成比例时找错了夹角，导致判定失效",
+        "写相似符号时对应顶点顺序错乱，后续比例式全错"
+      ],
+      "typical_types": [
+        "选择判定方法证明相似",
+        "由平行线得相似",
+        "相似与全等综合"
+      ],
+      "mastery_signs": [
+        "能由 DE∥BC 判定 △ADE∽△ABC",
+        "能指出两边成比例但夹角不等不能判定"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_2_2",
+      "name": "相似三角形的性质与应用",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第二章 相似",
+      "section": "27.2 相似三角形的性质 27.3 位似",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·相似性质",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "相似三角形的对应边成比例、对应角相等",
+        "相似三角形对应高的比、对应中线的比、对应角平分线的比都等于相似比",
+        "相似三角形的周长比等于相似比，面积比等于相似比的平方",
+        "位似图形是特殊的相似图形，对应点连线都经过位似中心"
+      ],
+      "confusions": [
+        "把面积比当作相似比，忘记平方",
+        "由相似比求线段时列错比例式，对应关系搞错",
+        "用相似测量高度时，把影子长度与物体高度直接相加"
+      ],
+      "typical_types": [
+        "由相似比求面积比",
+        "用相似测量高度与距离",
+        "位似与坐标"
+      ],
+      "mastery_signs": [
+        "能由相似比 2:3 得面积比 4:9",
+        "能用影长比例求出旗杆高 8 米"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_2_3",
+      "name": "图形的位似",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 2,
+      "chapter": "第二章 相似",
+      "section": "27.3 位似",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·位似变换",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "两个多边形不仅相似，而且对应顶点的连线相交于一点，这样的两个图形叫位似图形",
+        "位似图形是相似图形，位似比等于相似比",
+        "位似图形上任意一对对应点到位似中心的距离之比等于位似比",
+        "以原点为位似中心、位似比为 k 时，对应点坐标为 (kx, ky) 或 (−kx, −ky)"
+      ],
+      "confusions": [
+        "把位似中心的两侧情形漏掉，只写一组坐标",
+        "认为位似图形一定在位似中心的同侧",
+        "把位似比与面积比混为一谈"
+      ],
+      "typical_types": [
+        "判断位似图形",
+        "求位似变换后的坐标",
+        "位似作图"
+      ],
+      "mastery_signs": [
+        "能由位似比 2 求出面积变为 4 倍",
+        "能写出 (−kx,−ky) 这组对应坐标"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_3_1",
+      "name": "锐角三角函数与特殊角",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 3,
+      "chapter": "第三章 锐角三角函数",
+      "section": "28.1 锐角三角函数",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_2_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·三角函数值",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "在 Rt△ABC 中，∠C = 90°，sinA = 对边/斜边，cosA = 邻边/斜边，tanA = 对边/邻边",
+        "特殊角函数值：sin30° = 1/2、cos60° = 1/2、sin45° = √2/2、tan45° = 1、tan60° = √3",
+        "0<sinA<1、0<cosA<1（A 为锐角），tanA>0",
+        "同角关系：sin²A+cos²A = 1，tanA = sinA/cosA"
+      ],
+      "confusions": [
+        "把 sin 与 cos 的对边邻边记反，尤其 sinA 与 cosB 的关系",
+        "特殊角函数值记错，如把 tan30° 写成 √3 而实际是 √3/3",
+        "认为 sinA 的值随角增大而减小（实际随之增大）"
+      ],
+      "typical_types": [
+        "求锐角三角函数值",
+        "特殊角函数值计算",
+        "同角三角函数关系"
+      ],
+      "mastery_signs": [
+        "能由 3、4、5 求出 sinA = 3/5",
+        "能算出 2sin30°+tan45° = 2"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_3_2",
+      "name": "解直角三角形及其应用",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 3,
+      "chapter": "第三章 锐角三角函数",
+      "section": "28.2 解直角三角形",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "中考高频·解直角三角形应用",
+      "mastery_threshold": 0.9,
+      "must_know": [
+        "解直角三角形：由已知元素求出其余元素，已知两边或一边一角即可求解",
+        "常用关系：三边满足勾股定理，两锐角互余，边角满足三角函数关系",
+        "仰角是视线在水平线上方的角，俯角是视线在水平线下方的角",
+        "坡度 i = 铅直高度÷水平宽度 = tanα，其中 α 是坡角"
+      ],
+      "confusions": [
+        "把仰角与俯角画反，或把坡度当作角度直接使用",
+        "解直角三角形时把斜边与直角边混用，导致三角函数选择错误",
+        "实际应用题中忘记写单位或保留根号的近似要求"
+      ],
+      "typical_types": [
+        "解直角三角形求边角",
+        "仰角俯角测高",
+        "坡度坡角问题"
+      ],
+      "mastery_signs": [
+        "能由仰角 30°、水平距离 30 米求出高 10√3 米",
+        "能由坡度 1:√3 求出坡角 30°"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_4_1",
+      "name": "投影",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 4,
+      "chapter": "第四章 投影与视图",
+      "section": "29.1 投影",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_9b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "low",
+      "xining_tag": "中考低频·投影",
+      "mastery_threshold": 0.8,
+      "must_know": [
+        "物体在光线照射下，在某个平面上得到的影子叫投影，这个平面叫投影面",
+        "由平行光线形成的投影叫平行投影，如太阳光下的影子",
+        "由同一点发出的光线形成的投影叫中心投影，如灯光下的影子",
+        "平行投影中，同一时刻物体的高度与影长成比例，可用来测量物体高度"
+      ],
+      "confusions": [
+        "把灯光下的影子当作平行投影，套用影长成比例计算",
+        "认为中心投影中两个物体的影长也成比例",
+        "分不清投影线方向与影子方向的关系"
+      ],
+      "typical_types": [
+        "判断投影类型",
+        "平行投影测高",
+        "中心投影的影长变化"
+      ],
+      "mastery_signs": [
+        "能判断太阳光下的影子是平行投影",
+        "能用影长比例求出旗杆高度"
+      ]
+    },
+    {
+      "id": "cnm_j_math_9b_4_2",
+      "name": "三视图",
+      "subject": "数学",
+      "stage": "初中",
+      "grade": "九年级下册",
+      "book_id": "9b",
+      "chapter_no": 4,
+      "chapter": "第四章 投影与视图",
+      "section": "29.2 三视图",
+      "prerequisites": [
+        {
+          "id": "cnm_j_math_7a_6_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "中考中频·三视图",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "投影分为平行投影（光线平行，如太阳光）和中心投影（光线交于一点，如灯光）",
+        "三视图：主视图从正面看、左视图从左面看、俯视图从上面看",
+        "主视图与俯视图长对正，主视图与左视图高平齐，俯视图与左视图宽相等",
+        "常见几何体：圆柱主视图和左视图是矩形、俯视图是圆；圆锥主视图和左视图是等腰三角形、俯视图是带圆心的圆"
+      ],
+      "confusions": [
+        "把中心投影与平行投影的影长规律混用",
+        "画三视图时位置摆错，俯视图没有与主视图长对正",
+        "认为三视图相同的几何体一定是正方体，忽略球（三视图都是圆）"
+      ],
+      "typical_types": [
+        "判断投影类型",
+        "由几何体画三视图",
+        "由三视图还原几何体"
+      ],
+      "mastery_signs": [
+        "能说出圆锥的俯视图是带圆心的圆",
+        "能由三视图判断几何体"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_math_9b_1_1_01",
+      "kp_id": "cnm_j_math_9b_1_1",
+      "type": "single",
+      "stem": "反比例函数 y = k/x 的图象经过点 (−2, 3)，则 k 的值是（ ）",
+      "options": [
+        "−6",
+        "6",
+        "1",
+        "−1"
+      ],
+      "answer": [
+        "−6"
+      ],
+      "explanation": [
+        "点在图象上，坐标满足解析式，把 x = −2、y = 3 代入。",
+        "由 y = k/x 得 k = xy = (−2)×3。",
+        "所以 k = −6；检验：y = −6/x，x = −2 时 y = 3，正确。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "反比例函数",
+        "k=xy"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_1_02",
+      "kp_id": "cnm_j_math_9b_1_1",
+      "type": "fill",
+      "stem": "反比例函数 y = 12/x 的图象位于第____象限。",
+      "options": [],
+      "answer": [
+        "一、三",
+        "一三",
+        "1、3",
+        "一，三"
+      ],
+      "explanation": [
+        "比例系数 k = 12>0。",
+        "k>0 时双曲线的两支分别位于第一象限和第三象限。",
+        "所以图象位于第一、三象限，且在每个象限内 y 随 x 的增大而减小。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "图象所在象限",
+        "k 的符号"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_1_03",
+      "kp_id": "cnm_j_math_9b_1_1",
+      "type": "single",
+      "stem": "已知点 A(1, y₁)、B(3, y₂) 都在反比例函数 y = 6/x 的图象上，则 y₁ 与 y₂ 的大小关系是（ ）",
+      "options": [
+        "y₁>y₂",
+        "y₁<y₂",
+        "y₁=y₂",
+        "无法确定"
+      ],
+      "answer": [
+        "y₁>y₂"
+      ],
+      "explanation": [
+        "分别代入求值：y₁ = 6÷1 = 6。",
+        "y₂ = 6÷3 = 2。",
+        "因为 6>2，所以 y₁>y₂；也可由 k = 6>0 时同象限内 y 随 x 增大而减小来判断。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "反比例函数比较大小",
+        "增减性"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_1_04",
+      "kp_id": "cnm_j_math_9b_1_1",
+      "type": "single",
+      "stem": "过反比例函数 y = k/x（k>0）图象上一点 P 分别向 x 轴、y 轴作垂线，围成的矩形面积是 8，则 k 的值是（ ）",
+      "options": [
+        "8",
+        "4",
+        "16",
+        "2"
+      ],
+      "answer": [
+        "8"
+      ],
+      "explanation": [
+        "设 P 的坐标为 (a, b)，因 P 在 y = k/x 上，得 ab = k。",
+        "矩形两邻边长是 |a| 与 |b|，面积 = |a|×|b| = |k|。",
+        "已知面积 8，且 k>0，所以 k = 8（若 k<0 则 k = −8）。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "矩形面积与k",
+        "坐标与距离"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_2_01",
+      "kp_id": "cnm_j_math_9b_1_2",
+      "type": "single",
+      "stem": "一个长方形的面积是 24 cm²，它的长 y（cm）与宽 x（cm）之间的函数关系是（ ）",
+      "options": [
+        "y = 24/x",
+        "y = 24x",
+        "y = x/24",
+        "y = 24−x"
+      ],
+      "answer": [
+        "y = 24/x"
+      ],
+      "explanation": [
+        "长方形面积 = 长×宽，即 xy = 24。",
+        "由 xy = 24 得 y = 24/x。",
+        "长与宽的乘积是定值 24，所以 y 是 x 的反比例函数，且 x>0。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "列反比例函数",
+        "面积一定"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_2_02",
+      "kp_id": "cnm_j_math_9b_1_2",
+      "type": "fill",
+      "stem": "某工程队要完成 1200 米的路面铺设，每天铺设 x 米，所需天数 y 与 x 的函数关系式是 y = ____。",
+      "options": [],
+      "answer": [
+        "1200/x",
+        "1200÷x"
+      ],
+      "explanation": [
+        "工作量 = 工作效率×工作时间，即 xy = 1200。",
+        "变形得 y = 1200/x。",
+        "这是反比例函数，x 越大所需天数越少；如 x = 100 时 y = 12 天。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "反比例函数建模",
+        "工程问题",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_2_03",
+      "kp_id": "cnm_j_math_9b_1_2",
+      "type": "single",
+      "stem": "已知一个物体对地面的压力是 200 N，压强 p（Pa）与受力面积 S（m²）之间的函数是 p = 200/S。若 S = 0.5 m²，则压强是（ ）",
+      "options": [
+        "400 Pa",
+        "100 Pa",
+        "200 Pa",
+        "40 Pa"
+      ],
+      "answer": [
+        "400 Pa"
+      ],
+      "explanation": [
+        "把 S = 0.5 代入函数式：p = 200÷0.5。",
+        "200÷0.5 = 200×2 = 400。",
+        "所以压强是 400 Pa；压力一定时，受力面积越小压强越大。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "反比例函数求值",
+        "物理情境"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_1_01",
+      "kp_id": "cnm_j_math_9b_2_1",
+      "type": "single",
+      "stem": "在 △ABC 中，点 D、E 分别在 AB、AC 上，且 DE∥BC。若 AD = 2，DB = 3，则 AE:EC 等于（ ）",
+      "options": [
+        "2:3",
+        "3:2",
+        "2:5",
+        "4:9"
+      ],
+      "answer": [
+        "2:3"
+      ],
+      "explanation": [
+        "DE∥BC，根据平行线分线段成比例，得 AD:DB = AE:EC。",
+        "已知 AD = 2、DB = 3，所以对应比为 2:3。",
+        "故 AE:EC = 2:3；若写成 2:5 则是用了 AD:AB 的比例。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平行线分线段成比例",
+        "相似比"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_1_02",
+      "kp_id": "cnm_j_math_9b_2_1",
+      "type": "fill",
+      "stem": "在 △ABC 与 △DEF 中，∠A = ∠D = 50°，∠B = ∠E = 60°，则 △ABC 与 △DEF 的关系是____。",
+      "options": [],
+      "answer": [
+        "相似",
+        "△ABC∽△DEF",
+        "相似三角形"
+      ],
+      "explanation": [
+        "已知 ∠A = ∠D = 50°，∠B = ∠E = 60°，共 2 组角相等。",
+        "由内角和 180° 知第三组角 ∠C = ∠F = 70° 也相等。",
+        "所以两三角形相似（AA 判定），记作 △ABC∽△DEF。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "AA 判定",
+        "两角相等"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_1_03",
+      "kp_id": "cnm_j_math_9b_2_1",
+      "type": "single",
+      "stem": "在 △ABC 中，点 D 在 AB 上，点 E 在 AC 上。已知 AB = 6，AC = 9，AD = 2，AE = 3，则 DE 与 BC 的关系是（ ）",
+      "options": [
+        "DE∥BC",
+        "DE 与 BC 相交",
+        "DE⊥BC",
+        "无法判断"
+      ],
+      "answer": [
+        "DE∥BC"
+      ],
+      "explanation": [
+        "比较对应边的比：AD:AB = 2:6，即 2/6 = 1/3。",
+        "AE:AC = 3:9，即 3/9 = 1/3。",
+        "两个比相等且夹角 ∠A 公共，所以 △ADE∽△ABC，对应角相等，即 DE∥BC。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "两边成比例夹角相等",
+        "平行判定"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_1_04",
+      "kp_id": "cnm_j_math_9b_2_1",
+      "type": "single",
+      "stem": "一个三角形的三边长分别是 4、6、8，另一个三角形与它相似，且最长边是 12，则另一个三角形的周长是（ ）",
+      "options": [
+        "27",
+        "18",
+        "12",
+        "36"
+      ],
+      "answer": [
+        "27"
+      ],
+      "explanation": [
+        "相似比 = 12÷8 = 3/2。",
+        "原三角形周长 = 4+6+8 = 18。",
+        "相似三角形周长比等于相似比，所以新周长 = 18×(3/2) = 27。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "相似比",
+        "周长比"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_2_01",
+      "kp_id": "cnm_j_math_9b_2_2",
+      "type": "single",
+      "stem": "两个相似三角形的相似比是 2:3，则它们的面积比是（ ）",
+      "options": [
+        "4:9",
+        "2:3",
+        "8:27",
+        "3:2"
+      ],
+      "answer": [
+        "4:9"
+      ],
+      "explanation": [
+        "相似三角形的面积比等于相似比的平方。",
+        "相似比 2:3，平方得 2²:3² = 4:9。",
+        "所以面积比是 4:9；若答 2:3，是把面积比与周长比混为一谈。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "面积比",
+        "相似比平方"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_2_02",
+      "kp_id": "cnm_j_math_9b_2_2",
+      "type": "fill",
+      "stem": "同一时刻，身高 1.6 米的同学在阳光下的影长是 2 米，旁边一棵树的影长是 10 米，则这棵树高____米。",
+      "options": [],
+      "answer": [
+        "8",
+        "8米"
+      ],
+      "explanation": [
+        "同一时刻太阳光线平行，人与树都与地面垂直，构成相似三角形。",
+        "由相似得 h÷10 = 1.6÷2。",
+        "所以 h = 1.6×10÷2 = 8 米；检验：8÷10 = 0.8 = 1.6÷2，比例一致。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "相似测量",
+        "影长",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_2_03",
+      "kp_id": "cnm_j_math_9b_2_2",
+      "type": "single",
+      "stem": "在 △ABC 中，DE∥BC，点 D、E 分别在 AB、AC 上。若 AD:DB = 1:2，且 △ADE 的面积是 3，则 △ABC 的面积是（ ）",
+      "options": [
+        "27",
+        "9",
+        "12",
+        "6"
+      ],
+      "answer": [
+        "27"
+      ],
+      "explanation": [
+        "AD:DB = 1:2，所以 AD:AB = 1:(1+2) = 1:3。",
+        "DE∥BC 得 △ADE∽△ABC，相似比是 1:3。",
+        "面积比 = 1²:3² = 1:9，所以 S△ABC = 3×9 = 27。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "相似比转换",
+        "面积比平方",
+        "线段比"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_2_04",
+      "kp_id": "cnm_j_math_9b_2_2",
+      "type": "single",
+      "stem": "把 △ABC 以点 O 为位似中心放大为原来的 3 倍得到 △A′B′C′。若 △ABC 的周长是 10，则 △A′B′C′ 的周长是（ ）",
+      "options": [
+        "30",
+        "10",
+        "90",
+        "13"
+      ],
+      "answer": [
+        "30"
+      ],
+      "explanation": [
+        "位似图形是相似图形，放大 3 倍即相似比为 1:3。",
+        "相似三角形周长比等于相似比。",
+        "所以新周长 = 10×3 = 30；面积则变为原来的 9 倍。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "位似",
+        "周长比",
+        "相似比"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_1_01",
+      "kp_id": "cnm_j_math_9b_3_1",
+      "type": "single",
+      "stem": "在 Rt△ABC 中，∠C = 90°，AC = 3，BC = 4，则 sinA 的值是（ ）",
+      "options": [
+        "4/5",
+        "3/5",
+        "3/4",
+        "4/3"
+      ],
+      "answer": [
+        "4/5"
+      ],
+      "explanation": [
+        "先由勾股定理求斜边：AB = √(3²+4²) = √25 = 5。",
+        "sinA = ∠A 的对边 ÷ 斜边，∠A 的对边是 BC = 4。",
+        "所以 sinA = 4÷5 = 4/5；cosA 才是 3/5，不要记反。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正弦定义",
+        "勾股定理求斜边"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_1_02",
+      "kp_id": "cnm_j_math_9b_3_1",
+      "type": "fill",
+      "stem": "计算 2sin30°+tan45° 的值是____。",
+      "options": [],
+      "answer": [
+        "2"
+      ],
+      "explanation": [
+        "查特殊角函数值：sin30° = 1/2，tan45° = 1。",
+        "代入得 2×(1/2)+1 = 1+1。",
+        "所以结果等于 2；特殊角函数值必须记熟。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "特殊角函数值",
+        "代入计算"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_1_03",
+      "kp_id": "cnm_j_math_9b_3_1",
+      "type": "single",
+      "stem": "在 Rt△ABC 中，∠C = 90°，若 tanA = 3/4，AC = 8，则 BC 的长是（ ）",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": [
+        "6"
+      ],
+      "explanation": [
+        "tanA = ∠A 的对边 ÷ 邻边 = BC÷AC。",
+        "代入得 BC÷8 = 3/4。",
+        "所以 BC = 8×3÷4 = 6；此时斜边 AB = √(6²+8²) = 10，是 3、4、5 的 2 倍。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "正切定义",
+        "对边与邻边"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_1_04",
+      "kp_id": "cnm_j_math_9b_3_1",
+      "type": "single",
+      "stem": "若 ∠A 为锐角，且 sinA = 3/5，则 cosA 的值是（ ）",
+      "options": [
+        "4/5",
+        "3/5",
+        "5/4",
+        "4/3"
+      ],
+      "answer": [
+        "4/5"
+      ],
+      "explanation": [
+        "由同角关系 sin²A+cos²A = 1。",
+        "cos²A = 1−(3/5)² = 1−9/25 = 16/25。",
+        "因为 ∠A 是锐角，cosA>0，所以 cosA = 4/5。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "同角三角函数关系",
+        "锐角余弦为正"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_2_01",
+      "kp_id": "cnm_j_math_9b_3_2",
+      "type": "single",
+      "stem": "某人在距塔底 30 米的点处测得塔顶的仰角为 30°，则塔高是（ ）",
+      "options": [
+        "10√3 米",
+        "30√3 米",
+        "15 米",
+        "10 米"
+      ],
+      "answer": [
+        "10√3 米"
+      ],
+      "explanation": [
+        "人与塔底的水平距离 30 米是直角三角形的邻边，塔高是对边。",
+        "由 tan30° = 塔高÷30，得塔高 = 30×tan30°。",
+        "tan30° = √3/3，所以塔高 = 30×√3÷3 = 10√3 米，约 17.3 米。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "仰角",
+        "解直角三角形",
+        "tan30°"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_2_02",
+      "kp_id": "cnm_j_math_9b_3_2",
+      "type": "fill",
+      "stem": "在 Rt△ABC 中，∠C = 90°，∠A = 30°，斜边 AB = 8，则 BC = ____。",
+      "options": [],
+      "answer": [
+        "4"
+      ],
+      "explanation": [
+        "∠A = 30°，BC 是 ∠A 的对边，AB 是斜边。",
+        "sin30° = BC÷AB = BC÷8。",
+        "由 sin30° = 1/2 得 BC = 8×1/2 = 4；也可用 30° 角所对直角边是斜边一半。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "解直角三角形",
+        "sin30°",
+        "30°角性质"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_2_03",
+      "kp_id": "cnm_j_math_9b_3_2",
+      "type": "single",
+      "stem": "某斜坡的坡度 i = 1:√3，则这个斜坡的坡角是（ ）",
+      "options": [
+        "30°",
+        "60°",
+        "45°",
+        "90°"
+      ],
+      "answer": [
+        "30°"
+      ],
+      "explanation": [
+        "坡度 i 等于铅直高度与水平宽度之比，也等于坡角的正切值。",
+        "所以 tanα = 1:√3 = √3/3。",
+        "因为 tan30° = √3/3，所以坡角 α = 30°；若把坡度当 60° 是把 tan 与 cot 搞混。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "坡度",
+        "坡角",
+        "tan30°"
+      ]
+    },
+    {
+      "id": "q_math_9b_3_2_04",
+      "kp_id": "cnm_j_math_9b_3_2",
+      "type": "single",
+      "stem": "一艘船由西向东航行，在 A 处测得灯塔 C 在北偏东 60° 方向，航行 20 海里到 B 处，测得灯塔 C 在北偏东 30° 方向。则灯塔 C 到航线的距离是（ ）",
+      "options": [
+        "10√3 海里",
+        "20 海里",
+        "10 海里",
+        "20√3 海里"
+      ],
+      "answer": [
+        "10√3 海里"
+      ],
+      "explanation": [
+        "过 C 作 CD⊥AB 于 D，设 CD = h，即灯塔到航线的距离。",
+        "Rt△ACD 中 ∠CAD = 30°，所以 AD = h÷tan30° = √3h。",
+        "Rt△BCD 中 ∠CBD = 60°，所以 BD = h÷tan60° = √3h÷3。",
+        "由 AD−BD = 20 得 √3h−√3h÷3 = 20，解得 h = 10√3 海里。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "方位角",
+        "双直角三角形",
+        "解直角三角形应用"
+      ]
+    },
+    {
+      "id": "q_math_9b_4_1_01",
+      "kp_id": "cnm_j_math_9b_4_1",
+      "type": "single",
+      "stem": "晴天里旗杆在地面上留下影子，这个影子属于（ ）",
+      "options": [
+        "平行投影",
+        "中心投影",
+        "正投影之外的投影",
+        "以上都不是"
+      ],
+      "answer": [
+        "平行投影"
+      ],
+      "explanation": [
+        "太阳离地球很远，射到地面的光线可以看作平行光线。",
+        "由平行光线形成的投影叫平行投影。",
+        "所以旗杆的影子是平行投影；同一时刻物高与影长成比例。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "平行投影",
+        "太阳光"
+      ]
+    },
+    {
+      "id": "q_math_9b_4_1_02",
+      "kp_id": "cnm_j_math_9b_4_1",
+      "type": "fill",
+      "stem": "同一时刻，身高 1.5 米的同学影长是 1.2 米，某旗杆影长是 8 米，则旗杆高是____米。",
+      "options": [],
+      "answer": [
+        "10",
+        "10米"
+      ],
+      "explanation": [
+        "平行投影下同一时刻物高与影长成比例。",
+        "设旗杆高 h 米，则 h÷8 = 1.5÷1.2。",
+        "解得 h = 1.5×8÷1.2 = 12÷1.2 = 10 米。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "平行投影测高",
+        "比例"
+      ]
+    },
+    {
+      "id": "q_math_9b_4_1_03",
+      "kp_id": "cnm_j_math_9b_4_1",
+      "type": "single",
+      "stem": "晚上在路灯下行走，人离路灯越近，影子会（ ）",
+      "options": [
+        "越短",
+        "越长",
+        "不变",
+        "先变长后变短"
+      ],
+      "answer": [
+        "越短"
+      ],
+      "explanation": [
+        "路灯的光线交于一点，形成中心投影。",
+        "人离光源越近，光线张角越大，投影到地面的影子越短。",
+        "反之离路灯越远，影子越长；这与平行投影的固定比例不同。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "中心投影",
+        "影长变化",
+        "生活情境"
+      ]
+    },
+    {
+      "id": "q_math_9b_4_2_01",
+      "kp_id": "cnm_j_math_9b_4_2",
+      "type": "single",
+      "stem": "圆锥的主视图和左视图都是等腰三角形，则它的俯视图是（ ）",
+      "options": [
+        "带圆心的圆",
+        "圆",
+        "矩形",
+        "三角形"
+      ],
+      "answer": [
+        "带圆心的圆"
+      ],
+      "explanation": [
+        "俯视图是从上面往下看得到的平面图形。",
+        "从正上方看圆锥，看到底面圆以及顶点的投影，顶点落在圆心处。",
+        "所以俯视图是带圆心的圆；圆柱的俯视图才是不带圆心的圆。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "圆锥三视图",
+        "俯视图"
+      ]
+    },
+    {
+      "id": "q_math_9b_4_2_02",
+      "kp_id": "cnm_j_math_9b_4_2",
+      "type": "fill",
+      "stem": "某几何体的三视图都是圆，则这个几何体是____。",
+      "options": [],
+      "answer": [
+        "球",
+        "球体"
+      ],
+      "explanation": [
+        "从正面、左面、上面看，得到的都是圆。",
+        "只有球体在 3 个方向上的视图都是圆，且圆的直径等于球的直径。",
+        "所以这个几何体是球；正方体的三视图是 3 个正方形。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "三视图还原",
+        "球"
+      ]
+    },
+    {
+      "id": "q_math_9b_4_2_03",
+      "kp_id": "cnm_j_math_9b_4_2",
+      "type": "single",
+      "stem": "圆柱的底面半径是 3，高是 5，则它的主视图的面积是（ ）",
+      "options": [
+        "30",
+        "15π",
+        "30π",
+        "9π"
+      ],
+      "answer": [
+        "30"
+      ],
+      "explanation": [
+        "主视图是从正面看圆柱得到的图形。",
+        "圆柱的主视图是矩形，宽等于底面直径 2×3 = 6，高等于 5。",
+        "所以面积 = 6×5 = 30；侧面积才是 2π×3×5 = 30π，两者不同。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "圆柱主视图",
+        "直径与半径"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_3_01",
+      "kp_id": "cnm_j_math_9b_1_3",
+      "type": "single",
+      "stem": "一次函数 y = x 与反比例函数 y = 4/x 的图象交点坐标是（ ）",
+      "options": [
+        "(2,2) 和 (−2,−2)",
+        "(2,2) 只有 1 个",
+        "(4,1) 和 (1,4)",
+        "(−2,2) 和 (2,−2)"
+      ],
+      "answer": [
+        "(2,2) 和 (−2,−2)"
+      ],
+      "explanation": [
+        "联立两个解析式：x = 4/x。",
+        "两边乘 x 得 x² = 4，所以 x = 2 或 x = −2。",
+        "分别回代得交点 (2,2) 和 (−2,−2)，两个交点关于原点对称。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "函数交点",
+        "联立解析式",
+        "漏解"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_3_02",
+      "kp_id": "cnm_j_math_9b_1_3",
+      "type": "fill",
+      "stem": "一次函数 y = x+1 与反比例函数 y = 2/x 的图象交点坐标是____。",
+      "options": [],
+      "answer": [
+        "(1,2)和(-2,-1)",
+        "(1,2) (-2,-1)",
+        "(1,2)、(-2,-1)"
+      ],
+      "explanation": [
+        "联立得 x+1 = 2/x，两边乘 x 整理得 x²+x−2 = 0。",
+        "分解得 (x−1)(x+2) = 0，所以 x = 1 或 x = −2。",
+        "回代得 y = 2 或 y = −1，交点为 (1,2) 和 (−2,−1)。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "函数交点",
+        "一元二次方程"
+      ]
+    },
+    {
+      "id": "q_math_9b_1_3_03",
+      "kp_id": "cnm_j_math_9b_1_3",
+      "type": "single",
+      "stem": "已知反比例函数 y = 6/x 与一次函数 y = x+1 的图象交于 A(2,3)、B(−3,−2)。当 x<−3 时，反比例函数值与一次函数值的大小关系是（ ）",
+      "options": [
+        "反比例函数值较大",
+        "一次函数值较大",
+        "两者相等",
+        "无法比较"
+      ],
+      "answer": [
+        "反比例函数值较大"
+      ],
+      "explanation": [
+        "取 x = −6 检验：反比例函数 y = 6÷(−6) = −1。",
+        "一次函数 y = −6+1 = −5，比较得 −1>−5。",
+        "所以在 x<−3 这一段，双曲线在一次函数图象上方，反比例函数值较大。"
+      ],
+      "difficulty": 5,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "图象比较大小",
+        "取特殊值检验"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_3_01",
+      "kp_id": "cnm_j_math_9b_2_3",
+      "type": "single",
+      "stem": "以原点 O 为位似中心，把 △ABC 放大为原来的 2 倍得到 △A′B′C′。若点 A 的坐标是 (1, 2)，则点 A′ 的坐标是（ ）",
+      "options": [
+        "(2, 4) 或 (−2, −4)",
+        "(2, 4) 只有 1 个",
+        "(1/2, 1)",
+        "(4, 2)"
+      ],
+      "answer": [
+        "(2, 4) 或 (−2, −4)"
+      ],
+      "explanation": [
+        "以原点为位似中心、位似比为 2 时，对应点坐标乘以 2 或乘以 −2。",
+        "点 A(1,2) 乘以 2 得 (2,4)，对应位似中心同侧的情形。",
+        "乘以 −2 得 (−2,−4)，对应另一侧的情形，两组都要写。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "careless_reading",
+      "tags": [
+        "位似坐标",
+        "两侧情形",
+        "漏解"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_3_02",
+      "kp_id": "cnm_j_math_9b_2_3",
+      "type": "fill",
+      "stem": "两个位似图形的位似比是 1:3，则它们的面积比是____。",
+      "options": [],
+      "answer": [
+        "1:9",
+        "1：9"
+      ],
+      "explanation": [
+        "位似图形一定是相似图形，位似比等于相似比。",
+        "相似三角形面积比等于相似比的平方。",
+        "所以面积比 = 1²:3² = 1:9，不是 1:3。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "位似比",
+        "面积比平方"
+      ]
+    },
+    {
+      "id": "q_math_9b_2_3_03",
+      "kp_id": "cnm_j_math_9b_2_3",
+      "type": "single",
+      "stem": "四边形 ABCD 与四边形 A′B′C′D′ 是位似图形，位似中心为点 O，且 OA:OA′ = 1:2。若四边形 ABCD 的周长是 10，则四边形 A′B′C′D′ 的周长是（ ）",
+      "options": [
+        "20",
+        "10",
+        "40",
+        "5"
+      ],
+      "answer": [
+        "20"
+      ],
+      "explanation": [
+        "位似比等于对应点到位似中心距离之比，即 1:2。",
+        "位似图形的周长比等于位似比 1:2。",
+        "所以新周长 = 10×(2/1) = 20，面积则变为原来的 4 倍。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "位似比",
+        "周长比"
+      ]
+    }
+  ]
+}

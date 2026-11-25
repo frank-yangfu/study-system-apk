@@ -1,0 +1,1415 @@
+{
+  "meta": {
+    "subject": "生物",
+    "book_id": "7a",
+    "stage": "初中",
+    "grade": "七年级上册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_shengwu_7a_1_1",
+      "name": "生物的特征",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 生物和生物圈",
+      "section": "认识生物·生物的特征",
+      "prerequisites": [],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·生物特征",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生物的共同特征：生活需要营养、能进行呼吸、能排出废物、能对外界刺激作出反应",
+        "生物能生长和繁殖，能将遗传信息传递给后代，都有遗传和变异的特性",
+        "除病毒外，生物都是由细胞构成的",
+        "珊瑚不是生物，珊瑚虫是生物；机器人和钟乳石都不具备生物特征"
+      ],
+      "confusions": [
+        "把「钟乳石长大」当成生物的生长，钟乳石是无机物沉积",
+        "把珊瑚当成生物，珊瑚虫才是生物",
+        "把「机器人对外界作出反应」误认为生物的应激性"
+      ],
+      "typical_types": [
+        "判断某对象是否属于生物",
+        "区分生物的不同特征",
+        "病毒是否属于生物"
+      ],
+      "mastery_signs": [
+        "能说出生物 5 条以上共同特征",
+        "能解释钟乳石不是生物的原因"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_1_2",
+      "name": "生物与环境的关系",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 生物和生物圈",
+      "section": "生物与环境的关系",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_1_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·环境影响生物",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "环境中影响生物生活的因素叫生态因素，分为非生物因素和生物因素",
+        "非生物因素包括阳光、空气、水、温度、土壤等",
+        "生物因素指影响某种生物生活的其他生物，如捕食、竞争、合作",
+        "生物适应环境，也能影响和改变环境，如蚯蚓使土壤疏松"
+      ],
+      "confusions": [
+        "把同种生物之间的斗争误认为非生物因素",
+        "只记住生物适应环境，忽视生物也能改变环境",
+        "把阳光、温度归入生物因素"
+      ],
+      "typical_types": [
+        "判断生态因素类别",
+        "生物适应环境的实例",
+        "生物改变环境的实例"
+      ],
+      "mastery_signs": [
+        "能区分非生物因素与生物因素",
+        "能举出生物改变环境的 1 个实例"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_1_3",
+      "name": "生态系统与食物链",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 生物和生物圈",
+      "section": "生态系统的组成",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·生态系统",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生态系统由生物部分和非生物部分组成",
+        "生物部分包括生产者（植物）、消费者（动物）、分解者（细菌真菌）",
+        "食物链以生产者开头，不包括分解者和非生物部分",
+        "生态系统有一定的自我调节能力，但调节能力是有限的"
+      ],
+      "confusions": [
+        "把食物链写成「草→兔→鹰→微生物」，食物链不含分解者",
+        "把植物当成消费者",
+        "认为生态系统调节能力无限大"
+      ],
+      "typical_types": [
+        "判断生态系统组成成分",
+        "正确书写食物链",
+        "自我调节能力的限度"
+      ],
+      "mastery_signs": [
+        "能写出不含分解者的正确食物链",
+        "能说出生态系统的生物部分 3 种成分"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_1_4",
+      "name": "生物圈是最大的生态系统",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 1,
+      "chapter": "第一单元 生物和生物圈",
+      "section": "生物圈与生态系统类型",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_1_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·生物圈",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "生物圈的范围包括大气圈的底部、水圈的大部和岩石圈的表面",
+        "生物圈是地球上最大的生态系统，是所有生物共同的家园",
+        "森林生态系统被称为「绿色水库」「地球之肺」",
+        "湿地生态系统有「地球之肾」之称"
+      ],
+      "confusions": [
+        "认为生物圈包括整个大气圈和水圈",
+        "把「地球之肺」安在湿地生态系统的头上",
+        "忘记生物圈是最大的生态系统"
+      ],
+      "typical_types": [
+        "生物圈的范围",
+        "生态系统类型与别称对应",
+        "最大的生态系统判断"
+      ],
+      "mastery_signs": [
+        "能说出生物圈 3 个圈层的范围",
+        "能对应「地球之肺」「地球之肾」"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_2_1",
+      "name": "显微镜的使用",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 生物体的结构层次",
+      "section": "练习使用显微镜",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_1_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·显微镜操作",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "显微镜的放大倍数是目镜放大倍数与物镜放大倍数的乘积",
+        "目镜 5×、物镜 10× 时，放大倍数是 5×10=50 倍",
+        "观察时先用低倍镜，物像偏在视野哪一方，装片就往哪一方移动",
+        "使用粗准焦螺旋找物像，用细准焦螺旋使物像更清晰"
+      ],
+      "confusions": [
+        "把放大倍数当成两者相加",
+        "物像偏右就往左移装片，方向弄反",
+        "高倍镜下仍转动粗准焦螺旋压碎玻片"
+      ],
+      "typical_types": [
+        "计算放大倍数",
+        "物像移动方向的判断",
+        "粗细准焦螺旋的作用区分"
+      ],
+      "mastery_signs": [
+        "能算出目镜物镜组合的放大倍数",
+        "能说出物像偏向与装片移动方向一致"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_2_2",
+      "name": "细胞的结构与功能",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 生物体的结构层次",
+      "section": "植物细胞和动物细胞",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·细胞结构",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "植物细胞特有结构：细胞壁、叶绿体、液泡",
+        "细胞膜控制物质进出，细胞核内含遗传物质，是遗传信息库",
+        "叶绿体和线粒体是能量转换器，线粒体动植物都有",
+        "洋葱鳞片叶表皮细胞没有叶绿体，不能进行光合作用"
+      ],
+      "confusions": [
+        "认为所有植物细胞都有叶绿体",
+        "把细胞壁当成控制物质进出的结构",
+        "忘记线粒体是动植物共有的能量转换器"
+      ],
+      "typical_types": [
+        "动植物细胞结构比较",
+        "细胞各结构的功能",
+        "能量转换器的判断"
+      ],
+      "mastery_signs": [
+        "能列出植物细胞 3 种特有结构",
+        "能说出细胞核是遗传信息库"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_2_3",
+      "name": "细胞的生活与分裂",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 生物体的结构层次",
+      "section": "细胞的生活与分裂",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·细胞分裂",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "细胞的生活需要物质和能量，糖类等有机物储存能量",
+        "细胞分裂时染色体先复制再均分，保证遗传物质稳定性",
+        "1 个细胞分裂 n 次，得到 2 的 n 次方个细胞",
+        "细胞分裂 3 次可得到 2×2×2=8 个细胞"
+      ],
+      "confusions": [
+        "认为分裂后染色体数目减半",
+        "把分裂次数当成细胞数：分裂 3 次是 8 个不是 3 个",
+        "忽略染色体复制这一关键步骤"
+      ],
+      "typical_types": [
+        "分裂后细胞数目计算",
+        "染色体变化判断",
+        "细胞能量来源"
+      ],
+      "mastery_signs": [
+        "能算出分裂 4 次后的细胞数是 16 个",
+        "能说明染色体先复制再均分的意义"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_2_4",
+      "name": "组织、器官与生物体结构层次",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 2,
+      "chapter": "第二单元 生物体的结构层次",
+      "section": "结构层次",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_2_3",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·结构层次",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "细胞分化形成组织，植物有分生、保护、营养、输导等组织",
+        "植物体的结构层次：细胞→组织→器官→植物体",
+        "动物体的结构层次：细胞→组织→器官→系统→动物体",
+        "植物体没有「系统」这一层次，六大器官是根茎叶花果实种子"
+      ],
+      "confusions": [
+        "认为植物体也有系统这一层次",
+        "把器官当成组织：番茄果实是器官不是组织",
+        "忘记动物体比植物体多「系统」层次"
+      ],
+      "typical_types": [
+        "比较动植物体结构层次",
+        "判断组织或器官",
+        "层次排序"
+      ],
+      "mastery_signs": [
+        "能写出两个结构层次链并指出差异",
+        "能判断常见实物属于哪个层次"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_3_1",
+      "name": "种子的结构与萌发",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 生物圈中的绿色植物",
+      "section": "种子的结构",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_2_4",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·种子结构",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "菜豆种子有 2 片子叶，无胚乳，营养储存在子叶中",
+        "玉米种子有 1 片子叶，有胚乳，营养储存在胚乳中",
+        "种子的主要部分是胚，包括胚芽、胚轴、胚根、子叶",
+        "种子萌发的环境条件：适宜的温度、一定的水分、充足的空气"
+      ],
+      "confusions": [
+        "认为玉米种子的营养在子叶里，其实在胚乳",
+        "把种皮当成胚的组成部分",
+        "忘记光照不是种子萌发的必要条件"
+      ],
+      "typical_types": [
+        "单子叶与双子叶种子比较",
+        "胚的结构组成",
+        "萌发条件的判断"
+      ],
+      "mastery_signs": [
+        "能说出菜豆与玉米种子储存营养的部位差异",
+        "能列出萌发 3 个环境条件"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_3_2",
+      "name": "光合作用",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 生物圈中的绿色植物",
+      "section": "光合作用",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_3_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·光合作用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "光合作用场所是叶绿体，原料是二氧化碳和水，产物是有机物和氧气",
+        "反应式：二氧化碳+水→（光能、叶绿体）有机物+氧气",
+        "光合作用制造的有机物储存能量，是生物圈中生产者的能量来源",
+        "《绿叶在光下制造有机物》实验用碘液检验淀粉，遮光部分不变蓝"
+      ],
+      "confusions": [
+        "把光合作用场所说成线粒体",
+        "忘记光照是光合作用不可缺少的条件",
+        "认为光合作用白天黑夜都进行"
+      ],
+      "typical_types": [
+        "光合作用原料产物判断",
+        "反应式填写",
+        "实验现象分析"
+      ],
+      "mastery_signs": [
+        "能写出光合作用反应式",
+        "能解释遮光部分遇碘不变蓝的原因"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_3_3",
+      "name": "呼吸作用与光合作用的关系",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 生物圈中的绿色植物",
+      "section": "呼吸作用",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·呼吸作用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "呼吸作用场所是线粒体，所有活的细胞都在进行呼吸作用",
+        "呼吸作用分解有机物，释放能量：有机物+氧气→二氧化碳+水+能量",
+        "呼吸作用白天黑夜都在进行，光合作用只在有光时进行",
+        "新疆瓜果甜是因为白天光合作用强、夜晚呼吸作用弱，有机物积累多"
+      ],
+      "confusions": [
+        "认为植物只在晚上进行呼吸作用",
+        "把呼吸作用场所说成叶绿体",
+        "忘记呼吸作用为生命活动提供能量"
+      ],
+      "typical_types": [
+        "光合作与呼吸作用的比较",
+        "呼吸作用的意义",
+        "昼夜现象解释"
+      ],
+      "mastery_signs": [
+        "能比较两种作用在场所、条件上的差异",
+        "能解释瓜果白天积累有机物的原理"
+      ]
+    },
+    {
+      "id": "cnm_j_shengwu_7a_3_4",
+      "name": "绿色植物在生物圈中的作用",
+      "subject": "生物",
+      "stage": "初中",
+      "grade": "七年级上册",
+      "book_id": "7a",
+      "chapter_no": 3,
+      "chapter": "第三单元 生物圈中的绿色植物",
+      "section": "绿色植物与生物圈",
+      "prerequisites": [
+        {
+          "id": "cnm_j_shengwu_7a_3_3",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·植物作用",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "绿色植物通过光合作用维持生物圈中的碳-氧平衡",
+        "植物通过蒸腾作用提高大气湿度，参与水循环",
+        "植物是生态系统中的生产者，为其他生物提供食物和能量",
+        "我国植树节是每年 3 月 12 日，倡导保护森林资源"
+      ],
+      "confusions": [
+        "认为蒸腾作用只是浪费水分，其实促进水循环和吸水",
+        "把碳-氧平衡归功于呼吸作用",
+        "忽视植物作为生产者的基础地位"
+      ],
+      "typical_types": [
+        "碳氧平衡的原理",
+        "蒸腾作用的意义",
+        "保护植被的措施"
+      ],
+      "mastery_signs": [
+        "能说出绿色植物维持碳-氧平衡的机制",
+        "能列出蒸腾作用的 2 点意义"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_shengwu_7a_1_01",
+      "kp_id": "cnm_j_shengwu_7a_1_1",
+      "type": "single",
+      "stem": "下列属于生物的是（ ）",
+      "options": [
+        "钟乳石",
+        "珊瑚虫",
+        "珊瑚",
+        "机器人"
+      ],
+      "answer": [
+        "珊瑚虫"
+      ],
+      "explanation": [
+        "珊瑚虫是腔肠动物，具有生物特征。",
+        "珊瑚是珊瑚虫的分泌物外壳，不是生物。",
+        "钟乳石是含碳酸钙的水沉积形成的。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "生物判断",
+        "珊瑚虫"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_02",
+      "kp_id": "cnm_j_shengwu_7a_1_1",
+      "type": "single",
+      "stem": "含羞草被触碰后叶片会合拢，含羞草的这种现象说明生物具有（ ）",
+      "options": [
+        "生长现象",
+        "繁殖能力",
+        "对外界刺激作出反应",
+        "排出废物"
+      ],
+      "answer": [
+        "对外界刺激作出反应"
+      ],
+      "explanation": [
+        "触碰是外界刺激，叶片合拢是反应。",
+        "这叫应激性，帮助生物趋利避害。",
+        "生长、繁殖与刺激反应无关。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "应激性",
+        "含羞草"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_03",
+      "kp_id": "cnm_j_shengwu_7a_1_1",
+      "type": "judge",
+      "stem": "判断：除病毒外，生物都是由细胞构成的。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "病毒没有细胞结构，由蛋白质外壳和核酸构成。",
+        "其他生物（动植物、细菌、真菌）都有细胞结构。",
+        "细胞是生物体结构和功能的基本单位。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "病毒",
+        "细胞"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_04",
+      "kp_id": "cnm_j_shengwu_7a_1_2",
+      "type": "single",
+      "stem": "「人间四月芳菲尽，山寺桃花始盛开」，这首诗描写的是山中温度对桃树开花的影响。影响桃花开花的温度属于（ ）",
+      "options": [
+        "生物因素",
+        "非生物因素",
+        "生物的适应性",
+        "共生关系"
+      ],
+      "answer": [
+        "非生物因素"
+      ],
+      "explanation": [
+        "温度、阳光、水、空气都是非生物因素。",
+        "山上海拔高，气温比山下低约 6℃/1000 米。",
+        "生物因素指影响生物的其他生物。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "非生物因素",
+        "温度"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_05",
+      "kp_id": "cnm_j_shengwu_7a_1_2",
+      "type": "single",
+      "stem": "蚯蚓在土壤中钻行，能使土壤疏松，有利于植物根系生长。这一实例说明（ ）",
+      "options": [
+        "生物能适应环境",
+        "生物能影响环境",
+        "环境只能限制生物",
+        "生物之间只有竞争关系"
+      ],
+      "answer": [
+        "生物能影响环境"
+      ],
+      "explanation": [
+        "蚯蚓钻行使土壤疏松，孔隙度可达 30% 以上。",
+        "蚯蚓粪富含氮磷钾，被称为「土壤改良师」。",
+        "这说明生物能影响和改变环境。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "生物影响环境",
+        "蚯蚓"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_06",
+      "kp_id": "cnm_j_shengwu_7a_1_2",
+      "type": "fill",
+      "stem": "沙漠中骆驼刺的根系可深入地下十几米吸收水分，这说明生物能够＿＿＿环境。",
+      "options": [],
+      "answer": [
+        "适应"
+      ],
+      "explanation": [
+        "骆驼刺根长叶小，适应干旱缺水环境。",
+        "适应是生物长期自然选择的结果。",
+        "生物既能适应环境，也能影响环境。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "适应环境",
+        "骆驼刺"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_07",
+      "kp_id": "cnm_j_shengwu_7a_1_3",
+      "type": "single",
+      "stem": "一条正确的食物链是「草→兔→鹰」。这条食物链中，生产者是（ ）",
+      "options": [
+        "草",
+        "兔",
+        "鹰",
+        "土壤中的微生物"
+      ],
+      "answer": [
+        "草"
+      ],
+      "explanation": [
+        "草是绿色植物，能制造有机物。",
+        "「草→兔→鹰」中兔、鹰都是消费者。",
+        "微生物是分解者，不写入食物链。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "食物链",
+        "生产者"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_08",
+      "kp_id": "cnm_j_shengwu_7a_1_3",
+      "type": "single",
+      "stem": "在「草→鼠→蛇→鹰」这条食物链中，若大量捕杀蛇，短期内鼠的数量变化和原因分别是（ ）",
+      "options": [
+        "增多，天敌减少",
+        "减少，食物短缺",
+        "不变，自我调节",
+        "先减后增，竞争加剧"
+      ],
+      "answer": [
+        "增多，天敌减少"
+      ],
+      "explanation": [
+        "蛇是鼠的天敌，蛇减少则鼠增多。",
+        "生态系统的调节能力有一定限度。",
+        "鼠增多后草会减少，随后鼠也将减少。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "食物链",
+        "数量变化"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_09",
+      "kp_id": "cnm_j_shengwu_7a_1_3",
+      "type": "judge",
+      "stem": "判断：食物链「阳光→草→兔→狐」的写法是正确的。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "食物链必须从生产者开始。",
+        "阳光是非生物部分，不能写入食物链。",
+        "正确写法是「草→兔→狐」。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "食物链",
+        "书写规则"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_10",
+      "kp_id": "cnm_j_shengwu_7a_1_4",
+      "type": "single",
+      "stem": "下列关于生物圈范围的描述，正确的是（ ）",
+      "options": [
+        "包括大气圈的底部、水圈的大部和岩石圈的表面",
+        "包括整个大气圈和整个水圈",
+        "只包括陆地上的森林和草原",
+        "包括岩石圈的全部"
+      ],
+      "answer": [
+        "包括大气圈的底部、水圈的大部和岩石圈的表面"
+      ],
+      "explanation": [
+        "生物圈是所有生物生存范围的统称。",
+        "高空大气稀薄，深海无光，生物难以生存。",
+        "生物圈是地球上最大的生态系统。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "生物圈",
+        "范围"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_11",
+      "kp_id": "cnm_j_shengwu_7a_1_4",
+      "type": "single",
+      "stem": "湿地生态系统具有净化水质、蓄洪抗旱的功能，因此被称为「地球之肾」。森林生态系统则被称为（ ）",
+      "options": [
+        "地球之肺",
+        "地球之心",
+        "地球之肝",
+        "绿色卫士"
+      ],
+      "answer": [
+        "地球之肺"
+      ],
+      "explanation": [
+        "森林能大量吸收二氧化碳、释放氧气。",
+        "其功能类似肺，故称「地球之肺」。",
+        "湿地因净化水质被称为「地球之肾」。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "森林生态系统",
+        "地球之肺"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_1_12",
+      "kp_id": "cnm_j_shengwu_7a_1_4",
+      "type": "fill",
+      "stem": "生物圈是地球上所有生物与其环境的总和，也是地球上＿＿＿的生态系统。",
+      "options": [],
+      "answer": [
+        "最大"
+      ],
+      "explanation": [
+        "生物圈包括大气圈底部、水圈大部、岩石圈表面。",
+        "它覆盖海平面上下约 10 千米的范围。",
+        "各类生态系统共同组成生物圈。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "生物圈",
+        "最大"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_01",
+      "kp_id": "cnm_j_shengwu_7a_2_1",
+      "type": "single",
+      "stem": "显微镜目镜的放大倍数是 5×，物镜的放大倍数是 10×，则这台显微镜的放大倍数是（ ）",
+      "options": [
+        "15 倍",
+        "50 倍",
+        "510 倍",
+        "1500 倍"
+      ],
+      "answer": [
+        "50 倍"
+      ],
+      "explanation": [
+        "放大倍数=目镜倍数×物镜倍数。",
+        "5×10=50，故放大 50 倍。",
+        "不是相加，15 倍是错误算法。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "显微镜",
+        "放大倍数"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_02",
+      "kp_id": "cnm_j_shengwu_7a_2_1",
+      "type": "single",
+      "stem": "在显微镜下观察装片，发现物像位于视野的左下方。要把物像移到视野中央，应将装片向哪个方向移动（ ）",
+      "options": [
+        "右上方",
+        "左下方",
+        "右下方",
+        "左上方"
+      ],
+      "answer": [
+        "左下方"
+      ],
+      "explanation": [
+        "显微镜成的是倒像，物像移动与装片方向一致。",
+        "物像偏左下方，装片就向左下方移。",
+        "物像才能移到视野中央。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "显微镜",
+        "物像移动"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_03",
+      "kp_id": "cnm_j_shengwu_7a_2_1",
+      "type": "fill",
+      "stem": "使用显微镜观察时，先用＿＿倍镜找到物像，再换用高倍镜仔细观察。",
+      "options": [],
+      "answer": [
+        "低"
+      ],
+      "explanation": [
+        "低倍镜（如 10×）视野范围大、亮度高。",
+        "先低倍后高倍是显微镜观察的规范。",
+        "高倍镜下只调细准焦螺旋，防止压碎玻片。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "显微镜",
+        "低倍镜"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_04",
+      "kp_id": "cnm_j_shengwu_7a_2_2",
+      "type": "single",
+      "stem": "植物细胞和动物细胞相比，植物细胞特有的结构是（ ）",
+      "options": [
+        "细胞膜、细胞质、细胞核",
+        "细胞壁、叶绿体、液泡",
+        "线粒体、细胞核",
+        "细胞壁、线粒体、细胞核"
+      ],
+      "answer": [
+        "细胞壁、叶绿体、液泡"
+      ],
+      "explanation": [
+        "植物细胞特有细胞壁、叶绿体、液泡。",
+        "细胞膜、细胞质、细胞核动植物都有。",
+        "线粒体也是动植物共有的结构。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "植物细胞",
+        "特有结构"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_05",
+      "kp_id": "cnm_j_shengwu_7a_2_2",
+      "type": "single",
+      "stem": "细胞中含遗传物质、被称为「遗传信息库」的结构是（ ）",
+      "options": [
+        "细胞膜",
+        "细胞核",
+        "细胞质",
+        "液泡"
+      ],
+      "answer": [
+        "细胞核"
+      ],
+      "explanation": [
+        "细胞核内有染色体，染色体上有 DNA。",
+        "DNA 是主要的遗传物质。",
+        "细胞膜的功能是控制物质进出。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "细胞核",
+        "遗传"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_06",
+      "kp_id": "cnm_j_shengwu_7a_2_2",
+      "type": "judge",
+      "stem": "判断：洋葱鳞片叶表皮细胞没有叶绿体，不能进行光合作用。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "洋葱鳞片叶埋在土中，不见阳光。",
+        "其表皮细胞无叶绿体，呈白色。",
+        "叶肉细胞才有大量叶绿体。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "洋葱表皮",
+        "叶绿体"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_07",
+      "kp_id": "cnm_j_shengwu_7a_2_3",
+      "type": "single",
+      "stem": "一个细胞连续分裂 3 次，得到的细胞数目是（ ）",
+      "options": [
+        "3 个",
+        "6 个",
+        "8 个",
+        "9 个"
+      ],
+      "answer": [
+        "8 个"
+      ],
+      "explanation": [
+        "每分裂 1 次细胞数翻 1 倍。",
+        "2 的 3 次方=8，即 8 个细胞。",
+        "分裂 3 次是 8 个，不是 3 的倍数。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "细胞分裂",
+        "数目计算"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_08",
+      "kp_id": "cnm_j_shengwu_7a_2_3",
+      "type": "single",
+      "stem": "细胞分裂过程中，染色体的变化是（ ）",
+      "options": [
+        "先复制再均分，保持染色体数目稳定",
+        "随机减少一半",
+        "完全消失",
+        "先消失再重新出现且数目加倍"
+      ],
+      "answer": [
+        "先复制再均分，保持染色体数目稳定"
+      ],
+      "explanation": [
+        "分裂前染色体先复制，数目加倍。",
+        "随后两份染色体平均进入两个子细胞。",
+        "子细胞染色体数与母细胞相同，如 8 对对 8 对。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "染色体",
+        "细胞分裂"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_09",
+      "kp_id": "cnm_j_shengwu_7a_2_3",
+      "type": "judge",
+      "stem": "判断：细胞分裂产生的新细胞与原细胞所含的染色体形态和数目相同。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "染色体在分裂前完成复制，形成两份。",
+        "两份染色体均分，子细胞与母细胞染色体数一致（如 8 条对 8 条）。",
+        "因此遗传物质保持稳定。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "染色体",
+        "稳定性"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_10",
+      "kp_id": "cnm_j_shengwu_7a_2_4",
+      "type": "single",
+      "stem": "番茄的果实在结构层次上属于（ ）",
+      "options": [
+        "细胞",
+        "组织",
+        "器官",
+        "系统"
+      ],
+      "answer": [
+        "器官"
+      ],
+      "explanation": [
+        "果实由果皮和种子构成。",
+        "果皮属保护组织，种子属生殖部分。",
+        "由多种组织构成的结构才是器官。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "器官",
+        "果实"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_11",
+      "kp_id": "cnm_j_shengwu_7a_2_4",
+      "type": "single",
+      "stem": "动物体的结构层次是「细胞→组织→器官→系统→动物体」，植物体的结构层次与之相比，缺少的是（ ）",
+      "options": [
+        "细胞",
+        "组织",
+        "器官",
+        "系统"
+      ],
+      "answer": [
+        "系统"
+      ],
+      "explanation": [
+        "植物体的层次到「植物体」为止。",
+        "植物体没有系统这一层次。",
+        "根茎叶花果实种子是六大器官。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "结构层次",
+        "系统"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_2_12",
+      "kp_id": "cnm_j_shengwu_7a_2_4",
+      "type": "fill",
+      "stem": "细胞分化形成了不同的细胞群，每个细胞群都是由形态相似、结构和功能相同的细胞联合组成的，这样的细胞群叫＿＿＿。",
+      "options": [],
+      "answer": [
+        "组织"
+      ],
+      "explanation": [
+        "组织由形态、功能相同的细胞群构成。",
+        "植物体有分生、保护、营养、输导等组织。",
+        "动物体有上皮、肌肉、神经、结缔组织。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "组织",
+        "分化"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_01",
+      "kp_id": "cnm_j_shengwu_7a_3_1",
+      "type": "single",
+      "stem": "玉米种子与菜豆种子相比，玉米种子储存营养物质的结构是（ ）",
+      "options": [
+        "子叶",
+        "胚乳",
+        "胚芽",
+        "种皮"
+      ],
+      "answer": [
+        "胚乳"
+      ],
+      "explanation": [
+        "玉米是单子叶植物，营养在胚乳中。",
+        "菜豆是双子叶植物，营养在子叶中。",
+        "玉米种子只有 1 片子叶。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "玉米种子",
+        "胚乳"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_02",
+      "kp_id": "cnm_j_shengwu_7a_3_1",
+      "type": "single",
+      "stem": "种子萌发需要满足一定的环境条件。下列条件中，种子萌发必需的是（ ）",
+      "options": [
+        "适宜的温度、一定的水分、充足的空气",
+        "充足的光照和肥沃的土壤",
+        "大量的氧气和黑暗环境",
+        "适宜的温度和充足的肥料"
+      ],
+      "answer": [
+        "适宜的温度、一定的水分、充足的空气"
+      ],
+      "explanation": [
+        "萌发 3 个环境条件：温、水、气。",
+        "光照和土壤肥力不是萌发的必要条件。",
+        "萌发初期依靠种子自身储存的营养。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "萌发条件"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_03",
+      "kp_id": "cnm_j_shengwu_7a_3_1",
+      "type": "fill",
+      "stem": "种子的主要部分是＿＿，它由胚芽、胚轴、胚根和子叶组成，将来发育成新的植物体。",
+      "options": [],
+      "answer": [
+        "胚"
+      ],
+      "explanation": [
+        "胚包括胚芽、胚轴、胚根、子叶 4 部分。",
+        "胚芽发育成茎和叶，胚根发育成根。",
+        "种皮起保护作用，不属于胚。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "胚",
+        "种子结构"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_04",
+      "kp_id": "cnm_j_shengwu_7a_3_2",
+      "type": "single",
+      "stem": "绿色植物进行光合作用的场所和必需条件分别是（ ）",
+      "options": [
+        "线粒体、光",
+        "叶绿体、光",
+        "叶绿体、黑暗",
+        "细胞核、光"
+      ],
+      "answer": [
+        "叶绿体、光"
+      ],
+      "explanation": [
+        "「光合作用」的场所是叶绿体。",
+        "光为光合作用提供能量来源。",
+        "呼吸作用在线粒体中进行，与光合作用不同。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "光合作用",
+        "叶绿体"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_05",
+      "kp_id": "cnm_j_shengwu_7a_3_2",
+      "type": "single",
+      "stem": "「绿叶在光下制造有机物」实验中，叶片遮光部分滴加碘液后不变蓝，见光部分变蓝。这说明（ ）",
+      "options": [
+        "光是光合作用制造有机物不可缺少的条件",
+        "叶片见光部分呼吸作用旺盛",
+        "碘液能溶解叶绿素",
+        "遮光部分没有叶绿体"
+      ],
+      "answer": [
+        "光是光合作用制造有机物不可缺少的条件"
+      ],
+      "explanation": [
+        "见光部分遇碘变蓝，说明有淀粉生成。",
+        "遮光部分遇碘不变蓝，无淀粉生成。",
+        "对照证明光是制造有机物的必要条件。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "对照实验",
+        "淀粉检验"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_06",
+      "kp_id": "cnm_j_shengwu_7a_3_2",
+      "type": "fill",
+      "stem": "光合作用的原料是二氧化碳和＿＿＿，产物是有机物和氧气。",
+      "options": [],
+      "answer": [
+        "水",
+        "水（H₂O）"
+      ],
+      "explanation": [
+        "原料：二氧化碳+水。",
+        "产物：有机物（储存能量）+氧气。",
+        "场所是叶绿体，条件是光。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "光合作用",
+        "原料"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_07",
+      "kp_id": "cnm_j_shengwu_7a_3_3",
+      "type": "single",
+      "stem": "新疆的哈密瓜特别甜，是因为那里昼夜温差大，白天光合作用强，夜晚呼吸作用弱。夜晚呼吸作用弱的结果是（ ）",
+      "options": [
+        "分解的有机物少，利于积累",
+        "制造的有机物多",
+        "吸收的水分多",
+        "释放的氧气多"
+      ],
+      "answer": [
+        "分解的有机物少，利于积累"
+      ],
+      "explanation": [
+        "呼吸作用分解有机物，释放能量。",
+        "夜间温度低，呼吸作用减弱。",
+        "有机物消耗少，积累就多，瓜果更甜。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "呼吸作用",
+        "有机物积累"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_08",
+      "kp_id": "cnm_j_shengwu_7a_3_3",
+      "type": "single",
+      "stem": "下列关于呼吸作用的说法，正确的是（ ）",
+      "options": [
+        "呼吸作用在线粒体中进行，白天黑夜都在进行",
+        "呼吸作用只在晚上进行",
+        "呼吸作用制造有机物并储存能量",
+        "呼吸作用释放氧气"
+      ],
+      "answer": [
+        "呼吸作用在线粒体中进行，白天黑夜都在进行"
+      ],
+      "explanation": [
+        "呼吸作用场所是线粒体，时刻进行。",
+        "它分解有机物、释放能量。",
+        "光合作用才制造有机物、释放氧气。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "呼吸作用",
+        "场所"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_09",
+      "kp_id": "cnm_j_shengwu_7a_3_3",
+      "type": "judge",
+      "stem": "判断：呼吸作用释放的能量，一部分用于各项生命活动，一部分以热能形式散失。（ ）",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "1 摩尔葡萄糖分解约释放 2870 千焦能量。",
+        "大部分能量用于生命活动，如吸收、运输。",
+        "少部分以热能形式散失，维持体温。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "呼吸作用",
+        "能量"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_10",
+      "kp_id": "cnm_j_shengwu_7a_3_4",
+      "type": "single",
+      "stem": "绿色植物通过光合作用不断消耗二氧化碳、释放氧气，维持了生物圈中的（ ）",
+      "options": [
+        "氮平衡",
+        "碳-氧平衡",
+        "水分平衡",
+        "能量守恒"
+      ],
+      "answer": [
+        "碳-氧平衡"
+      ],
+      "explanation": [
+        "光合作用吸收二氧化碳、释放氧气。",
+        "1 公顷森林 1 天可吸收约 1 吨二氧化碳。",
+        "呼吸、燃烧释放二氧化碳，二者形成平衡。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "碳氧平衡",
+        "光合作用"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_11",
+      "kp_id": "cnm_j_shengwu_7a_3_4",
+      "type": "single",
+      "stem": "植物通过蒸腾作用散失大量水分。蒸腾作用对植物自身的意义不包括（ ）",
+      "options": [
+        "拉动水分和无机盐在体内的运输",
+        "降低叶片表面的温度",
+        "促进根对水分的吸收",
+        "直接制造有机物"
+      ],
+      "answer": [
+        "直接制造有机物"
+      ],
+      "explanation": [
+        "蒸腾作用拉动水分向上运输。",
+        "还能降低叶面温度、促进吸水。",
+        "制造有机物是光合作用的功能。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "蒸腾作用",
+        "意义"
+      ]
+    },
+    {
+      "id": "q_shengwu_7a_3_12",
+      "kp_id": "cnm_j_shengwu_7a_3_4",
+      "type": "fill",
+      "stem": "绿色植物是生态系统中的＿＿者，它们通过光合作用为其他生物提供食物和能量来源。",
+      "options": [],
+      "answer": [
+        "生产"
+      ],
+      "explanation": [
+        "绿色植物能制造有机物，是生产者。",
+        "动物直接或间接以植物为食，是消费者。",
+        "生产者是生态系统中最基本的成分。"
+      ],
+      "difficulty": 1,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "生产者",
+        "生态系统"
+      ]
+    }
+  ]
+}

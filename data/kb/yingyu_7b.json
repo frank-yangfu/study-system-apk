@@ -1,0 +1,1531 @@
+{
+  "meta": {
+    "subject": "英语",
+    "book_id": "7b",
+    "stage": "初中",
+    "grade": "七年级下册",
+    "version": "2.0.0"
+  },
+  "knowledge_points": [
+    {
+      "id": "cnm_j_yingyu_7b_1_1",
+      "name": "情态动词 can 表示能力与请求",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 Can you play the guitar",
+      "section": "Unit 1 语法·情态动词 can",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7a_9_1",
+          "type": "soft"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·can 的用法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "can 表示能力，如 I can play the guitar",
+        "can 表示请求，如 Can you help me?",
+        "can 后接动词原形，没有人称和数的变化",
+        "can 的否定形式是 can't，疑问句把 can 提前"
+      ],
+      "confusions": [
+        "在 can 后加 to，写成 can to swim",
+        "把 he can 写成 he cans",
+        "用 do 回答 Can you...? 的提问"
+      ],
+      "typical_types": [
+        "选择 can 或 can't",
+        "改一般疑问句并回答",
+        "判断情态动词后的动词形式"
+      ],
+      "mastery_signs": [
+        "能用 can 表达能力和请求",
+        "能正确写出 Can you...? 的肯否回答"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_1_2",
+      "name": "play 与球类、乐器的搭配",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 1,
+      "chapter": "第一单元 Can you play the guitar",
+      "section": "Unit 1 词汇·play 搭配",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_1_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·play 的搭配",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "play 后接球类运动时不加冠词，如 play basketball",
+        "play 后接西洋乐器时要加 the，如 play the piano",
+        "play with sb. 表示和某人一起玩",
+        "play 还可表示演奏或扮演，如 play a role"
+      ],
+      "confusions": [
+        "写成 play the basketball，多加了 the",
+        "写成 play piano，漏掉 the",
+        "把 play with 与 play 混用"
+      ],
+      "typical_types": [
+        "选择 play 的正确搭配",
+        "球类与乐器归类",
+        "判断冠词使用正误"
+      ],
+      "mastery_signs": [
+        "能说出球类不加 the、乐器加 the 的规则",
+        "能正确写出 play the violin"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_2_1",
+      "name": "时间表达法：顺读法与逆读法",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 What time do you go to school",
+      "section": "Unit 2 语法·时间表达",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_1_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·时间读法",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "顺读法先读钟点再读分钟，如 7:15 读 seven fifteen",
+        "分钟数不超过 30 用 past，如 7:10 读 ten past seven",
+        "分钟数超过 30 用 to 加下一个钟点，如 7:50 读 ten to eight",
+        "半小时用 half past，一刻钟用 a quarter past 或 to"
+      ],
+      "confusions": [
+        "把 7:50 读成 ten past seven",
+        "把 half past seven 理解成 7:15",
+        "把 a quarter to eight 理解成 8:15"
+      ],
+      "typical_types": [
+        "读出钟面时间",
+        "选择正确的逆读表达",
+        "时间与日常活动匹配"
+      ],
+      "mastery_signs": [
+        "能正确读出 6 个钟点",
+        "能用 past 和 to 各造一句"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_2_2",
+      "name": "一般现在时表示日常作息",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 2,
+      "chapter": "第二单元 What time do you go to school",
+      "section": "Unit 2 语法·一般现在时",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_2_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·一般现在时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般现在时表示经常性、习惯性的动作",
+        "主语是第三人称单数时，动词加 -s 或 -es",
+        "常见时间状语有 every day、usually、on weekends",
+        "助动词 do、does 引导的疑问句后接动词原形"
+      ],
+      "confusions": [
+        "第三人称单数漏加 -s",
+        "Does 后误用三单形式",
+        "把 now 与一般现在时连用"
+      ],
+      "typical_types": [
+        "动词三单填空",
+        "改否定句",
+        "根据作息表补全句子"
+      ],
+      "mastery_signs": [
+        "能描述自己一天的作息",
+        "能准确使用三单形式"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_3_1",
+      "name": "祈使句与 let 句型",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 How do you get to school",
+      "section": "Unit 3 语法·祈使句",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_2_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "mid",
+      "xining_tag": "初中中频·祈使句",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "祈使句以动词原形开头，表示命令、请求或建议",
+        "否定祈使句以 Don't 开头，如 Don't be late",
+        "Let's 后接动词原形，表示我们一起做某事",
+        "祈使句的答语可用 OK、Sorry 等"
+      ],
+      "confusions": [
+        "否定祈使句写成 Not be late",
+        "Let's 后接 to do，写成 Let's to go",
+        "把 Let us 与 Let's 的回答混用（Let's 的答语用 shall we）"
+      ],
+      "typical_types": [
+        "改否定祈使句",
+        "选择 Let's 后的动词形式",
+        "判断祈使句正误"
+      ],
+      "mastery_signs": [
+        "能写出 3 条英语班规",
+        "能正确使用 Don't 和 Let's"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_3_2",
+      "name": "交通方式表达：by、on、in 与 take",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 3,
+      "chapter": "第三单元 How do you get to school",
+      "section": "Unit 3 语法·交通方式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_3_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·交通方式表达",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "by 后直接接交通工具单数，如 by bus、by bike",
+        "on foot 表示步行，不能说 by foot",
+        "take 后接交通工具并加冠词，如 take a bus",
+        "ride a bike 与 walk to school 也是常见表达"
+      ],
+      "confusions": [
+        "把步行写成 by foot",
+        "写成 by a bike，by 后不加冠词",
+        "把 take bus 漏掉冠词"
+      ],
+      "typical_types": [
+        "选择交通方式表达",
+        "对划线部分提问",
+        "同义句转换"
+      ],
+      "mastery_signs": [
+        "能写出 5 种交通方式",
+        "能完成 by bike 与 ride a bike 的转换"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_4_1",
+      "name": "祈使句与学校规则表达",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Don't eat in class",
+      "section": "Unit 4 语法·规则表达",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_3_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·祈使句与规则",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "规则表达常用 must、have to、can't",
+        "have to 表示客观上不得不，must 表示主观上必须",
+        "don't have to 意为不必，相当于 needn't",
+        "mustn't 表示禁止，语气比 don't have to 强"
+      ],
+      "confusions": [
+        "把 mustn't 与 don't have to 混为一谈",
+        "have to 的三单写成 has to 时漏掉",
+        "把 can't 与 don't have to 等同"
+      ],
+      "typical_types": [
+        "根据校规填空",
+        "选择 must 或 have to",
+        "判断 mustn't 的含义"
+      ],
+      "mastery_signs": [
+        "能用英语说出 5 条校规",
+        "能区分 mustn't 与 don't have to"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_4_2",
+      "name": "现在进行时的构成",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 4,
+      "chapter": "第四单元 Don't eat in class",
+      "section": "Unit 4 语法·现在进行时",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_4_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·现在进行时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "现在进行时表示此刻正在进行的动作，结构是 be + doing",
+        "be 动词要随主语变成 am、is、are",
+        "-ing 形式的变化：一般直接加，以不发音 e 结尾去 e 加 -ing",
+        "重读闭音节要双写末尾字母再加 -ing，如 run→running"
+      ],
+      "confusions": [
+        "漏掉 be 动词，只写 He running",
+        "把 run 写成 runing",
+        "把 lie 写成 lieing"
+      ],
+      "typical_types": [
+        "动词 -ing 形式填空",
+        "看图用现在进行时描述",
+        "改否定句和疑问句"
+      ],
+      "mastery_signs": [
+        "能写出 10 个动词的 -ing 形式",
+        "能描述图片中正在发生的动作"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_5_1",
+      "name": "现在进行时与一般现在时的区别",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 5,
+      "chapter": "第五单元 I'm watching TV",
+      "section": "Unit 5 语法·两种时态对比",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_4_2",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·时态辨析",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "现在进行时常与 now、look、listen 连用",
+        "一般现在时常与 every day、often、usually 连用",
+        "表示状态或感觉的动词通常不用进行时，如 like、know",
+        "判断时态先看时间标志词，再看动作是否正在进行"
+      ],
+      "confusions": [
+        "看到 Look! 仍用一般现在时",
+        "把 I am knowing 这类错误表达当正确",
+        "把 every day 与现在进行时搭配"
+      ],
+      "typical_types": [
+        "选择正确时态",
+        "改错",
+        "根据语境补全句子"
+      ],
+      "mastery_signs": [
+        "能凭时间标志词判断时态",
+        "能说出 3 个不用进行时的动词"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_6_1",
+      "name": "There be 句型与 some、any",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 6,
+      "chapter": "第六单元 I'm watching TV",
+      "section": "Unit 6 语法·there be",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_5_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·there be 句型",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "There be 表示某地存在某物，be 动词与后面第一个名词一致",
+        "肯定句用 some，否定句和疑问句用 any",
+        "疑问句把 be 动词提到 there 前，回答用 Yes, there is 或 No, there isn't",
+        "不可数名词作主语时 be 动词用 is"
+      ],
+      "confusions": [
+        "写成 There have some books",
+        "忽略就近原则，把 There is two books 当正确",
+        "回答 Is there...? 时用 Yes, it is."
+      ],
+      "typical_types": [
+        "选择 is 或 are",
+        "改否定句和疑问句",
+        "判断 there be 与 have 的用法"
+      ],
+      "mastery_signs": [
+        "能正确使用 there be 的各种句式",
+        "能区分 there be 与 have"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_7_1",
+      "name": "一般过去时（一）：be 动词过去式",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 7,
+      "chapter": "第七单元 How was your school trip",
+      "section": "Unit 7 语法·be 动词过去式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_6_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·一般过去时",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "am、is 的过去式是 was，are 的过去式是 were",
+        "一般过去时表示过去发生的动作或存在的状态",
+        "常见时间状语有 yesterday、last week、two days ago",
+        "否定句在 was、were 后加 not，疑问句把 was、were 提前"
+      ],
+      "confusions": [
+        "把 I were 当成正确表达",
+        "过去时句子中仍用 now 作状语",
+        "把 was 的否定缩写写成 was'nt"
+      ],
+      "typical_types": [
+        "was 与 were 选择",
+        "改一般疑问句",
+        "用过去时描述旅行"
+      ],
+      "mastery_signs": [
+        "能正确使用 was 与 were",
+        "能写出 3 句关于上周末的句子"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_8_1",
+      "name": "一般过去时（二）：规则动词与不规则动词",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 8,
+      "chapter": "第八单元 Where did you go on vacation",
+      "section": "Unit 8 语法·动词过去式",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_7_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·动词过去式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "规则动词加 -ed，如 play→played",
+        "以 e 结尾只加 -d，如 like→liked",
+        "以辅音字母加 y 结尾变 y 为 i 再加 -ed，如 study→studied",
+        "不规则动词要单独记，如 go→went、buy→bought、see→saw"
+      ],
+      "confusions": [
+        "把 stop 写成 stoped，忘记双写",
+        "把 study 写成 studyed",
+        "把 go 的过去式写成 goed"
+      ],
+      "typical_types": [
+        "写出动词过去式",
+        "选择正确的过去式",
+        "用过去时叙述假期"
+      ],
+      "mastery_signs": [
+        "能写出 10 个常用动词过去式",
+        "能叙述一次假期经历"
+      ]
+    },
+    {
+      "id": "cnm_j_yingyu_7b_9_1",
+      "name": "一般过去时的疑问句与否定句",
+      "subject": "英语",
+      "stage": "初中",
+      "grade": "七年级下册",
+      "book_id": "7b",
+      "chapter_no": 9,
+      "chapter": "第九单元 How was your weekend",
+      "section": "Unit 9 语法·did 的用法",
+      "prerequisites": [
+        {
+          "id": "cnm_j_yingyu_7b_8_1",
+          "type": "hard"
+        }
+      ],
+      "xining_exam_frequency": "high",
+      "xining_tag": "初中高频·did 引导的句式",
+      "mastery_threshold": 0.85,
+      "must_know": [
+        "一般过去时的疑问句用助动词 did，后接动词原形",
+        "否定句用 didn't 加动词原形",
+        "did 没有人称和数的变化",
+        "回答 Did you...? 用 Yes, I did. 或 No, I didn't."
+      ],
+      "confusions": [
+        "Did 后误用过去式，如 Did you went",
+        "否定句写成 didn't went",
+        "把 did 与 was 混用在同一句"
+      ],
+      "typical_types": [
+        "改一般疑问句",
+        "改否定句",
+        "根据答语补全问句"
+      ],
+      "mastery_signs": [
+        "能独立完成 did 句型的转换",
+        "能区分 was 与 did 引导的疑问句"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_yingyu_7b_1_1_1",
+      "kp_id": "cnm_j_yingyu_7b_1_1",
+      "type": "single",
+      "stem": "— Can your sister play the violin? — Yes, she ___. She began to learn it at five.",
+      "options": [
+        "can",
+        "does",
+        "is",
+        "do"
+      ],
+      "answer": [
+        "can"
+      ],
+      "explanation": [
+        "简略回答要与问句中的情态动词 can 保持一致。",
+        "肯定回答写 Yes, she can.，不能写成 Yes, she does.。",
+        "play the violin 是「拉小提琴」，violin 是乐器要加 the。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词",
+        "简略回答"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_1_1_2",
+      "kp_id": "cnm_j_yingyu_7b_1_1",
+      "type": "single",
+      "stem": "My grandpa is 70 years old, but he ___ use a smartphone now.",
+      "options": [
+        "can",
+        "cans",
+        "can to",
+        "is can"
+      ],
+      "answer": [
+        "can"
+      ],
+      "explanation": [
+        "can 表示能力，句意为爷爷现在会用智能手机了。",
+        "情态动词没有人称和数的变化，主语 he 后也用 can，不加 -s。",
+        "can 后接动词原形 use，不能写成 can uses。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_1_1_3",
+      "kp_id": "cnm_j_yingyu_7b_1_1",
+      "type": "judge",
+      "stem": "情态动词 can 没有人称和数的变化，第三人称单数作主语时也不加 -s。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 He can swim. 中 can 不加 -s，不能说 He cans swim.。",
+        "can 后直接接动词原形，如 We can help you.。",
+        "must、may 等情态动词也遵循同样的规则。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "情态动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_1_2_1",
+      "kp_id": "cnm_j_yingyu_7b_1_2",
+      "type": "single",
+      "stem": "下面哪一句的冠词使用完全正确（ ）",
+      "options": [
+        "I can play the piano, but I can't play basketball.",
+        "I can play piano, but I can't play the basketball.",
+        "I can play the piano, but I can't play the basketball.",
+        "I can play piano, but I can't play basketball."
+      ],
+      "answer": [
+        "I can play the piano, but I can't play basketball."
+      ],
+      "explanation": [
+        "西洋乐器前要加 the，写成 play the piano。",
+        "球类运动前不加 the，写成 play basketball。",
+        "既不能写成 play piano，也不能写成 play the basketball。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "play 搭配",
+        "冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_1_2_2",
+      "kp_id": "cnm_j_yingyu_7b_1_2",
+      "type": "single",
+      "stem": "He often plays ___ football with his friends after school on the playground.",
+      "options": [
+        "/",
+        "the",
+        "a",
+        "an"
+      ],
+      "answer": [
+        "/"
+      ],
+      "explanation": [
+        "football 是球类运动，play 后不加任何冠词。",
+        "所以写成 plays football，四个选项中选不带冠词的那个。",
+        "若是乐器则必须加 the，如 plays the guitar。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "play 搭配",
+        "冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_1_2_3",
+      "kp_id": "cnm_j_yingyu_7b_1_2",
+      "type": "fill",
+      "stem": "在空格处填上合适的冠词：My sister can play ___ guitar very well.",
+      "options": [],
+      "answer": [
+        "the"
+      ],
+      "explanation": [
+        "guitar 是西洋乐器，play 后要加定冠词 the。",
+        "所以写成 play the guitar，不能只写 play guitar。",
+        "对比：play basketball 是球类，就不加 the。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "play 搭配",
+        "冠词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_2_1_1",
+      "kp_id": "cnm_j_yingyu_7b_2_1",
+      "type": "single",
+      "stem": "现在是 7:50，用逆读法表示应是（ ）",
+      "options": [
+        "ten to eight",
+        "ten past seven",
+        "fifty to eight",
+        "ten to seven"
+      ],
+      "answer": [
+        "ten to eight"
+      ],
+      "explanation": [
+        "50 分超过 30，要用 to 加下一个钟点。",
+        "7:50 距离 8:00 还差 10 分钟，所以是 ten to eight。",
+        "ten past seven 表示 7:10，方向正好相反。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "时间表达",
+        "逆读法"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_2_1_2",
+      "kp_id": "cnm_j_yingyu_7b_2_1",
+      "type": "single",
+      "stem": "学校的早读在 7:30 开始，用英语表达「7:30」最常用的说法是（ ）",
+      "options": [
+        "half past seven",
+        "half to seven",
+        "a quarter past seven",
+        "thirty to seven"
+      ],
+      "answer": [
+        "half past seven"
+      ],
+      "explanation": [
+        "30 分钟正好是半小时，用 half past 表示。",
+        "half past seven 就是 7:30，意思是七点过了半小时。",
+        "7:15 应说 a quarter past seven，不要混淆。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时间表达"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_2_1_3",
+      "kp_id": "cnm_j_yingyu_7b_2_1",
+      "type": "fill",
+      "stem": "用英语逆读法表示 8:45：It's ___ to nine. （填表示分钟的词）",
+      "options": [],
+      "answer": [
+        "a quarter",
+        "fifteen",
+        "a quarter of an hour"
+      ],
+      "explanation": [
+        "8:45 距离 9:00 差 15 分钟，15 分钟可说 a quarter。",
+        "所以 8:45 读作 a quarter to nine。",
+        "分钟超过 30 时用 to 加下一个钟点，这是逆读法的关键。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "时间表达",
+        "逆读法"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_2_2_1",
+      "kp_id": "cnm_j_yingyu_7b_2_2",
+      "type": "single",
+      "stem": "My brother ___ his teeth at 6:30 every morning.",
+      "options": [
+        "brushes",
+        "brush",
+        "brushing",
+        "brushed"
+      ],
+      "answer": [
+        "brushes"
+      ],
+      "explanation": [
+        "every morning 表示经常性动作，用一般现在时。",
+        "主语 My brother 是第三人称单数，brush 以 sh 结尾加 -es。",
+        "所以写成 brushes his teeth，不能写成 brush。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "一般现在时",
+        "三单"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_2_2_2",
+      "kp_id": "cnm_j_yingyu_7b_2_2",
+      "type": "single",
+      "stem": "— What time ___ your parents go to work? — At eight o'clock.",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "answer": [
+        "do"
+      ],
+      "explanation": [
+        "主语 your parents 是复数，助动词用 do。",
+        "若主语是第三人称单数才用 does，如 What time does he go?。",
+        "助动词后的实义动词用原形 go。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般现在时",
+        "助动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_2_2_3",
+      "kp_id": "cnm_j_yingyu_7b_2_2",
+      "type": "judge",
+      "stem": "表达经常性的作息时，主语是第三人称单数，行为动词要加 -s 或 -es。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "正确"
+      ],
+      "explanation": [
+        "如 He gets up at six. 中 get 变成 gets。",
+        "以 s、x、ch、sh、o 结尾的动词加 -es，如 goes、watches。",
+        "复数主语则用原形，如 They get up at six.。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般现在时",
+        "三单"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_3_1_1",
+      "kp_id": "cnm_j_yingyu_7b_3_1",
+      "type": "single",
+      "stem": "把「Be late for class.」改为否定祈使句，正确的是（ ）",
+      "options": [
+        "Don't be late for class.",
+        "Not be late for class.",
+        "Don't late for class.",
+        "No be late for class."
+      ],
+      "answer": [
+        "Don't be late for class."
+      ],
+      "explanation": [
+        "否定祈使句以 Don't 开头，放在动词原形之前。",
+        "be late 是动词短语，Don't 后接原形 be，不能加 to。",
+        "not be late 少了主语和助动词，句子不成立。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "祈使句",
+        "否定祈使句"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_3_1_2",
+      "kp_id": "cnm_j_yingyu_7b_3_1",
+      "type": "single",
+      "stem": "— It's too late. Let's ___ a taxi home. — Good idea.",
+      "options": [
+        "take",
+        "to take",
+        "taking",
+        "takes"
+      ],
+      "answer": [
+        "take"
+      ],
+      "explanation": [
+        "Let's 后接动词原形，所以填 take。",
+        "Let's 是 Let us 的缩写，表示建议一起做某事。",
+        "不能说 Let's to take 或 Let's taking。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "祈使句",
+        "let 句型"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_3_1_3",
+      "kp_id": "cnm_j_yingyu_7b_3_1",
+      "type": "fill",
+      "stem": "把「You can't run in the hallway.」改为否定祈使句：___ ___ in the hallway.",
+      "options": [],
+      "answer": [
+        "Don't run"
+      ],
+      "explanation": [
+        "否定祈使句用 Don't 加动词原形，所以写成 Don't run。",
+        "原句中的主语 you 和情态动词 can 在祈使句中都要去掉。",
+        "同类改写：You can't eat in class. → Don't eat in class.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "祈使句",
+        "句型转换"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_3_2_1",
+      "kp_id": "cnm_j_yingyu_7b_3_2",
+      "type": "single",
+      "stem": "— How do you get to school? — I go to school ___.",
+      "options": [
+        "on foot",
+        "by foot",
+        "on feet",
+        "with foot"
+      ],
+      "answer": [
+        "on foot"
+      ],
+      "explanation": [
+        "表示步行用 on foot，不能说 by foot。",
+        "by 后面接交通工具单数，如 by bus、by bike。",
+        "也可说 I walk to school.，但 by foot 是错误搭配。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "交通方式"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_3_2_2",
+      "kp_id": "cnm_j_yingyu_7b_3_2",
+      "type": "single",
+      "stem": "I usually ___ a bike to the library, but today I ___ a bus.",
+      "options": [
+        "ride; take",
+        "by; take",
+        "ride; by",
+        "take; ride"
+      ],
+      "answer": [
+        "ride; take"
+      ],
+      "explanation": [
+        "ride a bike 表示骑自行车，是固定搭配。",
+        "take a bus 表示乘公共汽车，take 后加冠词。",
+        "也可以说 go to the library by bike，但 by 后不加冠词。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "交通方式",
+        "动词搭配"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_3_2_3",
+      "kp_id": "cnm_j_yingyu_7b_3_2",
+      "type": "fill",
+      "stem": "同义句转换：I go to school by bus. → I ___ a bus to school.",
+      "options": [],
+      "answer": [
+        "take"
+      ],
+      "explanation": [
+        "by bus 表示乘公交，可改写为 take a bus。",
+        "take 是实义动词，后接交通工具并加冠词 a。",
+        "注意不能说 by a bus，by 后只能接单数名词且不加冠词。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "交通方式",
+        "同义句"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_4_1_1",
+      "kp_id": "cnm_j_yingyu_7b_4_1",
+      "type": "single",
+      "stem": "— Must I finish the work today? — No, you ___. You can do it tomorrow.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "can't",
+        "shouldn't"
+      ],
+      "answer": [
+        "don't have to"
+      ],
+      "explanation": [
+        "must 引导的疑问句，否定回答用 needn't 或 don't have to。",
+        "don't have to 意为「不必」，不是禁止。",
+        "mustn't 意为「禁止」，与后句 You can do it tomorrow 矛盾。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "must",
+        "have to"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_4_1_2",
+      "kp_id": "cnm_j_yingyu_7b_4_1",
+      "type": "single",
+      "stem": "We ___ wear school uniforms from Monday to Friday. It's a school rule.",
+      "options": [
+        "have to",
+        "has to",
+        "having to",
+        "had to"
+      ],
+      "answer": [
+        "have to"
+      ],
+      "explanation": [
+        "学校规定属于客观要求，用 have to。",
+        "主语 We 是复数，have to 用原形，不用 has to。",
+        "must 更强调说话人主观认为必须，此处强调校规这一客观约束。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "have to",
+        "校规"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_4_1_3",
+      "kp_id": "cnm_j_yingyu_7b_4_1",
+      "type": "judge",
+      "stem": "「You mustn't smoke here.」和「You don't have to smoke here.」意思完全一样。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "mustn't 表示禁止，句意为「你绝不能在这里吸烟」。",
+        "don't have to 表示不必，句意为「你不必在这里吸烟」。",
+        "两句语气和含义都不同，不能互相替换。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "mustn't",
+        "have to"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_4_2_1",
+      "kp_id": "cnm_j_yingyu_7b_4_2",
+      "type": "single",
+      "stem": "Listen! The little girl ___ an English song in the next room.",
+      "options": [
+        "is singing",
+        "sings",
+        "sing",
+        "sang"
+      ],
+      "answer": [
+        "is singing"
+      ],
+      "explanation": [
+        "Listen! 是现在进行时的标志词，表示此刻正在发生。",
+        "现在进行时结构是 be + doing，主语 the little girl 用 is。",
+        "所以填 is singing，不能只用 sings。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "现在进行时",
+        "标志词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_4_2_2",
+      "kp_id": "cnm_j_yingyu_7b_4_2",
+      "type": "single",
+      "stem": "Look! The boys ___ football on the playground now.",
+      "options": [
+        "are playing",
+        "is playing",
+        "play",
+        "played"
+      ],
+      "answer": [
+        "are playing"
+      ],
+      "explanation": [
+        "now 和 Look! 都提示用现在进行时。",
+        "主语 The boys 是复数，be 动词用 are。",
+        "play 直接加 -ing 变成 playing，不需要双写末尾字母。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "现在进行时",
+        "主谓一致"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_4_2_3",
+      "kp_id": "cnm_j_yingyu_7b_4_2",
+      "type": "fill",
+      "stem": "写出下列动词的 -ing 形式：run → ___",
+      "options": [],
+      "answer": [
+        "running"
+      ],
+      "explanation": [
+        "run 是重读闭音节，末尾只有一个辅音字母 n。",
+        "要双写末尾字母再加 -ing，所以是 running。",
+        "对比：play→playing，以元音组合结尾不双写。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "现在进行时",
+        "-ing 形式"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_5_1_1",
+      "kp_id": "cnm_j_yingyu_7b_5_1",
+      "type": "single",
+      "stem": "My father usually ___ to work by car, but today he ___ the subway.",
+      "options": [
+        "goes; is taking",
+        "is going; takes",
+        "goes; takes",
+        "is going; is taking"
+      ],
+      "answer": [
+        "goes; is taking"
+      ],
+      "explanation": [
+        "usually 表示经常性，用一般现在时，主语单数用 goes。",
+        "today 强调此刻的情况，用现在进行时 is taking。",
+        "对比两种时态的关键是时间状语：usually 对 today。"
+      ],
+      "difficulty": 4,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "时态辨析"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_5_1_2",
+      "kp_id": "cnm_j_yingyu_7b_5_1",
+      "type": "single",
+      "stem": "下面哪一句在语法上不成立（ ）",
+      "options": [
+        "I am knowing the answer now.",
+        "She is reading a book now.",
+        "They are playing basketball.",
+        "He is writing a letter."
+      ],
+      "answer": [
+        "I am knowing the answer now."
+      ],
+      "explanation": [
+        "know 是表示心理状态的动词，通常不用现在进行时。",
+        "应说 I know the answer now.。",
+        "类似的动词还有 like、want、believe、understand。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时态辨析",
+        "状态动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_5_1_3",
+      "kp_id": "cnm_j_yingyu_7b_5_1",
+      "type": "judge",
+      "stem": "「Look! She dances.」是正确的英语句子，因为 look 只是引起注意的词。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "Look! 提示动作正在发生，要用现在进行时。",
+        "正确说法是 Look! She is dancing.。",
+        "同理 Listen! 后面也接现在进行时，如 Listen! He is singing."
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "时态辨析",
+        "现在进行时"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_6_1_1",
+      "kp_id": "cnm_j_yingyu_7b_6_1",
+      "type": "single",
+      "stem": "There ___ a pen and two books on the desk.",
+      "options": [
+        "is",
+        "are",
+        "have",
+        "has"
+      ],
+      "answer": [
+        "is"
+      ],
+      "explanation": [
+        "There be 句型遵循就近原则，看离 be 最近的名词。",
+        "a pen 是单数，所以 be 动词用 is。",
+        "若改为 two books and a pen，be 动词就要用 are。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": true,
+      "error_focus": "strategy_error",
+      "tags": [
+        "there be",
+        "就近原则"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_6_1_2",
+      "kp_id": "cnm_j_yingyu_7b_6_1",
+      "type": "single",
+      "stem": "— Is there any orange juice in the fridge? — ___.",
+      "options": [
+        "No, there isn't",
+        "No, it isn't",
+        "No, there aren't",
+        "No, they aren't"
+      ],
+      "answer": [
+        "No, there isn't"
+      ],
+      "explanation": [
+        "问句是 Is there...?，答语也要用 there be 结构。",
+        "否定回答是 No, there isn't.，不能答 No, it isn't.。",
+        "肯定回答则是 Yes, there is.。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "there be",
+        "简略回答"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_6_1_3",
+      "kp_id": "cnm_j_yingyu_7b_6_1",
+      "type": "judge",
+      "stem": "「There have some books on the desk.」是正确的英语句子。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "there be 句型表示存在，不能用 have。",
+        "正确说法是 There are some books on the desk.。",
+        "have 表示所属，如 I have some books.。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "there be",
+        "have"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_7_1_1",
+      "kp_id": "cnm_j_yingyu_7b_7_1",
+      "type": "single",
+      "stem": "— Where were you last Sunday? — I ___ at my grandma's home.",
+      "options": [
+        "was",
+        "were",
+        "am",
+        "is"
+      ],
+      "answer": [
+        "was"
+      ],
+      "explanation": [
+        "last Sunday 是过去时间状语，be 动词用过去式。",
+        "主语 I 对应的 be 动词过去式是 was。",
+        "are 的过去式是 were，用于 you 和复数主语。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "be 动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_7_1_2",
+      "kp_id": "cnm_j_yingyu_7b_7_1",
+      "type": "single",
+      "stem": "The weather ___ fine yesterday, but it ___ rainy the day before.",
+      "options": [
+        "was; was",
+        "were; were",
+        "was; were",
+        "is; was"
+      ],
+      "answer": [
+        "was; was"
+      ],
+      "explanation": [
+        "yesterday 表示过去，天气 fine 用 was。",
+        "the day before 也是过去，rainy 前同样用 was。",
+        "weather 是不可数名词，作主语视为单数，用 was 不用 were。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "careless_reading",
+      "tags": [
+        "一般过去时",
+        "be 动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_7_1_3",
+      "kp_id": "cnm_j_yingyu_7b_7_1",
+      "type": "fill",
+      "stem": "用 be 动词的适当形式填空：They ___ very happy at the party last night.",
+      "options": [],
+      "answer": [
+        "were"
+      ],
+      "explanation": [
+        "last night 表示过去时间，要用一般过去时。",
+        "主语 They 是复数，be 动词过去式用 were。",
+        "若主语是 he、she、it，则用 was。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "一般过去时",
+        "be 动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_8_1_1",
+      "kp_id": "cnm_j_yingyu_7b_8_1",
+      "type": "fill",
+      "stem": "写出下列动词的过去式：stop → ___",
+      "options": [],
+      "answer": [
+        "stopped"
+      ],
+      "explanation": [
+        "stop 是重读闭音节，末尾只有一个辅音字母 p。",
+        "要双写末尾字母再加 -ed，所以是 stopped。",
+        "对比：play→played，末尾是元音加 y，直接加 -ed。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "动词过去式",
+        "双写"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_8_1_2",
+      "kp_id": "cnm_j_yingyu_7b_8_1",
+      "type": "single",
+      "stem": "Last weekend we ___ to the Great Wall and ___ many photos.",
+      "options": [
+        "went; took",
+        "go; take",
+        "went; taked",
+        "goed; took"
+      ],
+      "answer": [
+        "went; took"
+      ],
+      "explanation": [
+        "last weekend 表示过去，动词要用过去式。",
+        "go 的过去式是 went，take 的过去式是 took。",
+        "goed、taked 这类形式都是错误的自造过去式。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "knowledge_gap",
+      "tags": [
+        "一般过去时",
+        "不规则动词"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_8_1_3",
+      "kp_id": "cnm_j_yingyu_7b_8_1",
+      "type": "fill",
+      "stem": "用括号内动词的适当形式填空：She ___ (study) English for two hours last night.",
+      "options": [],
+      "answer": [
+        "studied"
+      ],
+      "explanation": [
+        "last night 表示过去，动词要用过去式。",
+        "study 以辅音字母 d 加 y 结尾，变 y 为 i 再加 -ed。",
+        "所以是 studied，不是 studyed。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "calculation_slip",
+      "tags": [
+        "动词过去式",
+        "规则变化"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_9_1_1",
+      "kp_id": "cnm_j_yingyu_7b_9_1",
+      "type": "single",
+      "stem": "— ___ you go to the zoo last Saturday? — Yes, I did.",
+      "options": [
+        "Did",
+        "Do",
+        "Were",
+        "Was"
+      ],
+      "answer": [
+        "Did"
+      ],
+      "explanation": [
+        "last Saturday 表示过去，用助动词 Did 提问。",
+        "Did 后接动词原形 go，不能写成 Did you went。",
+        "答语 Yes, I did. 与问句的 Did 相对应。"
+      ],
+      "difficulty": 2,
+      "is_diagnostic": true,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "did"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_9_1_2",
+      "kp_id": "cnm_j_yingyu_7b_9_1",
+      "type": "single",
+      "stem": "把「He watched TV last night.」改为否定句，正确的是（ ）",
+      "options": [
+        "He didn't watch TV last night.",
+        "He didn't watched TV last night.",
+        "He doesn't watch TV last night.",
+        "He not watched TV last night."
+      ],
+      "answer": [
+        "He didn't watch TV last night."
+      ],
+      "explanation": [
+        "一般过去时的否定句用 didn't 加动词原形。",
+        "watched 要还原为原形 watch，不能写成 didn't watched。",
+        "did 没有人称和数的变化，主语 he 也用 didn't。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "strategy_error",
+      "tags": [
+        "一般过去时",
+        "否定句"
+      ]
+    },
+    {
+      "id": "q_yingyu_7b_9_1_3",
+      "kp_id": "cnm_j_yingyu_7b_9_1",
+      "type": "judge",
+      "stem": "「Did you went to Beijing?」这个问句是正确的，因为句子的时间是过去。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": [
+        "错误"
+      ],
+      "explanation": [
+        "助动词 did 已经表示过去，后面的实义动词必须用原形。",
+        "正确说法是 Did you go to Beijing?。",
+        "同理否定句要写 didn't go，不能写 didn't went。"
+      ],
+      "difficulty": 3,
+      "is_diagnostic": false,
+      "error_focus": "concept_confusion",
+      "tags": [
+        "一般过去时",
+        "did"
+      ]
+    }
+  ]
+}
