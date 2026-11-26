@@ -1,0 +1,108 @@
+#!/bin/sh
+
+# Gradle start up script for UNIX
+
+# Resolve links: $0 may be a link
+app_path=$0
+
+# Need this for daisy-chained symlinks.
+while
+    APP_HOME=${app_path%"${app_path##*/"}
+    [ -h "$app_path" ]
+do
+    ls=$( ls -ld "$app_path" )
+    link=${ls#*' -> '}
+    case $link in
+      /*)   app_path=$link ;;
+      *)    app_path=$APP_HOME$link ;;
+    esac
+done
+
+APP_HOME=$(cd -P "${APP_HOME:-./}" > /dev/null && printf '%s\n' "$PWD") || exit
+
+APP_NAME="Gradle"
+APP_BASE_NAME=${0##*/}
+
+DEFAULT_JVM_OPTS='"-Xmx64m" "-Xms64m"'
+
+MAX_FD=maximum
+
+warn () {
+    echo "$*"
+}
+
+die () {
+    echo
+    echo "$*"
+    echo
+    exit 1
+}
+
+# Increase the maximum file descriptors if we can.
+if ! "$(cygwin=no; case $- in *i*) false;; esac; eval :; true)" 2>/dev/null; then
+    case $( ulimit -S -n ) in
+        1024)
+            if [ "$MAX_FD" = "maximum" ] || [ "$MAX_FD" = "max" ]; then
+                MAX_FD=$( ulimit -H -n )
+                warn "Defaulting max file descriptors to $MAX_FD"
+            fi
+        ;;
+    esac
+fi
+
+# For Cygwin or MSYS, switch paths to Windows format before running java
+if "$(cygwin=no; case $- in *i*) false;; esac; eval :; true)" 2>/dev/null; then
+    cygwin=true
+    MSYS2_PATHS=false
+else
+    cygwin=false
+    MSYS2_PATHS=true
+fi
+
+# Resolve the Java home directory.
+if [ -n "$JAVA_HOME" ] ; then
+    if [ -x "$JAVA_HOME/jre/sh/java" ] ; then
+        # IBM's JDK on AIX uses strange locations for the executables
+        JAVACMD=$JAVA_HOME/jre/sh/java
+    else
+        JAVACMD=$JAVA_HOME/bin/java
+    fi
+    if [ ! -x "$JAVACMD" ] ; then
+        die "ERROR: JAVA_HOME is set to an invalid directory: $JAVA_HOME"
+    fi
+else
+    JAVACMD=java
+    if ! command -v java >/dev/null 2>&1
+    then
+        die "ERROR: JAVA_HOME is not set and no 'java' command could be found in your PATH."
+    fi
+fi
+
+# Raise an error if JAVA_HOME is invalid
+if [ -n "$JAVA_HOME" ] && [ ! -x "$JAVA_HOME/bin/java" -a ! -x "$JAVA_HOME/jre/sh/java" ] ; then
+    die "ERROR: JAVA_HOME is set to an invalid directory: $JAVA_HOME"
+fi
+
+# Now collect all our arguments and pass them to the java command.
+set -- \
+        "-Dorg.gradle.appname=$APP_BASE_NAME" \
+        -classpath "$APP_HOME/gradle/wrapper/gradle-wrapper.jar" \
+        org.gradle.wrapper.GradleWrapperMain \
+        "$@"
+
+# Stop when "xargs" is not available.
+if ! command -v xargs >/dev/null 2>&1
+then
+    die "xargs is not available"
+fi
+
+# Use "xargs" to parse quoted args.
+java_opts=${DEFAULT_JVM_OPTS}
+java_opts=${java_opts}${JAVA_OPTS:+ $JAVA_OPTS}
+java_opts=${java_opts}${GRADLE_OPTS:+ $GRADLE_OPTS}
+
+# Add all the arguments from xargs to the java_opts string
+eval set -- $DEFAULT_JVM_OPTS $JAVA_OPTS $GRADLE_OPTS "$@"
+args=$(printf '%s\n' "$@" | xargs)
+
+exec "$JAVACMD" $java_opts $args

@@ -23,7 +23,13 @@ _android_build/
 
 # Node.js / Capacitor
 node_modules/
-android/
+
+# Android 构建产物（保留源码，只忽略构建输出）
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+android/app/release/
 
 # 系统
 Thumbs.db
