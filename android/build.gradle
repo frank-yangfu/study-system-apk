@@ -1,5 +1,5 @@
 // 顶层构建文件
 plugins {
-    id 'com.android.application' version '8.2.2' apply false
-    id 'com.chaquo.python' version '14.1.1' apply false
+    id 'com.android.application' version '8.0.2' apply false
+    id 'com.chaquo.python' version '14.0.2' apply false
 }
