@@ -319,8 +319,11 @@
                 <button class="btn mini ghost" data-scratch-act="add">＋ 新页</button>
                 <button class="btn mini ghost" data-scratch-act="toggle">收起</button>
               </div>
-              <canvas id="scratchCanvasAl" class="scratch-canvas"></canvas>
-              <div class="muted tiny">边聊边算，AL 会跟着你的思路走</div>
+              <div class="scratch-stage">
+                <div id="scratchGeoAl" class="scratch-geo hidden"></div>
+                <canvas id="scratchCanvasAl" class="scratch-canvas"></canvas>
+              </div>
+              <div class="muted tiny">边聊边算：几何题会在底图上显示示意图，可直接在图上画辅助线</div>
             </div>
           </aside>
         </div>

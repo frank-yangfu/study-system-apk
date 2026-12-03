@@ -1584,12 +1584,12 @@
   }
 
   function renderAlGeo(d) {
-    var box = $("#alGeo");
+    // 几何示意图渲染到草稿板底层（可在图上直接画辅助线）
+    var box = $("#scratchGeoAl");
     if (!box) return;
-    var svg = d.geo_svg;
+    var svg = d && d.geo_svg;
     if (!svg) { box.classList.add("hidden"); box.innerHTML = ""; return; }
     box.classList.remove("hidden");
-    // SVG 由后端生成，内容受控（无用户输入直插），仍做基本过滤
     box.innerHTML = String(svg).replace(/<script[\s\S]*?<\/script>/gi, "");
   }
 
@@ -1602,17 +1602,19 @@
     var typeCn = { single: "单选", fill: "填空", judge: "判断", short: "简答" };
     box.innerHTML = '<div class="similar-title">📚 再练 2 道同类题：</div>' +
       items.map(function (x) {
-        return '<div class="similar-item" data-similar-kp="' + esc(x.kp_id || "") + '">' +
+        return '<div class="similar-item" data-similar-kp="' + esc(x.kp_id || "") + '" data-similar-q="' + esc(x.id || "") + '">' +
           '<span class="tag">' + esc(typeCn[x.type] || "题") + " · 难度" + esc(x.difficulty || 2) + "</span>" +
           '<span class="txt">' + esc(x.stem || "") + "</span>" +
           '<span style="color:var(--accent);flex:0 0 auto">练它 ›</span>' +
           "</div>";
       }).join("");
-    // 点击切到该题所属知识点
+    // 点击：精确定位到该题（带 question_id）
     $("#alSimilar .similar-item").forEach(function (el) {
       el.addEventListener("click", function () {
         var kp = el.dataset.similarKp;
-        if (kp) alStart({ kp_id: kp });
+        var qid = el.dataset.similarQ;
+        if (!kp) return;
+        alStart({ kp_id: kp, question_id: qid || undefined });
       });
     });
   }

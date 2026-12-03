@@ -720,3 +720,15 @@ body.focus #view-al{display:none !important}
   background:rgba(79,140,255,.16);color:var(--accent);
 }
 .similar-item .txt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--txt2)}
+
+
+/* ===== 草稿板几何图层（叠加在画布下方，可描辅助线）===== */
+.scratch-stage{position:relative;display:flex;flex-direction:column;flex:1;min-height:0}
+.scratch-geo{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  pointer-events:none;opacity:.55;padding:8px;overflow:hidden;
+}
+.scratch-geo.hidden{display:none}
+.scratch-geo svg{max-width:100%;max-height:100%;height:auto}
+.scratch-stage .scratch-canvas{position:relative;z-index:1;background:transparent}
+.scratch-panel.expanded .scratch-stage{flex:1;min-height:0}
