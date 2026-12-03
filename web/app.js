@@ -1583,8 +1583,45 @@
     } catch (e) { toast("AL 启动失败：" + e.message, "err"); }
   }
 
+  function renderAlGeo(d) {
+    var box = $("#alGeo");
+    if (!box) return;
+    var svg = d.geo_svg;
+    if (!svg) { box.classList.add("hidden"); box.innerHTML = ""; return; }
+    box.classList.remove("hidden");
+    // SVG 由后端生成，内容受控（无用户输入直插），仍做基本过滤
+    box.innerHTML = String(svg).replace(/<script[\s\S]*?<\/script>/gi, "");
+  }
+
+  function renderAlSimilar(d) {
+    var box = $("#alSimilar");
+    if (!box) return;
+    var items = d.similar || [];
+    if (!items.length) { box.classList.add("hidden"); box.innerHTML = ""; return; }
+    box.classList.remove("hidden");
+    var typeCn = { single: "单选", fill: "填空", judge: "判断", short: "简答" };
+    box.innerHTML = '<div class="similar-title">📚 再练 2 道同类题：</div>' +
+      items.map(function (x) {
+        return '<div class="similar-item" data-similar-kp="' + esc(x.kp_id || "") + '">' +
+          '<span class="tag">' + esc(typeCn[x.type] || "题") + " · 难度" + esc(x.difficulty || 2) + "</span>" +
+          '<span class="txt">' + esc(x.stem || "") + "</span>" +
+          '<span style="color:var(--accent);flex:0 0 auto">练它 ›</span>' +
+          "</div>";
+      }).join("");
+    // 点击切到该题所属知识点
+    $("#alSimilar .similar-item").forEach(function (el) {
+      el.addEventListener("click", function () {
+        var kp = el.dataset.similarKp;
+        if (kp) alStart({ kp_id: kp });
+      });
+    });
+  }
+
   function renderAlTopic(d) {
-    setTimeout(function () { if (typeof updateAlProgress === "function") updateAlProgress(d); }, 0);
+    setTimeout(function () {
+      if (typeof updateAlProgress === "function") updateAlProgress(d);
+      if (typeof renderAlGeo === "function") renderAlGeo(d);
+    }, 0);
     var q = d.question || {};
     if (!q.id) { $("#alTopic").innerHTML = ""; return; }
     var typeCn = q.type === "single" ? "单选" : q.type === "judge" ? "判断" : "填空";
@@ -1660,6 +1697,8 @@
       alState.session = d;
       appendAlBubble("al", d.reply, d.intent);
       if (d.question && d.question.id) renderAlTopic(d);
+      renderAlGeo(d);
+      renderAlSimilar(d);
       if (state.voiceOn && d.reply) { Voice.setQueue(splitSentences(d.reply)); Voice.speakCurrent(); }
       if (d.graded) loadOverview();
     } catch (e) {

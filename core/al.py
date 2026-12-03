@@ -562,9 +562,9 @@ def _reply_give_answer(session, question, answer_text):
         parts = _build_solution(session, question, True)
         return _say(*parts)
     session["wrong_count"] = int(session.get("wrong_count") or 0) + 1
-    # 答错：给完整解题过程，先讲清楚再让学生复盘
+    # 答错：完整详解 + 针对性追问（定位卡点）
     parts = _build_solution(session, question, False)
-    parts.append("你刚才是哪一步算岔了？说给我听，我帮你找出来。")
+    parts.append(_probe_wrong(session, question, answer_text))
     return _say(*parts)
 
 
@@ -839,6 +839,8 @@ def _session_view(session):
         "turn_count": session.get("turn_count"),
         "question_ids": list(session.get("question_ids") or []),
         "q_index": int(session.get("q_index") or 0),
+        "similar": list(session.get("similar") or []),
+        "geo_svg": session.get("geo_svg"),
         "quick_actions": QUICK_ACTIONS,
     }
 
@@ -890,6 +892,19 @@ def say(session_id, text=None, choice=None):
         reply_text = _say("我这边刚刚卡了一下，你再说一遍好吗？", str(e)[:40])
 
     _push_message(session, "al", reply_text, intent)
+    _save(session)
+
+    # 答完后：附上同类题推荐 + 几何示意图
+    try:
+        session["similar"] = suggest_similar(session, question, limit=2)
+    except Exception:
+        session["similar"] = []
+    try:
+        if question:
+            from . import geometry as GEO
+            session["geo_svg"] = GEO.build_svg(question.get("stem") or "")
+    except Exception:
+        session["geo_svg"] = None
     _save(session)
 
     out = _session_view(session)
@@ -974,3 +989,113 @@ def _reply_next_question(session, question):
         stem[:80],
         "先自己想一想，卡住了就告诉我「给点提示」。"
     )
+
+
+# ---------------------------------------------------------------------------
+# 答错追问：定位具体卡在哪一步
+# ---------------------------------------------------------------------------
+# 按 error_focus 给出「猜测性追问」，让学生只需确认/否认
+_WRONG_PROBES = {
+    "concept_confusion": [
+        "你是不是把两个相近的概念弄混了？（比如把定义记成另一个的）",
+        "你觉得是概念记不清，还是题目说的情形判断错了？",
+    ],
+    "calculation_slip": [
+        "是不是中间某一步算错了？我们从第一步重新算一遍好吗？",
+        "你算的时候有没有跳步？跳步最容易出错。",
+    ],
+    "careless_reading": [
+        "题干里有没有你漏看的关键词？（比如「不正确」「至少」「除了」）",
+        "你把题干再读一遍，找找有没有条件没用到？",
+    ],
+    "strategy_error": [
+        "你选的方法是什么？会不会有更直接的入手点？",
+        "这题是先分类再判断，还是一步步推？你觉得该用哪种？",
+    ],
+    "knowledge_gap": [
+        "这个知识点你之前学过吗？如果没学过，我们可以先补一下基础。",
+        "是不是这一步用到的公式/规则你还不熟？",
+    ],
+}
+
+
+def _probe_wrong(session, question, answer_text):
+    """答错后追问：给学生 2-3 个具体可能，让他确认卡点。"""
+    q = question or {}
+    ef = q.get("error_focus") or "concept_confusion"
+    probes = _WRONG_PROBES.get(ef, _WRONG_PROBES["concept_confusion"])
+    # 记录本次错题，供后续复盘
+    session["last_wrong"] = {
+        "question_id": q.get("id"),
+        "error_focus": ef,
+        "answer": str(answer_text or "")[:60],
+    }
+    return "你刚才是哪一步算岔了？我猜有两种可能：" + "；或者，" .join(probes[:2]) + "。告诉我哪种更像，我针对性再讲。"
+
+
+# ---------------------------------------------------------------------------
+# 同类题推荐：知识点内 + 跨知识点同标签
+# ---------------------------------------------------------------------------
+def suggest_similar(session, question, limit=2):
+    """推荐同类题：同知识点优先（跳过已做的），不足时找同 tags 的题。"""
+    if K is None:
+        return []
+    q = question or {}
+    qid = q.get("id")
+    kp_id = session.get("kp_id") or q.get("kp_id")
+    picked = []
+    seen = set([qid])
+
+    # 1. 同知识点其他题
+    try:
+        for x in (K.questions_for_kp(kp_id) or []):
+            if x.get("id") in seen:
+                continue
+            seen.add(x.get("id"))
+            picked.append(x)
+            if len(picked) >= limit:
+                break
+    except Exception:
+        pass
+
+    # 2. 不足则按 tags 跨知识点找
+    if len(picked) < limit and q.get("tags"):
+        want = set()
+        tags = q.get("tags")
+        if isinstance(tags, str):
+            tags = re.split(r"[|,，、]", tags)
+        for t in (tags or []):
+            t = str(t).strip()
+            if t:
+                want.add(t)
+        if want:
+            try:
+                for kp in K.all_kps():
+                    if len(picked) >= limit:
+                        break
+                    if kp.get("id") == kp_id:
+                        continue
+                    for x in K.questions_for_kp(kp.get("id")):
+                        if x.get("id") in seen:
+                            continue
+                        xt = x.get("tags")
+                        if isinstance(xt, str):
+                            xt = re.split(r"[|,，、]", xt)
+                        if want & set(str(t).strip() for t in (xt or [])):
+                            seen.add(x.get("id"))
+                            picked.append(x)
+                            if len(picked) >= limit:
+                                break
+            except Exception:
+                pass
+
+    out = []
+    for x in picked:
+        out.append({
+            "id": x.get("id"),
+            "kp_id": x.get("kp_id"),
+            "type": x.get("type"),
+            "stem": str(x.get("stem") or "")[:80],
+            "difficulty": x.get("difficulty"),
+        })
+    return out

@@ -70,6 +70,7 @@ from core import speakable as S
 from core import store as ST
 from core import auth as AUTH
 from core import llm as LLM
+from core import geometry as GEO
 
 VERSION = "1.0.0"
 
@@ -589,6 +590,15 @@ def api_focus_set_minutes(q, body):
     return {"ok": True, "focus_minutes": m}
 
 
+def api_geometry(q, body):
+    """GET 根据题干生成几何示意图 SVG。"""
+    stem = (q.get("stem") or [""])[0]
+    if not stem:
+        return {"ok": True, "svg": None}
+    svg = GEO.build_svg(stem)
+    return {"ok": True, "svg": svg, "has_geometry": GEO.has_geometry(stem)}
+
+
 def api_speakable(q, body):
     text = (q.get("text") or [""])[0]
     return {"ok": True, "text": S.to_speakable(text)}
@@ -701,6 +711,7 @@ ROUTES_GET = [
     ("/api/settings", api_settings_get),
     ("/api/audit/list", api_audit_list),
     ("/api/speakable", api_speakable),
+    ("/api/geometry", api_geometry),
     ("/api/exports", api_exports),
     ("/api/export/file", api_export_file),
 ]
