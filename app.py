@@ -420,6 +420,18 @@ def api_al_say(q, body):
     return {"ok": True, **r}
 
 
+def api_al_next(q, body):
+    """POST 切到下一题（覆盖该知识点全部题型）。"""
+    sid = body.get("session_id")
+    if not sid:
+        raise ApiError("bad_request", "缺少 session_id")
+    try:
+        r = AL.next_question(sid)
+    except ValueError as e:
+        raise ApiError("bad_request", str(e))
+    return {"ok": True, **r}
+
+
 def api_al_get(sid, q, body):
     r = AL.get(sid)
     if not r:
@@ -701,6 +713,7 @@ ROUTES_POST = [
     ("/api/al/start", api_al_start),
     ("/api/al/say", api_al_say),
     ("/api/al/reset", api_al_reset),
+    ("/api/al/next", api_al_next),
     ("/api/tutor/finish", api_tutor_finish),
     ("/api/export", api_export),
     ("/api/reset", api_reset),

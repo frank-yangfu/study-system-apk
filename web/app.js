@@ -1581,6 +1581,7 @@
   }
 
   function renderAlTopic(d) {
+    setTimeout(function () { if (typeof updateAlProgress === "function") updateAlProgress(d); }, 0);
     var q = d.question || {};
     if (!q.id) { $("#alTopic").innerHTML = ""; return; }
     var typeCn = q.type === "single" ? "单选" : q.type === "judge" ? "判断" : "填空";
@@ -1727,6 +1728,29 @@
 
   function bindAlEvents() {
     $("#btnAlStart").addEventListener("click", function () { alStart(); });
+  var alNextBtn = $("#btnAlNext");
+  if (alNextBtn) alNextBtn.addEventListener("click", async function () {
+    if (!alState.session || !alState.session.session_id) { toast("请先开始 AL 对话", "err"); return; }
+    try {
+      alNextBtn.disabled = true;
+      var d = await api("/api/al/next", { method: "POST", body: { session_id: alState.session.session_id } });
+      alState.session = d;
+      renderAlTopic(d);
+      renderAlMessages(d);
+      renderAlQuick(d.quick_actions || []);
+      updateAlProgress(d);
+      if (state.voiceOn && d.reply) { Voice.setQueue(splitSentences(d.reply)); Voice.speakCurrent(); }
+    } catch (e) { toast("切题失败：" + e.message, "err"); }
+    finally { alNextBtn.disabled = false; }
+  });
+
+  function updateAlProgress(d) {
+    var el = $("#alProgress");
+    if (!el) return;
+    var ids = d.question_ids || [];
+    if (!ids.length) { el.textContent = ""; return; }
+    el.textContent = "第 " + ((d.q_index || 0) + 1) + " / " + ids.length + " 题（共 " + ids.length + " 道，覆盖全部题型）";
+  }
     $("#btnAlReset").addEventListener("click", async function () {
       if (!alState.session) return toast("还没有对话");
       try {

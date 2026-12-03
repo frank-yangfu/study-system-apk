@@ -219,19 +219,34 @@ def _build_session(sid, kp_id=None, question_id=None):
     if q and not kp_id:
         kp_id = q.get("kp_id")
     kp = _kp(kp_id) or {}
-    if not q and kp_id:
-        # 没指定题目：取该知识点一道诊断题作为默认话题
-        if K is not None:
-            try:
-                qs = K.questions_for_kp(kp_id) or []
-                diag = [x for x in qs if x.get("is_diagnostic")] or qs
-                q = diag[0] if diag else None
-            except Exception:
-                q = None
+    # 载入该知识点的全部题目（覆盖所有题型），按诊断题优先排序
+    all_qs = []
+    if kp_id and K is not None:
+        try:
+            all_qs = list(K.questions_for_kp(kp_id) or [])
+        except Exception:
+            all_qs = []
+    # 排序：诊断题优先 → 难度升序 → 题型多样化
+    try:
+        all_qs.sort(key=lambda x: (
+            0 if x.get("is_diagnostic") else 1,
+            int(x.get("difficulty") or 2),
+        ))
+    except Exception:
+        pass
+    qids = [x.get("id") for x in all_qs if x.get("id")]
+    # 指定了 question_id 则从它开始；否则从第一道
+    start_idx = 0
+    if q and q.get("id") in qids:
+        start_idx = qids.index(q.get("id"))
+    elif qids:
+        q = all_qs[start_idx]
     return {
         "session_id": sid,
         "kp_id": kp_id,
         "kp_name": kp.get("name") or "",
+        "question_ids": qids,            # 该知识点全部题目（覆盖所有题型）
+        "q_index": start_idx,            # 当前题在列表中的位置
         "question_id": (q or {}).get("id"),
         "title": "AL 对话 · %s" % (kp.get("name") or "自由提问"),
         "hint_level": 0,
@@ -754,6 +769,8 @@ def _session_view(session):
         "messages": list(session.get("messages") or []),
         "hint_level": session.get("hint_level"),
         "turn_count": session.get("turn_count"),
+        "question_ids": list(session.get("question_ids") or []),
+        "q_index": int(session.get("q_index") or 0),
         "quick_actions": QUICK_ACTIONS,
     }
 
@@ -847,3 +864,44 @@ if __name__ == "__main__":  # 手工检查
     for line in ("你好", "这题怎么做", "给我提示", "还是不会", "我算出来是 -4", "讲讲为什么"):
         r = say(s["session_id"], text=line)
         print("\n学生：%s\nAL（%s）：%s" % (line, r["intent"], r["reply"]))
+
+
+def next_question(session_id):
+    """切到该知识点的下一道题（按题型轮换，覆盖全部题目）。"""
+    session = _load(session_id)
+    if not session:
+        raise ValueError("AL 会话不存在：%s" % session_id)
+    qids = session.get("question_ids") or []
+    if not qids:
+        return {"ok": False, "message": "当前知识点没有题目"}
+    idx = int(session.get("q_index") or 0) + 1
+    if idx >= len(qids):
+        idx = 0   # 循环回到第一题
+    session["q_index"] = idx
+    session["question_id"] = qids[idx]
+    session["hint_level"] = 0
+    session["answer_requests"] = 0
+    session["wrong_count"] = 0
+    q = _question(qids[idx])
+    # 重置为「已答」状态，允许重新作答
+    session["graded"] = None
+    session.pop("answer_state", None)
+    _push_message(session, "al", "换一题：%s" % (_stem_spoken(q)[:60] if q else ""), "next_question")
+    _save(session)
+    out = _session_view(session)
+    out.update({"reply": _reply_next_question(session, q), "intent": "next_question"})
+    return out
+
+
+def _reply_next_question(session, question):
+    """切题后的引导语。"""
+    qids = session.get("question_ids") or []
+    idx = int(session.get("q_index") or 0)
+    total = len(qids)
+    q = question or {}
+    typ = {"single": "单选题", "fill": "填空题", "judge": "判断题", "short": "简答题"}.get(q.get("type"), "题目")
+    stem = _stem_spoken(q)
+    return _say(
+        "第 %d / %d 题（%s）：%s" % (idx + 1, total, typ, stem[:80]),
+        "先自己想一想，卡住了就告诉我「给点提示」。"
+    )
