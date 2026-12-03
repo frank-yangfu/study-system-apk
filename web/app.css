@@ -590,8 +590,13 @@ body.focus .topbar{background:var(--bg2)}
 body.focus .sidebar{display:none !important}
 body.focus .top-actions .scope-picker{display:none !important}
 body.focus .top-actions #btnVoiceSet,
-body.focus .top-actions #btnFocus,
 body.focus .top-actions #btnLogout{display:none !important}
+/* 专注按钮必须保留：否则无法退出专注模式 */
+body.focus .top-actions #btnFocus{
+  display:inline-flex !important;align-items:center;gap:5px;
+  border-color:var(--red,#f2607a) !important;color:var(--red,#f2607a) !important;
+  background:rgba(242,96,122,.14) !important;
+}
 body.focus .main{padding-bottom:20px}
 body.focus .topbar{background:var(--bg2)}
 body.focus #view-overview,
@@ -613,3 +618,11 @@ body.focus #view-al{display:none !important}
   .focus-bar{padding:6px 10px;font-size:12px;gap:7px}
   .focus-hint{display:none}
 }
+
+
+/* 专注条退出按钮 */
+.focus-bar #focusExit{
+  border-color:var(--red,#f2607a) !important;color:var(--red,#f2607a) !important;
+  background:rgba(242,96,122,.14) !important;padding:4px 10px;font-size:12px;
+}
+.focus-bar #focusExit:hover{background:rgba(242,96,122,.24) !important}

@@ -2273,6 +2273,12 @@
       else Focus.enter(Focus.minMinutes);
     });
 
+    // 专注条上的退出按钮（顶栏按钮被隐藏时的备用入口）
+    var focusExitBtn = $("#focusExit");
+    if (focusExitBtn) {
+      focusExitBtn.addEventListener("click", function () { Focus.exit(); });
+    }
+
     // 长按 / 右键 → 设置
     var focusBtn = $("#btnFocus");
     if (focusBtn) {
