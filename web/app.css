@@ -732,3 +732,100 @@ body.focus #view-al{display:none !important}
 .scratch-geo svg{max-width:100%;max-height:100%;height:auto}
 .scratch-stage .scratch-canvas{position:relative;z-index:1;background:transparent}
 .scratch-panel.expanded .scratch-stage{flex:1;min-height:0}
+
+
+/* ===== 移动端草稿板布局修复 ===== */
+/* 问题：.split 在小屏变单列后，scratch-panel 的 sticky + 固定高度导致被压扁截断 */
+@media (max-width: 1200px) {
+  /* 小屏与平板改为纵向堆叠，取消 sticky，让草稿板有完整高度 */
+  .split{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .scratch-panel{
+    position: static !important;   /* 取消 sticky，避免被主内容压住 */
+    width: 100%;
+    flex: 0 0 auto;
+  }
+  /* 折叠态：只占一行高度，紧凑 */
+  .scratch-panel:not(.expanded) .scratch-head{
+    margin: 0;
+  }
+  /* 展开态：全屏，画布占满 */
+  .scratch-panel.expanded{
+    position: fixed !important;
+  }
+  /* AL 面板不要用 min-height 撑爆 */
+  .al-panel{
+    min-height: auto !important;
+  }
+}
+
+/* 小屏（手机）进一步收紧 */
+@media (max-width: 640px) {
+  .split{gap: 10px}
+  .layout{padding: 0}
+  .main{padding: 10px 10px 70px !important}
+
+  .scratch-panel{
+    padding: 8px !important;
+    border-radius: 10px;
+  }
+  .scratch-head{
+    padding: 4px 2px;
+    font-size: 12.5px;
+  }
+  .scratch-head strong{font-size: 13px}
+  .scratch-toggle{padding: 4px 10px;font-size: 12px}
+  .scratch-page-info{font-size: 11px}
+
+  /* 折叠态画布高度适中（展开时会被覆盖） */
+  .scratch-canvas{height: 260px !important}
+
+  /* 展开态：画布占满可用高度 */
+  .scratch-panel.expanded{
+    padding: 0 !important;
+  }
+  .scratch-panel.expanded .scratch-body{
+    padding: 6px !important;
+    gap: 5px;
+  }
+  .scratch-panel.expanded .scratch-toolbar{
+    gap: 4px;
+  }
+  .scratch-panel.expanded .scratch-toolbar .btn.mini{
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+  .scratch-panel.expanded .scratch-stage{
+    flex: 1;
+    min-height: 0;
+  }
+  .scratch-panel.expanded .scratch-canvas{
+    height: 100% !important;
+    min-height: 200px;
+  }
+  /* 展开时的提示文字缩小，省空间 */
+  .scratch-panel.expanded .muted.tiny{
+    font-size: 10.5px;
+    line-height: 1.4;
+  }
+}
+
+/* 兜底：确保草稿板容器不会因父级 flex 被压缩 */
+.scratch-panel{min-height: fit-content}
+.scratch-panel.expanded{min-height: 100vh}
+
+
+/* 平板横屏（1200-1400px）：草稿板加宽，便于验算 */
+@media (min-width: 1201px) and (max-width: 1400px) {
+  .split{grid-template-columns: 1fr 380px !important}
+  .scratch-canvas{height: 420px !important}
+}
+
+/* 桌面大屏：草稿板 360px，画布高一些 */
+@media (min-width: 1401px) {
+  .split{grid-template-columns: 1fr 360px !important}
+}
