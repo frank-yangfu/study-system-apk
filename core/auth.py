@@ -63,6 +63,25 @@ CREATE TABLE IF NOT EXISTS user_settings (
     focus_minutes INTEGER NOT NULL DEFAULT 0,
     updated_at  TEXT
 );
+CREATE TABLE IF NOT EXISTS llm_settings (
+    user_id    INTEGER PRIMARY KEY,
+    provider   TEXT NOT NULL DEFAULT '',
+    base_url   TEXT NOT NULL DEFAULT '',
+    model      TEXT NOT NULL DEFAULT '',
+    api_key    TEXT NOT NULL DEFAULT '',
+    updated_at TEXT
+);
+CREATE TABLE IF NOT EXISTS audit_log (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id    INTEGER,
+    username   TEXT,
+    action     TEXT NOT NULL,
+    detail     TEXT,
+    ip         TEXT,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_audit_user ON audit_log(user_id);
+CREATE INDEX IF NOT EXISTS idx_audit_time ON audit_log(created_at);
 """
 
 
@@ -327,3 +346,109 @@ def get_focus_settings(user_id):
         "has_pin": bool(s.get("parent_pin")),
         "focus_minutes": int(s.get("focus_minutes") or 0),
     }
+
+
+# --------------------------------------------------------------------------
+# 大模型接入配置（每个用户独立）
+# --------------------------------------------------------------------------
+def _get_llm_settings(user_id):
+    with _LOCK:
+        c = _open()
+        try:
+            row = c.execute("SELECT * FROM llm_settings WHERE user_id=?", (int(user_id),)).fetchone()
+            if row:
+                return dict(row)
+            return {"user_id": int(user_id), "provider": "", "base_url": "", "model": "", "api_key": ""}
+        finally:
+            c.close()
+
+
+def set_llm_settings(user_id, provider="", base_url="", model="", api_key=None):
+    """保存 LLM 接入配置。api_key=None 表示保持原值不变（前端不回传明文）。"""
+    old = _get_llm_settings(user_id)
+    key = old.get("api_key", "") if api_key is None else str(api_key or "").strip()
+    with _LOCK:
+        c = _open()
+        try:
+            c.execute(
+                "INSERT INTO llm_settings (user_id, provider, base_url, model, api_key, updated_at) "
+                "VALUES (?,?,?,?,?,?) "
+                "ON CONFLICT(user_id) DO UPDATE SET provider=excluded.provider, base_url=excluded.base_url, "
+                "model=excluded.model, api_key=excluded.api_key, updated_at=excluded.updated_at",
+                (int(user_id), str(provider or "").strip(), str(base_url or "").strip(),
+                 str(model or "").strip(), key, _now_iso()),
+            )
+            c.commit()
+        finally:
+            c.close()
+    return True
+
+
+def get_llm_settings(user_id):
+    """返回 LLM 配置（api_key 为明文，仅供服务端调用 LLM 时使用）。"""
+    return _get_llm_settings(user_id)
+
+
+def clear_llm_settings(user_id):
+    """关闭 LLM 增强。"""
+    with _LOCK:
+        c = _open()
+        try:
+            c.execute("DELETE FROM llm_settings WHERE user_id=?", (int(user_id),))
+            c.commit()
+        finally:
+            c.close()
+    return True
+
+
+# --------------------------------------------------------------------------
+# 审计日志
+# --------------------------------------------------------------------------
+def log_audit(user_id, username, action, detail="", ip=""):
+    """记录一条审计日志（登录/失败/设置变更/数据重置等）。"""
+    try:
+        with _LOCK:
+            c = _open()
+            try:
+                c.execute(
+                    "INSERT INTO audit_log (user_id, username, action, detail, ip, created_at) VALUES (?,?,?,?,?,?)",
+                    (int(user_id) if user_id else None, str(username or ""), str(action),
+                     str(detail or "")[:400], str(ip or "")[:64], _now_iso()),
+                )
+                c.commit()
+            finally:
+                c.close()
+    except Exception:
+        pass   # 审计失败不能影响主流程
+
+
+def list_audit(user_id=None, limit=100):
+    """读取审计日志（own=仅本人 / all=全部）。"""
+    with _LOCK:
+        c = _open()
+        try:
+            if user_id is None:
+                rows = c.execute(
+                    "SELECT * FROM audit_log ORDER BY id DESC LIMIT ?", (int(limit),)).fetchall()
+            else:
+                rows = c.execute(
+                    "SELECT * FROM audit_log WHERE user_id=? ORDER BY id DESC LIMIT ?",
+                    (int(user_id), int(limit))).fetchall()
+            return [dict(r) for r in rows]
+        finally:
+            c.close()
+
+
+def clear_audit(user_id=None):
+    """清空审计日志。"""
+    with _LOCK:
+        c = _open()
+        try:
+            if user_id is None:
+                c.execute("DELETE FROM audit_log")
+            else:
+                c.execute("DELETE FROM audit_log WHERE user_id=?", (int(user_id),))
+            c.commit()
+        finally:
+            c.close()
+    return True

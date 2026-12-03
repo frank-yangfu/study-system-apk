@@ -69,6 +69,7 @@ from core import md_export as M
 from core import speakable as S
 from core import store as ST
 from core import auth as AUTH
+from core import llm as LLM
 
 VERSION = "1.0.0"
 
@@ -93,9 +94,21 @@ def self_user_id():
     return getattr(_CURRENT_USER, "user_id", None)
 
 
+def current_username():
+    """当前登录用户名（模块级 API 用）。"""
+    return getattr(_CURRENT_USER, "username", "") or ""
+
+
+def current_client_ip():
+    """当前请求来源 IP（模块级 API 用）。"""
+    return getattr(_CURRENT_USER, "ip", "") or ""
+
+
 class _CurrentUser(threading.local):
     """按线程保存当前登录用户（多请求并发时互不干扰）。"""
     user_id = None
+    username = ""
+    ip = ""
 
 
 _CURRENT_USER = _CurrentUser()
@@ -447,12 +460,103 @@ def api_focus_settings(q, body):
     return {"ok": True, **AUTH.get_focus_settings(self_user_id())}
 
 
+def api_settings_get(q, body):
+    """GET 统一设置面板数据：账号 / 专注 / LLM / 语音。"""
+    uid = self_user_id()
+    llm = AUTH.get_llm_settings(uid)
+    masked = ""
+    if llm.get("api_key"):
+        k = llm["api_key"]
+        masked = (k[:6] + "..." + k[-4:]) if len(k) > 12 else "***"
+    return {
+        "ok": True,
+        "account": {"username": current_username()},
+        "focus": AUTH.get_focus_settings(uid),
+        "llm": {
+            "provider": llm.get("provider", ""),
+            "base_url": llm.get("base_url", ""),
+            "model": llm.get("model", ""),
+            "has_key": bool(llm.get("api_key")),
+            "masked_key": masked,
+            "available": LLM.available(),
+            "last_error": LLM.last_error(),
+            "providers": LLM.list_providers(),
+        },
+        "voice": {
+            "tts_status": TTS.stats(),
+            "supported_browser": hasattr(__import__("webbrowser"), "__name__"),
+        },
+    }
+
+
+def api_settings_llm(q, body):
+    """POST 保存 LLM 接入配置；body: {provider, base_url, model, api_key?, enabled}"""
+    uid = self_user_id()
+    provider = str(body.get("provider") or "").strip()
+    base_url = str(body.get("base_url") or "").strip()
+    model = str(body.get("model") or "").strip()
+    # 选了预设但没填 url/model 时，用预设补全
+    if provider in LLM.PROVIDERS and (not base_url or not model):
+        preset = LLM.PROVIDERS[provider]
+        base_url = base_url or preset["base_url"]
+        model = model or preset["model"]
+    # api_key 不传则保持原值
+    api_key = body.get("api_key")
+    if api_key is not None:
+        api_key = str(api_key).strip()
+        if api_key == "__KEEP__":
+            api_key = None
+    enabled = body.get("enabled")
+    if enabled is False:
+        AUTH.clear_llm_settings(uid)
+        LLM.clear()
+        AUTH.log_audit(uid, current_username(), "llm_disabled", provider)
+        return {"ok": True, "enabled": False}
+    AUTH.set_llm_settings(uid, provider, base_url, model, api_key)
+    s = AUTH.get_llm_settings(uid)
+    LLM.configure(s.get("provider"), s.get("base_url"), s.get("model"), s.get("api_key"))
+    AUTH.log_audit(uid, current_username(), "llm_saved",
+                   "%s / %s" % (provider, model))
+    return {"ok": True, "enabled": True, "available": LLM.available()}
+
+
+def api_settings_llm_test(q, body):
+    """POST 连通性测试：发一句最小请求，看能否拿到回复。"""
+    uid = self_user_id()
+    s = AUTH.get_llm_settings(uid)
+    LLM.configure(s.get("provider"), s.get("base_url"), s.get("model"), s.get("api_key"))
+    if not LLM.available():
+        return {"ok": False, "error": "尚未配置 API Key"}
+    text = body.get("text") or "你好，请回复「连接成功」四个字。"
+    out = LLM.reply("你是学习助手，只用中文简短回复。", text)
+    if out is None:
+        return {"ok": False, "error": LLM.last_error() or "调用失败"}
+    return {"ok": True, "reply": out}
+
+
+def api_audit_list(q, body):
+    """GET 审计日志。scope=own（默认）/all"""
+    scope = (q.get("scope") or ["own"])[0]
+    uid = None if scope == "all" else self_user_id()
+    return {"ok": True, "items": AUTH.list_audit(uid, limit=200)}
+
+
+def api_audit_clear(q, body):
+    """POST 清空审计日志。"""
+    scope = (body.get("scope") or ["own"])[0]
+    uid = None if scope == "all" else self_user_id()
+    AUTH.clear_audit(uid)
+    return {"ok": True}
+
+
 def api_focus_set_pin(q, body):
     """POST 设置家长 PIN（4-6 位数字；空字符串表示关闭校验）。"""
     try:
         AUTH.set_parent_pin(self_user_id(), body.get("pin"))
     except ValueError as e:
         raise ApiError("bad_request", str(e))
+    AUTH.log_audit(self_user_id(), current_username(), "focus_pin_set",
+                   "已设置" if body.get("pin") else "已清除", current_client_ip())
     return {"ok": True, **AUTH.get_focus_settings(self_user_id())}
 
 
@@ -468,6 +572,8 @@ def api_focus_set_minutes(q, body):
         m = AUTH.set_focus_minutes(self_user_id(), body.get("minutes"))
     except ValueError as e:
         raise ApiError("bad_request", str(e))
+    AUTH.log_audit(self_user_id(), current_username(), "focus_minutes_set",
+                   "%s 分钟" % m, current_client_ip())
     return {"ok": True, "focus_minutes": m}
 
 
@@ -565,6 +671,7 @@ def api_export_file(q, body):
 
 def api_reset(q, body):
     ST.reset_progress()
+    AUTH.log_audit(self_user_id(), current_username(), "reset_progress", "清空学习进度与错题本", current_client_ip())
     return {"ok": True, "message": "学习进度与错题本已清空（题库与知识点未变）。"}
 
 
@@ -579,6 +686,8 @@ ROUTES_GET = [
     ("/api/mistakes", api_mistakes),
     ("/api/plan", api_plan),
     ("/api/focus/settings", api_focus_settings),
+    ("/api/settings", api_settings_get),
+    ("/api/audit/list", api_audit_list),
     ("/api/speakable", api_speakable),
     ("/api/exports", api_exports),
     ("/api/export/file", api_export_file),
@@ -596,6 +705,9 @@ ROUTES_POST = [
     ("/api/export", api_export),
     ("/api/reset", api_reset),
     ("/api/focus/set-pin", api_focus_set_pin),
+    ("/api/settings/llm", api_settings_llm),
+    ("/api/settings/llm/test", api_settings_llm_test),
+    ("/api/audit/clear", api_audit_clear),
     ("/api/focus/check-pin", api_focus_check_pin),
     ("/api/focus/set-minutes", api_focus_set_minutes),
 ]
@@ -661,6 +773,14 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", "0")
         self.end_headers()
 
+    @property
+    def client_ip(self):
+        """客户端 IP（BaseHTTPRequestHandler.client_address 是元组，勿同名遮蔽）。"""
+        try:
+            return self.client_address[0]
+        except Exception:
+            return ""
+
     def _read_token(self):
         auth = self.headers.get("Authorization") or ""
         if auth.lower().startswith("bearer "):
@@ -677,15 +797,21 @@ class Handler(BaseHTTPRequestHandler):
         self._token = ""
         self._user = None
         try:
+            _CURRENT_USER.ip = self.client_address[0]
+        except Exception:
+            _CURRENT_USER.ip = ""
+        try:
             self._token = self._read_token()
             if self._token:
                 self._user = AUTH.user_by_token(self._token)
             if self._user:
                 ST.set_db_path(AUTH.user_db_path(self._user["id"]))
                 _CURRENT_USER.user_id = self._user["id"]
+                _CURRENT_USER.username = self._user.get("username", "")
             else:
                 ST.clear_db_path()
                 _CURRENT_USER.user_id = None
+                _CURRENT_USER.username = ""
         except Exception:
             traceback.print_exc()
             self._user = None
@@ -714,15 +840,22 @@ class Handler(BaseHTTPRequestHandler):
                     return self._send_json(405, {"ok": False, "error": {"code": "method_not_allowed", "message": "请用 POST"}})
                 AUTH.register(body.get("username"), body.get("password"))
                 result = AUTH.login(body.get("username"), body.get("password"))
+                AUTH.log_audit(result["user"]["id"], result["user"]["username"], "register", "", current_client_ip())
                 return self._send_json(200, {"ok": True, **result})
             if path == "/api/auth/login":
                 if method != "POST":
                     return self._send_json(405, {"ok": False, "error": {"code": "method_not_allowed", "message": "请用 POST"}})
-                result = AUTH.login(body.get("username"), body.get("password"))
+                try:
+                    result = AUTH.login(body.get("username"), body.get("password"))
+                except ValueError as e:
+                    AUTH.log_audit(None, body.get("username"), "login_failed", str(e), current_client_ip())
+                    raise
+                AUTH.log_audit(result["user"]["id"], result["user"]["username"], "login_ok", "", current_client_ip())
                 return self._send_json(200, {"ok": True, **result})
             if path == "/api/auth/logout":
                 if method != "POST":
                     return self._send_json(405, {"ok": False, "error": {"code": "method_not_allowed", "message": "请用 POST"}})
+                AUTH.log_audit(self_user_id(), current_username(), "logout", "", current_client_ip())
                 AUTH.logout(self._token)
                 return self._send_json(200, {"ok": True})
             return self._send_json(404, {"ok": False, "error": {"code": "not_found", "message": "未知认证接口"}})

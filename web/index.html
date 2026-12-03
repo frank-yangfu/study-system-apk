@@ -53,6 +53,7 @@
       <span class="pill" id="ttsPill" title="语音引擎">🔊 检测中…</span>
       <button class="btn ghost" id="btnVoice" title="语音朗读开关">🔊 朗读：开</button>
       <button class="btn ghost" id="btnVoiceSet" title="音色与语速设置">🎚️ 音色</button>
+      <button class="btn ghost" id="btnSettings" title="设置（账号 / 大模型 / 语音 / 专注 / 审计日志）">⚙️ 设置</button>
       <span class="pill" id="currentUser" title="当前用户"></span>
       <button class="btn ghost" id="btnLogout" title="退出登录">退出</button>
       <button class="btn ghost" id="btnFocus" title="专注模式">🎯 专注</button>
@@ -421,6 +422,123 @@
     <button class="btn mini primary" id="voicePlay">⏸ 暂停</button>
     <button class="btn mini" id="voiceNext">下一句 ›</button>
     <button class="btn mini ghost" id="voiceStop">⏹ 停止</button>
+  </div>
+</div>
+
+<!-- 统一设置面板 -->
+<div id="settingsModal" class="modal hidden">
+  <div class="modal-box" style="max-width:640px;max-height:86vh;overflow:auto">
+    <div class="modal-head">
+      <strong>⚙️ 设置</strong>
+      <button class="btn mini ghost" id="settingsClose">✕</button>
+    </div>
+    <div class="settings-tabs">
+      <button class="settings-tab active" data-st="account">👤 账号</button>
+      <button class="settings-tab" data-st="llm">🤖 大模型</button>
+      <button class="settings-tab" data-st="voice">🔊 语音</button>
+      <button class="settings-tab" data-st="focus">🎯 专注</button>
+      <button class="settings-tab" data-st="audit">📋 审计日志</button>
+    </div>
+
+    <div class="settings-pane active" id="stpane-account">
+      <div class="settings-row">
+        <label>当前账号</label>
+        <div id="setAccountName" class="settings-val">—</div>
+      </div>
+      <div class="settings-row">
+        <label>学习数据</label>
+        <div class="settings-val muted">本机独立存储，登录后自动继续上次进度</div>
+      </div>
+      <div class="settings-row">
+        <label>&nbsp;</label>
+        <div class="settings-val"><button class="btn danger ghost" id="setLogout">🚪 退出登录</button></div>
+      </div>
+    </div>
+
+    <div class="settings-pane" id="stpane-llm">
+      <div class="settings-hint">接入大模型后，AI 对话（AL）、讲题引导会更智能准确。未接入时使用内置规则引擎，功能照常。</div>
+      <div class="settings-row">
+        <label>服务商</label>
+        <select id="setLlmProvider" class="select"></select>
+      </div>
+      <div class="settings-row">
+        <label>接口地址</label>
+        <input id="setLlmBaseUrl" type="text" placeholder="https://api.deepseek.com/v1" />
+      </div>
+      <div class="settings-row">
+        <label>模型名称</label>
+        <input id="setLlmModel" type="text" placeholder="deepseek-chat" />
+      </div>
+      <div class="settings-row">
+        <label>API Key</label>
+        <input id="setLlmKey" type="password" placeholder="已保存则留空表示不修改" />
+      </div>
+      <div class="settings-row">
+        <label>状态</label>
+        <div class="settings-val"><span id="setLlmStatus" class="muted">未接入</span></div>
+      </div>
+      <div class="settings-actions">
+        <button class="btn ghost" id="setLlmTest">🧪 测试连接</button>
+        <button class="btn primary" id="setLlmSave">💾 保存并启用</button>
+        <button class="btn danger ghost" id="setLlmDisable">⛔ 停用</button>
+      </div>
+    </div>
+
+    <div class="settings-pane" id="stpane-voice">
+      <div class="settings-hint">神经语音需服务端 edge-tts（联网）；离线时自动使用设备系统语音。</div>
+      <div class="settings-row">
+        <label>语音引擎</label>
+        <div class="settings-val"><span id="setVoiceEngine">检测中…</span></div>
+      </div>
+      <div class="settings-row">
+        <label>音色</label>
+        <select id="setVoicePick" class="select"></select>
+      </div>
+      <div class="settings-row">
+        <label>语速</label>
+        <input id="setVoiceRate" type="range" min="0.5" max="1.5" step="0.05" />
+        <span id="setVoiceRateVal" class="muted"></span>
+      </div>
+      <div class="settings-actions">
+        <button class="btn ghost" id="setVoiceTest">🔊 试听</button>
+        <button class="btn primary" id="setVoiceSave">💾 保存</button>
+      </div>
+    </div>
+
+    <div class="settings-pane" id="stpane-focus">
+      <div class="settings-hint">专注模式隐藏导航与杂项，退出需家长 PIN；可设最短专注时长。</div>
+      <div class="settings-row">
+        <label>家长 PIN</label>
+        <input id="setFocusPin" type="text" inputmode="numeric" maxlength="6" placeholder="4-6 位数字，留空则不校验" />
+      </div>
+      <div class="settings-row">
+        <label>最短专注时长</label>
+        <input id="setFocusMinutes" type="number" min="0" max="240" step="5" placeholder="分钟，0 = 不限制" />
+      </div>
+      <div class="settings-row">
+        <label>当前状态</label>
+        <div class="settings-val"><span id="setFocusStatus" class="muted">—</span></div>
+      </div>
+      <div class="settings-actions">
+        <button class="btn primary" id="setFocusSave">💾 保存</button>
+      </div>
+    </div>
+
+    <div class="settings-pane" id="stpane-audit">
+      <div class="settings-hint">记录登录、失败、设置变更等关键操作，便于家长了解使用情况。</div>
+      <div class="settings-row">
+        <label>范围</label>
+        <select id="setAuditScope" class="select">
+          <option value="own">仅本人</option>
+          <option value="all">全部</option>
+        </select>
+      </div>
+      <div class="settings-actions">
+        <button class="btn ghost" id="setAuditRefresh">🔄 刷新</button>
+        <button class="btn danger ghost" id="setAuditClear">🗑️ 清空</button>
+      </div>
+      <div id="setAuditList" class="audit-list"></div>
+    </div>
   </div>
 </div>
 

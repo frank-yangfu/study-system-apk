@@ -595,7 +595,69 @@ def _extract_keyword(text):
     return t.strip()
 
 
+def _llm_enhance(session, intent, rule_reply, question):
+    """用大模型润色规则引擎的回复（可选增强）。
+
+    原则：
+    - 规则引擎的骨架永远先生成（保证苏格拉底引导、不泄题等硬约束）；
+    - 大模型只做措辞润色与补充，不得改变结论、不得直接给答案；
+    - 大模型不可用 / 超时 / 异常 → 静默回落规则回复。
+    """
+    try:
+        if not LLM or not LLM.available():
+            return rule_reply
+    except Exception:
+        return rule_reply
+    try:
+        q_stem = ""
+        if question:
+            q_stem = str(question.get("stem") or "")[:300]
+        kp_name = ""
+        try:
+            kp_name = _kp_name(session.get("kp_id"))
+        except Exception:
+            pass
+        ctx_parts = []
+        if kp_name:
+            ctx_parts.append("当前知识点：%s" % kp_name)
+        if q_stem:
+            ctx_parts.append("当前题目：%s" % q_stem)
+        if session.get("answer_requests"):
+            ctx_parts.append("学生已 %d 次索要答案" % session.get("answer_requests", 0))
+        context = "\n".join(ctx_parts)
+
+        system = (
+            "你是一位耐心的中学学习辅导助手，正在和一位学生对话。\n"
+            "硬性规则：\n"
+            "1) 学生没明确要答案时，绝对不能给出最终答案，只能给方向性提示；\n"
+            "2) 用苏格拉底式提问引导 student 自己想出下一步；\n"
+            "3) 回复控制在 1~3 句，适合朗读，句子短、不用 Markdown、不用列表；\n"
+            "4) 语气亲切，像老师但不说教；\n"
+            "5) 不要重复老师的原话，要更自然具体。\n"
+            "下面给出的是老师骨架回复，请在此基础上润色成更自然的回复，"
+            "保持结论一致，不要添加新结论。"
+        )
+        out = LLM.reply(system, rule_reply, context)
+        if not out:
+            return rule_reply
+        out = _short(out, 120)
+        if len(out) < 4:
+            return rule_reply
+        return out
+    except Exception:
+        return rule_reply
+
+
 def _generate(session, intent, payload, question):
+    """按意图分发到具体回复函数（可选经大模型润色）。"""
+    reply = _generate_rule(session, intent, payload, question)
+    # 只有"自由聊天/提问"类才润色：讲题对答案类必须保持规则原文（判分依赖）
+    if intent in ("chat", "ask_concept", "express_stuck"):
+        reply = _llm_enhance(session, intent, reply, question)
+    return reply
+
+
+def _generate_rule(session, intent, payload, question):
     """按意图分发到具体回复函数。"""
     if intent == "greet":
         return _reply_greet(session)

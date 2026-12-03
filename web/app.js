@@ -2233,6 +2233,8 @@
     });
 
     $("#btnVoiceSet").addEventListener("click", function () { openVoiceSet(); });
+    var settingsBtn = $("#btnSettings");
+    if (settingsBtn) settingsBtn.addEventListener("click", function () { openSettingsPanel(); });
     $("#voiceSetClose").addEventListener("click", function () { $("#voiceSetModal").classList.add("hidden"); });
     $("#voiceSetModal").addEventListener("click", function (ev) {
       if (ev.target.id === "voiceSetModal") $("#voiceSetModal").classList.add("hidden");
@@ -2537,6 +2539,275 @@
   else boot();
 
   // 便于自测
+
+  /* ================= 统一设置面板 ================= */
+  var SettingsPanel = {
+    tab: "account",
+    data: null,
+    _bound: false,
+
+    open: function () {
+      var m = $("#settingsModal");
+      if (!m) return;
+      m.classList.remove("hidden");
+      this.bind();
+      this.load();
+    },
+
+    close: function () {
+      var m = $("#settingsModal");
+      if (m) m.classList.add("hidden");
+    },
+
+    switchTab: function (name) {
+      this.tab = name;
+      $("#settingsModal .settings-tab").forEach(function (t) {
+        t.classList.toggle("active", t.dataset.st === name);
+      });
+      $("#settingsModal .settings-pane").forEach(function (p) {
+        p.classList.toggle("active", p.id === "stpane-" + name);
+      });
+      if (name === "audit") this.loadAudit();
+    },
+
+    load: function () {
+      var self = this;
+      return api("/api/settings").then(function (d) {
+        self.data = d;
+        // 账号
+        var nm = $("#setAccountName");
+        if (nm) nm.textContent = (d.account && d.account.username) || "—";
+        // 大模型
+        var prov = $("#setLlmProvider");
+        if (prov && !prov.options.length) {
+          (d.llm.providers || []).forEach(function (p) {
+            var o = document.createElement("option");
+            o.value = p.id;
+            o.textContent = p.label + (p.hint ? "（" + p.hint + "）" : "");
+            prov.appendChild(o);
+          });
+        }
+        if (prov) prov.value = d.llm.provider || "";
+        var bu = $("#setLlmBaseUrl"); if (bu) bu.value = d.llm.base_url || "";
+        var md = $("#setLlmModel"); if (md) md.value = d.llm.model || "";
+        var ky = $("#setLlmKey");
+        if (ky) ky.value = "";
+        if (ky) ky.placeholder = d.llm.has_key ? ("已保存：" + d.llm.masked_key + "（留空不修改）") : "请输入 API Key";
+        this.updateLlmStatus(d.llm);
+        // 专注
+        var fp = $("#setFocusPin");
+        if (fp) fp.value = "";
+        if (fp) fp.placeholder = d.focus.has_pin ? "已设置（留空表示不修改）" : "4-6 位数字，留空则不校验";
+        var fm = $("#setFocusMinutes"); if (fm) fm.value = d.focus.focus_minutes || 0;
+        var fs2 = $("#setFocusStatus");
+        if (fs2) fs2.textContent = (d.focus.has_pin ? "已设置 PIN" : "未设置 PIN") + " · 最短 " + (d.focus.focus_minutes || 0) + " 分钟";
+        // 语音
+        var ve = $("#setVoiceEngine");
+        if (ve) {
+          ve.textContent = d.voice.tts_status && d.voice.tts_status.available
+            ? "服务端神经语音（" + d.voice.tts_status.engine + "）"
+            : "系统语音（服务端神经语音不可用）";
+        }
+        var vp = $("#setVoicePick");
+        if (vp) {
+          vp.innerHTML = "";
+          (d.voice.tts_status.voices || []).forEach(function (v) {
+            var o = document.createElement("option");
+            o.value = v.id;
+            o.textContent = v.name;
+            vp.appendChild(o);
+          });
+          vp.value = Voice.voice;
+        }
+        var vr = $("#setVoiceRate");
+        if (vr) {
+          var pct = Math.round((parseFloat(Voice.speechRate || "-8%") || -8) + 100) / 100;
+          vr.value = 0.95;
+          var lbl = $("#setVoiceRateVal");
+          if (lbl) lbl.textContent = "0.95×";
+        }
+      }).catch(function (e) {
+        toast("读取设置失败：" + e.message, "err");
+      });
+    },
+
+    updateLlmStatus: function (llm) {
+      var el = $("#setLlmStatus");
+      if (!el) return;
+      if (llm.available) {
+        el.textContent = "✓ 已接入：" + (llm.model || llm.provider);
+        el.style.color = "var(--green,#35c98a)";
+      } else if (llm.last_error) {
+        el.textContent = "✗ " + llm.last_error;
+        el.style.color = "var(--red,#f2607a)";
+      } else {
+        el.textContent = "未接入（使用内置规则引擎）";
+        el.style.color = "";
+      }
+    },
+
+    bind: function () {
+      if (this._bound) return;
+      this._bound = true;
+      var self = this;
+
+      $("#settingsClose").addEventListener("click", function () { self.close(); });
+      $("#settingsModal .settings-tab").forEach(function (t) {
+        t.addEventListener("click", function () { self.switchTab(t.dataset.st); });
+      });
+
+      // 服务商切换 → 自动补全 base_url / model
+      var prov = $("#setLlmProvider");
+      if (prov) {
+        prov.addEventListener("change", function () {
+          var d = self.data;
+          if (!d) return;
+          var p = (d.llm.providers || []).filter(function (x) { return x.id === prov.value; })[0];
+          if (p && p.base_url) {
+            var bu = $("#setLlmBaseUrl"); if (bu && !bu.value) bu.value = p.base_url;
+            var md = $("#setLlmModel"); if (md && !md.value) md.value = p.model;
+          }
+        });
+      }
+
+      // 保存 LLM
+      var saveLlm = $("#setLlmSave");
+      if (saveLlm) {
+        saveLlm.addEventListener("click", function () {
+          var key = ($("#setLlmKey") || {}).value || "";
+          var body = {
+            provider: ($("#setLlmProvider") || {}).value || "",
+            base_url: ($("#setLlmBaseUrl") || {}).value || "",
+            model: ($("#setLlmModel") || {}).value || "",
+            api_key: key ? key : "__KEEP__",
+            enabled: true,
+          };
+          saveLlm.disabled = true;
+          api("/api/settings/llm", { method: "POST", body: body })
+            .then(function () { toast("大模型已保存并启用", "ok"); return self.load(); })
+            .catch(function (e) { toast("保存失败：" + e.message, "err"); })
+            .finally(function () { saveLlm.disabled = false; });
+        });
+      }
+
+      // 停用 LLM
+      var disLlm = $("#setLlmDisable");
+      if (disLlm) {
+        disLlm.addEventListener("click", function () {
+          api("/api/settings/llm", { method: "POST", body: { enabled: false } })
+            .then(function () { toast("已停用大模型", "ok"); return self.load(); })
+            .catch(function (e) { toast("停用失败：" + e.message, "err"); });
+        });
+      }
+
+      // 测试连接
+      var testLlm = $("#setLlmTest");
+      if (testLlm) {
+        testLlm.addEventListener("click", function () {
+          testLlm.disabled = true;
+          testLlm.textContent = "测试中…";
+          api("/api/settings/llm/test", { method: "POST", body: {} })
+            .then(function (d) { toast("连接成功：" + (d.reply || "").substring(0, 40), "ok"); })
+            .catch(function (e) { toast("测试失败：" + e.message, "err"); })
+            .finally(function () { testLlm.disabled = false; testLlm.textContent = "🧪 测试连接"; });
+        });
+      }
+
+      // 语音保存
+      var saveVoice = $("#setVoiceSave");
+      if (saveVoice) {
+        saveVoice.addEventListener("click", function () {
+          var v = ($("#setVoicePick") || {}).value || Voice.voice;
+          var r = parseFloat(($("#setVoiceRate") || {}).value || "0.95");
+          Voice.voice = v;
+          Voice.speechRate = ((r - 1) * 100).toFixed(0) + "%";
+          localStorage.setItem("tts_voice", Voice.voice);
+          localStorage.setItem("tts_rate", Voice.speechRate);
+          toast("语音设置已保存", "ok");
+        });
+      }
+
+      // 语音试听
+      var testVoice = $("#setVoiceTest");
+      if (testVoice) {
+        testVoice.addEventListener("click", function () {
+          var v = ($("#setVoicePick") || {}).value || Voice.voice;
+          var old = Voice.voice;
+          Voice.voice = v;
+          Voice.setQueue(["你好，这是学习系统的语音试听效果。当前语速和音色已生效。"]);
+          Voice.speakCurrent();
+          Voice.voice = old;
+        });
+      }
+
+      // 专注保存
+      var saveFocus = $("#setFocusSave");
+      if (saveFocus) {
+        saveFocus.addEventListener("click", function () {
+          var pin = ($("#setFocusPin") || {}).value || "";
+          var min = parseInt(($("#setFocusMinutes") || {}).value || "0", 10) || 0;
+          api("/api/focus/set-pin", { method: "POST", body: { pin: pin } })
+            .then(function () { return api("/api/focus/set-minutes", { method: "POST", body: { minutes: min } }); })
+            .then(function () { toast("专注设置已保存", "ok"); return self.load(); })
+            .catch(function (e) { toast("保存失败：" + e.message, "err"); });
+        });
+      }
+
+      // 审计
+      var refreshAudit = $("#setAuditRefresh");
+      if (refreshAudit) refreshAudit.addEventListener("click", function () { self.loadAudit(); });
+      var scopeSel = $("#setAuditScope");
+      if (scopeSel) scopeSel.addEventListener("change", function () { self.loadAudit(); });
+      var clearAudit = $("#setAuditClear");
+      if (clearAudit) {
+        clearAudit.addEventListener("click", function () {
+          var scope = (scopeSel || {}).value || "own";
+          api("/api/audit/clear", { method: "POST", body: { scope: scope } })
+            .then(function () { toast("审计日志已清空", "ok"); return self.loadAudit(); })
+            .catch(function (e) { toast("清空失败：" + e.message, "err"); });
+        });
+      }
+
+      // 退出登录
+      var logout = $("#setLogout");
+      if (logout) logout.addEventListener("click", function () { self.close(); logoutUser(); });
+    },
+
+    loadAudit: function () {
+      var scope = ($("#setAuditScope") || {}).value || "own";
+      var box = $("#setAuditList");
+      if (!box) return;
+      api("/api/audit/list?scope=" + encodeURIComponent(scope)).then(function (d) {
+        var items = d.items || [];
+        if (!items.length) {
+          box.innerHTML = '<div class="audit-empty">暂无记录</div>';
+          return;
+        }
+        var actCn = {
+          login_ok: "登录成功", login_failed: "登录失败", logout: "退出登录",
+          llm_saved: "修改大模型配置", llm_disabled: "停用大模型",
+          focus_pin_set: "修改家长PIN", focus_minutes_set: "修改专注时长",
+          reset_progress: "清空学习进度",
+        };
+        box.innerHTML = items.map(function (it) {
+          var t = (it.created_at || "").replace("T", " ").replace("Z", "");
+          var a = actCn[it.action] || it.action;
+          var u = (scope === "all" && it.username) ? ('<span class="audit-user">[' + esc(it.username) + ']</span> ') : "";
+          return '<div class="audit-item">' +
+            '<span class="audit-time">' + esc(t) + '</span>' +
+            '<span class="audit-act">' + esc(a) + '</span>' +
+            u +
+            '<span class="audit-detail">' + esc(it.detail || "") + '</span>' +
+            '</div>';
+        }).join("");
+      }).catch(function (e) {
+        box.innerHTML = '<div class="audit-empty">读取失败：' + esc(e.message) + '</div>';
+      });
+    }
+  };
+
+  function openSettingsPanel() { SettingsPanel.open(); }
+
   window.__study = { state: state, api: api, switchView: switchView, Voice: Voice, Focus: Focus };
   window.__studyAl = alState;   // 供自动化测试读取会话状态
 })();
