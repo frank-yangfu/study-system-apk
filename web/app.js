@@ -305,7 +305,7 @@
     $$(".view").forEach(function (v) { v.classList.remove("active"); });
     var el = $("#view-" + name);
     if (el) el.classList.add("active");
-    $$(".nav-item").forEach(function (b) { b.classList.toggle("active", b.dataset.view === name); });
+    $$$(".nav-item").forEach(function (b) { b.classList.toggle("active", b.dataset.view === name); });
     $("#main").scrollTop = 0;
     var loaders = {
       overview: loadOverview, graph: loadGraph, card: loadKpSelectors,
@@ -2050,7 +2050,7 @@
   function bindEvents() {
     var logoutBtn = $("#btnLogout");
     if (logoutBtn) logoutBtn.addEventListener("click", function () { logoutUser(); });
-    $(".nav-item").forEach(function (b) {
+    $$(".nav-item").forEach(function (b) {
       b.addEventListener("click", function () { switchView(b.dataset.view); });
     });
 
@@ -2233,10 +2233,10 @@
     var form = $("#authForm");
     if (!form || form._bound) return;
     form._bound = true;
-    $("#authOverlay [data-auth-tab]").forEach(function (b) {
+    $$("#authOverlay [data-auth-tab]").forEach(function (b) {
       b.addEventListener("click", function () {
         authMode = b.dataset.authTab;
-        $("#authOverlay [data-auth-tab]").forEach(function (x) { x.classList.toggle("active", x === b); });
+        $$("#authOverlay [data-auth-tab]").forEach(function (x) { x.classList.toggle("active", x === b); });
         var submit = $("#authSubmit");
         if (submit) submit.textContent = authMode === "login" ? "登录" : "注册并登录";
         var err = $("#authError");
