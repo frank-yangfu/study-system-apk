@@ -23,8 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DB_REL = Path("runtime") / "study.db"
 
 _LOCK = threading.RLock()
-_CONN = None  # type: sqlite3.Connection | None
-_CONN_PATH = None  # type: str | None
+# 多用户：每个线程（每个 HTTP 请求）独立的数据库路径与连接
+_LOCAL = threading.local()
 
 TABLES = ("attempts", "tutor_sessions", "tutor_turns", "exports")
 
@@ -133,11 +133,26 @@ def days_since(text, now=None):
 # 连接与建表
 # --------------------------------------------------------------------------
 def db_path() -> Path:
-    """当前数据库文件路径（每次调用都会重新读取 STUDY_DB，便于自测切换）。"""
+    """当前数据库文件路径：线程局部的用户库 > STUDY_DB 环境变量 > 默认库。"""
+    user_db = getattr(_LOCAL, "db_path", None)
+    if user_db:
+        return Path(user_db)
     env = os.environ.get("STUDY_DB")
     if env:
         return Path(env)
     return ROOT / DEFAULT_DB_REL
+
+
+def set_db_path(path) -> None:
+    """切换当前线程使用的数据库（用于多用户数据隔离）。"""
+    _LOCAL.db_path = str(path) if path else None
+    close()
+
+
+def clear_db_path() -> None:
+    """恢复当前线程到默认数据库。"""
+    _LOCAL.db_path = None
+    close()
 
 
 def display_db_path() -> str:
@@ -164,22 +179,23 @@ def _open(path: Path) -> sqlite3.Connection:
 
 
 def _connect_locked() -> sqlite3.Connection:
-    global _CONN, _CONN_PATH
     path = db_path()
     key = str(path)
-    if _CONN is not None and _CONN_PATH == key:
-        return _CONN
-    if _CONN is not None:
+    existing = getattr(_LOCAL, "conn", None)
+    if existing is not None and getattr(_LOCAL, "conn_path", None) == key:
+        return existing
+    if existing is not None:
         try:
-            _CONN.close()
+            existing.close()
         except Exception:
             pass
-        _CONN = None
-    _CONN = _open(path)
-    _CONN_PATH = key
-    _CONN.executescript(_SCHEMA)
-    _CONN.commit()
-    return _CONN
+        _LOCAL.conn = None
+    new_conn = _open(path)
+    _LOCAL.conn = new_conn
+    _LOCAL.conn_path = key
+    new_conn.executescript(_SCHEMA)
+    new_conn.commit()
+    return new_conn
 
 
 def init_db() -> Path:
@@ -540,13 +556,13 @@ def reset_progress() -> None:
 
 
 def close() -> None:
-    """关闭共享连接（进程退出或切换数据库前调用）。"""
-    global _CONN, _CONN_PATH
+    """关闭当前线程的连接（进程退出或切换数据库前调用）。"""
     with _LOCK:
-        if _CONN is not None:
+        existing = getattr(_LOCAL, "conn", None)
+        if existing is not None:
             try:
-                _CONN.close()
+                existing.close()
             except Exception:
                 pass
-        _CONN = None
-        _CONN_PATH = None
+        _LOCAL.conn = None
+        _LOCAL.conn_path = None

@@ -7,6 +7,32 @@
 <link rel="stylesheet" href="/app.css" />
 </head>
 <body>
+
+<!-- 登录 / 注册遮罩 -->
+<div id="authOverlay" class="auth-overlay">
+  <div class="auth-card">
+    <div class="auth-brand">
+      <span class="logo">∑</span>
+      <div class="auth-brand-text">
+        <strong>全学段 · AI 语音学习系统</strong>
+        <span class="muted">登录后继续上次的学习进度</span>
+      </div>
+    </div>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-auth-tab="login">登录</button>
+      <button type="button" class="auth-tab" data-auth-tab="register">注册</button>
+    </div>
+    <form id="authForm" class="auth-form" autocomplete="on">
+      <label for="authUsername">用户名</label>
+      <input id="authUsername" type="text" autocomplete="username" placeholder="2-24 位，中文/字母/数字/下划线" maxlength="24" />
+      <label for="authPassword">密码</label>
+      <input id="authPassword" type="password" autocomplete="current-password" placeholder="至少 4 位" maxlength="72" />
+      <div id="authError" class="auth-error"></div>
+      <button type="submit" class="btn primary auth-submit" id="authSubmit">登录</button>
+    </form>
+    <div class="auth-hint">数据保存在本机 · 每次登录自动接着上次的进度</div>
+  </div>
+</div>
 <div id="app">
   <!-- 顶栏 -->
   <header class="topbar">
@@ -27,6 +53,8 @@
       <span class="pill" id="ttsPill" title="语音引擎">🔊 检测中…</span>
       <button class="btn ghost" id="btnVoice" title="语音朗读开关">🔊 朗读：开</button>
       <button class="btn ghost" id="btnVoiceSet" title="音色与语速设置">🎚️ 音色</button>
+      <span class="pill" id="currentUser" title="当前用户"></span>
+      <button class="btn ghost" id="btnLogout" title="退出登录">退出</button>
       <button class="btn ghost" id="btnFocus" title="专注模式">🎯 专注</button>
     </div>
   </header>
@@ -119,17 +147,29 @@
           <div class="panel card-panel" id="cardBody">
             <div class="empty">从右上角选择一个知识点</div>
           </div>
-          <aside class="scratch-panel" id="scratchCard">
+<aside class="scratch-panel" id="scratchCard" data-scratch-panel>
             <div class="scratch-head">
-              <strong>手写草稿板</strong>
-              <div>
-                <button class="btn mini ghost" data-scratch-act="pen">✏️</button>
-                <button class="btn mini ghost" data-scratch-act="erase">🧽</button>
-                <button class="btn mini ghost" data-scratch-act="clear">🗑️</button>
+              <strong>✏️ 手写草稿板</strong>
+              <div class="scratch-head-actions">
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost scratch-toggle" data-scratch-act="toggle">展开</button>
               </div>
             </div>
-            <canvas id="scratchCanvasCard" class="scratch-canvas"></canvas>
-            <div class="muted tiny">用触控笔/鼠标演算，系统讲题时会「读」你的草稿</div>
+            <div class="scratch-body">
+              <div class="scratch-toolbar">
+                <button class="btn mini ghost" data-scratch-act="pen">✏️ 笔</button>
+                <button class="btn mini ghost" data-scratch-act="erase">🧽 橡皮</button>
+                <button class="btn mini ghost" data-scratch-act="clear">🗑️ 清空本页</button>
+                <span class="scratch-spacer"></span>
+                <button class="btn mini ghost" data-scratch-act="prev">◀</button>
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost" data-scratch-act="next">▶</button>
+                <button class="btn mini ghost" data-scratch-act="add">＋ 新页</button>
+                <button class="btn mini ghost" data-scratch-act="toggle">收起</button>
+              </div>
+              <canvas id="scratchCanvasCard" class="scratch-canvas"></canvas>
+              <div class="muted tiny">用触控笔/鼠标演算，可翻页；一页不够点「＋ 新页」</div>
+            </div>
           </aside>
         </div>
       </section>
@@ -153,16 +193,29 @@
           <div class="panel" id="practiceBody">
             <div class="empty">选择左侧条件后点「开始练习」。做题即记录掌握度与错题归因。</div>
           </div>
-          <aside class="scratch-panel" id="scratchPractice">
+<aside class="scratch-panel" id="scratchPractice" data-scratch-panel>
             <div class="scratch-head">
-              <strong>草稿板</strong>
-              <div>
-                <button class="btn mini ghost" data-scratch-act="pen">✏️</button>
-                <button class="btn mini ghost" data-scratch-act="erase">🧽</button>
-                <button class="btn mini ghost" data-scratch-act="clear">🗑️</button>
+              <strong>✏️ 草稿板</strong>
+              <div class="scratch-head-actions">
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost scratch-toggle" data-scratch-act="toggle">展开</button>
               </div>
             </div>
-            <canvas id="scratchCanvasPractice" class="scratch-canvas"></canvas>
+            <div class="scratch-body">
+              <div class="scratch-toolbar">
+                <button class="btn mini ghost" data-scratch-act="pen">✏️ 笔</button>
+                <button class="btn mini ghost" data-scratch-act="erase">🧽 橡皮</button>
+                <button class="btn mini ghost" data-scratch-act="clear">🗑️ 清空本页</button>
+                <span class="scratch-spacer"></span>
+                <button class="btn mini ghost" data-scratch-act="prev">◀</button>
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost" data-scratch-act="next">▶</button>
+                <button class="btn mini ghost" data-scratch-act="add">＋ 新页</button>
+                <button class="btn mini ghost" data-scratch-act="toggle">收起</button>
+              </div>
+              <canvas id="scratchCanvasPractice" class="scratch-canvas"></canvas>
+              <div class="muted tiny">验算用，可翻页；一页不够点「＋ 新页」</div>
+            </div>
           </aside>
         </div>
       </section>
@@ -180,17 +233,29 @@
           <div class="panel tutor-panel" id="tutorBody">
             <div class="empty">AI 会按步骤引导你思考，不会直接给答案。</div>
           </div>
-          <aside class="scratch-panel" id="scratchTutor">
+<aside class="scratch-panel" id="scratchTutor" data-scratch-panel>
             <div class="scratch-head">
-              <strong>草稿板</strong>
-              <div>
-                <button class="btn mini ghost" data-scratch-act="pen">✏️</button>
-                <button class="btn mini ghost" data-scratch-act="erase">🧽</button>
-                <button class="btn mini ghost" data-scratch-act="clear">🗑️</button>
+              <strong>✏️ 草稿板</strong>
+              <div class="scratch-head-actions">
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost scratch-toggle" data-scratch-act="toggle">展开</button>
               </div>
             </div>
-            <canvas id="scratchCanvasTutor" class="scratch-canvas"></canvas>
-            <div class="muted tiny">卡住时先在草稿上写两步，再告诉 AI「卡住了」</div>
+            <div class="scratch-body">
+              <div class="scratch-toolbar">
+                <button class="btn mini ghost" data-scratch-act="pen">✏️ 笔</button>
+                <button class="btn mini ghost" data-scratch-act="erase">🧽 橡皮</button>
+                <button class="btn mini ghost" data-scratch-act="clear">🗑️ 清空本页</button>
+                <span class="scratch-spacer"></span>
+                <button class="btn mini ghost" data-scratch-act="prev">◀</button>
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost" data-scratch-act="next">▶</button>
+                <button class="btn mini ghost" data-scratch-act="add">＋ 新页</button>
+                <button class="btn mini ghost" data-scratch-act="toggle">收起</button>
+              </div>
+              <canvas id="scratchCanvasTutor" class="scratch-canvas"></canvas>
+              <div class="muted tiny">卡住时先在草稿上写两步，再告诉 AI「卡住了」</div>
+            </div>
           </aside>
         </div>
       </section>
@@ -219,17 +284,29 @@
             <div class="al-quick" id="alQuick"></div>
             <div class="muted tiny" id="alHint"></div>
           </div>
-          <aside class="scratch-panel">
+<aside class="scratch-panel" id="scratchAl" data-scratch-panel>
             <div class="scratch-head">
-              <strong>草稿板</strong>
-              <div>
-                <button class="btn mini ghost" data-scratch-act="pen">✏️</button>
-                <button class="btn mini ghost" data-scratch-act="erase">🧽</button>
-                <button class="btn mini ghost" data-scratch-act="clear">🗑️</button>
+              <strong>✏️ 草稿板</strong>
+              <div class="scratch-head-actions">
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost scratch-toggle" data-scratch-act="toggle">展开</button>
               </div>
             </div>
-            <canvas id="scratchCanvasAl" class="scratch-canvas"></canvas>
-            <div class="muted tiny">边聊边算，AL 会跟着你的思路走</div>
+            <div class="scratch-body">
+              <div class="scratch-toolbar">
+                <button class="btn mini ghost" data-scratch-act="pen">✏️ 笔</button>
+                <button class="btn mini ghost" data-scratch-act="erase">🧽 橡皮</button>
+                <button class="btn mini ghost" data-scratch-act="clear">🗑️ 清空本页</button>
+                <span class="scratch-spacer"></span>
+                <button class="btn mini ghost" data-scratch-act="prev">◀</button>
+                <span class="scratch-page-info">1 / 1</span>
+                <button class="btn mini ghost" data-scratch-act="next">▶</button>
+                <button class="btn mini ghost" data-scratch-act="add">＋ 新页</button>
+                <button class="btn mini ghost" data-scratch-act="toggle">收起</button>
+              </div>
+              <canvas id="scratchCanvasAl" class="scratch-canvas"></canvas>
+              <div class="muted tiny">边聊边算，AL 会跟着你的思路走</div>
+            </div>
           </aside>
         </div>
       </section>

@@ -44,6 +44,7 @@ from core import tutor as T
 from core import md_export as M
 from core import speakable as S
 from core import store as ST
+from core import auth as AUTH
 
 VERSION = "1.0.0"
 
@@ -571,17 +572,89 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", "0")
         self.end_headers()
 
+    def _read_token(self):
+        auth = self.headers.get("Authorization") or ""
+        if auth.lower().startswith("bearer "):
+            return auth[7:].strip()
+        cookie = self.headers.get("Cookie") or ""
+        for part in cookie.split(";"):
+            key, _, val = part.strip().partition("=")
+            if key.strip() == "token":
+                return val.strip()
+        return ""
+
+    def _prepare_auth(self):
+        """解析登录态，并为当前请求切换到该用户的数据隔离库。"""
+        self._token = ""
+        self._user = None
+        try:
+            self._token = self._read_token()
+            if self._token:
+                self._user = AUTH.user_by_token(self._token)
+            if self._user:
+                ST.set_db_path(AUTH.user_db_path(self._user["id"]))
+            else:
+                ST.clear_db_path()
+        except Exception:
+            traceback.print_exc()
+            self._user = None
+            self._token = ""
+            try:
+                ST.clear_db_path()
+            except Exception:
+                pass
+
+    def _handle_auth(self, method, path, query, body):
+        try:
+            if path == "/api/auth/me":
+                if not self._user:
+                    return self._send_json(401, {"ok": False, "error": {"code": "unauthorized", "message": "未登录"}})
+                return self._send_json(200, {"ok": True, "user": self._user})
+            if path == "/api/auth/register":
+                if method != "POST":
+                    return self._send_json(405, {"ok": False, "error": {"code": "method_not_allowed", "message": "请用 POST"}})
+                AUTH.register(body.get("username"), body.get("password"))
+                result = AUTH.login(body.get("username"), body.get("password"))
+                return self._send_json(200, {"ok": True, **result})
+            if path == "/api/auth/login":
+                if method != "POST":
+                    return self._send_json(405, {"ok": False, "error": {"code": "method_not_allowed", "message": "请用 POST"}})
+                result = AUTH.login(body.get("username"), body.get("password"))
+                return self._send_json(200, {"ok": True, **result})
+            if path == "/api/auth/logout":
+                if method != "POST":
+                    return self._send_json(405, {"ok": False, "error": {"code": "method_not_allowed", "message": "请用 POST"}})
+                AUTH.logout(self._token)
+                return self._send_json(200, {"ok": True})
+            return self._send_json(404, {"ok": False, "error": {"code": "not_found", "message": "未知认证接口"}})
+        except ValueError as e:
+            return self._send_json(400, {"ok": False, "error": {"code": "bad_request", "message": str(e)}})
+        except Exception as e:
+            traceback.print_exc()
+            return self._send_json(500, {"ok": False, "error": {"code": "internal_error", "message": str(e)}})
+
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path)
         path = urllib.parse.unquote(parsed.path)
         query = urllib.parse.parse_qs(parsed.query)
-        if path.startswith("/api/"):
-            if path == "/api/tts":
-                return self._serve_tts(query)
-            return self._handle_api("GET", path, query, {})
-        if path == "/" or path == "/index.html":
-            return self._serve_static("index.html")
-        return self._serve_static(path.lstrip("/"))
+        self._prepare_auth()
+        try:
+            if path.startswith("/api/auth/"):
+                return self._handle_auth("GET", path, query, {})
+            if path.startswith("/api/"):
+                if not self._user and path != "/api/health":
+                    return self._send_json(401, {"ok": False, "error": {"code": "unauthorized", "message": "请先登录"}})
+                if path == "/api/tts":
+                    return self._serve_tts(query)
+                return self._handle_api("GET", path, query, {})
+            if path == "/" or path == "/index.html":
+                return self._serve_static("index.html")
+            return self._serve_static(path.lstrip("/"))
+        finally:
+            try:
+                ST.close()
+            except Exception:
+                pass
 
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
@@ -591,9 +664,20 @@ class Handler(BaseHTTPRequestHandler):
             body = self._read_body()
         except ApiError as e:
             return self._send_json(e.status, {"ok": False, "error": {"code": e.code, "message": e.message}})
-        if path.startswith("/api/"):
-            return self._handle_api("POST", path, query, body)
-        return self._send_json(404, {"ok": False, "error": {"code": "not_found", "message": "未知接口"}})
+        self._prepare_auth()
+        try:
+            if path.startswith("/api/auth/"):
+                return self._handle_auth("POST", path, query, body)
+            if path.startswith("/api/"):
+                if not self._user:
+                    return self._send_json(401, {"ok": False, "error": {"code": "unauthorized", "message": "请先登录"}})
+                return self._handle_api("POST", path, query, body)
+            return self._send_json(404, {"ok": False, "error": {"code": "not_found", "message": "未知接口"}})
+        finally:
+            try:
+                ST.close()
+            except Exception:
+                pass
 
     # 其它 HTTP 方法统一回 JSON 404，避免默认 501 HTML 泄露服务器实现信息。
     def do_PUT(self):

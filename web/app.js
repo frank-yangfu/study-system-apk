@@ -55,11 +55,18 @@
   async function api(path, opts) {
     opts = opts || {};
     var init = { method: opts.method || "GET", headers: {} };
+    var token = localStorage.getItem("study_token");
+    if (token) init.headers["Authorization"] = "Bearer " + token;
     if (opts.body !== undefined) {
       init.headers["Content-Type"] = "application/json";
       init.body = JSON.stringify(opts.body);
     }
     var res = await fetch(path, init);
+    if (res.status === 401 && path.indexOf("/api/auth/") !== 0) {
+      localStorage.removeItem("study_token");
+      try { showAuthOverlay(); } catch (e) {}
+      throw new Error("登录已过期，请重新登录");
+    }
     var data;
     try { data = await res.json(); } catch (e) {
       throw new Error("服务返回了非 JSON 内容（HTTP " + res.status + "）");
@@ -202,8 +209,17 @@
       var self = this;
       // 过期调用直接丢弃（用户已暂停/停止）
       if (gen != null && (gen !== this._gen || this.paused)) return;
+      // 优先用 Android 原生 TTS（WebView 内 speechSynthesis 可能不可用）
+      if (window.AndroidTTS && window.AndroidTTS.isAvailable && window.AndroidTTS.isAvailable()) {
+        try {
+          window.AndroidTTS.speak(text, 0.95);
+          this.playing = true; this.paused = false;
+          this.render();
+          return;
+        } catch (e) { /* 失败则继续用浏览器语音 */ }
+      }
       if (!this.supported) {
-        toast("语音不可用：服务端合成失败且浏览器不支持语音。请检查网络或换 Edge/Chrome", "err");
+        toast("语音不可用：设备不支持语音合成", "err");
         this.playing = false; this.render();
         return;
       }
@@ -232,6 +248,7 @@
       this._gen += 1;                      // 让在途的异步合成/回退失效
       if (this.audio) { try { this.audio.pause(); } catch (e) {} }
       if (this.supported) window.speechSynthesis.cancel();
+      if (window.AndroidTTS && window.AndroidTTS.stop) { try { window.AndroidTTS.stop(); } catch (e) {} }
       this.render();
     },
     next: function () { this.idx = Math.min(this.idx + 1, this.queue.length - 1); this.paused = false; this.speakCurrent(); },
@@ -242,6 +259,7 @@
       this.queue = [];
       if (this.audio) { try { this.audio.pause(); this.audio.currentTime = 0; } catch (e) {} this.audio = null; }
       if (this.supported) window.speechSynthesis.cancel();
+      if (window.AndroidTTS && window.AndroidTTS.stop) { try { window.AndroidTTS.stop(); } catch (e) {} }
       $("#voiceBar").classList.add("hidden");
       clearTimeout(this.hideTimer);
     },
@@ -259,15 +277,30 @@
     },
   };
 
+  // Android 原生 TTS 完成/错误回调（由 Java 端 evaluateJavascript 触发）
+  window.__ttsDone = function () {
+    if (!Voice.playing) return;
+    Voice.idx += 1;
+    if (Voice.idx >= Voice.queue.length) { Voice.finish(); return; }
+    Voice.render();
+    Voice.speakCurrent();
+  };
+  window.__ttsError = function () {
+    if (Voice.playing) { Voice.playing = false; Voice.render(); }
+  };
+
   function speak(text) {
     if (!state.voiceOn) return;
-    if (!Voice.supported) { toast("该浏览器不支持语音合成", "err"); return; }
+    var hasAndroidTts = window.AndroidTTS && window.AndroidTTS.isAvailable && window.AndroidTTS.isAvailable();
+    if (!Voice.supported && !hasAndroidTts) { toast("该设备不支持语音合成", "err"); return; }
     Voice.setQueue([text]);
     Voice.speakCurrent();
   }
 
   /* ---------------- 视图切换 ---------------- */
   function switchView(name) {
+    // 切页时收起草稿板，避免遮挡
+    try { closeAllScratch(); } catch (e) {}
     state.view = name;
     $$(".view").forEach(function (v) { v.classList.remove("active"); });
     var el = $("#view-" + name);
@@ -1816,12 +1849,13 @@
     var c = document.getElementById(canvasId);
     if (!c || scratch[canvasId]) { resizeScratch(canvasId); return; }
     var ctx = c.getContext("2d");
-    scratch[canvasId] = { drawing: false, mode: "pen", ctx: ctx, c: c };
+    scratch[canvasId] = { drawing: false, mode: "pen", ctx: ctx, c: c, pages: [null], pageIndex: 0 };
     var pos = function (ev) {
       var r = c.getBoundingClientRect();
       var x = (ev.clientX != null ? ev.clientX : (ev.touches && ev.touches[0].clientX)) - r.left;
       var y = (ev.clientY != null ? ev.clientY : (ev.touches && ev.touches[0].clientY)) - r.top;
-      return { x: x * (c.width / r.width), y: y * (c.height / r.height) };
+      // ctx 已按 devicePixelRatio scale，这里必须返回 CSS 坐标，否则会双重放大导致笔迹偏移
+      return { x: x, y: y };
     };
     var down = function (ev) {
       ev.preventDefault();
@@ -1855,18 +1889,31 @@
     if (!c) return;
     var r = c.getBoundingClientRect();
     if (r.width < 10) return;
+    var s = scratch[canvasId];
+    // 先保存当前页内容
     var data = null;
     try { data = c.toDataURL(); } catch (e) { data = null; }
-    c.width = Math.round(r.width * 2);
-    c.height = Math.round(r.height * 2);
+    if (s && data && data.length > 2000) s.pages[s.pageIndex] = data;
+    // 按设备像素比放大画布，保证高清且坐标一致
+    var dpr = window.devicePixelRatio || 1;
+    c.width = Math.round(r.width * dpr);
+    c.height = Math.round(r.height * dpr);
     var ctx = c.getContext("2d");
-    ctx.scale(2, 2);
-    if (data && data.length > 2000) {
-      var img = new Image();
-      img.onload = function () { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(img, 0, 0, c.width, c.height); ctx.restore(); };
-      img.src = data;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (s) {
+      s.ctx = ctx;
+      // 从当前页恢复内容
+      var pageData = s.pages[s.pageIndex];
+      if (pageData) {
+        var img = new Image();
+        img.onload = function () {
+          ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+          ctx.drawImage(img, 0, 0, c.width, c.height);
+          ctx.restore();
+        };
+        img.src = pageData;
+      }
     }
-    if (scratch[canvasId]) scratch[canvasId].ctx = ctx;
   }
 
   function scratchDataUrl(canvasId) {
@@ -1885,24 +1932,125 @@
     } catch (e) { return null; }
   }
 
+  /* ---- 草稿板：多页 + 折叠 ---- */
+  function saveCurrentPage(canvasId) {
+    var s = scratch[canvasId];
+    if (!s) return;
+    try { s.pages[s.pageIndex] = s.c.toDataURL("image/png"); } catch (e) {}
+  }
+
+  function clearCanvas(canvasId) {
+    var s = scratch[canvasId];
+    if (!s) return;
+    var ctx = s.ctx, c = s.c;
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.restore();
+  }
+
+  function loadPage(canvasId) {
+    var s = scratch[canvasId];
+    if (!s) return;
+    clearCanvas(canvasId);
+    var data = s.pages[s.pageIndex];
+    if (!data) return;
+    var img = new Image();
+    img.onload = function () {
+      var ctx = s.ctx, c = s.c;
+      ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+      ctx.restore();
+    };
+    img.src = data;
+  }
+
+  function updatePageInfo(scopeSel) {
+    var canvas = $(scopeSel + " .scratch-canvas");
+    if (!canvas) return;
+    var s = scratch[canvas.id];
+    if (!s) return;
+    var txt = (s.pageIndex + 1) + " / " + s.pages.length;
+    $$(scopeSel + " .scratch-page-info").forEach(function (el) { el.textContent = txt; });
+    $$(scopeSel + " [data-scratch-act='prev']").forEach(function (b) { b.disabled = s.pageIndex <= 0; });
+    $$(scopeSel + " [data-scratch-act='next']").forEach(function (b) { b.disabled = s.pageIndex >= s.pages.length - 1; });
+  }
+
+  function setScratchExpanded(panel, expanded) {
+    if (!panel) return;
+    var wasExpanded = panel.classList.contains("expanded");
+    panel.classList.toggle("expanded", expanded);
+    document.body.classList.toggle("scratch-open", $(".scratch-panel.expanded").length > 0);
+    var canvas = panel.querySelector(".scratch-canvas");
+    if (!canvas) return;
+    var cid = canvas.id;
+    if (expanded !== wasExpanded) {
+      saveCurrentPage(cid);
+      setTimeout(function () {
+        resizeScratch(cid);
+        loadPage(cid);
+        updatePageInfo("#" + panel.id);
+      }, 130);
+    }
+  }
+
+  function closeAllScratch() {
+    $$(".scratch-panel.expanded").forEach(function (p) { setScratchExpanded(p, false); });
+  }
+
   function bindScratchControls(scopeSel) {
+    var panel = $(scopeSel);
+    if (!panel) return;
     $$(scopeSel + " [data-scratch-act]").forEach(function (b) {
-      b.addEventListener("click", function () {
+      b.addEventListener("click", function (ev) {
+        ev.stopPropagation();
         var act = b.dataset.scratchAct;
         var canvas = $(scopeSel + " .scratch-canvas");
         if (!canvas) return;
         var cid = canvas.id;
+        var s = scratch[cid];
+
+        if (act === "toggle") {
+          setScratchExpanded(panel, !panel.classList.contains("expanded"));
+          return;
+        }
+        if (!s) return;
+
         if (act === "clear") {
-          var ctx = canvas.getContext("2d");
-          ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.restore();
-        } else if (scratch[cid]) scratch[cid].mode = act === "erase" ? "erase" : "pen";
+          clearCanvas(cid);
+          s.pages[s.pageIndex] = null;
+        } else if (act === "prev") {
+          saveCurrentPage(cid);
+          if (s.pageIndex > 0) { s.pageIndex -= 1; loadPage(cid); }
+        } else if (act === "next") {
+          saveCurrentPage(cid);
+          if (s.pageIndex < s.pages.length - 1) { s.pageIndex += 1; loadPage(cid); }
+        } else if (act === "add") {
+          saveCurrentPage(cid);
+          s.pages.push(null);
+          s.pageIndex = s.pages.length - 1;
+          loadPage(cid);
+        } else {
+          s.mode = act === "erase" ? "erase" : "pen";
+        }
+        updatePageInfo(scopeSel);
       });
     });
+    // 点标题栏也能展开/收起
+    var head = panel.querySelector(".scratch-head");
+    if (head) {
+      head.addEventListener("click", function (ev) {
+        if (ev.target.closest("[data-scratch-act]")) return;
+        setScratchExpanded(panel, !panel.classList.contains("expanded"));
+      });
+    }
+    updatePageInfo(scopeSel);
   }
 
   /* ---------------- 事件绑定 ---------------- */
   function bindEvents() {
-    $$(".nav-item").forEach(function (b) {
+    var logoutBtn = $("#btnLogout");
+    if (logoutBtn) logoutBtn.addEventListener("click", function () { logoutUser(); });
+    $(".nav-item").forEach(function (b) {
       b.addEventListener("click", function () { switchView(b.dataset.view); });
     });
 
@@ -2042,6 +2190,7 @@
     bindScratchControls("#scratchCard");
     bindScratchControls("#scratchPractice");
     bindScratchControls("#scratchTutor");
+    bindScratchControls("#scratchAl");
     bindSpeakButtons(document);
   }
 
@@ -2067,10 +2216,91 @@
     }
   }
 
+  /* ---------------- 登录 / 账号 ---------------- */
+  var authMode = "login";
+
+  function showAuthOverlay() {
+    var el = $("#authOverlay");
+    if (el) el.classList.add("show");
+  }
+
+  function hideAuthOverlay() {
+    var el = $("#authOverlay");
+    if (el) el.classList.remove("show");
+  }
+
+  function bindAuthEvents() {
+    var form = $("#authForm");
+    if (!form || form._bound) return;
+    form._bound = true;
+    $("#authOverlay [data-auth-tab]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        authMode = b.dataset.authTab;
+        $("#authOverlay [data-auth-tab]").forEach(function (x) { x.classList.toggle("active", x === b); });
+        var submit = $("#authSubmit");
+        if (submit) submit.textContent = authMode === "login" ? "登录" : "注册并登录";
+        var err = $("#authError");
+        if (err) err.textContent = "";
+      });
+    });
+    form.addEventListener("submit", async function (ev) {
+      ev.preventDefault();
+      var username = (($("#authUsername") || {}).value || "").trim();
+      var password = ($("#authPassword") || {}).value || "";
+      var errEl = $("#authError");
+      var submit = $("#authSubmit");
+      if (errEl) errEl.textContent = "";
+      if (!username || !password) {
+        if (errEl) errEl.textContent = "请输入用户名和密码";
+        return;
+      }
+      if (submit) { submit.disabled = true; submit.textContent = "请稍候…"; }
+      try {
+        var data = await api("/api/auth/" + authMode, { method: "POST", body: { username: username, password: password } });
+        localStorage.setItem("study_token", data.token);
+        localStorage.setItem("study_username", data.user.username);
+        hideAuthOverlay();
+        toast("欢迎，" + data.user.username, "ok");
+        await initData();
+      } catch (e) {
+        if (errEl) errEl.textContent = e.message;
+      } finally {
+        if (submit) { submit.disabled = false; submit.textContent = authMode === "login" ? "登录" : "注册并登录"; }
+      }
+    });
+  }
+
+  async function logoutUser() {
+    try { await api("/api/auth/logout", { method: "POST", body: {} }); } catch (e) {}
+    localStorage.removeItem("study_token");
+    localStorage.removeItem("study_username");
+    location.reload();
+  }
+
   async function boot() {
     bindEvents();
     bindScopeEvents();
     probeTts();
+    bindAuthEvents();
+    var token = localStorage.getItem("study_token");
+    var userTag = $("#currentUser");
+    var name = localStorage.getItem("study_username") || "";
+    if (userTag) userTag.textContent = name;
+    if (!token) { showAuthOverlay(); return; }
+    try {
+      var me = await api("/api/auth/me");
+      localStorage.setItem("study_username", me.user.username);
+      if (userTag) userTag.textContent = me.user.username;
+    } catch (e) {
+      localStorage.removeItem("study_token");
+      showAuthOverlay();
+      return;
+    }
+    hideAuthOverlay();
+    await initData();
+  }
+
+  async function initData() {
     try {
       var h = await api("/api/health");
       var pill = $("#healthPill");
