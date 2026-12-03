@@ -879,6 +879,12 @@ class Handler(BaseHTTPRequestHandler):
                 if path == "/api/tts":
                     return self._serve_tts(query)
                 return self._handle_api("GET", path, query, {})
+            # favicon 缺省时返回 204，避免浏览器控制台反复报 404
+            if path in ("/favicon.ico", "/favicon.png"):
+                self.send_response(204)
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
             if path == "/" or path == "/index.html":
                 return self._serve_static("index.html")
             return self._serve_static(path.lstrip("/"))
