@@ -1774,17 +1774,91 @@
   function bindAlEvents() {
     $("#btnAlStart").addEventListener("click", function () { alStart(); });
 
-  // 悬浮草稿板按钮：快速唤起当前视图的草稿板
+  // 悬浮草稿板按钮：可拖动 + 点击唤起
   (function () {
     var fab = document.getElementById("scratchFab");
     if (!fab) return;
-    fab.addEventListener("click", function () {
+    var KEY = "study_fab_pos";
+    var drag = { on: false, moved: false, sx: 0, sy: 0, ox: 0, oy: 0 };
+
+    // 恢复上次位置
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (saved && typeof saved.x === "number") {
+        fab.style.left = saved.x + "px";
+        fab.style.top = saved.y + "px";
+        fab.style.right = "auto";
+        fab.style.bottom = "auto";
+      }
+    } catch (e) {}
+
+    function clamp(x, y) {
+      var w = fab.offsetWidth || 54, h = fab.offsetHeight || 54;
+      var maxX = window.innerWidth - w - 6;
+      var maxY = window.innerHeight - h - 6;
+      return { x: Math.max(6, Math.min(x, maxX)), y: Math.max(6, Math.min(y, maxY)) };
+    }
+
+    fab.addEventListener("pointerdown", function (ev) {
+      drag.on = true;
+      drag.moved = false;
+      drag.sx = ev.clientX;
+      drag.sy = ev.clientY;
+      var r = fab.getBoundingClientRect();
+      drag.ox = r.left;
+      drag.oy = r.top;
+      fab.classList.add("dragging");
+      try { fab.setPointerCapture(ev.pointerId); } catch (e) {}
+      ev.preventDefault();
+    });
+
+    fab.addEventListener("pointermove", function (ev) {
+      if (!drag.on) return;
+      var dx = ev.clientX - drag.sx;
+      var dy = ev.clientY - drag.sy;
+      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) drag.moved = true;
+      if (!drag.moved) return;
+      var p = clamp(drag.ox + dx, drag.oy + dy);
+      fab.style.left = p.x + "px";
+      fab.style.top = p.y + "px";
+      fab.style.right = "auto";
+      fab.style.bottom = "auto";
+      ev.preventDefault();
+    });
+
+    function endDrag(ev) {
+      if (!drag.on) return;
+      drag.on = false;
+      fab.classList.remove("dragging");
+      try { fab.releasePointerCapture(ev.pointerId); } catch (e) {}
+      if (drag.moved) {
+        // 记住位置
+        try {
+          var r = fab.getBoundingClientRect();
+          localStorage.setItem(KEY, JSON.stringify({ x: Math.round(r.left), y: Math.round(r.top) }));
+        } catch (e) {}
+      }
+    }
+    fab.addEventListener("pointerup", endDrag);
+    fab.addEventListener("pointercancel", endDrag);
+
+    // 点击（未拖动时）→ 打开草稿板
+    fab.addEventListener("click", function (ev) {
+      if (drag.moved) { drag.moved = false; return; }   // 拖动结束不触发
       var map = { al: "#scratchAl", practice: "#scratchPractice", tutor: "#scratchTutor", card: "#scratchCard" };
       var sel = map[document.body.dataset.view] || "#scratchAl";
       var panel = document.querySelector(sel);
       if (!panel) return;
-      // 展开并滚动到可见
       setScratchExpanded(panel, true);
+    });
+
+    // 窗口变化时修正位置，防止跑到屏幕外
+    window.addEventListener("resize", function () {
+      if (!fab.style.left) return;
+      var r = fab.getBoundingClientRect();
+      var p = clamp(r.left, r.top);
+      fab.style.left = p.x + "px";
+      fab.style.top = p.y + "px";
     });
   })();
   var alNextBtn = $("#btnAlNext");

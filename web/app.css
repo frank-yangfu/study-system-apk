@@ -781,8 +781,8 @@ body.focus #view-al{display:none !important}
   .scratch-toggle{padding: 4px 10px;font-size: 12px}
   .scratch-page-info{font-size: 11px}
 
-  /* 折叠态画布高度适中（展开时会被覆盖） */
-  .scratch-canvas{height: 260px !important}
+  /* 折叠态画布高度适中（展开时由 flex 撑满） */
+  .scratch-panel:not(.expanded) .scratch-canvas{height: 260px !important}
 
   /* 展开态：画布占满可用高度 */
   .scratch-panel.expanded{
@@ -805,7 +805,7 @@ body.focus #view-al{display:none !important}
   }
   .scratch-panel.expanded .scratch-canvas{
     height: 100% !important;
-    min-height: 200px;
+    min-height: 0 !important;
   }
   /* 展开时的提示文字缩小，省空间 */
   .scratch-panel.expanded .muted.tiny{
@@ -838,12 +838,70 @@ body.focus #view-al{display:none !important}
 
 /* 所有屏幕：草稿板必须可见，不能被挤出 */
 .scratch-panel{
-  display: block !important;
+  display: block;
   visibility: visible !important;
   opacity: 1 !important;
-  position: static !important;
+  position: static;
   width: 100% !important;
   margin-top: 10px;
+}
+
+/* 展开态必须用 flex 纵向布局（覆盖上面的 block） */
+.scratch-panel.expanded{
+  display: flex !important;
+  flex-direction: column !important;
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  z-index: 400 !important;
+}
+
+/* 展开时：头部固定，body 撑满剩余空间 */
+.scratch-panel.expanded .scratch-head{
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+}
+
+.scratch-panel.expanded .scratch-body{
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* 工具栏固定高度 */
+.scratch-panel.expanded .scratch-toolbar{
+  flex: 0 0 auto !important;
+}
+
+/* 画布区域：撑满剩余所有空间 */
+.scratch-panel.expanded .scratch-stage{
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.scratch-panel.expanded .scratch-canvas{
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+
+/* 展开时隐藏底部提示文字，把空间全给画布 */
+.scratch-panel.expanded .scratch-body > .muted.tiny{ display: none !important; }
+
+/* 展开时几何底图同步撑满 */
+.scratch-panel.expanded .scratch-geo{
+  position: absolute !important;
+  inset: 0 !important;
 }
 
 /* 折叠态：紧凑显示标题栏（一眼能看到「草稿板 展开」） */
@@ -892,11 +950,15 @@ body.focus #view-al{display:none !important}
   position: fixed; right: 18px; bottom: 84px; z-index: 150;
   width: 54px; height: 54px; border-radius: 50%;
   background: linear-gradient(135deg, var(--accent), var(--purple));
-  color: #fff; font-size: 24px; border: 0; cursor: pointer;
+  color: #fff; font-size: 24px; border: 0;
+  cursor: grab; touch-action: none; user-select: none;
   box-shadow: 0 6px 22px rgba(79,140,255,.45);
   display: none; align-items: center; justify-content: center;
-  transition: transform .15s, box-shadow .15s;
+  transition: box-shadow .15s, opacity .15s;
+  will-change: transform;
 }
+.scratch-fab.dragging{cursor: grabbing; opacity: .85; box-shadow: 0 10px 34px rgba(79,140,255,.7)}
+.scratch-fab.dragged{transition: none}
 .scratch-fab:hover{transform: scale(1.08); box-shadow: 0 8px 28px rgba(79,140,255,.6)}
 .scratch-fab:active{transform: scale(.95)}
 /* 只在 AL/练习/讲题/知识点卡视图显示，且屏幕较小 */
