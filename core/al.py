@@ -119,9 +119,15 @@ def _status_cn(kp_id):
 
 
 def _say(*chunks):
-    """拼接 → 语音化。每条 AL 回应都走这里，保证可直接朗读。"""
-    body = "".join(str(c or "").strip() for c in chunks if c)
-    body = re.sub(r"\s+", " ", body).strip()
+    """拼接 → 语音化。每条 AL 回应都走这里，保证可直接朗读。
+
+    多段之间用换行分隔，前端 pre-wrap 会分行显示，朗读时按句停顿。
+    """
+    parts = [str(c or "").strip() for c in chunks if str(c or "").strip()]
+    # 用「\n」分段，语音化时按句读（不破坏可读性）
+    body = "\n".join(parts)
+    body = re.sub(r"[ \t]+", " ", body)
+    body = re.sub(r"\n{3,}", "\n\n", body).strip()
     return SP.to_speakable(body)
 
 
@@ -342,19 +348,11 @@ def _reply_answer(session, question):
 
 
 def _reply_explain(session, question):
-    """讲解析：把 explanation 拆开讲。"""
-    exp = (question or {}).get("explanation") or []
-    kp = _kp(session.get("kp_id")) or {}
-    if exp:
-        steps = "".join("第%d步，%s。" % (i + 1, _clean_item(x)) for i, x in enumerate(exp))
-        return _say("我把这道题的思路拆开讲。", steps,
-                    "哪一步没跟上，你指出来我再细讲。")
-    must = kp.get("must_know") or []
-    if must:
-        return _say("这道题的核心就一条：%s。" % _clean_item(must[0]),
-                    "你按这条规则套一遍，应该就出来了。")
-    return _say("这一块我建议你先把知识点卡看一遍，再来做题会顺很多。")
-
+    """学生要「讲讲这题」→ 给完整解题过程 + 重点知识点。"""
+    if not question:
+        return _say("先在讲题区选一道题，我再给你细讲。")
+    session["hint_level"] = HINT_LEVELS
+    return _say(*_build_solution(session, question, True))
 
 def _reply_stuck(session, question):
     """挫败共情 + 降难度。"""
@@ -450,6 +448,78 @@ def _extract_answer(text, question):
     return [c for c in candidates if c]
 
 
+def _build_solution(session, question, correct):
+    """生成「分步详解 + 重点知识点」的结构化讲解。
+
+    输出 3 段，适合朗读：
+      1) 结论（对/错 + 正确答案 + 为什么）
+      2) 分步过程（把 explanation 拆成步骤，带序号）
+      3) 重点要掌握（知识点名 + 易错点/标签）
+    """
+    q = question or {}
+    exp = [str(x).strip() for x in (q.get("explanation") or []) if str(x).strip()]
+    expected = _fmt_answer(q.get("answer") or [])
+    kp_name = _kp_name(session.get("kp_id")) or ""
+    qtype = {"single": "单选题", "fill": "填空题", "judge": "判断题", "short": "简答题"}.get(q.get("type"), "这道题")
+
+    # ---- 第 1 段：结论 ----
+    if correct:
+        seg1 = "答对了！答案是 %s。" % expected
+    else:
+        seg1 = "这题答案是 %s，我们来看为什么。" % expected
+
+    # ---- 第 2 段：分步过程 ----
+    if exp:
+        # 单条解析：拆成分句当步骤；多条：每条一步
+        if len(exp) == 1:
+            parts = [p.strip() for p in re.split(r"[。；;]", exp[0]) if p.strip()]
+            steps = parts if len(parts) > 1 else [exp[0]]
+        else:
+            steps = exp
+        numbered = "；".join("第%d步，%s" % (i + 1, _clean_item(s)) for i, s in enumerate(steps[:5]))
+        seg2 = "解题过程：%s。" % numbered
+    else:
+        seg2 = "这道题没有现成的解析，我们可以从题干条件一步步推。"
+
+    # ---- 第 3 段：重点要掌握 ----
+    focus = []
+    if kp_name:
+        focus.append("核心知识点是「%s」" % kp_name)
+    tags = q.get("tags") or []
+    if isinstance(tags, str):
+        tags = [t for t in re.split(r"[|,，、]", tags) if t.strip()]
+    if isinstance(tags, list) and tags:
+        clean_tags = [str(t).replace("|", " ").strip() for t in tags[:3] if str(t).strip()]
+        if clean_tags:
+            focus.append("涉及 %s" % "、".join(clean_tags))
+    ef = q.get("error_focus")
+    err_cn = {
+        "concept_confusion": "容易弄混概念，注意区分相近的定义",
+        "calculation_slip": "计算容易出错，注意每一步的运算",
+        "careless_reading": "审题容易漏条件，读题时划出关键词",
+        "strategy_error": "方法选择上容易走弯路，先判断题型再动手",
+        "knowledge_gap": "这个点还没学过，需要先补基础",
+    }.get(ef, "")
+    if err_cn:
+        focus.append(err_cn)
+    # 选项对比（单选题特有）
+    if q.get("type") == "single" and q.get("options"):
+        focus.append("四个选项要逐个排除，别只看像对的")
+    seg3 = ("重点掌握：" + "，".join(focus) + "。") if focus else "把这道题的思路记下来，下次遇到类似的就会了。"
+
+    return [seg1, seg2, seg3]
+
+
+def _explain_current(session):
+    """学生要「详细讲讲」时，输出完整解题过程（不受提示层级限制）。"""
+    q = _question(session.get("question_id"))
+    if not q:
+        return _say("我这边还没确定你在做哪道题，先在讲题区选一道，我再给你细讲。")
+    session["hint_level"] = HINT_LEVELS
+    parts = _build_solution(session, q, True)
+    return _say(*parts)
+
+
 def _reply_give_answer(session, question, answer_text):
     """学生说答案 → 判分。"""
     if not question:
@@ -488,16 +558,14 @@ def _reply_give_answer(session, question, answer_text):
 
     if correct:
         session["hint_level"] = HINT_LEVELS
-        exp = question.get("explanation") or []
-        return _say("对了，答案就是 %s。" % _fmt_answer(expected),
-                    "你的思路是对的。",
-                    ("顺手记一下这道题的关键：%s。" % _clean_item(exp[-1])) if exp else "")
+        # 答对也给出完整解题过程 + 重点，便于复习巩固
+        parts = _build_solution(session, question, True)
+        return _say(*parts)
     session["wrong_count"] = int(session.get("wrong_count") or 0) + 1
-    exp = question.get("explanation") or []
-    first = _clean_item(exp[0]) if exp else ""
-    return _say("不对，正确答案是 %s。" % _fmt_answer(expected),
-                (first + "。") if first else "",
-                "你刚才是哪一步算岔了？说给我听，我们找出来。")
+    # 答错：给完整解题过程，先讲清楚再让学生复盘
+    parts = _build_solution(session, question, False)
+    parts.append("你刚才是哪一步算岔了？说给我听，我帮你找出来。")
+    return _say(*parts)
 
 
 def _reply_concept(session, text):

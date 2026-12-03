@@ -403,7 +403,8 @@ def to_speakable(text):
         return ""
     if not isinstance(text, str):
         text = str(text)
-    src = text.replace("\r\n", " ").replace("\r", " ").replace("\n", " ").strip()
+    # 保留换行（前端 pre-wrap 分段显示）；朗读时按行自然停顿
+    src = text.replace("\r\n", "\n").replace("\r", "\n").strip()
     if not src:
         return ""
     guard = _Guard()

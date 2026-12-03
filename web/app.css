@@ -689,3 +689,8 @@ body.focus #view-al{display:none !important}
   .settings-tab{padding:10px 10px;font-size:12.5px}
   .modal-box{max-height:92vh !important}
 }
+
+
+/* AL 详解分段：让解题步骤换行显示更清晰 */
+.al-bubble{white-space:pre-wrap;line-height:1.75}
+.al-bubble .step{display:block;margin-top:6px}
