@@ -57,6 +57,12 @@ CREATE TABLE IF NOT EXISTS sessions (
     expires_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id);
+CREATE TABLE IF NOT EXISTS user_settings (
+    user_id     INTEGER PRIMARY KEY,
+    parent_pin  TEXT,
+    focus_minutes INTEGER NOT NULL DEFAULT 0,
+    updated_at  TEXT
+);
 """
 
 
@@ -234,3 +240,90 @@ def cleanup_expired():
             c.commit()
         finally:
             c.close()
+
+
+# --------------------------------------------------------------------------
+# 家长设置（专注模式 PIN / 时长锁定）
+# --------------------------------------------------------------------------
+def _get_settings(user_id):
+    with _LOCK:
+        c = _open()
+        try:
+            row = c.execute("SELECT * FROM user_settings WHERE user_id=?", (int(user_id),)).fetchone()
+            if row:
+                return dict(row)
+            return {"user_id": int(user_id), "parent_pin": None, "focus_minutes": 0}
+        finally:
+            c.close()
+
+
+def set_parent_pin(user_id, pin):
+    """设置/修改家长 PIN（4-6 位数字）；传空串表示关闭 PIN 校验。"""
+    text = str(pin or "").strip()
+    if text:
+        if not re.match(r"^\d{4,6}$", text):
+            raise ValueError("PIN 需为 4-6 位数字")
+        salt_hex = secrets.token_hex(16)
+        stored = _hash_password(text, salt_hex) + "$" + salt_hex
+    else:
+        stored = None
+    with _LOCK:
+        c = _open()
+        try:
+            c.execute(
+                "INSERT INTO user_settings (user_id, parent_pin, updated_at) VALUES (?,?,?) "
+                "ON CONFLICT(user_id) DO UPDATE SET parent_pin=excluded.parent_pin, updated_at=excluded.updated_at",
+                (int(user_id), stored, _now_iso()),
+            )
+            c.commit()
+        finally:
+            c.close()
+    return True
+
+
+def check_parent_pin(user_id, pin):
+    """校验家长 PIN；未设置 PIN 时返回 True（不校验）。"""
+    s = _get_settings(user_id)
+    stored = s.get("parent_pin")
+    if not stored:
+        return True
+    text = str(pin or "").strip()
+    if not text:
+        return False
+    # 因每次哈希盐不同，需逐行比对；这里改为存 salt 形式
+    try:
+        parts = stored.split("$")
+        if len(parts) == 2:
+            return _hash_password(text, parts[1]) == parts[0]
+    except Exception:
+        pass
+    return False
+
+
+def set_focus_minutes(user_id, minutes):
+    """设置专注模式最短时长（分钟）；0 表示不限制。"""
+    try:
+        m = max(0, int(minutes or 0))
+    except (TypeError, ValueError):
+        m = 0
+    with _LOCK:
+        c = _open()
+        try:
+            c.execute(
+                "INSERT INTO user_settings (user_id, focus_minutes, updated_at) VALUES (?,?,?) "
+                "ON CONFLICT(user_id) DO UPDATE SET focus_minutes=excluded.focus_minutes, updated_at=excluded.updated_at",
+                (int(user_id), m, _now_iso()),
+            )
+            c.commit()
+        finally:
+            c.close()
+    return m
+
+
+def get_focus_settings(user_id):
+    """给前端的设置视图（不返回 PIN 哈希）。"""
+    s = _get_settings(user_id)
+    return {
+        "has_pin": bool(s.get("parent_pin")),
+        "focus_minutes": int(s.get("focus_minutes") or 0),
+    }

@@ -49,6 +49,19 @@ from core import auth as AUTH
 VERSION = "1.0.0"
 
 
+def self_user_id():
+    """当前登录用户 id（由 Handler 设置）。"""
+    return getattr(_CURRENT_USER, "user_id", None)
+
+
+class _CurrentUser(threading.local):
+    """按线程保存当前登录用户（多请求并发时互不干扰）。"""
+    user_id = None
+
+
+_CURRENT_USER = _CurrentUser()
+
+
 def _json_default(o):
     if isinstance(o, (set, tuple)):
         return list(o)
@@ -390,6 +403,35 @@ def api_plan(q, body):
     return {"ok": True, **D.plan()}
 
 
+def api_focus_settings(q, body):
+    """GET 家长设置：是否已设 PIN、最短专注时长。"""
+    return {"ok": True, **AUTH.get_focus_settings(self_user_id())}
+
+
+def api_focus_set_pin(q, body):
+    """POST 设置家长 PIN（4-6 位数字；空字符串表示关闭校验）。"""
+    try:
+        AUTH.set_parent_pin(self_user_id(), body.get("pin"))
+    except ValueError as e:
+        raise ApiError("bad_request", str(e))
+    return {"ok": True, **AUTH.get_focus_settings(self_user_id())}
+
+
+def api_focus_check_pin(q, body):
+    """POST 校验家长 PIN。"""
+    ok = AUTH.check_parent_pin(self_user_id(), body.get("pin"))
+    return {"ok": True, "valid": bool(ok)}
+
+
+def api_focus_set_minutes(q, body):
+    """POST 设置专注最短时长（分钟，0 = 不限制）。"""
+    try:
+        m = AUTH.set_focus_minutes(self_user_id(), body.get("minutes"))
+    except ValueError as e:
+        raise ApiError("bad_request", str(e))
+    return {"ok": True, "focus_minutes": m}
+
+
 def api_speakable(q, body):
     text = (q.get("text") or [""])[0]
     return {"ok": True, "text": S.to_speakable(text)}
@@ -497,6 +539,7 @@ ROUTES_GET = [
     ("/api/practice", api_practice),
     ("/api/mistakes", api_mistakes),
     ("/api/plan", api_plan),
+    ("/api/focus/settings", api_focus_settings),
     ("/api/speakable", api_speakable),
     ("/api/exports", api_exports),
     ("/api/export/file", api_export_file),
@@ -513,6 +556,9 @@ ROUTES_POST = [
     ("/api/tutor/finish", api_tutor_finish),
     ("/api/export", api_export),
     ("/api/reset", api_reset),
+    ("/api/focus/set-pin", api_focus_set_pin),
+    ("/api/focus/check-pin", api_focus_check_pin),
+    ("/api/focus/set-minutes", api_focus_set_minutes),
 ]
 
 
@@ -593,8 +639,10 @@ class Handler(BaseHTTPRequestHandler):
                 self._user = AUTH.user_by_token(self._token)
             if self._user:
                 ST.set_db_path(AUTH.user_db_path(self._user["id"]))
+                _CURRENT_USER.user_id = self._user["id"]
             else:
                 ST.clear_db_path()
+                _CURRENT_USER.user_id = None
         except Exception:
             traceback.print_exc()
             self._user = None

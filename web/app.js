@@ -2047,6 +2047,177 @@
   }
 
   /* ---------------- 事件绑定 ---------------- */
+    var Focus = {
+      active: false,
+      startedAt: 0,
+      minMinutes: 0,
+      hasPin: false,
+      KEY: "study_focus_state",
+
+      load: function () {
+        try {
+          var raw = localStorage.getItem(this.KEY);
+          if (!raw) return;
+          var st = JSON.parse(raw);
+          if (st && st.active) {
+            this.active = true;
+            this.startedAt = st.startedAt || Date.now();
+            this.minMinutes = st.minMinutes || 0;
+            this.apply();
+          }
+        } catch (e) { /* ignore */ }
+      },
+
+      save: function () {
+        try {
+          localStorage.setItem(this.KEY, JSON.stringify({
+            active: this.active, startedAt: this.startedAt, minMinutes: this.minMinutes
+          }));
+        } catch (e) { /* ignore */ }
+      },
+
+      elapsedMin: function () { return (Date.now() - this.startedAt) / 60000; },
+
+      apply: function () {
+        document.body.classList.toggle("focus", this.active);
+        var bar = $("#focusBar");
+        if (bar) {
+          bar.classList.toggle("hidden", !this.active);
+          if (this.active) this.tick();
+        }
+        var btn = $("#btnFocus");
+        if (btn) btn.textContent = this.active ? "🔒 专注中" : "🎯 专注";
+      },
+
+      tick: function () {
+        var self = this;
+        if (!self.active) return;
+        var el = $("#focusTimer");
+        if (el) {
+          var m = Math.floor(self.elapsedMin());
+          el.textContent = "专注 " + m + " 分钟" + (self.minMinutes ? " / 需 " + self.minMinutes + " 分钟" : "");
+        }
+        clearTimeout(self._timer);
+        self._timer = setTimeout(function () { self.tick(); }, 1000);
+      },
+
+      enter: function (minMinutes) {
+        var self = this;
+        self.active = true;
+        self.startedAt = Date.now();
+        self.minMinutes = minMinutes || 0;
+        self.save();
+        self.apply();
+        // 尝试真全屏（用户手势内调用才有效）
+        try {
+          var el = document.documentElement;
+          if (el.requestFullscreen) el.requestFullscreen();
+          else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+        } catch (e) { /* ignore */ }
+        toast(self.minMinutes ? "已进入专注模式，至少学习 " + self.minMinutes + " 分钟" : "已进入专注模式，退出需要家长 PIN");
+      },
+
+      exit: function () {
+        var self = this;
+        if (self.minMinutes) {
+          var need = self.minMinutes - Math.floor(self.elapsedMin());
+          if (need > 0) {
+            toast("还需专注 " + need + " 分钟才能退出", "err");
+            return;
+          }
+        }
+        // 校验 PIN
+        self.promptPin(function (ok) {
+          if (!ok) { toast("PIN 不正确，仍保持在专注模式", "err"); return; }
+          self.active = false;
+          self.save();
+          self.apply();
+          try { if (document.exitFullscreen) document.exitFullscreen(); } catch (e) {}
+          toast("已退出专注模式");
+        });
+      },
+
+      promptPin: function (cb) {
+        var self = this;
+        if (!self.hasPin) { cb(true); return; }
+        var overlay = document.createElement("div");
+        overlay.className = "modal show";
+        overlay.innerHTML = [
+          '<div class="modal-card" style="max-width:360px">',
+          '<h3 style="margin:0 0 12px">家长验证</h3>',
+          '<p class="muted" style="margin:0 0 12px">请输入家长 PIN 以退出专注模式</p>',
+          '<input id="focusPinInput" type="password" inputmode="numeric" maxlength="6" />',
+          '<div id="focusPinError" class="auth-error" style="margin-top:8px"></div>',
+          '<div style="display:flex;gap:8px;margin-top:12px">',
+          '<button class="btn" style="flex:1" id="focusPinCancel">取消</button>',
+          '<button class="btn primary" style="flex:1" id="focusPinOk">确定</button>',
+          '</div></div>'
+        ].join('');
+        document.body.appendChild(overlay);
+        var input = $("#focusPinInput", overlay);
+        var err = $("#focusPinError", overlay);
+        setTimeout(function () { try { input.focus(); } catch (e) {} }, 50);
+        $("#focusPinCancel", overlay).addEventListener("click", function () { overlay.remove(); });
+        $("#focusPinOk", overlay).addEventListener("click", function () {
+          var pin = input.value.trim();
+          api("/api/focus/check-pin", { method: "POST", body: { pin: pin } })
+            .then(function (d) {
+              if (d.valid) { overlay.remove(); cb(true); }
+              else { err.textContent = "PIN 不正确"; input.value = ""; try { input.focus(); } catch (e) {} }
+            })
+            .catch(function (e) { err.textContent = e.message; });
+        });
+        input.addEventListener("keydown", function (ev) {
+          if (ev.key === "Enter") { ev.preventDefault(); $("#focusPinOk", overlay).click(); }
+        });
+      },
+
+      loadSettings: function () {
+        var self = this;
+        return api("/api/focus/settings").then(function (d) {
+          self.hasPin = !!d.has_pin;
+          self.minMinutes = d.focus_minutes || 0;
+          return d;
+        }).catch(function () { return null; });
+      },
+
+      openSettings: function () {
+        var self = this;
+        self.loadSettings().then(function (d) {
+          var overlay = document.createElement("div");
+          overlay.className = "modal show";
+          overlay.innerHTML = [
+            '<div class="modal-card" style="max-width:400px">',
+            '<h3 style="margin:0 0 14px">专注模式设置</h3>',
+            '<label class="muted" style="display:block;margin-bottom:6px;font-size:12.5px">家长 PIN（4-6 位数字，留空则不校验）</label>',
+            '<input id="focusSetPin" type="text" inputmode="numeric" maxlength="6" placeholder="未设置" />',
+            '<label class="muted" style="display:block;margin:14px 0 6px;font-size:12.5px">最短专注时长（分钟，0 = 不限制）</label>',
+            '<input id="focusSetMin" type="number" min="0" max="240" step="5" value="' + (d ? d.focus_minutes : 0) + '" />',
+            '<div id="focusSetError" class="auth-error" style="margin-top:8px"></div>',
+            '<div style="display:flex;gap:8px;margin-top:12px">',
+            '<button class="btn" style="flex:1" id="focusSetCancel">取消</button>',
+            '<button class="btn primary" style="flex:1" id="focusSetSave">保存</button>',
+            '</div></div>'
+          ].join('');
+          document.body.appendChild(overlay);
+          $("#focusSetCancel", overlay).addEventListener("click", function () { overlay.remove(); });
+          $("#focusSetSave", overlay).addEventListener("click", function () {
+            var pin = $("#focusSetPin", overlay).value.trim();
+            var min = parseInt($("#focusSetMin", overlay).value || "0", 10);
+            api("/api/focus/set-pin", { method: "POST", body: { pin: pin } })
+              .then(function () { return api("/api/focus/set-minutes", { method: "POST", body: { minutes: min } }); })
+              .then(function () {
+                overlay.remove();
+                self.hasPin = !!pin;
+                self.minMinutes = min;
+                toast("专注模式设置已保存", "ok");
+              })
+              .catch(function (e) { $("#focusSetError", overlay).textContent = e.message; });
+          });
+        });
+      }
+    };
+
   function bindEvents() {
     var logoutBtn = $("#btnLogout");
     if (logoutBtn) logoutBtn.addEventListener("click", function () { logoutUser(); });
@@ -2094,20 +2265,28 @@
       localStorage.setItem("tts_rate", Voice.speechRate);
     });
 
-    // 专注模式：全屏锁定 + 隐藏导航；退出需家长 PIN（设计文档 §4.4）
+    // ===== 专注模式（加强版）=====
+    // 真正全屏 + 隐藏导航 + PIN 后端校验 + 时长锁定 + 状态持久化
+
     $("#btnFocus").addEventListener("click", function () {
-      if (!document.body.classList.contains("focus")) {
-        document.body.classList.add("focus");
-        toast("已进入专注模式，退出需要家长 PIN");
-        return;
-      }
-      var pin = window.prompt("退出专注模式，请输入家长 PIN（默认 2468，可在「专注模式」按钮右键提示中修改）：");
-      if (pin === null) return;
-      if (String(pin).trim() === FOCUS_PIN) {
-        document.body.classList.remove("focus");
-        toast("已退出专注模式");
-      } else {
-        toast("PIN 不正确，仍保持在专注模式", "err");
+      if (Focus.active) Focus.exit();
+      else Focus.enter(Focus.minMinutes);
+    });
+
+    // 长按 / 右键 → 设置
+    var focusBtn = $("#btnFocus");
+    if (focusBtn) {
+      focusBtn.addEventListener("contextmenu", function (ev) {
+        ev.preventDefault();
+        Focus.openSettings();
+      });
+      focusBtn.title = "点击进入/退出专注模式；右键打开设置（家长 PIN、最短时长）";
+    }
+
+    // 退出全屏时保持专注状态（不自动退出专注模式）
+    document.addEventListener("fullscreenchange", function () {
+      if (!document.fullscreenElement && Focus.active) {
+        // 用户按 ESC 退出全屏：专注仍保持，但提示一下
       }
     });
 
@@ -2298,6 +2477,8 @@
     }
     hideAuthOverlay();
     await initData();
+    // 专注模式：恢复状态 + 读取家长设置
+    try { Focus.load(); Focus.loadSettings(); } catch (e) { /* ignore */ }
   }
 
   async function initData() {
@@ -2350,6 +2531,6 @@
   else boot();
 
   // 便于自测
-  window.__study = { state: state, api: api, switchView: switchView, Voice: Voice };
+  window.__study = { state: state, api: api, switchView: switchView, Voice: Voice, Focus: Focus };
   window.__studyAl = alState;   // 供自动化测试读取会话状态
 })();
