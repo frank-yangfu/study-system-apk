@@ -305,7 +305,7 @@
     $$(".view").forEach(function (v) { v.classList.remove("active"); });
     var el = $("#view-" + name);
     if (el) el.classList.add("active");
-    $$$(".nav-item").forEach(function (b) { b.classList.toggle("active", b.dataset.view === name); });
+    $$(".nav-item").forEach(function (b) { b.classList.toggle("active", b.dataset.view === name); });
     $("#main").scrollTop = 0;
     var loaders = {
       overview: loadOverview, graph: loadGraph, card: loadKpSelectors,
@@ -2561,10 +2561,10 @@
 
     switchTab: function (name) {
       this.tab = name;
-      $("#settingsModal .settings-tab").forEach(function (t) {
+      $$("#settingsModal .settings-tab").forEach(function (t) {
         t.classList.toggle("active", t.dataset.st === name);
       });
-      $("#settingsModal .settings-pane").forEach(function (p) {
+      $$("#settingsModal .settings-pane").forEach(function (p) {
         p.classList.toggle("active", p.id === "stpane-" + name);
       });
       if (name === "audit") this.loadAudit();
@@ -2654,7 +2654,7 @@
       var self = this;
 
       $("#settingsClose").addEventListener("click", function () { self.close(); });
-      $("#settingsModal .settings-tab").forEach(function (t) {
+      $$("#settingsModal .settings-tab").forEach(function (t) {
         t.addEventListener("click", function () { self.switchTab(t.dataset.st); });
       });
 
