@@ -2593,14 +2593,15 @@
         var ky = $("#setLlmKey");
         if (ky) ky.value = "";
         if (ky) ky.placeholder = d.llm.has_key ? ("已保存：" + d.llm.masked_key + "（留空不修改）") : "请输入 API Key";
-        this.updateLlmStatus(d.llm);
+        self.updateLlmStatus(d.llm || {});
         // 专注
+        var focus = d.focus || {};
         var fp = $("#setFocusPin");
         if (fp) fp.value = "";
-        if (fp) fp.placeholder = d.focus.has_pin ? "已设置（留空表示不修改）" : "4-6 位数字，留空则不校验";
-        var fm = $("#setFocusMinutes"); if (fm) fm.value = d.focus.focus_minutes || 0;
+        if (fp) fp.placeholder = focus.has_pin ? "已设置（留空表示不修改）" : "4-6 位数字，留空则不校验";
+        var fm = $("#setFocusMinutes"); if (fm) fm.value = focus.focus_minutes || 0;
         var fs2 = $("#setFocusStatus");
-        if (fs2) fs2.textContent = (d.focus.has_pin ? "已设置 PIN" : "未设置 PIN") + " · 最短 " + (d.focus.focus_minutes || 0) + " 分钟";
+        if (fs2) fs2.textContent = (focus.has_pin ? "已设置 PIN" : "未设置 PIN") + " · 最短 " + (focus.focus_minutes || 0) + " 分钟";
         // 语音
         var ve = $("#setVoiceEngine");
         if (ve) {
@@ -2611,7 +2612,8 @@
         var vp = $("#setVoicePick");
         if (vp) {
           vp.innerHTML = "";
-          (d.voice.tts_status.voices || []).forEach(function (v) {
+          var voices = ((d.voice || {}).tts_status || {}).voices || [];
+          voices.forEach(function (v) {
             var o = document.createElement("option");
             o.value = v.id;
             o.textContent = v.name;
