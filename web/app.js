@@ -304,6 +304,7 @@
   function switchView(name) {
     // 切页时收起草稿板，避免遮挡
     try { closeAllScratch(); } catch (e) {}
+    document.body.dataset.view = name;
     state.view = name;
     $$(".view").forEach(function (v) { v.classList.remove("active"); });
     var el = $("#view-" + name);
@@ -1772,6 +1773,20 @@
 
   function bindAlEvents() {
     $("#btnAlStart").addEventListener("click", function () { alStart(); });
+
+  // 悬浮草稿板按钮：快速唤起当前视图的草稿板
+  (function () {
+    var fab = document.getElementById("scratchFab");
+    if (!fab) return;
+    fab.addEventListener("click", function () {
+      var map = { al: "#scratchAl", practice: "#scratchPractice", tutor: "#scratchTutor", card: "#scratchCard" };
+      var sel = map[document.body.dataset.view] || "#scratchAl";
+      var panel = document.querySelector(sel);
+      if (!panel) return;
+      // 展开并滚动到可见
+      setScratchExpanded(panel, true);
+    });
+  })();
   var alNextBtn = $("#btnAlNext");
   if (alNextBtn) alNextBtn.addEventListener("click", async function () {
     if (!alState.session || !alState.session.session_id) { toast("请先开始 AL 对话", "err"); return; }

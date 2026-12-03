@@ -429,7 +429,7 @@ body.focus .topbar{background:var(--bg2)}
 @media (hover:none){#cardBody li .li-speak{opacity:.75}}
 
 /* ---------- AL 语音对话 ---------- */
-.al-panel{display:flex;flex-direction:column;min-height:calc(100vh - 190px);padding:14px 16px}
+.al-panel{display:flex;flex-direction:column;min-height:420px;padding:14px 16px}
 .al-topic{
   background:var(--panel2);border:1px solid var(--line2);border-radius:12px;
   padding:12px 14px;margin-bottom:12px;
@@ -814,9 +814,7 @@ body.focus #view-al{display:none !important}
   }
 }
 
-/* 兜底：确保草稿板容器不会因父级 flex 被压缩 */
-.scratch-panel{min-height: fit-content}
-.scratch-panel.expanded{min-height: 100vh}
+
 
 
 /* 平板横屏（1200-1400px）：草稿板加宽，便于验算 */
@@ -829,3 +827,84 @@ body.focus #view-al{display:none !important}
 @media (min-width: 1401px) {
   .split{grid-template-columns: 1fr 360px !important}
 }
+
+
+/* ===== 草稿板可见性强制修复（最高优先级）===== */
+/* 根因：.al-panel 的 100vh 最小高度把草稿板挤出视口下方 */
+.al-panel{
+  min-height: 380px !important;
+  max-height: none !important;
+}
+
+/* 所有屏幕：草稿板必须可见，不能被挤出 */
+.scratch-panel{
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: static !important;
+  width: 100% !important;
+  margin-top: 10px;
+}
+
+/* 折叠态：紧凑显示标题栏（一眼能看到「草稿板 展开」） */
+.scratch-panel:not(.expanded){
+  min-height: auto !important;
+  max-height: none !important;
+}
+
+/* 手机：草稿板紧跟 AL 面板，滚动即可看到 */
+@media (max-width: 640px){
+  .al-panel{
+    min-height: 300px !important;
+    padding: 10px !important;
+  }
+  .scratch-panel{
+    margin-top: 12px !important;
+  }
+  /* AL 聊天区限高，避免把草稿板推下去 */
+  .al-chat{
+    max-height: 42vh !important;
+    overflow-y: auto;
+  }
+}
+
+/* 平板：同样限制聊天区高度 */
+@media (min-width: 641px) and (max-width: 1200px){
+  .al-chat{
+    max-height: 45vh;
+    overflow-y: auto;
+  }
+}
+
+/* 桌面/平板横屏：分栏时草稿板在右侧，正常显示 */
+@media (min-width: 1201px){
+  .scratch-panel{
+    position: sticky !important;
+    top: 10px;
+    width: auto !important;
+    margin-top: 0;
+  }
+}
+
+
+/* ===== 悬浮草稿板按钮 ===== */
+.scratch-fab{
+  position: fixed; right: 18px; bottom: 84px; z-index: 150;
+  width: 54px; height: 54px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--purple));
+  color: #fff; font-size: 24px; border: 0; cursor: pointer;
+  box-shadow: 0 6px 22px rgba(79,140,255,.45);
+  display: none; align-items: center; justify-content: center;
+  transition: transform .15s, box-shadow .15s;
+}
+.scratch-fab:hover{transform: scale(1.08); box-shadow: 0 8px 28px rgba(79,140,255,.6)}
+.scratch-fab:active{transform: scale(.95)}
+/* 只在 AL/练习/讲题/知识点卡视图显示，且屏幕较小 */
+@media (max-width: 1200px){
+  body[data-view="al"] .scratch-fab,
+  body[data-view="practice"] .scratch-fab,
+  body[data-view="tutor"] .scratch-fab,
+  body[data-view="card"] .scratch-fab{display: flex}
+}
+/* 草稿板已展开时隐藏按钮 */
+body.scratch-open .scratch-fab{display: none !important}
