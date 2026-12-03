@@ -24,6 +24,30 @@ DATA_DIR = os.path.join(ROOT, "data")
 EXPORT_DIR = os.environ.get("STUDY_EXPORTS") or os.path.join(ROOT, "exports")
 MAX_BODY = 8 * 1024 * 1024
 
+# ---- 速率限制（防暴力破解：密码 / PIN / 注册枚举）----
+_RATE_LIMIT = {
+    # 每 (窗口秒数) 内最多 (次数)
+    "auth": (60, 10),      # 登录/注册：60 秒内 10 次
+    "focus": (60, 20),     # PIN 校验：60 秒内 20 次
+    "write": (60, 300),    # 写操作：60 秒内 300 次（正常做题不受影响）
+}
+_RATE_BUCKETS = {}
+_RATE_LOCK = threading.Lock()
+
+
+def _rate_check(bucket):
+    """返回 True 表示允许本次请求；False 表示超限。"""
+    window, limit = _RATE_LIMIT.get(bucket, (60, 30))   # window=秒, limit=次数
+    now = time.time()
+    with _RATE_LOCK:
+        hits = [t for t in _RATE_BUCKETS.get(bucket, []) if now - t < window]
+        if len(hits) >= limit:
+            _RATE_BUCKETS[bucket] = hits
+            return False
+        hits.append(now)
+        _RATE_BUCKETS[bucket] = hits
+        return True
+
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
@@ -47,6 +71,21 @@ from core import store as ST
 from core import auth as AUTH
 
 VERSION = "1.0.0"
+
+# 内容安全策略：禁止外部脚本/样式注入（本系统全部为本地静态资源）
+_CSP = (
+    "default-src 'self'; "
+    "script-src 'self' 'unsafe-inline'; "
+    "style-src 'self' 'unsafe-inline'; "
+    "img-src 'self' data: blob:; "
+    "media-src 'self' data: blob:; "
+    "connect-src 'self'; "
+    "font-src 'self' data:; "
+    "object-src 'none'; "
+    "base-uri 'self'; "
+    "form-action 'self'; "
+    "frame-ancestors 'self'"
+)
 
 
 def self_user_id():
@@ -87,7 +126,7 @@ def api_health(q, body):
         "kp_count": len(K.all_kps()),
         "question_count": sum(len(K.questions_for_kp(k["id"])) for k in K.all_kps()),
         "data_issues": K.validate(),
-        "db": os.environ.get("STUDY_DB") or os.path.join(ROOT, "runtime", "study.db"),
+        "db": "user-scoped",   # 不暴露本地路径（安全）
     }
 
 
@@ -585,6 +624,10 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", str(len(raw)))
         self.send_header("Cache-Control", "no-store")
         self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "SAMEORIGIN")
+        self.send_header("Referrer-Policy", "no-referrer")
+        self.send_header("Content-Security-Policy", _CSP)
         self.end_headers()
         # HEAD 请求只回头部，不回 body（长度仍按真实内容给）
         if getattr(self, "_head_only", False):
@@ -654,6 +697,14 @@ class Handler(BaseHTTPRequestHandler):
 
     def _handle_auth(self, method, path, query, body):
         try:
+            # 登录/注册限流，防暴力破解与用户枚举
+            if path in ("/api/auth/login", "/api/auth/register"):
+                if not _rate_check("auth"):
+                    return self._send_json(429, {"ok": False, "error": {"code": "rate_limited", "message": "尝试过于频繁，请稍后再试"}})
+            # PIN 校验限流，防 PIN 穷举
+            if path == "/api/focus/check-pin":
+                if not _rate_check("focus"):
+                    return self._send_json(429, {"ok": False, "error": {"code": "rate_limited", "message": "尝试过于频繁，请稍后再试"}})
             if path == "/api/auth/me":
                 if not self._user:
                     return self._send_json(401, {"ok": False, "error": {"code": "unauthorized", "message": "未登录"}})
@@ -747,6 +798,13 @@ class Handler(BaseHTTPRequestHandler):
 
     def _handle_api(self, method, path, query, body):
         try:
+            # 限流：PIN 校验 + 所有写操作（防暴力破解 / 刷数据）
+            if path == "/api/focus/check-pin":
+                if not _rate_check("focus"):
+                    return self._send_json(429, {"ok": False, "error": {"code": "rate_limited", "message": "尝试过于频繁，请稍后再试"}})
+            elif method == "POST":
+                if not _rate_check("write"):
+                    return self._send_json(429, {"ok": False, "error": {"code": "rate_limited", "message": "操作过于频繁，请稍后再试"}})
             if method == "GET":
                 if path.startswith("/api/kp/"):
                     return self._send_json(200, api_kp(path[len("/api/kp/"):], query, body))
