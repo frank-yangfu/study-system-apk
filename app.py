@@ -803,6 +803,14 @@ class Handler(BaseHTTPRequestHandler):
             key, _, val = part.strip().partition("=")
             if key.strip() == "token":
                 return val.strip()
+        # 兜底：<audio> / <img> 等无法自定义 Header 的资源请求，用 query 传 token
+        try:
+            qs = urllib.parse.urlparse(self.path).query
+            qtok = (urllib.parse.parse_qs(qs).get("token") or [""])[0]
+            if qtok:
+                return qtok.strip()
+        except Exception:
+            pass
         return ""
 
     def _prepare_auth(self):

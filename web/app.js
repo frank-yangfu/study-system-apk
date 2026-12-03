@@ -131,9 +131,10 @@
     /* 后台预合成整段，避免逐句播放时的等待 */
     warm: function (texts) {
       try {
+        var _tk2 = localStorage.getItem("study_token") || "";
         fetch("/api/tts/warm", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "application/json", "Authorization": "Bearer " + _tk2 },
           body: JSON.stringify({ texts: texts.slice(0, 40), voice: this.voice, rate: this.speechRate }),
         }).catch(function () { /* 预合成失败不影响播放 */ });
       } catch (e) { /* ignore */ }
@@ -167,7 +168,9 @@
     /* 服务端神经语音：拿 mp3 用 Audio 播，音质接近真人 */
     playNeural: function (text, done) {
       var self = this;
+      var _tk = localStorage.getItem("study_token") || "";
       var url = "/api/tts?text=" + encodeURIComponent(text) +
+        "&token=" + encodeURIComponent(_tk) +
         "&voice=" + encodeURIComponent(this.voice) +
         "&rate=" + encodeURIComponent(this.speechRate);
       var audio = new Audio();

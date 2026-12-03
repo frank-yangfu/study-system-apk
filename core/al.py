@@ -902,6 +902,7 @@ def _reply_next_question(session, question):
     typ = {"single": "单选题", "fill": "填空题", "judge": "判断题", "short": "简答题"}.get(q.get("type"), "题目")
     stem = _stem_spoken(q)
     return _say(
-        "第 %d / %d 题（%s）：%s" % (idx + 1, total, typ, stem[:80]),
+        "第 %d 题，共 %d 题，%s。" % (idx + 1, total, typ),
+        stem[:80],
         "先自己想一想，卡住了就告诉我「给点提示」。"
     )
