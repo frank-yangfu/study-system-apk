@@ -34,4 +34,4 @@ android/app/release/
 # 系统
 Thumbs.db
 desktop.ini
-.DS_Store
+.DS_Store*.bak
