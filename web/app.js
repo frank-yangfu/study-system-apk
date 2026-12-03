@@ -1729,46 +1729,115 @@
   /* 语音输入：把学生说的话作为一句话发给 AL */
   function startAlMic() {
     if (!AL_SR) {
-      toast("当前浏览器不支持语音识别，请用打字（Edge / Chrome 可用语音）", "err");
+      toast("当前环境不支持网页语音识别。可以：①用手机输入法的「语音输入」打字；②在电脑 Chrome/Edge 中使用", "err");
       return;
     }
     if (alState.listening) { try { alState.rec.stop(); } catch (e) {} return; }
-    var rec = new AL_SR();
-    alState.rec = rec;
-    rec.lang = "zh-CN";
-    rec.interimResults = true;
-    rec.continuous = false;
-    Voice.stop();
+
     var btn = $("#btnAlMic");
-    btn.classList.add("listening");
-    btn.textContent = "🔴";
-    $("#alHint").textContent = "正在听你说…再次点击可停止";
+    var hint = $("#alHint");
+    var DEFAULT_HINT = "提示：可以问我「这题怎么做」「给我提示」，也可以直接把答案说给我听。";
     var finalText = "";
-    rec.onresult = function (ev) {
-      var interim = "";
-      for (var i = ev.resultIndex; i < ev.results.length; i++) {
-        var r = ev.results[i];
-        if (r.isFinal) finalText += r[0].transcript;
-        else interim += r[0].transcript;
+    var silenceTimer = null;
+    var rec = null;
+
+    function resetBtn() {
+      alState.listening = false;
+      btn.classList.remove("listening");
+      btn.textContent = "🎤";
+      if (silenceTimer) { clearTimeout(silenceTimer); silenceTimer = null; }
+      if (hint) hint.textContent = DEFAULT_HINT;
+    }
+
+    function begin() {
+      try {
+        rec = new AL_SR();
+      } catch (e) {
+        toast("无法创建语音识别器：" + e.message, "err");
+        return;
       }
-      $("#alInput").value = (finalText + interim).trim();
-    };
-    rec.onerror = function () {
-      alState.listening = false;
-      btn.classList.remove("listening");
-      btn.textContent = "🎤";
-      toast("没听清，再试一次或用打字", "err");
-    };
-    rec.onend = function () {
-      alState.listening = false;
-      btn.classList.remove("listening");
-      btn.textContent = "🎤";
-      var t = (finalText || $("#alInput").value || "").trim();
-      $("#alHint").textContent = "提示：可以问我「这题怎么做」「给我提示」，也可以直接把答案说给我听。";
-      if (t) alSay({ text: t });
-    };
-    alState.listening = true;
-    try { rec.start(); } catch (e) { toast("无法启动语音识别：" + e.message, "err"); }
+      alState.rec = rec;
+      rec.lang = "zh-CN";
+      rec.interimResults = true;
+      rec.continuous = false;
+      rec.maxAlternatives = 1;
+
+      Voice.stop();
+      btn.classList.add("listening");
+      btn.textContent = "🔴";
+      if (hint) hint.textContent = "🎤 正在听你说…说完停顿一下会自动结束";
+
+      rec.onresult = function (ev) {
+        var interim = "";
+        for (var i = ev.resultIndex; i < ev.results.length; i++) {
+          var r = ev.results[i];
+          if (r.isFinal) finalText += r[0].transcript;
+          else interim += r[0].transcript;
+        }
+        var shown = (finalText + interim).trim();
+        $("#alInput").value = shown;
+        if (hint) hint.textContent = "🎤 听到：" + shown.slice(-24);
+        // 停顿 2.2 秒自动结束
+        if (silenceTimer) clearTimeout(silenceTimer);
+        silenceTimer = setTimeout(function () {
+          try { rec.stop(); } catch (e) {}
+        }, 2200);
+      };
+
+      rec.onstart = function () {
+        if (hint) hint.textContent = "🎤 正在听你说…";
+      };
+
+      rec.onerror = function (ev) {
+        var err = (ev && ev.error) || "unknown";
+        var msgs = {
+          "not-allowed": "麦克风权限被拒绝：请在系统设置 → 应用 → 学习系统 → 权限 中允许麦克风",
+          "service-not-allowed": "语音识别服务不可用（手机可能未安装语音服务，建议用输入法的语音输入）",
+          "audio-capture": "没有检测到麦克风设备",
+          "no-speech": "没有听到声音，请靠近麦克风再试一次",
+          "network": "语音识别需要网络连接，请检查网络",
+          "aborted": "语音识别已取消",
+          "language-not-supported": "不支持中文语音识别"
+        };
+        resetBtn();
+        toast(msgs[err] || ("语音识别失败（" + err + "），请用打字"), "err");
+        console.warn("[语音识别]", err);
+      };
+
+      rec.onend = function () {
+        var txt = (finalText || $("#alInput").value || "").trim();
+        resetBtn();
+        if (txt) alSay({ text: txt });
+      };
+
+      alState.listening = true;
+      try {
+        rec.start();
+      } catch (e) {
+        resetBtn();
+        toast("无法启动语音识别：" + e.message, "err");
+      }
+    }
+
+    // 先申请麦克风权限（触发系统弹窗），成功后再启动识别
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+      navigator.mediaDevices.getUserMedia({ audio: true })
+        .then(function (stream) {
+          try { stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+          begin();
+        })
+        .catch(function (err) {
+          var name = (err && err.name) || "";
+          var m = name === "NotAllowedError"
+            ? "麦克风权限被拒绝：请在系统设置中允许「学习系统」使用麦克风"
+            : (name === "NotFoundError" ? "没有检测到麦克风设备"
+              : ("无法访问麦克风：" + (err && err.message || name || "未知错误")));
+          toast(m, "err");
+          console.warn("[麦克风]", err);
+        });
+    } else {
+      begin();
+    }
   }
 
   function bindAlEvents() {
