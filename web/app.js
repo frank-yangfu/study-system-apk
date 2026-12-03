@@ -1609,7 +1609,7 @@
           "</div>";
       }).join("");
     // 点击：精确定位到该题（带 question_id）
-    $("#alSimilar .similar-item").forEach(function (el) {
+    $$("#alSimilar .similar-item").forEach(function (el) {
       el.addEventListener("click", function () {
         var kp = el.dataset.similarKp;
         var qid = el.dataset.similarQ;
@@ -2047,7 +2047,7 @@
     if (!panel) return;
     var wasExpanded = panel.classList.contains("expanded");
     panel.classList.toggle("expanded", expanded);
-    document.body.classList.toggle("scratch-open", $(".scratch-panel.expanded").length > 0);
+    document.body.classList.toggle("scratch-open", $$(".scratch-panel.expanded").length > 0);
     var canvas = panel.querySelector(".scratch-canvas");
     if (!canvas) return;
     var cid = canvas.id;
